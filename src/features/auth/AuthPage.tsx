@@ -277,10 +277,10 @@ export function AuthPage() {
                   </h2>
                   <p className="text-xs text-[var(--text-secondary)] mt-1">
                     {mode === 'login'
-                      ? 'Enviaremos um código de 6 dígitos para seu e-mail.'
+                      ? 'Enviaremos um link de acesso direto (ou código de 6 dígitos) para seu e-mail.'
                       : mode === 'signup'
                         ? 'Cadastre seu nome e e-mail para sincronizar todos os seus dispositivos.'
-                        : 'Informe o e-mail da sua conta para receber um novo código de acesso.'}
+                        : 'Informe o e-mail da sua conta para receber um novo acesso por e-mail.'}
                   </p>
                 </div>
 
@@ -341,7 +341,7 @@ export function AuthPage() {
                       </>
                     ) : (
                       <>
-                        Receber código de 6 dígitos
+                        Enviar acesso para meu e-mail
                         <ArrowRight className="h-4 w-4" />
                       </>
                     )}
@@ -368,11 +368,14 @@ export function AuthPage() {
                     E-mail enviado
                   </div>
                   <h2 className="font-display text-xl font-bold text-[var(--text-primary)]">
-                    Digite o código de verificação
+                    Confirme seu acesso no e-mail
                   </h2>
-                  <p className="text-xs text-[var(--text-secondary)] mt-1">
-                    Enviamos um código de 6 dígitos para{' '}
-                    <strong className="text-[var(--text-primary)]">{cleanEmail}</strong>.
+                  <p className="text-xs text-[var(--text-secondary)] mt-1 leading-relaxed">
+                    Enviamos um e-mail para{' '}
+                    <strong className="text-[var(--text-primary)]">{cleanEmail}</strong>. Clique em{' '}
+                    <strong className="text-[var(--text-primary)]">"Sign in" / "Entrar no ATLAS"</strong>{' '}
+                    para entrar automaticamente — ou digite o código de 6 dígitos abaixo, caso seu
+                    e-mail exiba o código.
                   </p>
                 </div>
 
