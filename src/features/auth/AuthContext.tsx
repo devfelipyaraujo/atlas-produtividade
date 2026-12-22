@@ -196,9 +196,24 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event, nextSession) => {
+    } = supabase.auth.onAuthStateChange((event, nextSession) => {
       setSession(nextSession);
       if (nextSession?.user) {
+        if (
+          (event === 'SIGNED_IN' || event === 'INITIAL_SESSION') &&
+          window.location.hash &&
+          /access_token=|refresh_token=/.test(window.location.hash)
+        ) {
+          try {
+            window.history.replaceState(
+              null,
+              '',
+              `${window.location.pathname}${window.location.search}`,
+            );
+          } catch {
+            // ignore history restriction
+          }
+        }
         void loadUserBootstrapData(nextSession.user);
       } else {
         setProfile(null);

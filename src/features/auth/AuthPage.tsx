@@ -23,12 +23,12 @@ export function AuthPage() {
   const [step, setStep] = useState<AuthStep>('email');
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
-  const [otpDigits, setOtpDigits] = useState<string[]>(['', '', '', '', '', '']);
+  const [otpCode, setOtpCode] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [resendCooldown, setResendCooldown] = useState(0);
 
-  const digitRefs = useRef<Array<HTMLInputElement | null>>([]);
+  const otpInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (resendCooldown <= 0) return;
@@ -77,44 +77,55 @@ export function AuthPage() {
       }
 
       setStep('otp');
-      setOtpDigits(['', '', '', '', '', '']);
+      setOtpCode('');
       setResendCooldown(60);
       toast(
-        'Código enviado para seu e-mail',
+        'E-mail de acesso enviado',
         'success',
         `Verifique a caixa de entrada de ${cleanEmail}.`,
       );
-      setTimeout(() => digitRefs.current[0]?.focus(), 80);
+      setTimeout(() => otpInputRef.current?.focus(), 80);
     } finally {
       setSubmitting(false);
     }
   }
 
   async function handleVerifyOtp(codeOverride?: string) {
-    const token = (codeOverride ?? otpDigits.join('')).trim();
+    const token = (codeOverride ?? otpCode).replace(/\D/g, '').trim();
     setErrorMsg(null);
 
-    if (token.length !== 6 || !/^\d{6}$/.test(token)) {
-      setErrorMsg('Digite os 6 dígitos numéricos enviados para seu e-mail.');
+    if (token.length < 6 || token.length > 8) {
+      setErrorMsg('Digite o código numérico (6 a 8 dígitos) enviado para seu e-mail.');
       return;
     }
 
     setSubmitting(true);
     try {
-      const { data, error } = await supabase.auth.verifyOtp({
-        email: cleanEmail,
-        token,
-        type: 'email',
-      });
+      let authData = null;
+      let lastError: { message: string } | null = null;
 
-      if (error) {
+      for (const otpType of ['email', 'signup', 'magiclink'] as const) {
+        const res = await supabase.auth.verifyOtp({
+          email: cleanEmail,
+          token,
+          type: otpType,
+        });
+        if (!res.error) {
+          authData = res.data;
+          lastError = null;
+          break;
+        }
+        lastError = res.error;
+      }
+
+      if (lastError) {
         setErrorMsg('Código inválido ou expirado. Verifique o e-mail ou solicite um novo código.');
         return;
       }
 
-      if (data.user && mode === 'signup' && fullName.trim()) {
+      if (authData?.user && mode === 'signup' && fullName.trim()) {
         await supabase.from('profiles').upsert({
-          id: data.user.id,
+          id: authData.user.id,
           full_name: fullName.trim(),
           email: cleanEmail,
         });
@@ -126,38 +137,9 @@ export function AuthPage() {
     }
   }
 
-  function handleDigitChange(index: number, raw: string) {
-    const digitsOnly = raw.replace(/\D/g, '');
-    if (digitsOnly.length > 1) {
-      const next = ['', '', '', '', '', ''];
-      for (let i = 0; i < Math.min(6, digitsOnly.length); i += 1) {
-        next[i] = digitsOnly[i];
-      }
-      setOtpDigits(next);
-      const focusIdx = Math.min(5, digitsOnly.length);
-      digitRefs.current[focusIdx]?.focus();
-      if (digitsOnly.length === 6) {
-        void handleVerifyOtp(digitsOnly.slice(0, 6));
-      }
-      return;
-    }
-
-    const next = [...otpDigits];
-    next[index] = digitsOnly;
-    setOtpDigits(next);
-
-    if (digitsOnly && index < 5) {
-      digitRefs.current[index + 1]?.focus();
-    }
-    if (next.every((d) => d.length === 1)) {
-      void handleVerifyOtp(next.join(''));
-    }
-  }
-
-  function handleDigitKeyDown(index: number, e: React.KeyboardEvent<HTMLInputElement>) {
-    if (e.key === 'Backspace' && !otpDigits[index] && index > 0) {
-      digitRefs.current[index - 1]?.focus();
-    }
+  function handleOtpInputChange(raw: string) {
+    const clean = raw.replace(/\D/g, '').slice(0, 8);
+    setOtpCode(clean);
   }
 
   return (
@@ -394,24 +376,24 @@ export function AuthPage() {
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  {otpDigits.map((digit, i) => (
-                    <input
-                      key={i}
-                      ref={(el) => {
-                        digitRefs.current[i] = el;
-                      }}
-                      type="text"
-                      inputMode="numeric"
-                      autoComplete={i === 0 ? 'one-time-code' : 'off'}
-                      maxLength={6}
-                      value={digit}
-                      onChange={(e) => handleDigitChange(i, e.target.value)}
-                      onKeyDown={(e) => handleDigitKeyDown(i, e)}
-                      aria-label={`Dígito ${i + 1}`}
-                      className="atlas-input font-mono-num text-center text-xl font-bold h-13 w-full"
-                    />
-                  ))}
+                <div className="mb-4">
+                  <input
+                    ref={otpInputRef}
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="one-time-code"
+                    maxLength={8}
+                    value={otpCode}
+                    onChange={(e) => handleOtpInputChange(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' && otpCode.length >= 6) {
+                        void handleVerifyOtp();
+                      }
+                    }}
+                    placeholder="000000"
+                    aria-label="Código de verificação"
+                    className="atlas-input font-mono-num text-center text-2xl tracking-[0.45em] font-bold h-14 w-full px-4"
+                  />
                 </div>
 
                 {errorMsg && (
@@ -423,7 +405,7 @@ export function AuthPage() {
                 <button
                   type="button"
                   onClick={() => void handleVerifyOtp()}
-                  disabled={submitting || otpDigits.join('').length !== 6}
+                  disabled={submitting || otpCode.length < 6}
                   className="atlas-btn-primary w-full py-2.5 px-4 text-sm flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   {submitting ? (
