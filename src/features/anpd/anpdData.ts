@@ -71,9 +71,16 @@ export interface AnpdCronograma {
   dias: AnpdDia[];
 }
 
-/** Nome exato da matéria no Atlas → slug do material ANPD. */
+/**
+ * Nome da matéria no Atlas → slug do material ANPD.
+ * Aceita tanto o nome curto cadastrado originalmente quanto o nome real
+ * da disciplina no Estratégia Concursos (renomeação pedida em 28/12/2026),
+ * para o vínculo não quebrar antes/depois da renomeação na interface.
+ */
 export const ATLAS_NAME_TO_ANPD_SLUG: Record<string, string> = {
   'Proteção de Dados / LGPD': '12-protecao-de-dados-lgpd',
+  'Proteção de Dados Pessoais e Obrigações das Plataformas Digitais':
+    '12-protecao-de-dados-lgpd',
   'Segurança da Informação': '15-seguranca-da-informacao',
   'Língua Portuguesa': '01-lingua-portuguesa',
   'Banco de Dados': '04-banco-de-dados',
@@ -82,16 +89,43 @@ export const ATLAS_NAME_TO_ANPD_SLUG: Record<string, string> = {
   'Arquitetura e Sistemas Operacionais': '03-arquitetura-sistemas-operacionais',
   'Inteligência Artificial': '09-inteligencia-artificial',
   'Governança de TI': '16-governanca-de-ti',
+  'Governança de TI e Legislação Aplicada': '16-governanca-de-ti',
   'Direito Administrativo': '02-direito-administrativo',
+  'Noções de Direito Administrativo': '02-direito-administrativo',
   'Marco Civil + Incidentes': '10-marco-civil-incidentes',
+  'Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança':
+    '10-marco-civil-incidentes',
   'Regulação e Agências Reguladoras': '14-regulacao-agencias',
   Discursiva: '17-discursiva',
   'Passo Estratégico de TI': '18-passo-estrategico-ti',
   'Computação Forense': '05-computacao-forense',
   'Engenharia de Software (APIs REST)': '07-engenharia-de-software-apis-rest',
+  'Engenharia de Software': '07-engenharia-de-software-apis-rest',
   'Ética Pública': '08-etica-publica',
+  'Ética Pública e Responsabilidade Profissional': '08-etica-publica',
   'Crianças e Adolescentes no Digital': '11-criancas-adolescentes-digital',
+  'Proteção de Crianças e Adolescentes no Ambiente Digital':
+    '11-criancas-adolescentes-digital',
 };
+
+/** Nome real da disciplina (Estratégia) por slug, para exibição. */
+export const ANPD_SLUG_TO_REAL_NAME: Record<string, string> = {
+  '12-protecao-de-dados-lgpd':
+    'Proteção de Dados Pessoais e Obrigações das Plataformas Digitais',
+  '16-governanca-de-ti': 'Governança de TI e Legislação Aplicada',
+  '02-direito-administrativo': 'Noções de Direito Administrativo',
+  '10-marco-civil-incidentes':
+    'Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança',
+  '07-engenharia-de-software-apis-rest': 'Engenharia de Software',
+  '08-etica-publica': 'Ética Pública e Responsabilidade Profissional',
+  '11-criancas-adolescentes-digital':
+    'Proteção de Crianças e Adolescentes no Ambiente Digital',
+};
+
+/** Nome a exibir da matéria: o real, quando difere do nome curto dos dados. */
+export function anpdDisplayName(slug: string, nomeAtlas: string): string {
+  return ANPD_SLUG_TO_REAL_NAME[slug] ?? nomeAtlas;
+}
 
 export function anpdSlugForAtlasName(name: string | null | undefined): string | null {
   if (!name) return null;

@@ -48,3 +48,7 @@ git push origin main
 ```
 
 Depois do deploy, recarregar o Atlas (PWA atualiza sozinho; fechar/reabrir a aba se preciso). Só então criar os 15 ciclos semanais na interface (um por semana do cronograma, 10 matérias × 2h, meta semanal 20h) — o formulário da Semana 1 ficou aberto e preenchido no Chrome do Felipy, mas pode ser refeito.
+
+## Ajuste posterior — aliases de nomes reais das disciplinas (28/12/2026)
+
+A pedido do Felipy, as matérias cadastradas no Atlas serão renomeadas na interface para os nomes reais das disciplinas no Estratégia Concursos (ex.: "Proteção de Dados / LGPD" → "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais"). Para o vínculo matéria → material ANPD não quebrar, `ATLAS_NAME_TO_ANPD_SLUG` em `src/features/anpd/anpdData.ts` passou a aceitar tanto os nomes curtos quanto os nomes reais das 7 matérias renomeadas (LGPD, Direito Administrativo, Engenharia de Software, Ética, Marco Civil, Crianças/Adolescentes e Governança de TI), e a área Questões ANPD passou a exibir os nomes reais (`anpdDisplayName` em `AnpdPage.tsx`). Teste novo cobrindo os nomes reais em `src/features/anpd/__tests__/anpdData.test.ts`. Dados em `public/anpd/` não foram alterados. **Falta publicar este ajuste** (commit/push na `main` pela outra IA) para o banner pós-sessão e a exibição dos nomes reais valerem no site; até lá, o vínculo continua funcionando com os nomes curtos atuais.

@@ -17,6 +17,7 @@ import { formatDateBR, getTodayISO } from '@/lib/dates';
 import { EmptyState, PageLoader, StatCard, toast } from '@/components/ui/Primitives';
 import { Markdown } from './markdown';
 import {
+  anpdDisplayName,
   answerAnpdQuestion,
   clearAnpdProgress,
   diaDoCronograma,
@@ -61,7 +62,12 @@ function itemsDaFaixa(materia: AnpdMateria, inicio: number, fim: number): Practi
   for (const secao of materia.secoes) {
     for (const questao of secao.questoes) {
       if (questao.n >= inicio && questao.n <= fim) {
-        items.push({ slug: materia.slug, nomeAtlas: materia.nomeAtlas, secao: secao.titulo, questao });
+        items.push({
+          slug: materia.slug,
+          nomeAtlas: anpdDisplayName(materia.slug, materia.nomeAtlas),
+          secao: secao.titulo,
+          questao,
+        });
       }
     }
   }
@@ -402,17 +408,18 @@ export function AnpdPage() {
   if (slugSel) {
     if (materiaLoading || !materia) return <PageLoader label="Carregando matéria..." />;
     const stats = statsForAnswers(progress[materia.slug]);
+    const nomeMateria = anpdDisplayName(materia.slug, materia.nomeAtlas);
     const faixa = faixaAposSessao(cronograma, materia.slug, progress, dataSel);
     const practiceSet: PracticeSet =
       practiceMode === 'todas'
         ? {
-            titulo: `${materia.nomeAtlas} — todas as questões`,
+            titulo: `${nomeMateria} — todas as questões`,
             subtitulo: '100 itens certo/errado, na ordem das seções',
             items: itemsDaFaixa(materia, 1, 100),
           }
         : practiceMode === 'erradas'
           ? {
-              titulo: `${materia.nomeAtlas} — só as erradas`,
+              titulo: `${nomeMateria} — só as erradas`,
               subtitulo: 'Refaça os itens que você errou ou deixou em branco',
               items: itemsDaFaixa(materia, 1, 100).filter((item) => {
                 const a = progress[materia.slug]?.[String(item.questao.n)];
@@ -422,8 +429,8 @@ export function AnpdPage() {
           : faixa
             ? {
                 titulo: faixa.bloco.tipo === 'revisao'
-                  ? `${materia.nomeAtlas} — revisão (Fase 3)`
-                  : `${materia.nomeAtlas} — conteúdo do dia`,
+                  ? `${nomeMateria} — revisão (Fase 3)`
+                  : `${nomeMateria} — conteúdo do dia`,
                 subtitulo: faixa.doDia
                   ? `${formatDateBR(faixa.dia.data)} • ${faixa.bloco.secoes.join(' + ')} • itens ${faixa.bloco.questoes.inicio}–${faixa.bloco.questoes.fim}`
                   : `Próxima faixa do cronograma: ${formatDateBR(faixa.dia.data)} • ${faixa.bloco.secoes.join(' + ')} • itens ${faixa.bloco.questoes.inicio}–${faixa.bloco.questoes.fim}`,
@@ -433,7 +440,7 @@ export function AnpdPage() {
                     : itemsDaFaixa(materia, faixa.bloco.questoes.inicio, faixa.bloco.questoes.fim),
               }
             : {
-                titulo: `${materia.nomeAtlas} — questões`,
+                titulo: `${nomeMateria} — questões`,
                 subtitulo: '100 itens certo/errado',
                 items: itemsDaFaixa(materia, 1, 100),
               };
@@ -473,7 +480,7 @@ export function AnpdPage() {
 
         <div>
           <h2 className="font-display text-xl font-extrabold text-[var(--text-primary)]">
-            {materia.nomeAtlas}
+            {nomeMateria}
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-0.5">
             {materia.nomeMaterial} • {stats.respondidas}/100 respondidas • {stats.acertos} acertos •{' '}
@@ -514,9 +521,9 @@ export function AnpdPage() {
                   type="button"
                   className="atlas-btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5 text-[var(--rose)]"
                   onClick={() => {
-                    if (window.confirm(`Limpar suas respostas de ${materia.nomeAtlas}?`)) {
+                    if (window.confirm(`Limpar suas respostas de ${nomeMateria}?`)) {
                       clearAnpdProgress(materia.slug);
-                      toast('Respostas limpas', 'info', materia.nomeAtlas);
+                      toast('Respostas limpas', 'info', nomeMateria);
                     }
                   }}
                 >
@@ -573,7 +580,7 @@ export function AnpdPage() {
           </span>
         </div>
         <h3 className="font-display text-lg font-bold text-[var(--text-primary)] leading-snug">
-          {bloco.nomeAtlas}
+          {anpdDisplayName(bloco.slug, bloco.nomeAtlas)}
         </h3>
         <div className="flex flex-wrap gap-1.5">
           {bloco.secoes.map((secao) => (
@@ -777,7 +784,7 @@ export function AnpdPage() {
                     Matéria {String(m.numero).padStart(2, '0')} • {m.secoes.length} seções
                   </p>
                   <h3 className="font-display text-base font-bold text-[var(--text-primary)] leading-snug mt-0.5">
-                    {m.nomeAtlas}
+                    {anpdDisplayName(m.slug, m.nomeAtlas)}
                   </h3>
                 </div>
                 <div>

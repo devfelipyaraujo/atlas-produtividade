@@ -98,6 +98,36 @@ describe('Material ANPD — direcionamento por conteúdo do dia', () => {
     expect(anpdSlugForAtlasName(null)).toBeNull();
   });
 
+  it('aceita também o nome real da disciplina no Estratégia', () => {
+    expect(
+      anpdSlugForAtlasName(
+        'Proteção de Dados Pessoais e Obrigações das Plataformas Digitais',
+      ),
+    ).toBe(LGPD);
+    expect(anpdSlugForAtlasName('Noções de Direito Administrativo')).toBe(
+      '02-direito-administrativo',
+    );
+    expect(anpdSlugForAtlasName('Engenharia de Software')).toBe(
+      '07-engenharia-de-software-apis-rest',
+    );
+    expect(
+      anpdSlugForAtlasName('Ética Pública e Responsabilidade Profissional'),
+    ).toBe('08-etica-publica');
+    expect(
+      anpdSlugForAtlasName(
+        'Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança',
+      ),
+    ).toBe('10-marco-civil-incidentes');
+    expect(
+      anpdSlugForAtlasName(
+        'Proteção de Crianças e Adolescentes no Ambiente Digital',
+      ),
+    ).toBe('11-criancas-adolescentes-digital');
+    expect(anpdSlugForAtlasName('Governança de TI e Legislação Aplicada')).toBe(
+      '16-governanca-de-ti',
+    );
+  });
+
   it('encontra o bloco da matéria no dia do cronograma', () => {
     const found = blocoDaMateriaNoDia(cronograma, '2026-12-28', LGPD);
     expect(found?.bloco.questoes).toEqual({ inicio: 1, fim: 6, quantidade: 6 });
