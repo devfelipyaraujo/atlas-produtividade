@@ -5,6 +5,12 @@ import { supabase } from '@/lib/supabase';
 import { clearUserLocalData } from '@/lib/db';
 import { registerCurrentDevice, startRealtimeSync } from '@/lib/syncEngine';
 import { detectDeviceInfo } from '@/lib/device';
+import {
+  ANDROID_OAUTH_REDIRECT_URI,
+  consumePendingNativeOAuthUrl,
+  isNativeCapacitor,
+  openNativeAuthBrowser,
+} from '@/lib/nativeBridge';
 import { toast } from '@/components/ui/Primitives';
 import type {
   Profile,
@@ -20,10 +26,12 @@ interface AuthContextValue {
   settings: ProductivitySettings | null;
   notificationPrefs: NotificationPreferences | null;
   loading: boolean;
+  oauthProcessing: boolean;
   resolvedTheme: 'dark' | 'light';
   themeMode: ThemeMode;
   setThemeMode: (mode: ThemeMode) => Promise<void>;
   refreshProfile: () => Promise<void>;
+  signInWithGoogle: () => Promise<void>;
   signOutLocal: () => Promise<void>;
   signOutOthers: () => Promise<void>;
   signOutGlobal: () => Promise<void>;
@@ -65,6 +73,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [settings, setSettings] = useState<ProductivitySettings | null>(null);
   const [notificationPrefs, setNotificationPrefs] = useState<NotificationPreferences | null>(null);
   const [loading, setLoading] = useState(true);
+  const [oauthProcessing, setOauthProcessing] = useState(false);
   const [themeMode, setThemeModeState] = useState<ThemeMode>(() => {
     try {
       const saved = localStorage.getItem(LOCAL_THEME_KEY) as ThemeMode | null;
@@ -78,6 +87,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   );
 
   const realtimeCleanupRef = useRef<(() => void) | null>(null);
+  const handledOAuthUrlsRef = useRef<Set<string>>(new Set());
 
   useEffect(() => {
     setResolvedTheme(applyThemeToDom(themeMode));
@@ -90,10 +100,21 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const loadUserBootstrapData = useCallback(async (user: User) => {
     try {
-      const fullName =
-        typeof user.user_metadata?.full_name === 'string' ? user.user_metadata.full_name : null;
+      const meta = (user.user_metadata ?? {}) as Record<string, unknown>;
+      const metaFullName =
+        typeof meta.full_name === 'string' && meta.full_name.trim()
+          ? meta.full_name.trim()
+          : typeof meta.name === 'string' && meta.name.trim()
+            ? meta.name.trim()
+            : null;
+      const metaAvatar =
+        typeof meta.avatar_url === 'string' && meta.avatar_url.trim()
+          ? meta.avatar_url.trim()
+          : typeof meta.picture === 'string' && meta.picture.trim()
+            ? meta.picture.trim()
+            : null;
 
-      await supabase.rpc('ensure_user_bootstrap', { p_full_name: fullName });
+      await supabase.rpc('ensure_user_bootstrap', { p_full_name: metaFullName });
 
       const [profileRes, settingsRes, notifRes] = await Promise.all([
         supabase.from('profiles').select('*').eq('id', user.id).maybeSingle(),
@@ -102,7 +123,17 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       ]);
 
       if (profileRes.data) {
-        const p = profileRes.data as Profile;
+        let p = profileRes.data as Profile;
+        // Se entrou pelo Google (Gmail) e ainda não tem foto salva no perfil, importa automaticamente
+        if (!p.avatar_url && metaAvatar) {
+          const { data: updated } = await supabase
+            .from('profiles')
+            .update({ avatar_url: metaAvatar })
+            .eq('id', user.id)
+            .select('*')
+            .maybeSingle();
+          if (updated) p = updated as Profile;
+        }
         setProfile(p);
         setThemeModeState(p.theme);
       }
@@ -114,6 +145,111 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       }
     } catch (err) {
       console.error('[ATLAS] Falha ao carregar perfil/configurações:', err);
+    }
+  }, []);
+
+  const handleNativeOAuthCallback = useCallback(async (callbackUrl: string) => {
+    const normalized = callbackUrl.trim();
+    if (!normalized || handledOAuthUrlsRef.current.has(normalized)) return;
+
+    let parsed: URL;
+    try {
+      parsed = new URL(normalized);
+    } catch {
+      toast('Retorno de login inválido', 'error');
+      return;
+    }
+
+    const queryParams = parsed.searchParams;
+    const hashParams = new URLSearchParams((parsed.hash || '').replace(/^#/, ''));
+    const errDesc =
+      queryParams.get('error_description') ||
+      hashParams.get('error_description') ||
+      queryParams.get('error') ||
+      hashParams.get('error');
+
+    if (errDesc) {
+      toast('Login com Google não concluído', 'error', errDesc);
+      return;
+    }
+
+    const code = queryParams.get('code');
+    if (code) {
+      handledOAuthUrlsRef.current.add(normalized);
+      setOauthProcessing(true);
+      try {
+        const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+        if (error) {
+          handledOAuthUrlsRef.current.delete(normalized);
+          toast('Falha ao validar login Google', 'error', error.message);
+          return;
+        }
+        if (data.session) {
+          setSession(data.session);
+          toast('Conectado com sua conta Google', 'success', 'Seus dados estão sincronizados na nuvem.');
+        }
+      } finally {
+        setOauthProcessing(false);
+      }
+      return;
+    }
+
+    const accessToken = hashParams.get('access_token');
+    const refreshToken = hashParams.get('refresh_token');
+    if (accessToken && refreshToken) {
+      handledOAuthUrlsRef.current.add(normalized);
+      setOauthProcessing(true);
+      try {
+        const { data, error } = await supabase.auth.setSession({
+          access_token: accessToken,
+          refresh_token: refreshToken,
+        });
+        if (error) {
+          handledOAuthUrlsRef.current.delete(normalized);
+          toast('Falha ao restaurar sessão Google', 'error', error.message);
+          return;
+        }
+        if (data.session) {
+          setSession(data.session);
+          toast('Conectado com sua conta Google', 'success', 'Seus dados estão sincronizados na nuvem.');
+        }
+      } finally {
+        setOauthProcessing(false);
+      }
+    }
+  }, []);
+
+  const signInWithGoogle = useCallback(async () => {
+    const isNative = isNativeCapacitor();
+    const redirectTo = isNative
+      ? ANDROID_OAUTH_REDIRECT_URI
+      : new URL(import.meta.env.BASE_URL, window.location.origin).href;
+
+    const { data, error } = await supabase.auth.signInWithOAuth({
+      provider: 'google',
+      options: {
+        redirectTo,
+        skipBrowserRedirect: isNative,
+        queryParams: {
+          prompt: 'select_account',
+        },
+      },
+    });
+
+    if (error) {
+      if (/provider is not enabled|unsupported provider/i.test(error.message || '')) {
+        throw new Error(
+          'Login com Google ainda não está ativado no painel do Supabase. Ative em Authentication → Providers → Google.',
+        );
+      }
+      throw new Error(error.message || 'Não foi possível iniciar o login com Google.');
+    }
+
+    if (isNative) {
+      if (!data?.url) {
+        throw new Error('URL de autenticação Google não retornada pelo Supabase.');
+      }
+      await openNativeAuthBrowser(data.url);
     }
   }, []);
 
@@ -177,8 +313,45 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     let mounted = true;
 
+    // Captura erros vindos na URL de retorno OAuth/Magic Link
+    const urlSearch = window.location.search || '';
+    const urlHash = window.location.hash || '';
+    const rawErr = urlHash.includes('error_description=')
+      ? urlHash.replace(/^#/, '')
+      : urlSearch.includes('error_description=')
+        ? urlSearch.replace(/^\?/, '')
+        : '';
+    if (rawErr) {
+      const errParams = new URLSearchParams(rawErr);
+      const errDesc = errParams.get('error_description') || 'Falha na autenticação.';
+      try {
+        window.history.replaceState(null, '', window.location.pathname);
+      } catch {
+        // ignore
+      }
+      toast('Não foi possível entrar', 'error', errDesc);
+    }
+
+    const onNativeOAuthEvent = (ev: Event) => {
+      const customEv = ev as CustomEvent<{ url?: string }>;
+      const callbackUrl = customEv?.detail?.url;
+      if (callbackUrl) {
+        if (window.__atlasPendingOAuthCallbackUrl === callbackUrl) {
+          window.__atlasPendingOAuthCallbackUrl = null;
+        }
+        void handleNativeOAuthCallback(callbackUrl);
+      }
+    };
+    window.addEventListener('atlas-oauth-callback', onNativeOAuthEvent);
+
     async function init() {
       try {
+        // Consome callback OAuth nativo caso o app tenha sido aberto via deep link (cold start)
+        const pendingNativeUrl = await consumePendingNativeOAuthUrl();
+        if (pendingNativeUrl) {
+          await handleNativeOAuthCallback(pendingNativeUrl);
+        }
+
         const {
           data: { session: initialSession },
         } = await supabase.auth.getSession();
@@ -199,22 +372,23 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     } = supabase.auth.onAuthStateChange((event, nextSession) => {
       setSession(nextSession);
       if (nextSession?.user) {
-        if (
-          (event === 'SIGNED_IN' || event === 'INITIAL_SESSION') &&
-          window.location.hash &&
-          /access_token=|refresh_token=/.test(window.location.hash)
-        ) {
+        const hasHashTokens = Boolean(
+          window.location.hash && /access_token=|refresh_token=/.test(window.location.hash),
+        );
+        const hasQueryCode = Boolean(
+          window.location.search && /[?&]code=/.test(window.location.search),
+        );
+        if ((event === 'SIGNED_IN' || event === 'INITIAL_SESSION') && (hasHashTokens || hasQueryCode)) {
           try {
-            window.history.replaceState(
-              null,
-              '',
-              `${window.location.pathname}${window.location.search}`,
-            );
+            window.history.replaceState(null, '', window.location.pathname);
           } catch {
             // ignore history restriction
           }
         }
-        void loadUserBootstrapData(nextSession.user);
+        // Defer chamadas DB fora do callback síncrono do Supabase Auth
+        setTimeout(() => {
+          void loadUserBootstrapData(nextSession.user);
+        }, 0);
       } else {
         setProfile(null);
         setSettings(null);
@@ -226,9 +400,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
     return () => {
       mounted = false;
+      window.removeEventListener('atlas-oauth-callback', onNativeOAuthEvent);
       subscription.unsubscribe();
     };
-  }, [loadUserBootstrapData]);
+  }, [loadUserBootstrapData, handleNativeOAuthCallback]);
 
   // Ativar Realtime + registro de dispositivo quando autenticado
   useEffect(() => {
@@ -288,10 +463,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         settings,
         notificationPrefs,
         loading,
+        oauthProcessing,
         resolvedTheme,
         themeMode,
         setThemeMode,
         refreshProfile,
+        signInWithGoogle,
         signOutLocal,
         signOutOthers,
         signOutGlobal,

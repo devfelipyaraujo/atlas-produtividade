@@ -8,6 +8,14 @@ dist-ssr/
 .env.local
 .env.*.local
 
+# Mobile / Capacitor generated project (gerado no CI e via `npx cap add android`)
+android/
+ios/
+*.apk
+*.aab
+*.jks
+*.keystore
+
 # Editor & OS
 .vscode/*
 !.vscode/extensions.json

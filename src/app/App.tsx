@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useEffect } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { QueryClient, QueryClientProvider, useQueryClient } from '@tanstack/react-query';
 import { AuthProvider, useAuth } from '@/features/auth/AuthContext';
 import { AuthPage } from '@/features/auth/AuthPage';
@@ -102,6 +102,26 @@ function BackgroundAlertMonitor() {
   return null;
 }
 
+function AndroidBackButtonHandler() {
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    window.__atlasHandleBackButton = () => {
+      if (location.pathname !== '/') {
+        navigate(-1);
+        return 'HANDLED';
+      }
+      return 'ALLOW_EXIT';
+    };
+    return () => {
+      window.__atlasHandleBackButton = undefined;
+    };
+  }, [location.pathname, navigate]);
+
+  return null;
+}
+
 function AuthenticatedApp() {
   const { session, loading } = useAuth();
 
@@ -119,6 +139,7 @@ function AuthenticatedApp() {
 
   return (
     <AppShell>
+      <AndroidBackButtonHandler />
       <BackgroundAlertMonitor />
       <Suspense fallback={<PageLoader />}>
         <Routes>

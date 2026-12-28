@@ -1,0 +1,12 @@
+{
+  "appId": "com.atlas.produtividade",
+  "appName": "ATLAS",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#090D16"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

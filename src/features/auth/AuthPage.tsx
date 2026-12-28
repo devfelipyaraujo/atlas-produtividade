@@ -13,22 +13,60 @@ import {
   Loader2,
 } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
+import { useAuth } from './AuthContext';
 import { toast } from '@/components/ui/Primitives';
+
+function GoogleLogoSvg() {
+  return (
+    <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        fill="#4285F4"
+        d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.65z"
+      />
+      <path
+        fill="#34A853"
+        d="M12 24c3.24 0 5.95-1.07 7.93-2.9l-3.87-3a7.17 7.17 0 0 1-10.67-3.77H1.4v3.09A12 12 0 0 0 12 24z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M5.39 14.33a7.2 7.2 0 0 1 0-4.66V6.58H1.4a12 12 0 0 0 0 10.84l3.99-3.09z"
+      />
+      <path
+        fill="#EA4335"
+        d="M12 4.75c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.4 6.58l3.99 3.09A7.17 7.17 0 0 1 12 4.75z"
+      />
+    </svg>
+  );
+}
 
 type AuthMode = 'login' | 'signup' | 'recovery';
 type AuthStep = 'email' | 'otp';
 
 export function AuthPage() {
+  const { signInWithGoogle, oauthProcessing } = useAuth();
   const [mode, setMode] = useState<AuthMode>('login');
   const [step, setStep] = useState<AuthStep>('email');
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [otpCode, setOtpCode] = useState('');
   const [submitting, setSubmitting] = useState(false);
+  const [googleLoading, setGoogleLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [resendCooldown, setResendCooldown] = useState(0);
 
   const otpInputRef = useRef<HTMLInputElement | null>(null);
+
+  async function handleGoogleLogin() {
+    setErrorMsg(null);
+    setGoogleLoading(true);
+    try {
+      await signInWithGoogle();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : 'Não foi possível entrar com Google.');
+    } finally {
+      setGoogleLoading(false);
+    }
+  }
 
   useEffect(() => {
     if (resendCooldown <= 0) return;
@@ -277,12 +315,43 @@ export function AuthPage() {
                   </h2>
                   <p className="text-xs text-[var(--text-secondary)] mt-1">
                     {mode === 'login'
-                      ? 'Enviaremos um link de acesso direto (ou código de 6 dígitos) para seu e-mail.'
+                      ? 'Entre instantaneamente com sua conta Google (Gmail) ou por e-mail.'
                       : mode === 'signup'
-                        ? 'Cadastre seu nome e e-mail para sincronizar todos os seus dispositivos.'
+                        ? 'Crie sua conta com Google (Gmail) ou e-mail para sincronizar todos os seus dispositivos.'
                         : 'Informe o e-mail da sua conta para receber um novo acesso por e-mail.'}
                   </p>
                 </div>
+
+                {mode !== 'recovery' && (
+                  <div className="mb-5">
+                    <button
+                      type="button"
+                      disabled={googleLoading || oauthProcessing || submitting}
+                      onClick={() => void handleGoogleLogin()}
+                      className="w-full py-2.5 px-4 rounded-xl border border-[var(--border-strong)] bg-white text-[#0F172A] hover:bg-slate-50 font-semibold text-sm flex items-center justify-center gap-2.5 shadow-sm transition-colors disabled:opacity-60"
+                    >
+                      {googleLoading || oauthProcessing ? (
+                        <>
+                          <Loader2 className="h-4 w-4 animate-spin text-[#4285F4]" />
+                          {oauthProcessing ? 'Conectando sua conta Google...' : 'Abrindo conta Google...'}
+                        </>
+                      ) : (
+                        <>
+                          <GoogleLogoSvg />
+                          Continuar com Google (Gmail)
+                        </>
+                      )}
+                    </button>
+
+                    <div className="relative my-4 flex items-center">
+                      <div className="flex-1 border-t border-[var(--border)]" />
+                      <span className="px-3 text-[11px] font-medium uppercase tracking-wider text-[var(--text-muted)]">
+                        ou por e-mail
+                      </span>
+                      <div className="flex-1 border-t border-[var(--border)]" />
+                    </div>
+                  </div>
+                )}
 
                 <form onSubmit={handleRequestOtp} className="space-y-4">
                   {mode === 'signup' && (
