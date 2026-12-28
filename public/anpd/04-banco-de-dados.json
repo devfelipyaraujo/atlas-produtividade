@@ -1,0 +1,654 @@
+{
+  "slug": "04-banco-de-dados",
+  "numero": 4,
+  "nomeMaterial": "Banco de Dados",
+  "nomeAtlas": "Banco de Dados",
+  "resumoMd": "# 04 — Banco de Dados — Resumo direcionado (estilo Cebraspe)\n\n> Material original de estudo. Não reproduz questões de bancas ou cursinhos.\n\n## 1. Conceitos e SGBD\n\n- **Dado**: fato bruto, sem contexto suficiente (ex.: `42`). **Informação**: dado interpretado em contexto. **Banco de dados (BD)**: coleção organizada de dados relacionados, persistentes, que representa algum aspecto do mundo real (minimundo) e atende a uma comunidade de usuários.\n- **SGBD** (Sistema Gerenciador de Banco de Dados): software que define, constrói, manipula e compartilha o BD, controlando acesso, concorrência, integridade, segurança, recuperação e redundância. Ex.: PostgreSQL, MySQL, Oracle, SQL Server. O SGBD **não é** o banco de dados: é o software que o gerencia.\n- Problemas do **processamento por arquivos** que o SGBD mitiga: redundância e inconsistência, dificuldade de acesso, isolamento dos dados, problemas de integridade, atomicidade, acesso concorrente anômalo e segurança. Redundância não é eliminada por completo: pode ser **controlada** (ex.: replicação, desnormalização consciente).\n- **Esquema** = estrutura/descrição do BD (muda raramente). **Instância/estado** = dados em um momento (muda a cada operação). Trocar esses conceitos é pegadinha clássica.\n- **Metadados**: dados sobre os dados, armazenados no **catálogo/dicionário de dados** (tabelas, colunas, tipos, restrições, privilégios, estatísticas).\n- **Arquitetura em três esquemas (ANSI/SPARC)**: nível **externo** (visões de cada usuário/grupo), **conceitual** (estrutura lógica global) e **interno** (armazenamento físico: arquivos, índices, blocos).\n- **Independência de dados**: **física** — mudar o armazenamento interno sem alterar o esquema conceitual; **lógica** — mudar o esquema conceitual sem alterar visões/programas externos (mais difícil de garantir). Independência não significa ausência total de impacto em qualquer mudança.\n- Modelos de dados: **conceitual** (ex.: entidade-relacionamento, alto nível, independe de SGBD), **lógico/representacional** (relacional, hierárquico, em rede, orientado a objetos) e **físico** (detalhes de armazenamento).\n  - **Hierárquico**: registros em árvore; cada registro filho tem **um** pai.\n  - **Em rede**: registros e conjuntos (ligações); um registro pode participar de vários conjuntos, com múltiplos pais — supera a limitação da árvore.\n  - **Relacional**: tabelas (relações) de linhas (tuplas) e colunas (atributos); dominante em sistemas transacionais.\n  - **Orientado a objetos / objeto-relacional**: objetos, classes, herança, tipos complexos.\n- **Visões (views)**: tabelas virtuais derivadas de consultas; simplificam consultas, restringem acesso a linhas/colunas (segurança lógica) e ajudam na independência lógica. Visão comum **não armazena** os dados; visão materializada armazena resultado e exige atualização (refresh).\n- Linguagens: **DDL** define estrutura (`CREATE`, `ALTER`, `DROP`); **DML** manipula dados (`SELECT`, `INSERT`, `UPDATE`, `DELETE` — alguns autores separam `SELECT` como DQL); **DCL** controla privilégios (`GRANT`, `REVOKE`); **DTL/TCL** controla transações (`COMMIT`, `ROLLBACK`, `SAVEPOINT`). Classificações variam entre autores; `GRANT` nunca é DML.\n- Papéis: **DBA** administra (esquema, segurança, desempenho, backup); projetistas modelam; programadores de aplicação; usuários finais (casuais, paramétricos/ingênuos, sofisticados, autônomos).\n- BD **centralizado x distribuído**: no distribuído, dados em vários nós, com **fragmentação** (horizontal: subconjuntos de linhas; vertical: subconjuntos de colunas) e/ou **replicação** (cópias). Replicação aumenta disponibilidade e desempenho de leitura, mas encarece atualizações e complica a consistência. Transparência de distribuição é objetivo, não garantia absoluta.\n\n## 2. Modelagem e modelo relacional\n\n- **Entidade**: objeto distinguível do minimundo; **tipo de entidade** é o molde; **atributo** é propriedade; **relacionamento** é associação entre entidades.\n- Atributos: **simples x composto** (endereço = rua, cidade, UF); **monovalorado x multivalorado** (telefones); **armazenado x derivado** (idade derivada da data de nascimento — em geral calculada, não armazenada); **chave** identifica instâncias; atributo pode admitir **NULL** (valor desconhecido/inexistente/inaplicável — não é zero nem string vazia).\n- **Entidade fraca**: não tem chave própria suficiente; sua existência depende de uma entidade proprietária (identificadora), com relacionamento identificador e **chave parcial**; a chave completa combina a chave da proprietária com a parcial. Ex.: dependente em relação ao empregado.\n- **Cardinalidade/participação**: razão 1:1, 1:N, N:M e participação total (obrigatória) ou parcial (opcional). No modelo relacional, **N:M exige tabela associativa** (de junção), cujas chaves estrangeiras compõem, em geral, sua chave primária; não se resolve com uma única FK.\n- **Relacionamento recursivo** (autorrelacionamento): entidade relaciona-se consigo mesma, com papéis distintos (ex.: empregado supervisiona empregado).\n- **Generalização/especialização**: superclasse/subclasses, herança de atributos. Restrições: **disjunta** (instância em no máximo uma subclasse) x **sobreposta**; **total** (toda instância da superclasse está em alguma subclasse) x **parcial**. Categoria/tipo união reúne subclasses de superclasses distintas.\n- Modelo relacional: **relação** = tabela; **tupla** = linha; **atributo** = coluna; **domínio** = conjunto de valores atômicos admissíveis. **Grau** = número de colunas; **cardinalidade da tabela** = número de linhas (não confundir com cardinalidade de relacionamento). Relação é conjunto: sem tuplas duplicadas (na teoria) e sem ordem inerente de linhas/colunas — na prática, SQL admite duplicatas sem `DISTINCT`/restrições.\n- **Chave candidata**: conjunto mínimo de atributos que identifica unicamente cada tupla. **Chave primária (PK)**: candidata escolhida; única e **não nula** (nenhum componente pode ser NULL). **Superchave**: identifica unicamente, mas pode ter atributos supérfluos. **Chave alternativa**: candidata não escolhida. Chave pode ser simples ou composta; **substituta/surrogate** é artificial (ex.: `id` sequencial).\n- **Chave estrangeira (FK)**: atributos que referenciam a PK (ou chave candidata única) de outra relação — ou da mesma (autorrefência). FK **pode ser nula** se a participação for opcional e não houver `NOT NULL`. **Integridade referencial**: todo valor não nulo de FK deve existir na relação referenciada. Ações em exclusão/atualização: `RESTRICT`/`NO ACTION` (impede), `CASCADE` (propaga), `SET NULL`, `SET DEFAULT`.\n- Integridades: **de entidade** (PK não nula), **referencial**, **de domínio** (tipo, `CHECK`, faixa) e **definidas pelo usuário** (regras de negócio).\n- **Álgebra relacional**: seleção σ (linhas), projeção π (colunas), junção ⋈, produto cartesiano ×, união ∪, interseção ∩, diferença −, renomeação ρ, divisão ÷. Seleção filtra tuplas; projeção filtra atributos (e elimina duplicatas na teoria).\n\n### Formas normais\n\n| Forma | Exigência central | Elimina |\n|---|---|---|\n| 1FN | Valores atômicos, sem grupos repetitivos/atributos multivalorados | Repetição dentro da célula |\n| 2FN | 1FN + todo atributo não-chave depende **totalmente** da PK | Dependência **parcial** (só faz sentido com PK composta) |\n| 3FN | 2FN + sem dependência transitiva de não-chave para não-chave | Dependência **transitiva** |\n| FNBC (BCNF) | Todo determinante é chave candidata | Anomalias restantes da 3FN |\n| 4FN | Sem dependências multivaloradas não triviais | Dependência multivalorada |\n| 5FN | Sem dependências de junção não triviais | Dependência de junção |\n\n- Normalização reduz redundância e anomalias de **inserção, atualização e exclusão**, mas pode exigir mais junções e prejudicar consultas. **Desnormalização** é troca consciente: mais redundância e custo de escrita por desempenho de leitura. Normalizar **não** melhora sempre o desempenho.\n\n## 3. SQL\n\n- SQL é declarativa (diz *o que* se quer) e baseada, com diferenças, no modelo relacional; padrão ANSI/ISO com dialetos por SGBD.\n- Ordem **lógica** de processamento: `FROM`/`JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `DISTINCT` → `ORDER BY` → `LIMIT`. A ordem escrita é outra (`SELECT ... FROM ... WHERE ... GROUP BY ... HAVING ... ORDER BY`).\n- `WHERE` filtra **linhas antes** do agrupamento e não aceita funções agregadas; `HAVING` filtra **grupos depois** do `GROUP BY`. Alias definido no `SELECT` em geral pode ser usado no `ORDER BY`, mas não no `WHERE` (varia por SGBD em alguns pontos).\n- `SELECT DISTINCT` elimina duplicatas do resultado. `ORDER BY` padrão é crescente (`ASC`); a posição dos NULLs na ordenação **varia por SGBD** (não há regra universal).\n- NULL: comparações com `= NULL` resultam em **UNKNOWN** (lógica trivalorada: TRUE/FALSE/UNKNOWN); use `IS NULL`/`IS NOT NULL`. `COALESCE(a,b)` devolve o primeiro não nulo; `CASE WHEN` é condicional.\n- `LIKE`: `%` = qualquer sequência (inclusive vazia); `_` = exatamente um caractere. `BETWEEN` é **inclusivo** nos dois extremos. `IN` testa pertencimento a lista/subconsulta; `EXISTS` testa existência de linhas da subconsulta (frequentemente correlacionada).\n- Agregadas: `COUNT(*)`, `SUM`, `AVG`, `MIN`, `MAX`. Agregadas **ignoram NULLs**, exceto `COUNT(*)`, que conta linhas (inclui linhas com NULLs). `COUNT(coluna)` não conta NULLs da coluna. `AVG` ignora NULL — **não** trata NULL como zero. Sem `GROUP BY`, a consulta agregada trata a tabela filtrada como um único grupo.\n- No SQL padrão, colunas no `SELECT` fora de agregadas devem constar do `GROUP BY` (alguns SGBDs são permissivos — comportamento não portável).\n\n### Junções (joins)\n\n| Join | Resultado |\n|---|---|\n| `INNER JOIN` | Só linhas com correspondência dos dois lados |\n| `LEFT [OUTER] JOIN` | Todas da esquerda; sem correspondência, colunas da direita vêm NULL |\n| `RIGHT [OUTER] JOIN` | Todas da direita; sem correspondência, colunas da esquerda vêm NULL |\n| `FULL [OUTER] JOIN` | Todas dos dois lados; NULL onde não há correspondência |\n| `CROSS JOIN` | Produto cartesiano (todas as combinações) |\n| `SELF JOIN` | Tabela consigo mesma, com aliases distintos |\n\n- Condição de junção em `ON`; em junções externas, mover filtro da tabela preservada para o `WHERE` pode transformá-la, na prática, em interna (linhas com NULL são eliminadas).\n- Operações de conjunto: `UNION` elimina duplicatas; `UNION ALL` mantém; `INTERSECT` e `EXCEPT`/`MINUS` exigem compatibilidade de número e tipos de colunas.\n- DML: `INSERT INTO t (colunas) VALUES (...)` — sem lista de colunas, vale a ordem de definição da tabela. `UPDATE`/`DELETE` **sem `WHERE` afetam todas as linhas**. `DELETE` remove linhas (pode ter `WHERE`, é transacional e pode ser revertido); `TRUNCATE` esvazia a tabela de forma rápida (detalhes transacionais variam); `DROP TABLE` remove estrutura e dados.\n- DDL: `CREATE TABLE` com tipos e restrições (`PRIMARY KEY`, `UNIQUE`, `NOT NULL`, `CHECK`, `DEFAULT`, `FOREIGN KEY ... REFERENCES`); `ALTER TABLE` adiciona/remove/altera colunas e restrições; `CREATE INDEX` cria índice. Pode haver **várias** restrições `UNIQUE`, mas **uma só** PK por tabela. PK equivale a unicidade + não nulidade de todos os componentes.\n- Índices aceleram buscas/junções/ordenacões seletivas, mas ocupam espaço e **encarecem** `INSERT`/`UPDATE`/`DELETE`.\n- DCL: `GRANT privilégio ON objeto TO usuário [WITH GRANT OPTION]`; sem `WITH GRANT OPTION`, o recebedor não repassa o privilégio. `REVOKE` retira. Privilégios podem ser sobre tabelas, visões, colunas e execução de rotinas.\n- Subconsultas: escalar (um valor), de linha, de tabela; correlacionada referencia a consulta externa e é avaliada conceitualmente por linha externa.\n- Funções e expressões variam por dialeto (datas, strings, concatenação). Em prova, desconfie de sintaxe apresentada como universal.\n\n## 4. Transações e concorrência\n\n- **Transação**: unidade lógica de trabalho (sequência de operações) que deve ser executada por completo ou não ser executada.\n- **ACID**:\n\n| Propriedade | Significado |\n|---|---|\n| **Atomicidade** | Tudo ou nada: ou todas as operações têm efeito, ou nenhuma |\n| **Consistência** | Transação leva o BD de um estado consistente a outro, respeitando restrições |\n| **Isolamento** | Execução concorrente equivale a alguma execução serial; efeitos intermediários não são visíveis indevidamente |\n| **Durabilidade** | Após o `COMMIT`, efeitos persistem mesmo com falhas |\n\n- Estados: ativa → parcialmente confirmada → confirmada (`COMMIT`) ou falhada → abortada (`ROLLBACK`). `SAVEPOINT` permite retorno parcial.\n- Anomalias sem controle: **atualização perdida** (lost update), **leitura suja** (dirty read: ler dado ainda não confirmado), **leitura não repetível** (mesma linha muda entre leituras), **leitura fantasma** (novas linhas surgem no conjunto), leitura inconsistente/análise inconsistente.\n- Níveis de isolamento (padrão SQL, do mais fraco ao mais forte): `READ UNCOMMITTED` (admite leitura suja), `READ COMMITTED` (evita leitura suja; admite não repetível e fantasma), `REPEATABLE READ` (evita suja e não repetível; fantasma depende da implementação), `SERIALIZABLE` (mais forte; evita também fantasmas). Mais isolamento = menos anomalias, porém mais bloqueios/contenção e menor concorrência — não é “sempre melhor” para desempenho.\n- **Serializabilidade**: escalonamento concorrente equivalente a algum serial. Serializável não significa execução literalmente um após o outro.\n- Bloqueios: **compartilhado (S)**, para leitura, compatível com outros S; **exclusivo (X)**, para escrita, incompatível com S e X de outra transação. Granularidade fina aumenta concorrência e sobrecarga; grossa faz o inverso. Bloqueio em duas fases (**2PL**): fase de crescimento (só adquire) e de encolhimento (só libera); garante serializabilidade, mas **não** impede deadlock. 2PL estrito/rigoroso retém bloqueios até o fim, facilitando recuperação.\n- **Deadlock**: espera circular entre transações; tratamento por prevenção (ordenar recursos, timeout), detecção (grafo de espera) e escolha de vítima para abortar. **Starvation** é espera indefinida sem ciclo necessariamente.\n- Alternativas: ordenação por **timestamp**, controle otimista (valida na confirmação) e **MVCC** (múltiplas versões: leitores leem versão consistente sem bloquear escritores, e vice-versa, em geral).\n- **Recuperação**: log registra operações (before/after images). **WAL** (write-ahead logging): o registro de log vai ao disco **antes** da página de dados correspondente. Após falha: **UNDO** desfaz transações não confirmadas; **REDO** refaz confirmadas cujos efeitos não chegaram ao disco. **Checkpoint** grava estado e reduz o trabalho de recuperação, mas **não elimina** o log. Backup + log permite recuperação a um ponto no tempo.\n\n## 5. CSV, XML e JSON\n\n- **CSV**: texto com valores separados por delimitador (vírgula, ponto e vírgula etc.); campos com delimitador/quebra de linha vão entre aspas, e aspas internas são escapadas (geralmente duplicadas). Não há, no formato básico, tipos, esquema embutido nem hierarquia aninhada nativa: tudo é texto, e a interpretação depende de convenção externa. Primeira linha como cabeçalho é **convenção frequente, não obrigação** universal. Problemas comuns: codificação (UTF-8), delimitador dentro do campo, decimais com vírgula, quebras de linha.\n- **JSON**: objetos (pares chave–valor, chaves são strings entre aspas duplas), arrays ordenados, strings, números, booleanos e `null`. Não admite comentários nem chaves sem aspas no padrão; não tem tipo data nativo (data vai como string/número por convenção). Leve, legível, dominante em APIs web. JSON Schema pode validar estrutura.\n- **XML**: marcação hierárquica com elementos e atributos; documento **bem formado** segue a sintaxe (tags fechadas, aninhamento correto, um elemento raiz, sensível a maiúsculas/minúsculas); **válido** é bem formado **e** conforme DTD ou XML Schema (XSD). Suporta **namespaces** para evitar colisão de nomes. XPath consulta nós; XSLT transforma documentos; SAX/DOM são modelos de processamento (fluxo/eventos x árvore em memória).\n- Comparação: XML é mais verboso, com metadados e validação maduros; JSON é mais enxuto para dados estruturados de aplicação; CSV é tabular e simples, inadequado para hierarquias. Converter entre formatos pode perder informação (ex.: atributos XML, tipos, ordem, NULLs).\n\n## 6. BI e Data Warehouse\n\n- **BI** (Business Intelligence): conjunto de processos, tecnologias e práticas para coletar, integrar, analisar e apresentar informação de apoio à decisão — inclui ETL/ELT, DW, qualidade e governança de dados, consultas ad hoc, relatórios, dashboards e análise. BI não é sinônimo de dashboard.\n- **Data Warehouse (DW)**: repositório analítico caracterizado (Inmon) como **orientado a assuntos**, **integrado**, **não volátil** (dados carregados não são atualizados/excluídos pela operação rotineira; predominam inserções de carga) e **variante no tempo** (histórico). Usuários finais não inserem transações operacionais diretamente no DW. Arquiteturas: DW corporativo (Inmon) x barramento de datamarts (Kimball); na prática há híbridos e data lakes/lakehouses.\n- **Datamart**: subconjunto temático/departamental do DW (ex.: vendas), menor e focado — não é maior que o DW corporativo.\n\n### OLTP x OLAP\n\n| Aspecto | OLTP | OLAP |\n|---|---|---|\n| Finalidade | Operação diária, transações | Análise e decisão |\n| Operações | Muitas, curtas, leitura/escrita pontual | Consultas complexas, agregações, leitura predominante |\n| Dados | Detalhados, atuais, normalizados em geral | Históricos, integrados, agregados, modelagem dimensional |\n| Usuários | Muitos, operacionais | Analistas/gestores |\n| Exemplo | Registrar venda, débito | Vendas por região e trimestre em 5 anos |\n\n- **ETL**: **Extração** das fontes → **Transformação** (limpeza, padronização, integração, regras, qualidade) → **Carga** no destino. **ELT** carrega primeiro e transforma no destino (comum em data lakes/lakehouses). Área de **staging** recebe dados brutos temporariamente. Cargas podem ser completas ou incrementais (CDC — captura de mudanças).\n- **Modelagem dimensional**: **tabela fato** guarda medidas numéricas do processo (valor, quantidade) e FKs para dimensões; sua **granularidade** define o nível de detalhe de cada linha (quanto menor a granularidade, mais detalhe e volume). **Dimensões** dão contexto (tempo, produto, cliente, região) e são os eixos de filtro/agrupamento. Fato sem medidas = **factless** (registra ocorrência); **dimensão degenerada** é chave de documento guardada na própria fato; medidas aditivas somam em todas as dimensões, semiaditivas só em algumas (ex.: saldo), não aditivas em nenhuma (ex.: percentual).\n- **Esquema estrela**: fato central ligada a dimensões **desnormalizadas** (uma tabela por dimensão) — consultas mais simples e rápidas, alguma redundância. **Floco de neve (snowflake)**: dimensões **normalizadas** em várias tabelas — menos redundância, mais junções. Constelação/galáxia: várias fatos compartilham dimensões conformadas.\n- **Dimensões de variação lenta (SCD)**: tipo 1 sobrescreve (sem histórico); tipo 2 cria nova linha com vigência (preserva histórico); tipo 3 guarda valor anterior em coluna. Trocar tipo 1 e 2 é pegadinha.\n- **Cubo OLAP**: visão multidimensional sobre fatos/dimensões. Operações: **slice** (fixar um valor de uma dimensão), **dice** (subcubo por faixas/valores), **drill-down** (mais detalhe), **roll-up/drill-up** (mais agregação), **pivot** (girar eixos). MOLAP pré-calcula cubos; ROLAP consulta tabelas relacionais; HOLAP combina.\n- Qualidade de dados: completude, consistência, unicidade, validade, atualidade. **Metadados e linhagem (lineage)** registram origem e transformações. KPIs e agregações pré-calculadas aceleram, mas ocupam espaço e precisam de atualização.\n\n## 7. Big Data e NoSQL\n\n- **Big Data**: dados cujo volume, velocidade e variedade (os 3 Vs clássicos; somam-se veracidade e valor) exigem arquiteturas distribuídas. Não é apenas “muito dado”: envolve processamento e análise em escala.\n- Ecossistema: armazenamento distribuído (ex.: HDFS, com blocos **replicados** entre nós para tolerância a falhas), processamento em lote (MapReduce, Spark) e em fluxo/streaming (processamento contínuo, baixa latência), motores SQL distribuídos, orquestração e governança. Lote (batch) privilegia vazão; streaming privilegia latência.\n- **NoSQL**: bancos não relacionais (ou “not only SQL”), geralmente com esquema flexível, escalabilidade horizontal e modelos variados:\n  - **Chave-valor**: acesso rápido por chave (cache, sessões).\n  - **Documento**: documentos tipo JSON/BSON aninhados (catálogos, perfis).\n  - **Colunar (wide-column)**: famílias de colunas, escrita intensa e leitura por chave de partição (séries temporais, logs).\n  - **Grafo**: nós e arestas; ideal para relacionamentos complexos e travessias (redes sociais, fraude, recomendações).\n- NoSQL não significa ausência total de esquema, de consistência ou de transações: vários produtos oferecem validação de esquema e transações ACID em escopos definidos. A escolha depende de padrão de acesso, consistência e escala — não há superioridade universal.\n\n### SQL x NoSQL\n\n| Aspecto | Relacional/SQL | NoSQL (tendência geral) |\n|---|---|---|\n| Esquema | Rígido, definido antes | Flexível/evolutivo |\n| Escala | Vertical predominante (horizontal possível) | Horizontal por desenho |\n| Consistência | ACID forte | Frequentemente eventual (BASE), configurável |\n| Consultas | SQL rico, junções | API/modelo específico; junções limitadas ou na aplicação |\n| Melhor uso | Integridade e relacionamentos complexos | Volume/velocidade, acesso por chave/documento/grafo |\n\n- **Teorema CAP**: em sistema distribuído, sob **partição** de rede, não se garantem simultaneamente **consistência** forte e **disponibilidade** para todas as requisições; tolerância a partição é premissa em sistemas distribuídos reais. Não é “escolha 2 de 3” em operação normal sem partição.\n- **BASE**: disponibilidade básica, estado flexível (soft state) e consistência eventual — contraponto ao ACID. Consistência eventual: réplicas convergem com o tempo, sem garantia de leitura imediata do último valor.\n- **Particionamento/sharding**: dividir dados entre nós (horizontal) para escalar; **replicação** mantém cópias para disponibilidade/leitura. Chave de partição mal escolhida gera pontos quentes (hot partitions) e consultas dispersas.\n\n## 8. Mineração de dados e aprendizado de máquina aplicado\n\n- **Mineração de dados**: etapa de descoberta de padrões no processo **KDD** (seleção → pré-processamento/limpeza → transformação → mineração → interpretação/avaliação). CRISP-DM organiza o projeto: entendimento do negócio e dos dados, preparação, modelagem, avaliação e implantação — processo iterativo.\n- Tarefas: **classificação** (supervisionada: prever classe a partir de exemplos rotulados), **regressão** (supervisionada: valor numérico), **agrupamento/clustering** (não supervisionada: grupos por similaridade, sem rótulos), **regras de associação** (itens que coocorrem), detecção de anomalias, sumarização.\n- Regras de associação: **suporte** = frequência do conjunto de itens; **confiança** = probabilidade condicional da regra; **lift** compara com o esperado por independência. Confundir suporte com confiança é pegadinha.\n- Qualidade do modelo: separar **treino/teste** (e validação); **validação cruzada** reaproveita os dados em dobras. **Overfitting** (sobreajuste): memoriza o treino e generaliza mal para dados novos; underfitting é simples demais. Regularização, mais dados e seleção de atributos combatem overfitting.\n- Métricas de classificação: matriz de confusão, **precisão** (dos previstos positivos, quantos são), **recall/revocação** (dos positivos reais, quantos foram encontrados), F1. Em classes desbalanceadas, **acurácia** isolada engana.\n- Dados sujos, vazamento de informação (data leakage), viés amostral e falta de representatividade comprometem resultados — modelo bom em dado ruim não sustenta decisão. Interpretabilidade, privacidade e governança importam, sobretudo com dados pessoais.\n\n## 9. Administração, segurança e otimização\n\n- Administração: instalação, configuração, usuários e privilégios, monitoramento, manutenção de índices/estatísticas, backup e recuperação, alta disponibilidade (replicação, failover, cluster), capacidade e atualização de versões.\n- **Backup**: completo (full), **incremental** (mudanças desde o último backup de qualquer tipo) e **diferencial** (mudanças desde o último completo). Backup sem **teste de restauração** é promessa, não garantia. **RPO** = perda máxima de dados tolerável (tempo); **RTO** = tempo máximo para restaurar o serviço. Cópias fora do local (offsite/nuvem) e proteção contra ransomware (cópias imutáveis/offline) fazem parte da estratégia.\n- Segurança: **menor privilégio**, autenticação forte/MFA, papéis (roles), criptografia em trânsito (TLS) e em repouso, mascaramento/tokenização, **auditoria** de acessos e alterações, segregação de funções. Nem o DBA deve operar sem registro: administração também é auditável. Visões e segurança em nível de linha/coluna restringem o que cada usuário enxerga. Injeção de SQL combate-se com consultas parametrizadas (prepared statements), não com “limpeza” manual frágil.\n- **Otimização**: o otimizador escolhe o **plano de execução** com base em estatísticas (cardinalidade, seletividade, histogramas); `EXPLAIN` (e variantes) mostra o plano. Estatísticas desatualizadas geram planos ruins.\n- Índices: árvore B/B+ para igualdade e faixas; hash para igualdade; composto segue a ordem das colunas (prefixo esquerdo). Índice demais prejudica escrita; índice em coluna pouco seletiva tende a não ser usado. Funções sobre a coluna indexada no `WHERE` (ex.: `UPPER(nome) = ...`) podem impedir o uso do índice comum — condição **sargável** usa a coluna “limpa” de um lado.\n- Boas práticas de consulta: selecionar só colunas necessárias (evitar `SELECT *` em produção), filtrar cedo, paginar resultados, evitar N+1, rever junções e subconsultas, considerar índices de cobertura. Desnormalização, particionamento de tabelas, cache e réplicas de leitura são recursos de escala, cada um com custo de consistência/manutenção.\n- Particionamento de tabela (por faixa, lista ou hash) facilita manutenção e poda de partições (partition pruning) em consultas que filtram pela chave de partição.\n\n## Pegadinhas Cebraspe\n\n- **Esquema x instância**: esquema é estrutura; instância é o estado/dado do momento.\n- **Independência física x lógica**: física muda armazenamento; lógica muda o conceitual sem quebrar visões.\n- **Grau x cardinalidade da tabela**: grau = colunas; cardinalidade = linhas.\n- **FK pode ser nula** e pode referenciar chave candidata única, não só PK.\n- **2FN** trata dependência parcial; **3FN**, transitiva; **4FN**, multivalorada. Com PK simples, não há dependência parcial.\n- **WHERE x HAVING**: WHERE filtra linhas antes de agrupar; HAVING filtra grupos.\n- **COUNT(*)** conta linhas; **COUNT(coluna)** ignora NULLs; **AVG** ignora NULL (não é zero).\n- **= NULL** nunca é TRUE; use `IS NULL`. `BETWEEN` inclui os extremos.\n- **UNION** elimina duplicatas; **UNION ALL** mantém. **CROSS JOIN** é cartesiano, não “só correspondentes”.\n- **DELETE x TRUNCATE x DROP**: linhas x esvaziar x remover estrutura.\n- **GRANT** é DCL; sem `WITH GRANT OPTION` não repassa privilégio.\n- **ACID**: durabilidade vale **após** o COMMIT; consistência não é sinônimo de isolamento.\n- **2PL** garante serializabilidade, mas **não** evita deadlock; **checkpoint não elimina** o log; WAL grava log antes dos dados.\n- **Leitura suja** é ler dado **não confirmado**; `READ COMMITTED` ainda admite leitura não repetível/fantasma.\n- **CSV** não tem tipos nem hierarquia nativos e cabeçalho é convenção; **JSON** não tem comentários nem data nativa; **XML válido** ≠ apenas bem formado.\n- **Estrela x floco de neve**: estrela desnormaliza dimensões; floco normaliza. **Drill-down** detalha; **roll-up** agrega. **SCD tipo 1** sobrescreve; **tipo 2** historifica.\n- **OLTP** é transacional e detalhado; **OLAP** é analítico e agregado. DW é não volátil e histórico; datamart é subconjunto.\n- **CAP**: sob partição, consistência forte e disponibilidade não coexistem para tudo. **NoSQL** pode ter esquema e ACID em escopos; **BASE** não garante consistência imediata.\n- **Classificação** é supervisionada; **clustering**, não. **Suporte** é frequência; **confiança** é condicional. Overfitting piora a generalização.\n- **Índice** acelera leitura seletiva e **encarece escrita**; normalização não melhora sempre o desempenho.\n- Termos absolutos (“sempre”, “nunca”, “elimina totalmente”, “garante em qualquer caso”) costumam tornar a assertiva errada.\n\n## Revisão rápida\n\n- SGBD gerencia; BD é a coleção; esquema estrutura, instância estado; catálogo guarda metadados.\n- Três esquemas: externo, conceitual, interno. Independência física (armazenamento) e lógica (conceitual x visões).\n- PK única e não nula; FK pode ser nula; N:M vira tabela associativa; entidade fraca depende da proprietária.\n- 1FN atômico; 2FN sem parcial; 3FN sem transitiva; BCNF determinante é candidata; 4FN sem multivalorada.\n- SQL: FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY. NULL exige IS NULL; agregadas ignoram NULL, exceto COUNT(*).\n- Joins: INNER só correspondências; LEFT/RIGHT/FULL preservam lados com NULL; CROSS cartesiano; SELF com aliases.\n- ACID: atomicidade, consistência, isolamento, durabilidade pós-COMMIT. Deadlock é espera circular; 2PL não o impede; WAL + UNDO/REDO recuperam.\n- CSV tabular sem tipos; JSON objetos/arrays sem comentários/data nativa; XML bem formado x válido (DTD/XSD), namespaces, XPath/XSLT.\n- DW: assunto, integrado, não volátil, histórico. ETL extrai-transforma-carrega; fato mede, dimensão contextualiza; estrela desnormaliza, floco normaliza.\n- OLTP transaciona; OLAP analisa. Slice/dice/drill-down/roll-up/pivot operam o cubo. SCD1 sobrescreve, SCD2 historifica.\n- Big Data: volume, velocidade, variedade (+veracidade, valor). NoSQL: chave-valor, documento, colunar, grafo. CAP sob partição; BASE eventual.\n- Mineração: classificação/regressão supervisionadas; clustering não; suporte x confiança; overfitting generaliza mal; precisão x recall.\n- Backup full/incremental/diferencial com teste de restauração; RPO perda, RTO tempo. Menor privilégio, criptografia, auditoria, consultas parametrizadas.\n- Otimização: estatísticas guiam o plano; índice ajuda leitura seletiva e custa escrita; condição sargável preserva uso do índice.\n",
+  "secoes": [
+    {
+      "titulo": "Conceitos e SGBD",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Um SGBD centraliza o controle de acesso, integridade, concorrência e recuperação dos dados, mitigando problemas típicos do processamento por arquivos, como redundância inconsistente e acesso concorrente anômalo.",
+          "resposta": "C",
+          "comentario": "O SGBD centraliza acesso, integridade, concorrência e recuperação, mitigando os problemas clássicos dos arquivos isolados."
+        },
+        {
+          "n": 2,
+          "texto": "No banco de dados, a instância corresponde à estrutura que descreve tabelas e restrições, enquanto o esquema corresponde aos dados armazenados em determinado momento.",
+          "resposta": "E",
+          "comentario": "Os conceitos estão invertidos: esquema é a estrutura/descrição; instância é o estado, isto é, os dados em um momento."
+        },
+        {
+          "n": 3,
+          "texto": "A independência física de dados permite alterar o armazenamento interno sem modificar o esquema conceitual, ao passo que a independência lógica busca alterar o esquema conceitual sem afetar visões e programas externos.",
+          "resposta": "C",
+          "comentario": "Independência física protege o conceitual de mudanças no armazenamento; a lógica protege visões/programas de mudanças no conceitual."
+        },
+        {
+          "n": 4,
+          "texto": "Na classificação usual das linguagens de banco de dados, os comandos `GRANT` e `REVOKE` pertencem à DML, por manipularem diretamente os dados das tabelas.",
+          "resposta": "E",
+          "comentario": "`GRANT` e `REVOKE` são comandos de controle de privilégios (DCL), não de manipulação de dados (DML)."
+        },
+        {
+          "n": 5,
+          "texto": "Na arquitetura em três esquemas, o nível externo descreve visões de usuários, o conceitual descreve a estrutura lógica global e o interno descreve o armazenamento físico.",
+          "resposta": "C",
+          "comentario": "Externo = visões; conceitual = estrutura lógica global; interno = armazenamento físico."
+        },
+        {
+          "n": 6,
+          "texto": "Ao adotar um SGBD, a redundância de dados é eliminada por completo, não sendo admitidas cópias controladas para replicação ou desempenho.",
+          "resposta": "E",
+          "comentario": "O SGBD controla a redundância, mas não a elimina por completo; replicação e desnormalização são redundâncias conscientes e admitidas."
+        },
+        {
+          "n": 7,
+          "texto": "O catálogo ou dicionário de dados armazena metadados, como definições de tabelas, colunas, restrições e privilégios.",
+          "resposta": "C",
+          "comentario": "O catálogo/dicionário de dados guarda metadados sobre tabelas, colunas, restrições e privilégios."
+        },
+        {
+          "n": 8,
+          "texto": "No modelo hierárquico, os registros organizam-se em árvore e cada registro filho possui um único registro pai, limitação superada pelo modelo em rede.",
+          "resposta": "C",
+          "comentario": "No hierárquico, cada filho tem um único pai; o modelo em rede permite múltiplas ligações."
+        },
+        {
+          "n": 9,
+          "texto": "Uma visão comum, além de simplificar consultas e restringir acesso a linhas e colunas, armazena fisicamente uma cópia sempre atualizada dos dados e, por isso, sempre melhora o desempenho.",
+          "resposta": "E",
+          "comentario": "Visão comum é virtual e não armazena cópia dos dados; quem armazena é a visão materializada, e nem ela melhora sempre o desempenho."
+        },
+        {
+          "n": 10,
+          "texto": "Em um banco de dados distribuído, a replicação de dados aumenta a disponibilidade, mas também elimina os custos e as dificuldades de manter as cópias consistentes nas atualizações.",
+          "resposta": "E",
+          "comentario": "Replicação melhora disponibilidade e leitura, mas encarece atualizações e complica a consistência entre cópias."
+        }
+      ]
+    },
+    {
+      "titulo": "Modelagem e modelo relacional",
+      "questoes": [
+        {
+          "n": 11,
+          "texto": "Uma chave primária é uma chave candidata escolhida para identificar as tuplas, devendo ser única e sem componentes nulos.",
+          "resposta": "C",
+          "comentario": "PK é a candidata escolhida, única e sem componentes nulos."
+        },
+        {
+          "n": 12,
+          "texto": "Toda chave estrangeira deve ser não nula e referenciar necessariamente a chave primária de outra tabela, nunca uma chave candidata com restrição de unicidade.",
+          "resposta": "E",
+          "comentario": "FK pode ser nula (participação opcional) e pode referenciar chave candidata única, não apenas a PK."
+        },
+        {
+          "n": 13,
+          "texto": "Na integridade referencial, ações como `CASCADE`, `RESTRICT` e `SET NULL` definem o comportamento do SGBD diante da exclusão ou atualização de um registro referenciado.",
+          "resposta": "C",
+          "comentario": "`CASCADE`, `RESTRICT`/`NO ACTION`, `SET NULL` e `SET DEFAULT` definem o comportamento referencial."
+        },
+        {
+          "n": 14,
+          "texto": "Uma relação está na primeira forma normal quando todos os atributos não-chave dependem totalmente da chave primária composta, eliminando-se dependências parciais.",
+          "resposta": "E",
+          "comentario": "A descrição é da 2FN; a 1FN exige valores atômicos, sem grupos repetitivos nem atributos multivalorados."
+        },
+        {
+          "n": 15,
+          "texto": "A segunda forma normal elimina dependências parciais, nas quais um atributo não-chave depende de apenas parte de uma chave primária composta.",
+          "resposta": "C",
+          "comentario": "A 2FN elimina dependência parcial de atributo não-chave em relação a parte da PK composta."
+        },
+        {
+          "n": 16,
+          "texto": "A terceira forma normal tem por objetivo principal eliminar dependências multivaloradas, tratadas apenas nas formas normais superiores.",
+          "resposta": "E",
+          "comentario": "A 3FN elimina dependência transitiva; dependências multivaloradas são tratadas na 4FN."
+        },
+        {
+          "n": 17,
+          "texto": "Uma relação está na forma normal de Boyce-Codd quando todo determinante de uma dependência funcional é uma chave candidata.",
+          "resposta": "C",
+          "comentario": "Na FNBC, todo determinante de dependência funcional deve ser chave candidata."
+        },
+        {
+          "n": 18,
+          "texto": "Uma entidade fraca depende da existência de uma entidade proprietária e sua identificação combina a chave da proprietária com uma chave parcial.",
+          "resposta": "C",
+          "comentario": "A entidade fraca depende da proprietária e se identifica pela chave dela combinada à chave parcial."
+        },
+        {
+          "n": 19,
+          "texto": "Um relacionamento muitos-para-muitos entre duas entidades pode ser implementado no modelo relacional por uma única chave estrangeira em uma das tabelas, sem tabela associativa.",
+          "resposta": "E",
+          "comentario": "Relacionamento N:M exige tabela associativa com FKs para as duas entidades; uma única FK não o representa."
+        },
+        {
+          "n": 20,
+          "texto": "Um atributo derivado, como a idade calculada a partir da data de nascimento, deve ser obrigatoriamente armazenado na tabela para que possa ser consultado.",
+          "resposta": "E",
+          "comentario": "Atributo derivado é, em geral, calculado a partir de outros dados, sem armazenamento obrigatório."
+        },
+        {
+          "n": 21,
+          "texto": "Um relacionamento recursivo ocorre quando uma entidade se relaciona consigo mesma, como no caso de um empregado que supervisiona outros empregados.",
+          "resposta": "C",
+          "comentario": "Autorrelacionamento, como empregado que supervisiona empregados, é relacionamento recursivo."
+        },
+        {
+          "n": 22,
+          "texto": "Em uma especialização disjunta, uma mesma instância da superclasse pode pertencer simultaneamente a várias subclasses.",
+          "resposta": "E",
+          "comentario": "Na especialização disjunta, a instância pertence a no máximo uma subclasse; pertencer a várias é especialização sobreposta."
+        },
+        {
+          "n": 23,
+          "texto": "Em uma relação, o grau corresponde ao número de tuplas e a cardinalidade da tabela corresponde ao número de atributos.",
+          "resposta": "E",
+          "comentario": "Conceitos trocados: grau é o número de atributos (colunas) e cardinalidade da tabela é o número de tuplas (linhas)."
+        },
+        {
+          "n": 24,
+          "texto": "A normalização reduz redundância e anomalias de atualização, mas pode exigir mais junções nas consultas, razão pela qual a desnormalização consciente é usada como troca entre redundância e desempenho de leitura.",
+          "resposta": "C",
+          "comentario": "Normalizar reduz anomalias, mas pode custar junções; desnormalizar troca redundância por desempenho de leitura."
+        }
+      ]
+    },
+    {
+      "titulo": "SQL",
+      "questoes": [
+        {
+          "n": 25,
+          "texto": "O comando `SELECT DISTINCT cidade FROM cliente` elimina linhas duplicadas do resultado da consulta.",
+          "resposta": "C",
+          "comentario": "`DISTINCT` elimina linhas duplicadas do resultado."
+        },
+        {
+          "n": 26,
+          "texto": "Em uma consulta SQL, a cláusula `HAVING` filtra as linhas antes do agrupamento e a cláusula `WHERE` filtra os grupos formados pelo `GROUP BY`.",
+          "resposta": "E",
+          "comentario": "Invertido: `WHERE` filtra linhas antes do agrupamento; `HAVING` filtra grupos após o `GROUP BY`."
+        },
+        {
+          "n": 27,
+          "texto": "Em um `LEFT JOIN`, todas as linhas da tabela da esquerda são preservadas, e as colunas da tabela da direita assumem NULL quando não há correspondência.",
+          "resposta": "C",
+          "comentario": "O `LEFT JOIN` preserva a esquerda e preenche com NULL as colunas da direita sem correspondência."
+        },
+        {
+          "n": 28,
+          "texto": "A função `COUNT(coluna)` conta também as linhas em que a coluna possui valor NULL, assim como faz `COUNT(*)`.",
+          "resposta": "E",
+          "comentario": "`COUNT(coluna)` ignora NULLs da coluna; quem conta todas as linhas é `COUNT(*)`."
+        },
+        {
+          "n": 29,
+          "texto": "No SQL padrão, ao usar `GROUP BY`, qualquer coluna da tabela pode ser listada no `SELECT` fora de função agregada, ainda que não conste da cláusula de agrupamento.",
+          "resposta": "E",
+          "comentario": "No SQL padrão, colunas fora de agregadas devem constar do `GROUP BY`; permissividade de alguns SGBDs não é a regra padrão."
+        },
+        {
+          "n": 30,
+          "texto": "A cláusula `ORDER BY` pode ordenar o resultado por um alias definido no `SELECT` e, omitida a direção, a ordenação padrão é crescente.",
+          "resposta": "C",
+          "comentario": "`ORDER BY` aceita alias do `SELECT` e, sem direção, ordena de forma crescente."
+        },
+        {
+          "n": 31,
+          "texto": "O operador `UNION` combina resultados de consultas compatíveis eliminando duplicatas, enquanto `UNION ALL` mantém as linhas duplicadas.",
+          "resposta": "C",
+          "comentario": "`UNION` elimina duplicatas; `UNION ALL` as mantém, exigindo-se compatibilidade entre as consultas."
+        },
+        {
+          "n": 32,
+          "texto": "Em um comando `INSERT` sem a lista de colunas, os valores informados são associados às colunas da tabela em ordem alfabética de seus nomes.",
+          "resposta": "E",
+          "comentario": "Sem lista de colunas, vale a ordem de definição das colunas na tabela, não a ordem alfabética."
+        },
+        {
+          "n": 33,
+          "texto": "Um comando `UPDATE` executado sem a cláusula `WHERE` atualiza todas as linhas da tabela.",
+          "resposta": "C",
+          "comentario": "`UPDATE` sem `WHERE` atinge todas as linhas da tabela."
+        },
+        {
+          "n": 34,
+          "texto": "O comando `DELETE` remove a estrutura da tabela e todos os seus dados, ao passo que `DROP TABLE` apaga apenas linhas selecionadas.",
+          "resposta": "E",
+          "comentario": "Invertido: `DELETE` apaga linhas (podendo ter `WHERE`); `DROP TABLE` remove estrutura e dados."
+        },
+        {
+          "n": 35,
+          "texto": "Uma subconsulta correlacionada referencia colunas da consulta externa e pode ser usada com `EXISTS` para testar a existência de linhas relacionadas.",
+          "resposta": "C",
+          "comentario": "Subconsulta correlacionada referencia a consulta externa e combina bem com `EXISTS`."
+        },
+        {
+          "n": 36,
+          "texto": "Para selecionar registros cuja coluna `telefone` é nula, basta usar a condição `telefone = NULL` na cláusula `WHERE`.",
+          "resposta": "E",
+          "comentario": "Comparação com `= NULL` resulta em UNKNOWN e não seleciona as linhas; o correto é `telefone IS NULL`."
+        },
+        {
+          "n": 37,
+          "texto": "No padrão do operador `LIKE`, o símbolo `%` representa qualquer sequência de caracteres e o símbolo `_` representa exatamente um caractere.",
+          "resposta": "C",
+          "comentario": "Em `LIKE`, `%` é qualquer sequência e `_` é exatamente um caractere."
+        },
+        {
+          "n": 38,
+          "texto": "A condição `preco BETWEEN 10 AND 20` seleciona apenas valores maiores que 10 e menores que 20, excluindo os extremos.",
+          "resposta": "E",
+          "comentario": "`BETWEEN` é inclusivo: inclui os valores 10 e 20."
+        },
+        {
+          "n": 39,
+          "texto": "A criação de um índice pode acelerar buscas seletivas, mas ocupa espaço e tende a encarecer operações de inserção, atualização e exclusão.",
+          "resposta": "C",
+          "comentario": "Índice acelera buscas seletivas, mas custa espaço e encarece escritas."
+        },
+        {
+          "n": 40,
+          "texto": "Uma tabela pode possuir várias restrições `UNIQUE`, mas apenas uma chave primária.",
+          "resposta": "C",
+          "comentario": "Várias restrições `UNIQUE` são admitidas, mas só há uma PK por tabela."
+        },
+        {
+          "n": 41,
+          "texto": "Uma visão materializada armazena o resultado da consulta e pode exigir atualização para refletir mudanças nas tabelas de origem, diferentemente de uma visão comum.",
+          "resposta": "C",
+          "comentario": "Visão materializada armazena o resultado e pode precisar de atualização; a comum é virtual."
+        },
+        {
+          "n": 42,
+          "texto": "O comando `ALTER TABLE` serve apenas para renomear tabelas, não permitindo adicionar ou remover colunas e restrições.",
+          "resposta": "E",
+          "comentario": "`ALTER TABLE` também adiciona/remove colunas e restrições, além de outras alterações de estrutura."
+        },
+        {
+          "n": 43,
+          "texto": "Ao receber um privilégio por `GRANT` sem a cláusula `WITH GRANT OPTION`, o usuário pode repassar esse privilégio a terceiros livremente.",
+          "resposta": "E",
+          "comentario": "Sem `WITH GRANT OPTION`, o recebedor não pode repassar o privilégio a terceiros."
+        },
+        {
+          "n": 44,
+          "texto": "A expressão `COALESCE(apelido, nome)` retorna o primeiro valor não nulo entre seus argumentos, e `CASE WHEN` permite expressões condicionais em consultas SQL.",
+          "resposta": "C",
+          "comentario": "`COALESCE` devolve o primeiro valor não nulo e `CASE WHEN` expressa condições."
+        },
+        {
+          "n": 45,
+          "texto": "O `CROSS JOIN` entre duas tabelas retorna apenas as linhas que possuem correspondência entre elas, como faz o `INNER JOIN`.",
+          "resposta": "E",
+          "comentario": "`CROSS JOIN` gera o produto cartesiano; retornar só correspondências é o `INNER JOIN`."
+        },
+        {
+          "n": 46,
+          "texto": "Um `SELF JOIN` relaciona uma tabela com ela mesma, sendo necessário o uso de aliases para distinguir as ocorrências da tabela.",
+          "resposta": "C",
+          "comentario": "O `SELF JOIN` usa aliases para distinguir as ocorrências da mesma tabela."
+        },
+        {
+          "n": 47,
+          "texto": "A função `AVG`, ao calcular a média de uma coluna, trata valores NULL como zero, reduzindo o resultado.",
+          "resposta": "E",
+          "comentario": "`AVG` ignora valores NULL; não os trata como zero."
+        },
+        {
+          "n": 48,
+          "texto": "Os comandos `COMMIT`, `ROLLBACK` e `SAVEPOINT` estão associados ao controle de transações, permitindo confirmar, desfazer ou retornar parcialmente uma transação.",
+          "resposta": "C",
+          "comentario": "`COMMIT`, `ROLLBACK` e `SAVEPOINT` controlam confirmação, desfazimento e retorno parcial de transações."
+        },
+        {
+          "n": 49,
+          "texto": "Na ordenação com `ORDER BY`, os valores NULL aparecem sempre primeiro em qualquer SGBD, por ser essa a regra universal do padrão SQL.",
+          "resposta": "E",
+          "comentario": "A posição dos NULLs na ordenação varia por SGBD; não há regra universal de virem sempre primeiro."
+        }
+      ]
+    },
+    {
+      "titulo": "Transações e concorrência",
+      "questoes": [
+        {
+          "n": 50,
+          "texto": "A atomicidade de uma transação significa que todas as suas operações produzem efeito ou nenhuma delas produz, sem resultados parciais permanentes.",
+          "resposta": "C",
+          "comentario": "Atomicidade é o “tudo ou nada” da transação."
+        },
+        {
+          "n": 51,
+          "texto": "A consistência, nas propriedades ACID, exige que uma transação leve o banco de dados de um estado consistente a outro, respeitando as restrições de integridade.",
+          "resposta": "C",
+          "comentario": "Consistência é passar de um estado consistente a outro, respeitando as restrições."
+        },
+        {
+          "n": 52,
+          "texto": "O nível de isolamento serializável, por oferecer a maior proteção contra anomalias, é sempre o que proporciona o melhor desempenho em sistemas com alta concorrência.",
+          "resposta": "E",
+          "comentario": "Serializável protege mais, mas aumenta contenção e bloqueios, tendendo a piorar o desempenho sob alta concorrência."
+        },
+        {
+          "n": 53,
+          "texto": "A leitura suja ocorre quando uma transação lê dados já confirmados por outra transação, mas que foram posteriormente atualizados.",
+          "resposta": "E",
+          "comentario": "Leitura suja é ler dado ainda não confirmado por outra transação, que pode sofrer rollback."
+        },
+        {
+          "n": 54,
+          "texto": "Um deadlock caracteriza-se por uma espera circular entre transações, podendo ser tratado por detecção no grafo de espera e abortagem de uma vítima.",
+          "resposta": "C",
+          "comentario": "Deadlock é espera circular; detecta-se pelo grafo de espera e aborta-se uma vítima."
+        },
+        {
+          "n": 55,
+          "texto": "Dois bloqueios compartilhados, usados para leitura, são incompatíveis entre si e não podem ser mantidos simultaneamente sobre o mesmo item por transações distintas.",
+          "resposta": "E",
+          "comentario": "Bloqueios compartilhados de leitura são compatíveis entre si; o exclusivo é que conflita com compartilhado e exclusivo."
+        },
+        {
+          "n": 56,
+          "texto": "No registro em log com escrita antecipada (WAL), o registro da operação é gravado em disco antes da página de dados correspondente.",
+          "resposta": "C",
+          "comentario": "No WAL, o log é gravado antes da página de dados correspondente."
+        },
+        {
+          "n": 57,
+          "texto": "Um checkpoint reduz o trabalho de recuperação após uma falha, mas não elimina a necessidade do log de transações.",
+          "resposta": "C",
+          "comentario": "Checkpoint reduz o trabalho de recuperação, mas o log continua necessário."
+        },
+        {
+          "n": 58,
+          "texto": "O nível `READ COMMITTED` evita a leitura suja e também garante, em qualquer implementação, a ausência de leituras fantasmas.",
+          "resposta": "E",
+          "comentario": "`READ COMMITTED` evita leitura suja, mas admite leitura não repetível e, em geral, fantasmas."
+        },
+        {
+          "n": 59,
+          "texto": "O protocolo de bloqueio em duas fases garante serializabilidade e impede a ocorrência de deadlocks entre transações.",
+          "resposta": "E",
+          "comentario": "O 2PL garante serializabilidade, mas não impede deadlock."
+        },
+        {
+          "n": 60,
+          "texto": "No controle de concorrência multiversão (MVCC), leitores podem acessar uma versão consistente dos dados sem bloquear escritores, em geral.",
+          "resposta": "C",
+          "comentario": "No MVCC, leitores acessam versão consistente sem bloquear escritores, em geral."
+        },
+        {
+          "n": 61,
+          "texto": "A durabilidade assegura que os efeitos de uma transação persistem mesmo antes de sua confirmação, ainda que ocorra uma falha do sistema.",
+          "resposta": "E",
+          "comentario": "Durabilidade vale após o `COMMIT`; antes da confirmação, a transação pode ser desfeita."
+        }
+      ]
+    },
+    {
+      "titulo": "CSV, XML e JSON",
+      "questoes": [
+        {
+          "n": 62,
+          "texto": "Arquivos CSV armazenam dados tabulares em texto delimitado, sem tipos nem esquema embutidos no formato básico, cabendo a interpretação a convenções externas.",
+          "resposta": "C",
+          "comentario": "CSV é texto delimitado, sem tipos nem esquema embutidos no formato básico."
+        },
+        {
+          "n": 63,
+          "texto": "Em JSON, objetos são formados por pares chave-valor com chaves entre aspas duplas, e arrays mantêm a ordem de seus elementos.",
+          "resposta": "C",
+          "comentario": "Objetos JSON têm chaves como strings entre aspas duplas e arrays são ordenados."
+        },
+        {
+          "n": 64,
+          "texto": "Um documento XML válido é apenas aquele bem formado sintaticamente, sendo dispensável sua conformidade com DTD ou XML Schema.",
+          "resposta": "E",
+          "comentario": "Bem formado é só a sintaxe; válido exige também conformidade com DTD ou XML Schema."
+        },
+        {
+          "n": 65,
+          "texto": "O XML não oferece mecanismo para evitar colisão de nomes de elementos provenientes de vocabulários distintos.",
+          "resposta": "E",
+          "comentario": "O XML possui namespaces justamente para evitar colisão de nomes entre vocabulários."
+        },
+        {
+          "n": 66,
+          "texto": "O JSON possui tipos como string, número, booleano e null, mas não possui tipo nativo para datas, que são representadas por convenção.",
+          "resposta": "C",
+          "comentario": "JSON não tem tipo data nativo; datas vão como string ou número, por convenção."
+        },
+        {
+          "n": 67,
+          "texto": "Em qualquer arquivo CSV, a primeira linha é obrigatoriamente um cabeçalho com os nomes das colunas, por imposição do formato.",
+          "resposta": "E",
+          "comentario": "Cabeçalho na primeira linha é convenção frequente, não obrigação do formato CSV."
+        },
+        {
+          "n": 68,
+          "texto": "XPath permite consultar nós de um documento XML e XSLT permite transformar documentos XML em outros formatos ou estruturas.",
+          "resposta": "C",
+          "comentario": "XPath consulta nós XML e XSLT transforma documentos XML."
+        },
+        {
+          "n": 69,
+          "texto": "O CSV representa nativamente hierarquias aninhadas de objetos e listas, da mesma forma que o JSON, sem necessidade de convenções adicionais.",
+          "resposta": "E",
+          "comentario": "CSV é tabular e não representa hierarquias aninhadas nativamente como o JSON."
+        }
+      ]
+    },
+    {
+      "titulo": "BI e Data Warehouse",
+      "questoes": [
+        {
+          "n": 70,
+          "texto": "Um data warehouse é orientado a assuntos, integrado, não volátil e variante no tempo, reunindo dados históricos para apoio à decisão.",
+          "resposta": "C",
+          "comentario": "Orientado a assuntos, integrado, não volátil e variante no tempo são as características clássicas do DW."
+        },
+        {
+          "n": 71,
+          "texto": "Sistemas OLTP atendem à operação diária com transações curtas e dados detalhados, enquanto sistemas OLAP atendem a consultas analíticas com agregações sobre dados históricos.",
+          "resposta": "C",
+          "comentario": "OLTP é operacional, detalhado e transacional; OLAP é analítico, histórico e agregado."
+        },
+        {
+          "n": 72,
+          "texto": "No processo ETL, a etapa de carga ocorre sempre antes da transformação, pois os dados devem ser gravados no destino em sua forma bruta para só depois serem limpos.",
+          "resposta": "E",
+          "comentario": "No ETL, extrai-se, transforma-se e depois carrega-se; carregar antes e transformar no destino é ELT."
+        },
+        {
+          "n": 73,
+          "texto": "No esquema em estrela, as dimensões são normalizadas em várias tabelas, e no esquema em floco de neve as dimensões são desnormalizadas em uma única tabela.",
+          "resposta": "E",
+          "comentario": "Invertido: na estrela as dimensões são desnormalizadas; no floco de neve, normalizadas."
+        },
+        {
+          "n": 74,
+          "texto": "Em um modelo dimensional, a tabela fato armazena medidas do processo e chaves para as dimensões, e sua granularidade define o nível de detalhe de cada linha.",
+          "resposta": "C",
+          "comentario": "Fato guarda medidas e FKs das dimensões; a granularidade define o detalhe de cada linha."
+        },
+        {
+          "n": 75,
+          "texto": "Um datamart é um repositório maior e mais abrangente que o data warehouse corporativo, do qual este último é um subconjunto departamental.",
+          "resposta": "E",
+          "comentario": "Datamart é subconjunto temático e menor do DW, não o contrário."
+        },
+        {
+          "n": 76,
+          "texto": "Em um cubo OLAP, as operações de slice e dice selecionam subconjuntos dos dados, e a operação de pivot reorganiza os eixos de visualização.",
+          "resposta": "C",
+          "comentario": "Slice e dice recortam subconjuntos do cubo e pivot reorganiza os eixos."
+        },
+        {
+          "n": 77,
+          "texto": "A operação de drill-down aumenta o nível de agregação dos dados, enquanto o roll-up apresenta maior detalhamento.",
+          "resposta": "E",
+          "comentario": "Invertido: drill-down detalha mais; roll-up agrega mais."
+        },
+        {
+          "n": 78,
+          "texto": "Em dimensões de variação lenta, o tipo 1 sobrescreve o valor anterior sem preservar histórico, e o tipo 2 cria nova linha com vigência para preservar o histórico.",
+          "resposta": "C",
+          "comentario": "SCD tipo 1 sobrescreve sem histórico; tipo 2 cria nova linha com vigência, preservando histórico."
+        },
+        {
+          "n": 79,
+          "texto": "Business Intelligence abrange processos de integração, qualidade e governança de dados, além de relatórios, dashboards e análises, não se resumindo à visualização.",
+          "resposta": "C",
+          "comentario": "BI inclui integração, qualidade, governança, relatórios e análises, além de dashboards."
+        },
+        {
+          "n": 80,
+          "texto": "Quanto menor a granularidade de uma tabela fato, menor é o nível de detalhe armazenado e menor tende a ser o volume de dados.",
+          "resposta": "E",
+          "comentario": "Menor granularidade significa mais detalhe por linha e, em geral, maior volume."
+        },
+        {
+          "n": 81,
+          "texto": "Em um data warehouse, os usuários finais inserem e atualizam diretamente as transações operacionais, que substituem os sistemas OLTP da organização.",
+          "resposta": "E",
+          "comentario": "O DW é alimentado por cargas a partir das fontes e não substitui os sistemas transacionais OLTP."
+        }
+      ]
+    },
+    {
+      "titulo": "Big Data e NoSQL",
+      "questoes": [
+        {
+          "n": 82,
+          "texto": "Big Data é comumente caracterizado por volume, velocidade e variedade de dados, aos quais se somam aspectos como veracidade e valor.",
+          "resposta": "C",
+          "comentario": "Volume, velocidade e variedade são os Vs clássicos, somados a veracidade e valor."
+        },
+        {
+          "n": 83,
+          "texto": "Em sistemas de arquivos distribuídos como o HDFS, cada arquivo é armazenado em um único nó, sem replicação de blocos, para economizar espaço.",
+          "resposta": "E",
+          "comentario": "O HDFS divide arquivos em blocos replicados entre nós para tolerância a falhas."
+        },
+        {
+          "n": 84,
+          "texto": "Bancos NoSQL incluem modelos chave-valor, documento, colunar e grafo, escolhidos conforme o padrão de acesso e a estrutura dos dados.",
+          "resposta": "C",
+          "comentario": "Chave-valor, documento, colunar e grafo são os modelos NoSQL clássicos."
+        },
+        {
+          "n": 85,
+          "texto": "Bancos NoSQL podem oferecer validação de esquema e, em escopos definidos por cada produto, garantias transacionais ACID, não sendo correto afirmar que jamais as possuem.",
+          "resposta": "C",
+          "comentario": "Vários produtos NoSQL validam esquema e oferecem ACID em escopos definidos; não é ausência absoluta."
+        },
+        {
+          "n": 86,
+          "texto": "Segundo o teorema CAP, um sistema distribuído sob partição de rede garante simultaneamente consistência forte e disponibilidade para todas as requisições.",
+          "resposta": "E",
+          "comentario": "Sob partição, o CAP impõe escolha entre consistência forte e disponibilidade; não se garantem ambas para tudo."
+        },
+        {
+          "n": 87,
+          "texto": "O modelo BASE garante consistência forte e imediata entre réplicas, de forma equivalente às propriedades ACID dos bancos relacionais.",
+          "resposta": "E",
+          "comentario": "BASE admite consistência eventual, sem garantia de leitura imediata do último valor."
+        },
+        {
+          "n": 88,
+          "texto": "O particionamento horizontal, ou sharding, distribui os dados entre nós para escalar, enquanto a replicação mantém cópias para disponibilidade e leitura.",
+          "resposta": "C",
+          "comentario": "Sharding particiona para escalar; replicação copia para disponibilidade e leitura."
+        },
+        {
+          "n": 89,
+          "texto": "Para travessias em relacionamentos complexos, como redes de contatos com múltiplos saltos, o modelo de documentos é o indicado, e o modelo de grafos deve ser evitado.",
+          "resposta": "E",
+          "comentario": "Travessias em relacionamentos complexos são o caso típico do modelo de grafos, não do de documentos."
+        },
+        {
+          "n": 90,
+          "texto": "O processamento em fluxo (streaming) trata dados de forma contínua e com baixa latência, diferentemente do processamento em lote, voltado a grandes volumes acumulados.",
+          "resposta": "C",
+          "comentario": "Streaming processa continuamente com baixa latência; lote processa volumes acumulados."
+        }
+      ]
+    },
+    {
+      "titulo": "Mineração de dados e aprendizado de máquina aplicado",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "No processo KDD, a mineração de dados é precedida por seleção, pré-processamento e transformação dos dados, e seguida pela interpretação e avaliação dos padrões.",
+          "resposta": "C",
+          "comentario": "No KDD, seleção, pré-processamento e transformação antecedem a mineração, seguida de interpretação/avaliação."
+        },
+        {
+          "n": 92,
+          "texto": "A classificação é uma tarefa supervisionada que aprende a partir de exemplos rotulados, enquanto o agrupamento é não supervisionado e busca grupos por similaridade.",
+          "resposta": "C",
+          "comentario": "Classificação é supervisionada, com rótulos; agrupamento é não supervisionado, por similaridade."
+        },
+        {
+          "n": 93,
+          "texto": "Em regras de associação, o suporte expressa a probabilidade condicional da regra e a confiança expressa a frequência do conjunto de itens.",
+          "resposta": "E",
+          "comentario": "Invertido: suporte é a frequência do conjunto de itens; confiança é a probabilidade condicional da regra."
+        },
+        {
+          "n": 94,
+          "texto": "O overfitting melhora a capacidade de generalização do modelo, pois o ajuste intenso aos dados de treino garante bom desempenho em dados novos.",
+          "resposta": "E",
+          "comentario": "Overfitting memoriza o treino e generaliza mal para dados novos."
+        },
+        {
+          "n": 95,
+          "texto": "Em problemas com classes desbalanceadas, a acurácia isolada pode enganar, sendo recomendável analisar também precisão, recall e a matriz de confusão.",
+          "resposta": "C",
+          "comentario": "Com classes desbalanceadas, precisão, recall e matriz de confusão complementam a acurácia."
+        }
+      ]
+    },
+    {
+      "titulo": "Administração, segurança e otimização",
+      "questoes": [
+        {
+          "n": 96,
+          "texto": "Backups incrementais copiam as mudanças desde o último backup, diferenciais copiam as mudanças desde o último backup completo, e a restauração deve ser testada periodicamente.",
+          "resposta": "C",
+          "comentario": "Incremental parte do último backup; diferencial, do último completo; restauração deve ser testada."
+        },
+        {
+          "n": 97,
+          "texto": "Índices em excesso encarecem operações de escrita e ocupam espaço, devendo ser criados com base nos padrões reais de consulta.",
+          "resposta": "C",
+          "comentario": "Índices excessivos custam espaço e encarecem escritas; devem seguir os padrões de consulta."
+        },
+        {
+          "n": 98,
+          "texto": "O otimizador de consultas escolhe o plano de execução independentemente das estatísticas sobre os dados, que não influenciam estimativas de cardinalidade.",
+          "resposta": "E",
+          "comentario": "O otimizador usa estatísticas para estimar cardinalidade e custo ao escolher o plano de execução."
+        },
+        {
+          "n": 99,
+          "texto": "Por possuir privilégios administrativos, o DBA deve operar sem registro de auditoria, pois a auditoria se aplica apenas aos usuários comuns.",
+          "resposta": "E",
+          "comentario": "Menor privilégio e auditoria valem também para o DBA; administração não dispensa registro."
+        },
+        {
+          "n": 100,
+          "texto": "Aplicar funções sobre uma coluna indexada na cláusula `WHERE`, como em `UPPER(nome) = 'ANA'`, pode impedir o uso de um índice comum sobre essa coluna.",
+          "resposta": "C",
+          "comentario": "Função sobre a coluna indexada pode inviabilizar o índice comum; condições sargáveis preservam seu uso."
+        }
+      ]
+    }
+  ]
+}

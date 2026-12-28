@@ -1,0 +1,669 @@
+{
+  "slug": "13-redes-de-computadores",
+  "numero": 13,
+  "nomeMaterial": "Redes de Computadores",
+  "nomeAtlas": "Redes de Computadores",
+  "resumoMd": "# 13 — Redes de Computadores — Resumo Direcionado (ANPD / Cebraspe)\n\nMaterial original, denso e orientado a pegadinhas de certo/errado. Não substitui leitura de normas; serve para revisão ativa.\n\n## 1. Fundamentos e topologias\n\n- **Rede**: conjunto de nós (hosts, equipamentos) interligados por enlaces para compartilhar recursos e trocar dados. Critérios clássicos: desempenho (throughput, latência), confiabilidade (taxa de erro, disponibilidade) e segurança.\n- **Abrangência**: PAN (pessoal, Bluetooth), LAN (local), MAN (metropolitana), WAN (ampla, ex.: Internet), SAN (armazenamento). **Intranet** = rede privada com tecnologias da Internet; **extranet** = extensão controlada a parceiros externos; **Internet** = rede pública global de redes interconectadas.\n- **Comutação**: de **circuitos** (caminho dedicado, ex.: telefonia clássica — recursos reservados, sem variação de atraso relevante) x de **pacotes** (store-and-forward, compartilhamento estatístico, filas e jitter; base da Internet). Datagrama (sem conexão, cada pacote independente) x circuito virtual (caminho lógico pré-estabelecido, ex.: MPLS/Frame Relay histórico).\n- **Meios**: guiados (par trançado UTP/STP, coaxial, fibra óptica) e não guiados (rádio, infravermelho, satélite). Fibra: imune a EMI, maior banda/distância; **monomodo** (núcleo fino, longas distâncias) x **multimodo** (curtas distâncias, LED/VCSEL). Par trançado: categorias (Cat5e 1 Gbps/100 m, Cat6/6A 10 Gbps com limites de distância, Cat7/8 nichos).\n- **Topologias físicas** (arranjo dos cabos) x **lógicas** (fluxo dos dados): barramento (meio compartilhado, colisões, um rompimento afeta segmento), anel (passagem de token, FDDI/Token Ring históricos), estrela (nó central switch/hub; falha do central derruba, falha de um ramo isola só ele), malha/mesh (redundância, custo alto; parcial x total), árvore/hierárquica (estrela estendida), híbrida. Wi-Fi é logicamente estrela via AP, embora o meio seja compartilhado.\n- **Modos de transmissão**: simplex (um sentido), half-duplex (dois sentidos, um por vez), full-duplex (simultâneo). **Síncrona** (clock/quadros) x assíncrona (start/stop). Banda (Hz ou bps conforme contexto), throughput efetivo ≤ largura de banda; latência = propagação + transmissão + processamento + fila. **Jitter** = variação do atraso.\n- **Multiplexação**: FDM (frequência), TDM (tempo), WDM (comprimentos de onda na fibra, variante óptica), CDM/CDMA (código). **Codificação/modulação** são da camada física (ex.: NRZ, Manchester histórico, QAM no Wi-Fi/DSL).\n\n## 2. Modelos OSI e TCP/IP\n\n| OSI (7) | Função central | PDU típica | TCP/IP (4/5) correspondente |\n|---|---|---|---|\n| 7 Aplicação | serviços ao usuário (HTTP, DNS, SMTP) | dados/mensagem | Aplicação |\n| 6 Apresentação | sintaxe, codificação, compressão, criptografia (TLS é frequentemente associado aqui, sem encaixe perfeito) | dados | Aplicação |\n| 5 Sessão | diálogo, sincronização, retomada | dados | Aplicação |\n| 4 Transporte | entrega processo-a-processo, portas, confiabilidade (TCP) ou não (UDP) | segmento (TCP) / datagrama de usuário (UDP) | Transporte |\n| 3 Rede | endereçamento lógico, roteamento entre redes | pacote/datagrama IP | Internet/Rede |\n| 2 Enlace | quadros, MAC, detecção de erro (CRC), acesso ao meio | quadro/frame | Enlace (acesso à rede) |\n| 1 Física | bits, sinais, conectores, meios | bit/símbolo | Física (no modelo de 5) |\n\n- **Encapsulamento**: dados → segmento → pacote → quadro → bits; cada camada adiciona cabeçalho (e o enlace, trailer com FCS). No receptor, desencapsula. **PDU** muda de nome por camada; \"pacote\" genérico em prova pode ser impreciso.\n- TCP/IP não é \"OSI simplificado aprovado depois\": é arquitetura prática da Internet (RFCs/IETF); OSI é modelo de referência ISO. Protocolos reais nem sempre respeitam fronteiras (ICMP é da camada de rede mas encapsulado em IP; ARP fica entre enlace e rede; TLS entre aplicação e transporte).\n- **Endereços por camada**: MAC (enlace, 48 bits, hexadecimal, gravado/alterável por software), IP (rede, lógico e hierárquico), porta (transporte, processo), nome DNS (aplicação). Broadcast de enlace (FF:FF:FF:FF:FF:FF) não atravessa roteador.\n- **Serviços**: orientado à conexão (estabelece, transfere, encerra; ordem/confiabilidade possíveis) x sem conexão (datagramas independentes). Confiável ≠ orientado à conexão por definição, embora TCP seja ambos.\n\n## 3. Equipamentos por camada\n\n| Equipamento | Camada típica | O que faz / pegadinha |\n|---|---|---|\n| Repetidor / hub | 1 | regenera/repete sinal; hub = repetidor multiporta, um domínio de colisão, half-duplex, sem filtrar por MAC |\n| Bridge / switch L2 | 2 | aprende MACs (tabela CAM), encaminha quadros, segmenta domínios de colisão; cada porta full-duplex = domínio de colisão próprio; não separa broadcast sem VLAN |\n| Roteador | 3 | encaminha pacotes IP entre redes, tabela de rotas, separa broadcast; pode fazer NAT, filtrar (ACL) |\n| Switch L3 | 2/3 | comuta e roteia (SVI/VLAN routing), rápido em hardware (ASIC) |\n| Gateway (sentido amplo) | 4–7 / conversão | traduz protocolos/arquiteturas; \"gateway padrão\" do host = roteador de saída (não é equipamento de camada 7) |\n| AP Wi-Fi | 2 (ponte) | associa estações, traduz 802.11 ↔ 802.3; controlador pode centralizar gestão |\n| Modem / ONT | 1–2 | modula/demodula (DSL/cabo) ou termina fibra (GPON); não é roteador por si |\n| Firewall / proxy / balanceador | 3–7 | filtram/inspecionam/intermediam; proxy de aplicação encerra conexão do cliente e abre outra ao servidor |\n\n- **Domínio de colisão** x **domínio de broadcast**: switch separa o primeiro, não o segundo (salvo VLAN); roteador separa ambos. Hub não separa nenhum.\n- **VLAN (802.1Q)**: segmentação lógica L2, tag de 4 bytes com VLAN ID 12 bits (1–4094 utilizáveis); trunk transporta várias VLANs, access uma só (em regra); comunicação entre VLANs exige roteamento (router-on-a-stick ou SVI). VLAN aumenta segurança/organização, mas não é barreira absoluta (VLAN hopping se mal configurada).\n- **STP/RSTP (802.1D/w)**: evita loops L2 bloqueando portas redundantes; loop sem STP = tempestade de broadcast. **EtherChannel/LACP (802.3ad)**: agrega enlaces.\n\n## 4. Protocolos centrais: TCP, UDP, ICMP, ARP\n\n| Critério | TCP | UDP |\n|---|---|---|\n| Conexão | orientado (3-way handshake SYN, SYN-ACK, ACK) | sem conexão |\n| Confiabilidade | ACKs, retransmissão, ordem, checksum | checksum (obrigatório no IPv6, opcional no IPv4); sem retransmissão/ordem |\n| Controle | fluxo (janela deslizante) e congestionamento (slow start, AIMD, CUBIC/BBR) | nenhum (aplicação decide) |\n| Cabeçalho | 20–60 bytes, flags SYN/ACK/FIN/RST/PSH/URG | 8 bytes fixos |\n| Uso típico | HTTP/1.1–2, SSH, SMTP, transferência de arquivos | DNS (consultas), DHCP, VoIP, streaming, jogos, QUIC (sobre UDP) |\n\n- **Portas**: 16 bits (0–65535); bem conhecidas 0–1023, registradas 1024–49151, dinâmicas/efêmeras 49152–65535. Socket = IP + porta (+ protocolo). Mesma porta pode existir em TCP e UDP simultaneamente.\n- **ICMP/ICMPv6**: mensagens de erro e diagnóstico (echo request/reply = ping; destination unreachable; time exceeded — base do traceroute/tracert). Não transporta dados de aplicação; bloquear todo ICMP quebra diagnóstico e, no IPv6, funções essenciais (NDP, PMTUD). **Traceroute**: TTL crescente (UDP/ICMP/TCP conforme SO) provoca Time Exceeded de cada salto.\n- **ARP**: resolve IPv4 → MAC na rede local (broadcast request, unicast reply, cache). **RARP/BOOTP** históricos. No IPv6, **NDP** (ICMPv6) substitui ARP: Neighbor Solicitation/Advertisement, Router Solicitation/Advertisement, SLAAC, DAD (detecção de endereço duplicado). ARP spoofing = envenenar cache (noção de segurança).\n- **Ethernet (802.3)**: CSMA/CD histórico no half-duplex; hoje full-duplex com switch dispensa colisão. MTU típico 1500 bytes (payload IP); jumbo frames ~9000 em LAN controlada. Endereço MAC: 3 bytes OUI do fabricante + 3 bytes do dispositivo; bit I/G (individual/grupo) e U/L (universal/local).\n\n## 5. IP, endereçamento e roteamento\n\n- **IPv4**: 32 bits, notação decimal pontuada, cabeçalho 20–60 bytes (IHL), TTL (evita loops, decrementado por roteador), fragmentação (identificação, flags DF/MF, offset — fragmenta no caminho; remontagem no destino). Classes A–E são históricas; hoje vale **CIDR** (prefixo /n). Endereços especiais: rede (host bits zero), broadcast dirigido (host bits um), 0.0.0.0 (não especificado), 127.0.0.0/8 loopback, 169.254.0.0/16 link-local (APIPA), 224.0.0.0/4 multicast, 240/4 reservado.\n- **Privados RFC 1918**: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16 — não roteáveis na Internet pública. **CGNAT** 100.64.0.0/10 (espaço compartilhado do provedor).\n- **CIDR/sub-redes**: hosts utilizáveis = 2^(32−n) − 2 (exceto /31 ponto a ponto RFC 3021 e /32 host). Ex.: /26 = 64 endereços, 62 utilizáveis, máscara 255.255.255.192; /30 = 4 endereços, 2 utilizáveis. **VLSM** = máscaras de tamanhos variados; **supernetting/agregação** = resumir rotas (prefixo menor). Máscara curinga (wildcard, ACL/OSPF) é o inverso.\n- **IPv6**: 128 bits, hexadecimal com `::` uma única vez, sem broadcast (multicast/anycast), cabeçalho fixo 40 bytes, sem fragmentação por roteadores (só origem; PMTUD essencial), sem checksum de cabeçalho. Tipos: global unicast (2000::/3), link-local fe80::/10 (obrigatório por interface), unique local fc00::/7 (análogo a privado), loopback ::1, não especificado ::, multicast ff00::/8. Autoconfiguração **SLAAC** (prefixo do RA + IID, hoje com privacidade) e/ou **DHCPv6** (stateful/stateless). Dual stack, túneis e tradução NAT64 são transição — não há \"compatibilidade automática\" total com IPv4.\n- **NAT**: traduz endereços (e portas no **PAT/NAPT**, o NAT doméstico típico: muitos privados → um público com portas distintas). **SNAT** (origem, saída), **DNAT** (destino, publicação de servidor/port forwarding), NAT estático 1:1. NAT não é firewall, embora oculte topologia interna e exija mapeamento para conexões de entrada; quebra protocolos que embutem IP (FTP ativo, SIP) sem ALG. NAT não é necessário no IPv6 (mas existe NPTv6/NAT66 em nichos).\n- **Roteamento**: estático (manual, simples, sem adaptação) x dinâmico (protocolos trocam rotas). Rota padrão 0.0.0.0/0 ou ::/0. Seleção: **maior prefixo coincidente (longest prefix match)** primeiro; depois menor distância administrativa (confiança na fonte: conectado 0, estático 1, eBGP 20, OSPF 110, RIP 120 — valores Cisco típicos); depois métrica do protocolo.\n- **IGP** (dentro do AS): **RIP** (vetor de distância, métrica saltos, máx. 15, lento, UDP 520), **OSPF** (estado de enlace, Dijkstra/SPF, áreas, custo por banda, multicast 224.0.0.5/6), **EIGRP** (híbrido avançado, DUAL, proprietário Cisco tornado parcialmente aberto), IS-IS (estado de enlace, muito usado em provedores). **EGP**: **BGP** (vetor de caminho/path-vector entre ASes, TCP 179, políticas e atributos AS-PATH, LOCAL_PREF, MED; é o protocolo de roteamento da Internet). Vetor de distância sofre contagem ao infinito (mitigações: split horizon, poison reverse, hold-down).\n- **MPLS**: comutação por rótulos (label switching) entre L2 e L3 (\"camada 2,5\"), LSPs, engenharia de tráfego, VPNs L2/L3 de provedor; roteadores de borda impõem/removem rótulos (push/pop/swap).\n- **Multicast**: um-para-muitos eficiente (IGMP no IPv4 gerencia grupos na LAN; MLD no IPv6; PIM distribui entre redes). Anycast: mesmo IP em vários nós, roteado ao \"mais próximo\" (muito usado em DNS).\n\n## 6. Redes sem fio\n\n- **Wi-Fi (IEEE 802.11)**: meio compartilhado half-duplex por canal, acesso **CSMA/CA** (evita colisão; ACK de enlace; RTS/CTS opcional contra nó oculto). SSID identifica a rede (ocultar SSID não é segurança); BSS (um AP), ESS (vários APs mesmo SSID), roaming entre APs. Bandas: 2,4 GHz (mais alcance, mais interferência, canais 1/6/11 sem sobreposição em 20 MHz), 5 GHz (mais canais, menor alcance), 6 GHz (Wi-Fi 6E/7).\n- **Gerações**: 802.11b 11 Mbps/2,4; a 54/5; g 54/2,4; n (Wi-Fi 4) MIMO, 40 MHz, até 600 Mbps teóricos; ac (Wi-Fi 5) só 5 GHz, MU-MIMO downlink, 80/160 MHz; ax (Wi-Fi 6/6E) OFDMA, MU-MIMO up/down, BSS Coloring, TWT (economia); be (Wi-Fi 7) MLO (multi-link), 320 MHz. Taxas anunciadas são teóricas de enlace, não throughput real.\n- **Segurança Wi-Fi**: WEP (quebrado, proibido), WPA (TKIP, legado), **WPA2** (AES-CCMP), **WPA3** (SAE no Personal — resiste a dicionário offline; 192 bits no Enterprise). PSK (senha compartilhada) x Enterprise (802.1X/EAP + RADIUS, credencial por usuário). Filtragem por MAC é fraca (MAC é falsificável). **802.1X** também cabeado: suplicante, autenticador, servidor RADIUS.\n- **Outras**: Bluetooth (PAN, 2,4 GHz, FHSS; BLE baixo consumo), Zigbee/Z-Wave/Thread (IoT, mesh), LoRaWAN (LPWAN, longo alcance/baixa taxa), NFC (centímetros), 4G LTE/5G NR (celular; 5G: eMBB, URLLC, mMTC, network slicing). Satélite GEO (latência alta) x LEO (menor latência, constelações).\n\n## 7. Serviços e protocolos de aplicação\n\n| Serviço | Porta/transporte | Função e pegadinha |\n|---|---|---|\n| DNS | 53 UDP (consulta) e TCP (resposta grande, transferência de zona) | nome → IP (A/AAAA), MX, CNAME, PTR, TXT, NS, SOA; hierárquico e distribuído; cache com TTL |\n| DHCP | 67 servidor / 68 cliente, UDP | DORA (Discover broadcast, Offer, Request, Ack); concede IP, máscara, gateway, DNS por tempo (lease) |\n| HTTP | 80 TCP | sem estado (stateless); métodos GET/POST/PUT/DELETE/HEAD; códigos 2xx/3xx/4xx/5xx |\n| HTTPS | 443 TCP (+TLS); HTTP/3 sobre QUIC/UDP 443 | HTTP sobre TLS: confidencialidade, integridade, autenticação do servidor por certificado |\n| SMTP | 25 (relé) / 587 (submissão) TCP | envio/relé de e-mail entre servidores; não busca caixa postal |\n| POP3 | 110 / 995 TLS | baixa e tipicamente remove do servidor (modo clássico) |\n| IMAP | 143 / 993 TLS | sincroniza pastas no servidor, múltiplos dispositivos |\n| FTP | 21 controle, 20 dados (ativo); passivo: porta alta do servidor | dois canais; sem criptografia (FTPS = FTP+TLS; SFTP é SSH, outro protocolo) |\n| SSH | 22 TCP | acesso remoto seguro, SCP/SFTP, túneis; Telnet 23 é texto claro |\n| SNMP | 161 agente / 162 trap, UDP | gerência (ver §10) |\n| NTP | 123 UDP | sincronização de relógio (estratos) |\n| LDAP | 389 / 636 LDAPS | diretório (AD usa LDAP, Kerberos 88, DNS) |\n| RDP | 3389 TCP/UDP | área de trabalho remota Microsoft |\n| SMB | 445 TCP | compartilhamento de arquivos Windows |\n| SIP / RTP | 5060/5061; RTP portas altas UDP | sinalização VoIP x mídia (voz/vídeo) |\n| TFTP | 69 UDP | transferência simples sem autenticação (boot de equipamentos) |\n\n- **DNS**: recursivo (resolvedor pergunta por você) x autoritativo (responde pela zona); raiz → TLD → autoritativo; **DoH/DoT** criptografam a consulta (privacidade, mas contornam filtros corporativos). DNS não é só UDP.\n- **HTTP**: versões 1.0 (conexão por objeto), 1.1 (persistente, pipelining limitado), 2 (multiplexação binária sobre um TCP, HPACK), 3 (QUIC/UDP, TLS 1.3 integrado, sem head-of-line blocking de transporte). Cookies/sessões dão estado por cima de protocolo stateless. Cache (proxy/CDN), ETag, cabeçalhos.\n- **E-mail**: MUA (cliente) → MSA/MTA (SMTP) → MDA → caixa; recuperação POP3/IMAP. SPF/DKIM/DMARC autenticam domínio (noção). **FTP ativo** (servidor conecta de volta na porta 20) sofre com NAT/firewall do cliente; **passivo** resolve isso.\n- **Web/proxy/CDN**: proxy direto (cliente configura), reverso (frente do servidor, balanceia/protege), transparente; CDN aproxima conteúdo (cache de borda, anycast).\n\n## 8. Análise de tráfego\n\n- **Sniffing/captura**: Wireshark/tcpdump/libpcap; interface em modo promíscuo captura quadros não endereçados a ela (em switch, só recebe broadcast/multicast/próprio tráfego sem **port mirroring/SPAN** ou TAP). Filtros de captura (BPF) x de exibição (Wireshark). Arquivos pcap/pcapng.\n- **Fluxos (NetFlow/IPFIX/sFlow)**: metadados agregados (IP/portas/protocolo/bytes/pacotes), sem payload — menos invasivo, ideal para volume e anomalias. **DPI** inspeciona payload (custo, privacidade, falha com criptografia).\n- Diagnóstico: ping (alcançabilidade/latência/perda), traceroute (caminho), nslookup/dig (DNS), netstat/ss (conexões/portas), ipconfig/ifconfig/ip (configuração), arp -a, route print/ip route. Perda, latência, jitter e throughput medem QoS; **QoS** (DiffServ/DSCP, filas, priorização de voz) não cria banda, só prioriza.\n- Capturar tráfego de terceiros sem autorização pode violar sigilo/privacidade — relevância direta para a ANPD/LGPD: minimização, base legal, retenção curta de pcaps.\n\n## 9. SDN e virtualização de redes\n\n- **SDN**: separa **plano de controle** (decide, controlador centralizado com visão global) do **plano de dados** (encaminha, switches simples) e do plano de gerência. Southbound: **OpenFlow** (controlador ↔ switch, tabelas de fluxo match-action); northbound: APIs REST ao controlador (aplicações). Benefícios: programabilidade, automação, políticas consistentes; riscos: controlador como ponto crítico/escala/segurança.\n- **NFV**: funções de rede (firewall, roteador, balanceador) como software virtualizado (VNFs) em servidores comuns, orquestração (MANO). SDN ≠ NFV: um separa controle, outro virtualiza funções; combinam-se.\n- **Virtualização**: VLAN (L2), VRF (tabelas de roteamento isoladas no mesmo roteador), VPN, **VXLAN** (overlay L2 sobre L3 UDP 4789, VNI 24 bits ≈ 16 milhões de segmentos, para data centers/multi-tenant), GRE/IPsec túneis, switches virtuais (vSwitch/Open vSwitch), redes de contêineres (CNI, overlay). **Overlay** (rede lógica sobre) x **underlay** (rede física IP).\n- **VPN**: site-to-site x acesso remoto; **IPsec** (AH integridade sem confidencialidade; ESP confidencialidade+integridade; modos transporte x túnel; IKE negocia chaves), **TLS VPN/OpenVPN/WireGuard** (WireGuard: UDP, código enxuto, chaves públicas). VPN criptografa o trecho, não torna o usuário anônimo nem protege o endpoint.\n\n## 10. Nuvem aplicada a redes, gerência e noções de segurança\n\n- **Nuvem**: VPC/VNet (rede privada virtual isolada), sub-redes públicas/privadas, tabelas de rotas, **security groups** (firewall stateful por instância, só regras de permissão) x **NACLs** (stateless por sub-rede, permite negar), NAT gateway, internet gateway, VPN/Direct Connect/ExpressRoute (ligação dedicada híbrida), balanceadores L4/L7, DNS gerenciado, CDN. Modelos: IaaS/PaaS/SaaS mudam quem gerencia a rede; responsabilidade compartilhada persiste.\n- **Gerência (FCAPS)**: falhas, configuração, contabilização, desempenho, segurança. **SNMP**: gerente ↔ agente, MIB (árvore OID), operações GET/GETNEXT/GETBULK/SET, **trap/inform** (agente avisa sem ser perguntado, porta 162). Versões: v1/v2c com **community string em texto claro** (fraca), **v3** com autenticação e criptografia (USM). Alternativas/complementos: NetFlow, syslog (514 UDP/TCP), ICMP, APIs REST/NETCONF/YANG, telemetria streaming.\n- **Segurança em redes (noções)**: firewall (filtragem de pacotes stateless, stateful, NGFW com inspeção de aplicação/IPS), IDS (detecta/alerta) x IPS (bloqueia inline), DMZ (zona intermediária para serviços públicos), segmentação/microsegmentação, **Zero Trust** (não confiar por localização; verificar identidade/contexto sempre), NAC/802.1X, proteção contra DDoS (mitigação em borda/CDN, anycast), spoofing (IP/MAC/ARP/DNS), MitM, sniffing. Criptografia em trânsito (TLS/IPsec) protege conteúdo, não metadados de fluxo.\n- **Disponibilidade**: redundância (HSRP/VRRP gateway virtual, LACP, rotas alternativas, anycast), balanceamento, backup de configurações. VRRP é padrão aberto; HSRP é Cisco.\n\n## Pegadinhas Cebraspe\n\n1. Hub segmenta colisão / switch separa broadcast — **invertido**: switch separa colisão; broadcast só com VLAN/roteador.\n2. UDP \"não confiável, logo sem checksum\" — tem checksum; no IPv6 é obrigatório.\n3. DNS só usa UDP 53 — usa TCP também (respostas grandes, AXFR).\n4. SMTP recebe/busca e-mail do usuário — SMTP envia/relaya; busca é POP3/IMAP.\n5. SFTP é \"FTP seguro\" — SFTP é subsistema do SSH; FTP+TLS é FTPS.\n6. NAT é mecanismo de segurança/firewall — é tradução de endereços; efeito colateral não é garantia.\n7. IPv6 tem broadcast \"otimizado\" — não tem broadcast; usa multicast.\n8. Roteador fragmenta IPv6 no caminho — fragmentação só na origem; PMTUD é essencial.\n9. Ocultar SSID e filtrar MAC protegem o Wi-Fi — ambos fracos; proteção real é WPA2/WPA3.\n10. BGP é IGP rápido por métrica de saltos — BGP é EGP entre ASes, por políticas/caminho; saltos é RIP.\n11. OSPF usa TCP para trocar rotas — usa IP direto (protocolo 89); BGP usa TCP 179; RIP usa UDP 520.\n12. Gateway padrão é equipamento de camada 7 — é o roteador de saída configurado no host.\n13. VLANs se comunicam automaticamente por estarem no mesmo switch — precisam de roteamento L3.\n14. Ping sem resposta prova host desligado — ICMP pode estar filtrado; host pode estar ativo.\n15. HTTPS na 443 significa HTTP/3 sempre — HTTP/3 é QUIC/UDP; HTTPS clássico é TLS sobre TCP.\n16. Community SNMP v2c é senha criptografada — vai em texto claro; segurança é no v3.\n17. SDN é sinônimo de NFV/OpenFlow — SDN é arquitetura; OpenFlow é um protocolo southbound; NFV virtualiza funções.\n18. Endereço privado pode ser roteado na Internet se houver NAT no destino — privados RFC 1918 não são roteáveis publicamente; NAT traduz na borda.\n19. /31 não tem endereços utilizáveis — em enlace ponto a ponto, RFC 3021 permite usar os dois.\n20. Traceroute mostra o caminho de volta — mostra saltos do caminho de ida (respostas podem voltar por outra rota).\n\n## Revisão rápida\n\n- OSI: Física-Enlace-Rede-Transporte-Sessão-Apresentação-Aplicação; TCP/IP funde as três do topo e, no modelo de 4, as duas da base.\n- MAC = quem na LAN; IP = onde na inter-rede; porta = qual processo; DNS = nome legível.\n- TCP = confiável, ordenado, com controle; UDP = leve, sem garantias, aplicação decide.\n- Longest prefix match manda; distância administrativa desempata fontes; métrica desempata dentro do protocolo.\n- RIP saltos ≤15; OSPF custo/áreas/SPF; BGP ASes/políticas/TCP 179.\n- Privados: 10/8, 172.16/12, 192.168/16. IPv6: fe80 link-local, ::1 loopback, ff multicast, sem broadcast.\n- Wi-Fi: CSMA/CA, 2,4 alcança mais, 5/6 têm mais canais; WPA3-SAE > WPA2-AES > WPA > WEP (morto).\n- Portas: 53 DNS, 67/68 DHCP, 80/443 web, 25/587 SMTP, 110 POP3, 143 IMAP, 21 FTP, 22 SSH, 161/162 SNMP, 123 NTP.\n- SDN separa controle de dados; NFV virtualiza função; VXLAN é overlay para data center.\n- SNMP v3 ou nada para segurança; trap é agente → gerente (162), consulta é gerente → agente (161).\n",
+  "secoes": [
+    {
+      "titulo": "Fundamentos e topologias",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Em uma rede com comutação de pacotes, os recursos do enlace são compartilhados estatisticamente entre fluxos, ao custo de filas e variação do atraso de entrega.",
+          "resposta": "C",
+          "comentario": "A comutação de pacotes compartilha enlaces estatisticamente (multiplexação estatística), gerando filas, atrasos variáveis e jitter."
+        },
+        {
+          "n": 2,
+          "texto": "Em uma topologia em estrela com switch central, a falha de um cabo que liga uma estação ao switch interrompe a comunicação entre todas as demais estações.",
+          "resposta": "E",
+          "comentario": "Na estrela, a falha de um ramo isola apenas aquela estação. Quem derruba toda a rede é a falha do nó central."
+        },
+        {
+          "n": 3,
+          "texto": "A fibra óptica monomodo é indicada para enlaces de longa distância, enquanto a multimodo é tipicamente empregada em distâncias menores dentro de prédios e data centers.",
+          "resposta": "C",
+          "comentario": "Monomodo tem menor dispersão e alcança dezenas de quilômetros; multimodo é típica de curtas distâncias internas."
+        },
+        {
+          "n": 4,
+          "texto": "Uma transmissão half-duplex permite o envio simultâneo de dados nos dois sentidos do enlace, desde que os equipamentos suportem full-duplex.",
+          "resposta": "E",
+          "comentario": "Half-duplex transmite nos dois sentidos, mas um por vez. Simultaneidade é característica do full-duplex."
+        },
+        {
+          "n": 5,
+          "texto": "Na multiplexação por divisão de comprimento de onda (WDM), vários sinais ópticos em comprimentos de onda distintos compartilham a mesma fibra.",
+          "resposta": "C",
+          "comentario": "O WDM multiplexa vários canais ópticos em comprimentos de onda distintos na mesma fibra; o DWDM é sua variante densa."
+        },
+        {
+          "n": 6,
+          "texto": "Uma rede local (LAN) caracteriza-se, necessariamente, por utilizar exclusivamente meios guiados, como par trançado e fibra óptica.",
+          "resposta": "E",
+          "comentario": "LANs podem ser sem fio, como as WLANs Wi-Fi. O critério é a abrangência local, não o meio físico."
+        },
+        {
+          "n": 7,
+          "texto": "O jitter corresponde ao atraso médio de propagação do sinal no meio físico, medido entre o transmissor e o receptor.",
+          "resposta": "E",
+          "comentario": "Jitter é a variação do atraso entre pacotes, não o atraso médio de propagação."
+        },
+        {
+          "n": 8,
+          "texto": "Em topologia em malha completa com n nós, cada nó se liga diretamente a todos os demais, o que eleva a redundância e também o custo de cabeamento.",
+          "resposta": "C",
+          "comentario": "Na malha completa há enlace direto entre cada par de nós: máxima redundância e custo crescente com o número de nós."
+        },
+        {
+          "n": 9,
+          "texto": "A intranet utiliza tecnologias típicas da Internet, como TCP/IP e HTTP, em rede privada de uma organização.",
+          "resposta": "C",
+          "comentario": "A intranet é rede privada que usa a pilha e os serviços típicos da Internet, com acesso restrito à organização."
+        },
+        {
+          "n": 10,
+          "texto": "Na comutação de circuitos clássica, os pacotes de uma mesma comunicação podem seguir rotas distintas e chegar fora de ordem ao destino.",
+          "resposta": "E",
+          "comentario": "Na comutação de circuitos há caminho dedicado e ordenado. Rotas distintas e chegada fora de ordem são típicas da comutação de pacotes por datagrama."
+        }
+      ]
+    },
+    {
+      "titulo": "Modelos OSI e TCP/IP",
+      "questoes": [
+        {
+          "n": 11,
+          "texto": "No modelo OSI, a camada de transporte é responsável pela entrega processo a processo, identificando as aplicações por meio de portas.",
+          "resposta": "C",
+          "comentario": "O transporte entrega dados ao processo correto, identificado pela porta, com ou sem confiabilidade conforme o protocolo."
+        },
+        {
+          "n": 12,
+          "texto": "No modelo OSI, o roteamento de pacotes entre redes distintas é função da camada de enlace de dados.",
+          "resposta": "E",
+          "comentario": "Roteamento entre redes é função da camada de rede (3). O enlace entrega quadros dentro da rede local."
+        },
+        {
+          "n": 13,
+          "texto": "Durante o encapsulamento, um segmento da camada de transporte torna-se carga útil de um pacote da camada de rede, que por sua vez é encapsulado em um quadro da camada de enlace.",
+          "resposta": "C",
+          "comentario": "É o encapsulamento descendente: segmento vira carga do pacote IP, que vira carga do quadro."
+        },
+        {
+          "n": 14,
+          "texto": "O modelo TCP/IP de quatro camadas possui camadas próprias e separadas de sessão e de apresentação, idênticas às do modelo OSI.",
+          "resposta": "E",
+          "comentario": "No TCP/IP de quatro camadas, sessão e apresentação são absorvidas pela camada de aplicação."
+        },
+        {
+          "n": 15,
+          "texto": "O endereço MAC, de 48 bits, identifica a interface na rede local, ao passo que o endereço IP identifica logicamente o host na inter-rede.",
+          "resposta": "C",
+          "comentario": "MAC é endereço físico/de enlace (48 bits); IP é endereço lógico e hierárquico da camada de rede."
+        },
+        {
+          "n": 16,
+          "texto": "Um quadro de broadcast de enlace, endereçado a FF:FF:FF:FF:FF:FF, não é encaminhado por um roteador para outra rede.",
+          "resposta": "C",
+          "comentario": "Broadcast de enlace é confinado ao domínio local; roteadores não o propagam para outras redes."
+        },
+        {
+          "n": 17,
+          "texto": "A unidade de dados de protocolo (PDU) da camada de rede é o quadro, e a da camada de enlace é o pacote.",
+          "resposta": "E",
+          "comentario": "Invertido: a PDU da rede é o pacote/datagrama e a do enlace é o quadro (frame)."
+        },
+        {
+          "n": 18,
+          "texto": "O protocolo ICMP, embora encapsulado em datagramas IP, transporta dados de aplicações do usuário, como páginas web e e-mails.",
+          "resposta": "E",
+          "comentario": "O ICMP carrega mensagens de erro e diagnóstico (ping, time exceeded), não dados de aplicação do usuário."
+        },
+        {
+          "n": 19,
+          "texto": "Serviços orientados à conexão pressupõem uma fase de estabelecimento antes da transferência de dados, como ocorre no TCP.",
+          "resposta": "C",
+          "comentario": "Serviços orientados à conexão estabelecem a associação antes de transferir, como no handshake do TCP."
+        },
+        {
+          "n": 20,
+          "texto": "A camada física do modelo OSI é responsável pela detecção de erros por meio de CRC e pelo controle de acesso ao meio compartilhado.",
+          "resposta": "E",
+          "comentario": "CRC/FCS e acesso ao meio são funções do enlace (2). A camada física trata de sinais, meios e conectores."
+        },
+        {
+          "n": 21,
+          "texto": "No modelo TCP/IP, protocolos como HTTP, DNS e SMTP situam-se na camada de aplicação.",
+          "resposta": "C",
+          "comentario": "HTTP, DNS e SMTP são protocolos da camada de aplicação na arquitetura TCP/IP."
+        },
+        {
+          "n": 22,
+          "texto": "O protocolo ARP opera exclusivamente na camada de aplicação, pois traduz nomes de domínio em endereços IP.",
+          "resposta": "E",
+          "comentario": "O ARP resolve IPv4 em MAC na rede local, entre enlace e rede. Traduzir nomes é função do DNS."
+        },
+        {
+          "n": 23,
+          "texto": "A camada de apresentação do OSI trata de aspectos de sintaxe e representação dos dados, como codificação e compressão.",
+          "resposta": "C",
+          "comentario": "Apresentação cuida da representação dos dados: codificação, compressão e, frequentemente, criptografia."
+        },
+        {
+          "n": 24,
+          "texto": "Por ser um modelo de referência, o OSI é a arquitetura efetivamente implantada nos protocolos da Internet, tendo substituído o TCP/IP.",
+          "resposta": "E",
+          "comentario": "O OSI é modelo de referência; a arquitetura implantada na Internet é o TCP/IP."
+        },
+        {
+          "n": 25,
+          "texto": "Em uma comunicação, cada camada do emissor se comunica logicamente com a camada correspondente do receptor, embora fisicamente os dados desçam até a camada física.",
+          "resposta": "C",
+          "comentario": "A comunicação entre camadas pares é lógica (protocolos); fisicamente, os dados descem até o meio e sobem no receptor."
+        }
+      ]
+    },
+    {
+      "titulo": "Equipamentos de rede",
+      "questoes": [
+        {
+          "n": 26,
+          "texto": "Um hub segmenta os domínios de colisão da rede, pois encaminha cada quadro apenas para a porta do destinatário, com base no endereço MAC.",
+          "resposta": "E",
+          "comentario": "O hub repete o sinal para todas as portas, sem ler MAC: mantém um único domínio de colisão. Quem segmenta colisão é o switch."
+        },
+        {
+          "n": 27,
+          "texto": "Um switch de camada 2 aprende os endereços MAC associados às suas portas e, em regra, encaminha quadros unicast conhecidos somente para a porta de destino.",
+          "resposta": "C",
+          "comentario": "O switch aprende MACs na tabela CAM e encaminha unicast conhecido só à porta de destino; desconhecido pode ser inundado."
+        },
+        {
+          "n": 28,
+          "texto": "Sem o uso de VLANs, um switch separa os domínios de broadcast das portas a ele conectadas, impedindo que um broadcast alcance todas elas.",
+          "resposta": "E",
+          "comentario": "Sem VLAN, o switch propaga broadcast a todas as portas do mesmo domínio. Separar broadcast exige VLAN ou roteador."
+        },
+        {
+          "n": 29,
+          "texto": "Um roteador separa domínios de broadcast e encaminha pacotes IP entre redes distintas com base em sua tabela de rotas.",
+          "resposta": "C",
+          "comentario": "O roteador encaminha pacotes IP entre redes pela tabela de rotas e não propaga broadcast de enlace."
+        },
+        {
+          "n": 30,
+          "texto": "Em uma porta de switch operando em full-duplex, não ocorrem colisões no enlace ponto a ponto com a estação conectada.",
+          "resposta": "C",
+          "comentario": "Enlace ponto a ponto full-duplex não tem meio compartilhado, logo não há colisões nem necessidade de CSMA/CD."
+        },
+        {
+          "n": 31,
+          "texto": "O gateway padrão configurado em um host é um equipamento de camada de aplicação responsável por traduzir protocolos entre arquiteturas distintas.",
+          "resposta": "E",
+          "comentario": "Gateway padrão é o roteador de saída configurado no host, equipamento de camada 3. Traduzir arquiteturas é papel de gateway em sentido amplo."
+        },
+        {
+          "n": 32,
+          "texto": "VLANs permitem segmentar logicamente uma rede de camada 2, e a comunicação entre VLANs distintas exige roteamento de camada 3.",
+          "resposta": "C",
+          "comentario": "VLAN segmenta o domínio de broadcast em L2; tráfego entre VLANs precisa de roteamento (SVI ou router-on-a-stick)."
+        },
+        {
+          "n": 33,
+          "texto": "O protocolo spanning tree (STP) tem por finalidade agregar enlaces paralelos para somar suas larguras de banda em um único enlace lógico.",
+          "resposta": "E",
+          "comentario": "O STP evita loops bloqueando caminhos redundantes. Agregar enlaces para somar banda é função do EtherChannel/LACP."
+        },
+        {
+          "n": 34,
+          "texto": "Um ponto de acesso Wi-Fi atua obrigatoriamente como roteador de camada 3, atribuindo endereços IP e realizando NAT para as estações associadas.",
+          "resposta": "E",
+          "comentario": "O AP típico é ponte de camada 2 (802.11 ↔ 802.3). Atribuir IP e fazer NAT são funções de roteador/servidor DHCP, ainda que equipamentos domésticos combinem tudo."
+        },
+        {
+          "n": 35,
+          "texto": "Um switch de camada 3 pode realizar roteamento entre VLANs por meio de interfaces virtuais, sem depender de um roteador externo.",
+          "resposta": "C",
+          "comentario": "Switches L3 roteiam entre VLANs via interfaces virtuais (SVI), com desempenho em hardware."
+        }
+      ]
+    },
+    {
+      "titulo": "Protocolos de transporte e de suporte",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "O estabelecimento de uma conexão TCP utiliza a troca de três mensagens: SYN, SYN-ACK e ACK.",
+          "resposta": "C",
+          "comentario": "O handshake de três vias é SYN, SYN-ACK e ACK, sincronizando números de sequência dos dois lados."
+        },
+        {
+          "n": 37,
+          "texto": "O UDP garante a entrega ordenada dos datagramas, retransmitindo automaticamente os que forem perdidos.",
+          "resposta": "E",
+          "comentario": "O UDP não retransmite nem ordena; perdas e reordenação são tratadas, se necessário, pela aplicação."
+        },
+        {
+          "n": 38,
+          "texto": "O cabeçalho UDP possui tamanho fixo de 8 bytes, inferior ao cabeçalho mínimo do TCP, de 20 bytes.",
+          "resposta": "C",
+          "comentario": "UDP tem cabeçalho fixo de 8 bytes; o TCP tem no mínimo 20 bytes, podendo chegar a 60 com opções."
+        },
+        {
+          "n": 39,
+          "texto": "Por não oferecer confiabilidade, o UDP não possui campo de soma de verificação (checksum) em seu cabeçalho.",
+          "resposta": "E",
+          "comentario": "O UDP possui checksum (opcional no IPv4, obrigatório no IPv6), embora não garanta entrega."
+        },
+        {
+          "n": 40,
+          "texto": "O controle de fluxo do TCP, baseado em janela deslizante, tem por objetivo evitar congestionamento nos roteadores intermediários da Internet.",
+          "resposta": "E",
+          "comentario": "O controle de fluxo protege o receptor de ser inundado; quem reage ao congestionamento da rede é o controle de congestionamento."
+        },
+        {
+          "n": 41,
+          "texto": "Uma mesma porta numérica pode ser utilizada simultaneamente por um serviço TCP e por outro serviço UDP no mesmo host.",
+          "resposta": "C",
+          "comentario": "TCP e UDP têm espaços de portas independentes; 53/UDP e 53/TCP coexistem no DNS, por exemplo."
+        },
+        {
+          "n": 42,
+          "texto": "As mensagens ICMP de tempo excedido (time exceeded), geradas quando o TTL de um datagrama se esgota, são aproveitadas pela ferramenta traceroute.",
+          "resposta": "C",
+          "comentario": "O traceroute envia sondas com TTL crescente e usa as respostas Time Exceeded para revelar cada salto."
+        },
+        {
+          "n": 43,
+          "texto": "A ausência de resposta a um ping prova, de forma conclusiva, que o host de destino está desligado ou desconectado da rede.",
+          "resposta": "E",
+          "comentario": "ICMP pode estar filtrado por firewall ou limitado pelo host. Silêncio ao ping não prova desligamento."
+        },
+        {
+          "n": 44,
+          "texto": "O ARP resolve um endereço IPv4 em endereço MAC dentro da rede local, utilizando, em regra, uma requisição em broadcast.",
+          "resposta": "C",
+          "comentario": "A requisição ARP é broadcast na LAN e a resposta, em regra, unicast com o MAC correspondente ao IPv4."
+        },
+        {
+          "n": 45,
+          "texto": "No IPv6, o ARP continua sendo o mecanismo padrão de resolução de endereços de enlace, apenas com endereços de 128 bits.",
+          "resposta": "E",
+          "comentario": "No IPv6 quem resolve endereços de enlace é o NDP, baseado em ICMPv6, e não o ARP."
+        }
+      ]
+    },
+    {
+      "titulo": "IP, endereçamento e roteamento",
+      "questoes": [
+        {
+          "n": 46,
+          "texto": "Uma sub-rede IPv4 com prefixo /26 possui 64 endereços no total, dos quais 62 são tipicamente utilizáveis por hosts.",
+          "resposta": "C",
+          "comentario": "/26 deixa 6 bits de host: 64 endereços, menos rede e broadcast, restando 62 utilizáveis."
+        },
+        {
+          "n": 47,
+          "texto": "O endereço 172.32.10.5 pertence à faixa de endereços privados definida pela RFC 1918.",
+          "resposta": "E",
+          "comentario": "A faixa privada é 172.16.0.0/12, isto é, de 172.16 a 172.31. O endereço 172.32.10.5 é público."
+        },
+        {
+          "n": 48,
+          "texto": "No CIDR, a seleção da rota para um destino segue, em primeiro lugar, o critério do maior prefixo coincidente (longest prefix match).",
+          "resposta": "C",
+          "comentario": "Vale primeiro a rota mais específica (maior prefixo); distância administrativa e métrica desempatam depois."
+        },
+        {
+          "n": 49,
+          "texto": "Em qualquer sub-rede IPv4, um endereço terminado em .255 é necessariamente o endereço de broadcast dessa sub-rede.",
+          "resposta": "E",
+          "comentario": "Depende do prefixo: na sub-rede 192.168.0.0/23, por exemplo, 192.168.0.255 é endereço de host comum, e o broadcast é 192.168.1.255. Broadcast é o endereço com todos os bits de host em 1."
+        },
+        {
+          "n": 50,
+          "texto": "O NAT do tipo PAT permite que vários hosts com endereços privados compartilhem um único endereço público, diferenciando as conexões pelas portas.",
+          "resposta": "C",
+          "comentario": "O PAT/NAPT multiplexa muitos endereços privados em um público usando as portas de origem."
+        },
+        {
+          "n": 51,
+          "texto": "O NAT, por si só, constitui um mecanismo completo de segurança equivalente a um firewall stateful, dispensando regras de filtragem.",
+          "resposta": "E",
+          "comentario": "NAT traduz endereços; não inspeciona nem filtra por política como um firewall. O bloqueio de entrada sem mapeamento é efeito colateral, não garantia."
+        },
+        {
+          "n": 52,
+          "texto": "Endereços IPv6 link-local, da faixa fe80::/10, são utilizados para comunicação no enlace local e não são roteados para outras redes.",
+          "resposta": "C",
+          "comentario": "Endereços fe80::/10 valem só no enlace local e roteadores não os encaminham."
+        },
+        {
+          "n": 53,
+          "texto": "O IPv6 mantém o endereço de broadcast como mecanismo padrão para alcançar todos os nós de uma rede local.",
+          "resposta": "E",
+          "comentario": "O IPv6 aboliu o broadcast; usa multicast (e anycast) para alcançar grupos de nós."
+        },
+        {
+          "n": 54,
+          "texto": "Roteadores intermediários fragmentam datagramas IPv6 grandes demais para o enlace seguinte, de forma análoga ao que ocorre no IPv4.",
+          "resposta": "E",
+          "comentario": "No IPv6 só a origem fragmenta. Roteadores descartam o excesso e sinalizam via ICMPv6 Packet Too Big (PMTUD)."
+        },
+        {
+          "n": 55,
+          "texto": "No IPv6, a autoconfiguração SLAAC permite que o host forme seu endereço a partir do prefixo anunciado pelo roteador, sem servidor DHCPv6.",
+          "resposta": "C",
+          "comentario": "No SLAAC, o host combina o prefixo do Router Advertisement com seu identificador de interface, sem DHCPv6."
+        },
+        {
+          "n": 56,
+          "texto": "O protocolo OSPF é um protocolo de estado de enlace utilizado como IGP dentro de um sistema autônomo, com custo associado às interfaces.",
+          "resposta": "C",
+          "comentario": "OSPF é IGP de estado de enlace, com algoritmo SPF e custo por interface, tipicamente ligado à banda."
+        },
+        {
+          "n": 57,
+          "texto": "O RIP utiliza como métrica a largura de banda dos enlaces, admitindo caminhos de até 255 saltos.",
+          "resposta": "E",
+          "comentario": "A métrica do RIP é o número de saltos, com máximo de 15 (16 = inalcançável). Banda é critério do OSPF/EIGRP."
+        },
+        {
+          "n": 58,
+          "texto": "O BGP é o protocolo de roteamento entre sistemas autônomos na Internet e transporta suas mensagens sobre conexões TCP na porta 179.",
+          "resposta": "C",
+          "comentario": "O BGP, protocolo entre ASes, roda sobre TCP na porta 179 e decide por políticas e atributos de caminho."
+        },
+        {
+          "n": 59,
+          "texto": "Protocolos de vetor de distância estão imunes ao problema da contagem ao infinito, pois cada roteador conhece a topologia completa da rede.",
+          "resposta": "E",
+          "comentario": "Vetor de distância não conhece a topologia completa e sofre contagem ao infinito, mitigada por split horizon e poison reverse."
+        },
+        {
+          "n": 60,
+          "texto": "Uma rota estática é configurada manualmente e, em regra, não se adapta automaticamente a mudanças de topologia.",
+          "resposta": "C",
+          "comentario": "Rota estática é manual e não reage sozinha a falhas ou mudanças; a adaptação é papel do roteamento dinâmico."
+        },
+        {
+          "n": 61,
+          "texto": "O endereço 169.254.10.20 é um endereço público roteável na Internet, atribuído normalmente por servidores DHCP corporativos.",
+          "resposta": "E",
+          "comentario": "169.254.0.0/16 é link-local (APIPA), autoconfigurado quando o DHCP falha; não é roteável na Internet."
+        },
+        {
+          "n": 62,
+          "texto": "Em um enlace ponto a ponto IPv4 com prefixo /31, nenhum dos dois endereços pode ser atribuído às interfaces, pois um é a rede e o outro é o broadcast.",
+          "resposta": "E",
+          "comentario": "A RFC 3021 permite usar os dois endereços de um /31 em enlace ponto a ponto, sem rede/broadcast reservados."
+        },
+        {
+          "n": 63,
+          "texto": "O MPLS realiza o encaminhamento com base em rótulos inseridos nos pacotes, permitindo, entre outros usos, VPNs e engenharia de tráfego em redes de provedores.",
+          "resposta": "C",
+          "comentario": "O MPLS comuta por rótulos (push, swap, pop), viabilizando VPNs de provedor e engenharia de tráfego."
+        },
+        {
+          "n": 64,
+          "texto": "O endereço IPv6 ::1 corresponde ao endereço não especificado, utilizado por um host que ainda não possui endereço próprio.",
+          "resposta": "E",
+          "comentario": "::1 é o loopback do IPv6. O endereço não especificado é :: (todos os bits zero)."
+        },
+        {
+          "n": 65,
+          "texto": "No DNAT, o endereço de destino dos pacotes é traduzido, recurso empregado, por exemplo, para publicar um servidor interno em um endereço público.",
+          "resposta": "C",
+          "comentario": "O DNAT reescreve o destino, como no redirecionamento de porta para um servidor interno publicado."
+        }
+      ]
+    },
+    {
+      "titulo": "Redes sem fio",
+      "questoes": [
+        {
+          "n": 66,
+          "texto": "Ocultar o SSID de uma rede Wi-Fi e filtrar endereços MAC são medidas suficientes para impedir o acesso não autorizado à rede.",
+          "resposta": "E",
+          "comentario": "SSID oculto continua detectável e MAC pode ser falsificado. Proteção real exige WPA2/WPA3 com senha forte ou autenticação enterprise."
+        },
+        {
+          "n": 67,
+          "texto": "O Wi-Fi utiliza CSMA/CA para acesso ao meio, uma vez que estações sem fio não detectam colisões da mesma forma que no Ethernet half-duplex cabeado.",
+          "resposta": "C",
+          "comentario": "Como detectar colisão no ar é inviável na prática, o 802.11 usa CSMA/CA, com ACKs de enlace e, opcionalmente, RTS/CTS."
+        },
+        {
+          "n": 68,
+          "texto": "A banda de 5 GHz do Wi-Fi oferece, em geral, maior alcance e maior penetração em obstáculos do que a banda de 2,4 GHz.",
+          "resposta": "E",
+          "comentario": "Frequência maior tende a menor alcance e pior penetração. A banda de 2,4 GHz alcança mais, com mais interferência."
+        },
+        {
+          "n": 69,
+          "texto": "O WPA3, no modo pessoal, emprega o mecanismo SAE, mais resistente a ataques de dicionário offline do que a senha compartilhada do WPA2.",
+          "resposta": "C",
+          "comentario": "O SAE do WPA3-Personal impede testar senhas offline a partir da captura do handshake, ao contrário do PSK do WPA2."
+        },
+        {
+          "n": 70,
+          "texto": "O padrão 802.11ax (Wi-Fi 6) emprega OFDMA para atender múltiplos usuários de forma mais eficiente em ambientes densos.",
+          "resposta": "C",
+          "comentario": "O OFDMA do Wi-Fi 6 subdivide o canal em subportadoras para atender vários usuários simultaneamente."
+        },
+        {
+          "n": 71,
+          "texto": "As taxas máximas anunciadas para padrões Wi-Fi, como as do 802.11ac, correspondem ao throughput real que cada usuário obterá em condições normais de uso.",
+          "resposta": "E",
+          "comentario": "Taxas anunciadas são máximos teóricos de enlace, em condições ideais e somando fluxos; o throughput real é bem menor."
+        },
+        {
+          "n": 72,
+          "texto": "Em redes corporativas, o WPA2/WPA3 Enterprise pode autenticar usuários individualmente por meio de 802.1X/EAP com servidor RADIUS.",
+          "resposta": "C",
+          "comentario": "No modo Enterprise, o 802.1X/EAP com RADIUS autentica cada usuário, sem senha única compartilhada."
+        },
+        {
+          "n": 73,
+          "texto": "O WEP, por utilizar criptografia RC4 com chaves de até 104 bits, permanece recomendado para redes Wi-Fi que exigem sigilo.",
+          "resposta": "E",
+          "comentario": "O WEP é criptograficamente quebrado e não deve ser usado; o mínimo aceitável atual é WPA2, preferencialmente WPA3."
+        }
+      ]
+    },
+    {
+      "titulo": "Serviços de rede e protocolos de aplicação",
+      "questoes": [
+        {
+          "n": 74,
+          "texto": "O DNS traduz nomes em endereços IP e utiliza, tipicamente, UDP na porta 53 para consultas, podendo recorrer ao TCP, por exemplo, em respostas grandes e transferências de zona.",
+          "resposta": "C",
+          "comentario": "Consultas DNS usam UDP 53 em regra; TCP 53 atende respostas grandes, truncadas e transferência de zona (AXFR)."
+        },
+        {
+          "n": 75,
+          "texto": "O DHCP atribui endereços IP de forma permanente e definitiva aos clientes, sem prazo de concessão (lease) nem necessidade de renovação.",
+          "resposta": "E",
+          "comentario": "A concessão DHCP tem prazo (lease) e exige renovação; sem renovar, o endereço pode ser reutilizado por outro cliente."
+        },
+        {
+          "n": 76,
+          "texto": "Na sequência DORA do DHCP, a mensagem inicial Discover é enviada pelo cliente, em regra, em broadcast, por ele ainda não possuir endereço IP configurado.",
+          "resposta": "C",
+          "comentario": "Sem IP próprio, o cliente envia o Discover em broadcast para alcançar um servidor DHCP na rede local."
+        },
+        {
+          "n": 77,
+          "texto": "O protocolo SMTP é responsável por permitir que o usuário baixe e sincronize as mensagens de sua caixa postal em múltiplos dispositivos.",
+          "resposta": "E",
+          "comentario": "SMTP envia e relaya mensagens entre servidores. Baixar/sincronizar a caixa é função de POP3/IMAP."
+        },
+        {
+          "n": 78,
+          "texto": "O IMAP mantém as mensagens e pastas no servidor, permitindo o acesso sincronizado a partir de diferentes dispositivos.",
+          "resposta": "C",
+          "comentario": "O IMAP mantém mensagens e pastas no servidor, sincronizando o estado entre dispositivos."
+        },
+        {
+          "n": 79,
+          "texto": "O SFTP é uma extensão do protocolo FTP que adiciona criptografia TLS ao canal de controle na porta 21.",
+          "resposta": "E",
+          "comentario": "SFTP é subsistema do SSH (porta 22). FTP protegido por TLS chama-se FTPS e é outro protocolo."
+        },
+        {
+          "n": 80,
+          "texto": "O HTTP é um protocolo com estado, no qual o servidor mantém, por padrão, o contexto de cada cliente entre requisições sucessivas.",
+          "resposta": "E",
+          "comentario": "O HTTP é stateless; estado é mantido por cima, com cookies, sessões e tokens gerenciados pela aplicação."
+        },
+        {
+          "n": 81,
+          "texto": "O HTTPS corresponde ao HTTP protegido por TLS, oferecendo confidencialidade, integridade e autenticação do servidor por meio de certificado digital.",
+          "resposta": "C",
+          "comentario": "O TLS do HTTPS garante sigilo e integridade do canal e autentica o servidor pelo certificado."
+        },
+        {
+          "n": 82,
+          "texto": "O HTTP/3 transporta suas mensagens sobre QUIC, que opera sobre UDP e incorpora o TLS 1.3.",
+          "resposta": "C",
+          "comentario": "O HTTP/3 roda sobre QUIC/UDP, com TLS 1.3 integrado, reduzindo o bloqueio de cabeça de fila do TCP."
+        },
+        {
+          "n": 83,
+          "texto": "No FTP em modo ativo, o cliente abre a conexão de dados a partir de uma porta alta em direção ao servidor, o que resolve problemas com NAT no lado do cliente.",
+          "resposta": "E",
+          "comentario": "Isso descreve o modo passivo. No ativo, é o servidor que conecta de volta ao cliente, o que costuma falhar atrás de NAT/firewall."
+        },
+        {
+          "n": 84,
+          "texto": "Registros MX do DNS indicam os servidores responsáveis pelo recebimento de e-mails de um domínio.",
+          "resposta": "C",
+          "comentario": "Registros MX apontam os servidores de recebimento de e-mail do domínio, com prioridades."
+        },
+        {
+          "n": 85,
+          "texto": "O NTP, que sincroniza relógios de sistemas, opera sobre TCP na porta 123 para garantir a entrega ordenada das amostras de tempo.",
+          "resposta": "E",
+          "comentario": "O NTP opera sobre UDP na porta 123; ele não usa TCP nem precisa de entrega ordenada."
+        },
+        {
+          "n": 86,
+          "texto": "Um proxy reverso posiciona-se à frente dos servidores de origem, podendo balancear carga e centralizar o atendimento às requisições dos clientes.",
+          "resposta": "C",
+          "comentario": "O proxy reverso fica diante da origem, recebendo as requisições e podendo balancear, cachear e proteger os servidores."
+        },
+        {
+          "n": 87,
+          "texto": "O SSH utiliza, por padrão, a porta 23 em TCP, mesma porta do Telnet, diferenciando-se apenas pelo uso de criptografia.",
+          "resposta": "E",
+          "comentario": "SSH usa a porta 22/TCP. A porta 23 é do Telnet, em texto claro."
+        }
+      ]
+    },
+    {
+      "titulo": "Análise de tráfego",
+      "questoes": [
+        {
+          "n": 88,
+          "texto": "Em uma rede com switch, para capturar com Wireshark o tráfego entre dois outros hosts, é em geral necessário empregar espelhamento de porta (SPAN), um TAP ou recurso equivalente.",
+          "resposta": "C",
+          "comentario": "O switch só entrega ao host o seu tráfego, broadcast e multicast; capturar terceiros exige SPAN, TAP ou posição equivalente."
+        },
+        {
+          "n": 89,
+          "texto": "Registros de fluxo, como NetFlow e IPFIX, armazenam o conteúdo integral (payload) de cada pacote, permitindo reconstruir arquivos transferidos.",
+          "resposta": "E",
+          "comentario": "Fluxos guardam metadados agregados (endereços, portas, bytes), sem payload. Conteúdo integral é captura de pacotes (pcap)."
+        },
+        {
+          "n": 90,
+          "texto": "A captura indiscriminada e a retenção prolongada de pacotes de terceiros podem expor dados pessoais e comunicações, exigindo minimização e controle de acesso.",
+          "resposta": "C",
+          "comentario": "Pcaps podem conter dados pessoais e conteúdo de comunicações; minimização, acesso restrito e retenção curta são essenciais."
+        }
+      ]
+    },
+    {
+      "titulo": "SDN e virtualização de redes",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "SDN e NFV são sinônimos: ambos designam exclusivamente a execução de funções de rede em máquinas virtuais.",
+          "resposta": "E",
+          "comentario": "SDN separa plano de controle do plano de dados; NFV virtualiza funções de rede. São conceitos distintos e complementares."
+        },
+        {
+          "n": 92,
+          "texto": "Na arquitetura SDN, o plano de controle é separado do plano de dados, e um controlador pode programar os equipamentos de encaminhamento, por exemplo, via OpenFlow.",
+          "resposta": "C",
+          "comentario": "No SDN, o controlador programa os equipamentos de encaminhamento por interface southbound, como o OpenFlow."
+        },
+        {
+          "n": 93,
+          "texto": "O VXLAN encapsula quadros de camada 2 sobre UDP, mas seu identificador de rede de 12 bits limita o ambiente a 4094 segmentos, como nas VLANs tradicionais.",
+          "resposta": "E",
+          "comentario": "O VNI do VXLAN tem 24 bits, permitindo cerca de 16 milhões de segmentos, muito além dos 4094 das VLANs 802.1Q."
+        }
+      ]
+    },
+    {
+      "titulo": "Nuvem aplicada a redes",
+      "questoes": [
+        {
+          "n": 94,
+          "texto": "Em uma VPC, uma sub-rede privada pode acessar a Internet para atualizações por meio de um NAT gateway, sem ficar diretamente exposta a conexões de entrada.",
+          "resposta": "C",
+          "comentario": "O NAT gateway permite saída à Internet a partir de sub-rede privada, sem aceitar conexões de entrada não solicitadas."
+        },
+        {
+          "n": 95,
+          "texto": "Security groups em nuvem são, em regra, stateless e permitem regras explícitas de negação, ao contrário das listas de controle de acesso de sub-rede (NACLs).",
+          "resposta": "E",
+          "comentario": "Invertido: security groups são stateful e só permitem; NACLs são stateless e admitem regras de negação."
+        }
+      ]
+    },
+    {
+      "titulo": "Gerência de redes",
+      "questoes": [
+        {
+          "n": 96,
+          "texto": "No SNMP, as traps são notificações enviadas pelo agente ao gerente, tipicamente para a porta UDP 162, sem necessidade de consulta prévia.",
+          "resposta": "C",
+          "comentario": "Traps são notificações espontâneas do agente ao gerente, tipicamente em UDP 162; consultas vão à porta 161 do agente."
+        },
+        {
+          "n": 97,
+          "texto": "A community string do SNMPv2c é transmitida criptografada e oferece autenticação forte equivalente à do SNMPv3.",
+          "resposta": "E",
+          "comentario": "A community do SNMPv1/v2c trafega em texto claro. Autenticação e criptografia só existem no SNMPv3."
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança em redes (noções)",
+      "questoes": [
+        {
+          "n": 98,
+          "texto": "Uma VPN de acesso remoto torna o usuário anônimo na Internet e protege integralmente seu equipamento contra malwares e vazamentos no destino acessado.",
+          "resposta": "E",
+          "comentario": "VPN criptografa o trecho até o servidor VPN; não garante anonimato nem protege o endpoint contra malware ou o destino contra vazamentos."
+        },
+        {
+          "n": 99,
+          "texto": "A segmentação da rede, inclusive com DMZ para serviços públicos, limita a propagação lateral de um comprometimento entre zonas distintas.",
+          "resposta": "C",
+          "comentario": "Segmentar zonas e isolar serviços públicos em DMZ contém o movimento lateral após um comprometimento."
+        },
+        {
+          "n": 100,
+          "texto": "Um IDS inline bloqueia automaticamente o tráfego malicioso identificado, ao passo que um IPS apenas registra alertas para análise posterior.",
+          "resposta": "E",
+          "comentario": "Invertido: o IDS detecta e alerta; o IPS, posicionado inline, pode bloquear o tráfego malicioso."
+        }
+      ]
+    }
+  ]
+}

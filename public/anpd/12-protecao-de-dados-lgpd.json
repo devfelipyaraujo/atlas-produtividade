@@ -1,0 +1,654 @@
+{
+  "slug": "12-protecao-de-dados-lgpd",
+  "numero": 12,
+  "nomeMaterial": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais (LGPD)",
+  "nomeAtlas": "Proteção de Dados / LGPD",
+  "resumoMd": "# 12 — Proteção de Dados Pessoais e Obrigações das Plataformas Digitais (LGPD)\n\n> Material original de estudo, estilo Cebraspe (certo/errado). Base: Lei nº 13.709/2018 (LGPD), Lei nº 12.965/2014 (Marco Civil da Internet — MCI), regulamentos da ANPD e tese do STF sobre o art. 19 do MCI. Não substitui a leitura da lei.\n\n## 1. Fundamentos, âmbito e definições\n\n- **Objeto (art. 1º):** tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou jurídica de direito público ou privado, para proteger direitos fundamentais de liberdade e privacidade e o livre desenvolvimento da personalidade da pessoa natural.\n- **Fundamentos (art. 2º):** respeito à privacidade; autodeterminação informativa; liberdade de expressão, informação, comunicação e opinião; inviolabilidade da intimidade, honra e imagem; desenvolvimento econômico, tecnológico e inovação; livre iniciativa, livre concorrência e defesa do consumidor; direitos humanos, livre desenvolvimento da personalidade, dignidade e exercício da cidadania.\n- Proteção de dados pessoais é **direito fundamental** expresso na CF (art. 5º, LXXIX, EC 115/2022), inclusive nos meios digitais.\n- **Aplicação territorial (art. 3º):** a LGPD se aplica a tratamento (I) realizado no território nacional; (II) com objetivo de oferecer/bens/serviços ou tratar dados de indivíduos localizados no Brasil; ou (III) cujos dados tenham sido coletados no território nacional. Consideram-se coletados no Brasil os dados cujo titular nele se encontre no momento da coleta (§ 1º).\n- **Exclusões (art. 4º):** não se aplica a tratamento (I) por pessoa natural para fins **exclusivamente particulares e não econômicos**; (II) para fins exclusivamente jornalísticos/artísticos ou acadêmicos (estes com arts. 7º e 11); (III) para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou atividades de investigação/repressão de infrações penais — que serão regidos por legislação específica, com fiscalização da ANPD quanto ao tratamento por pessoa de direito privado nessa hipótese (§§ 2º-4º, vedado, em regra, tratamento integral por pessoa privada); (IV) de dados provenientes de fora do Brasil e que não sejam objeto de comunicação/compartilhamento com agentes brasileiros nem de transferência internacional para país diverso do de proveniência, desde que o país de origem proporcione grau adequado de proteção.\n- **Dado pessoal (art. 5º, I):** informação relacionada a pessoa natural **identificada ou identificável**. Dado de pessoa jurídica, isoladamente, não é dado pessoal; mas nome/e-mail de representante pessoa natural é.\n- **Dado anonimizado (art. 5º, III):** dado relativo a titular que **não possa ser identificado**, considerados meios técnicos disponíveis na ocasião do tratamento. Em regra, **não é dado pessoal** (art. 12), salvo se a anonimização puder ser revertida com esforços razoáveis ou for revertida.\n- **Pseudoanonimização (art. 13, § 4º):** tratamento que perde a possibilidade de associação direta/indireta a um indivíduo **senão pelo uso de informação adicional** mantida separadamente em ambiente controlado e seguro. Continua sendo dado pessoal (reversível com a chave).\n- **Tratamento (art. 5º, X):** toda operação com dados pessoais: coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação/controle, modificação, comunicação, transferência, difusão, extração.\n- **Banco de dados (art. 5º, IV):** conjunto estruturado de dados pessoais, em um ou vários locais, em suporte eletrônico ou físico.\n- **Uso compartilhado (art. 5º, XVI):** comunicação, difusão, transferência internacional, interconexão ou tratamento compartilhado entre órgãos/entidades públicos ou entre estes e entes privados, com autorização específica, para finalidades específicas.\n- **Relatório de impacto à proteção de dados pessoais — RIPD (art. 5º, XVII):** documentação do controlador que descreve processos de tratamento que podem gerar riscos às liberdades civis e direitos fundamentais, e medidas/mecanismos de mitigação.\n\n## 2. Princípios (art. 6º) — os 10\n\nTratamento deve observar **boa-fé** e:\n\n| Princípio | Núcleo cobrado |\n|---|---|\n| Finalidade | propósitos legítimos, específicos, explícitos, informados; vedado tratamento posterior incompatível |\n| Adequação | compatibilidade com as finalidades informadas, no contexto do tratamento |\n| Necessidade | limitação ao **mínimo necessário**; dados pertinentes, proporcionais, não excessivos (minimização) |\n| Livre acesso | consulta facilitada e gratuita sobre forma/duração do tratamento e integralidade dos dados |\n| Qualidade | exatidão, clareza, relevância, atualização, conforme necessidade/finalidade |\n| Transparência | informações claras, precisas, facilmente acessíveis sobre tratamento e agentes, resguardados segredos comercial/industrial |\n| Segurança | medidas técnicas e administrativas aptas a proteger de acessos não autorizados e situações acidentais/ilícitas |\n| Prevenção | medidas para prevenir ocorrência de danos em virtude do tratamento |\n| Não discriminação | impossibilidade de tratamento para fins discriminatórios ilícitos ou abusivos |\n| Responsabilização e prestação de contas (*accountability*) | demonstrar adoção de medidas eficazes e capazes de comprovar observância e cumprimento da LGPD |\n\nPegadinha: segurança ≠ prevenção (proteger x prevenir dano); finalidade ≠ adequação (propósito informado x compatibilidade); livre acesso ≠ transparência (consulta do titular x informações claras sobre o tratamento).\n\n## 3. Bases legais — dados comuns (art. 7º): as 10\n\nTodo tratamento precisa de **uma base legal**; consentimento é apenas uma delas, sem hierarquia formal, mas deve ser a adequada ao caso.\n\n| # | Base legal (art. 7º) | Ponto de prova |\n|---|---|---|\n| I | Consentimento do titular | manifestação livre, informada e inequívoca para finalidade determinada (art. 5º, XII); ver art. 8º |\n| II | Cumprimento de obrigação legal ou regulatória pelo controlador | dispensa consentimento; ex.: guarda fiscal/trabalhista |\n| III | Administração pública: tratamento e uso compartilhado necessários à execução de políticas públicas previstas em leis/regulamentos ou respaldadas em contratos/convênios | só para poder público, nos termos do Capítulo IV |\n| IV | Estudos por órgão de pesquisa | garantida, sempre que possível, a anonimização |\n| V | Execução de contrato ou procedimentos preliminares relacionados a contrato do qual seja parte o titular, **a pedido do titular** | não cobre qualquer interesse contratual do controlador |\n| VI | Exercício regular de direitos em processo judicial, administrativo ou arbitral | defesa/prova em processo |\n| VII | Proteção da vida ou da incolumidade física do titular ou de terceiro | emergência |\n| VIII | Tutela da saúde, exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária | restringe quem pode invocar |\n| IX | Legítimo interesse do controlador ou de terceiro | só dados estritamente necessários; balanceamento; art. 10 |\n| X | Proteção do crédito | inclusive o disposto na legislação pertinente (ex.: cadastro positivo) |\n\n- **Dados manifestamente públicos (art. 7º, § 4º):** dispensa-se consentimento, resguardados direitos do titular e princípios da lei. Dado tornado público pelo titular (§ 3º): tratamento posterior deve observar finalidade, boa-fé e interesse público que justificaram a disponibilização — **público não é livre para qualquer uso**.\n- **Legítimo interesse (art. 10):** só para finalidades legítimas, de situações concretas (ex.: apoio/promoção de atividades do controlador, proteção do titular quanto a serviços que o beneficiem). Exige **transparência**, apenas dados estritamente necessários e medidas para garantir legítimas expectativas e direitos fundamentais. ANPD pode solicitar RIPD (§ 3º). Não serve para dados sensíveis (não está no art. 11) nem para burlar consentimento inválido.\n- **Consentimento (art. 8º):** por escrito ou outro meio que demonstre a manifestação de vontade; se por escrito em contrato, cláusula **destacada** das demais. Ônus da prova do consentimento é do **controlador**. Vedações: autorizações genéricas são **nulas**; consentimento deve referir-se a finalidades determinadas. Revogável a qualquer momento, por procedimento **gratuito e facilitado**, ratificados os tratamentos realizados sob o consentimento anterior até a revogação (não retroage). Consentimento obtido com vício (erro, dolo, coação etc.) é nulo (§ 3º). Mudança de finalidade incompatível exige novo consentimento específico / informação prévia com possibilidade de revogação (art. 8º, § 6º; art. 9º, § 2º).\n\n## 4. Dados sensíveis, crianças e adolescentes\n\n- **Dado pessoal sensível (art. 5º, II):** origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a pessoa natural. Lista é **taxativa** no conceito; dado financeiro, localização ou e-mail, por si, não são sensíveis (embora possam gerar risco alto).\n- **Bases para sensíveis (art. 11):** (I) consentimento **específico e destacado**, para finalidades específicas; OU (II) **sem consentimento**, quando indispensável para: (a) obrigação legal/regulatória; (b) políticas públicas pela administração pública; (c) estudos por órgão de pesquisa (anonimização sempre que possível); (d) exercício regular de direitos, inclusive em contrato e processo; (e) proteção da vida/incolumidade física; (f) tutela da saúde por profissionais/serviços de saúde ou autoridade sanitária; (g) **garantia da prevenção à fraude e à segurança do titular**, nos processos de identificação e autenticação de cadastro em sistemas eletrônicos (resguardados direitos do art. 9º).\n- Não há, no art. 11: legítimo interesse, execução de contrato (como base autônoma geral) nem proteção do crédito. É a troca clássica de prova.\n- **Comunicação/compartilhamento de sensíveis entre controladores** pode ser vedada ou regulamentada pela ANPD (art. 11, § 3º). **Operadoras de planos privados de saúde** são vedadas de tratar dados de saúde para seleção de riscos na contratação ou exclusão de beneficiários (§ 5º).\n- **Crianças e adolescentes (art. 14):** tratamento no **melhor interesse**, nos termos da lei e da legislação pertinente. Dados de **crianças** (menores de 12 anos, ECA): consentimento **específico e em destaque** dado por **pelo menos um dos pais ou responsável legal**. Exceções: coleta necessária para contatar pais/responsável (uso único, sem armazenamento, sem repasse a terceiro sem consentimento) ou para proteção da criança. Vedado condicionar participação em jogos/aplicações ao fornecimento de dados além do estritamente necessário. Controlador deve fazer esforços razoáveis para verificar consentimento parental, considerando tecnologias disponíveis, e manter públicas informações sobre tipos de dados, forma de utilização e procedimentos para direitos.\n- Nota atual: o ECA Digital (Lei nº 15.211/2025) ampliou deveres de plataformas quanto a crianças/adolescentes e designou a ANPD como autoridade administrativa autônoma para esse ambiente — tema de fronteira, cobrado mais em obrigações de plataformas do que no art. 14 isolado.\n\n## 5. Direitos do titular (arts. 17–22)\n\nTitular é a pessoa natural a quem se referem os dados (art. 5º, V). Tem direito à titularidade dos seus dados e garantidos direitos fundamentais de liberdade, intimidade e privacidade (art. 17).\n\n| Direito (art. 18) | Conteúdo |\n|---|---|\n| I Confirmação | confirmação da existência de tratamento |\n| II Acesso | acesso aos dados |\n| III Correção | correção de dados incompletos, inexatos ou desatualizados |\n| IV Anonimização, bloqueio ou eliminação | de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD |\n| V Portabilidade | a outro fornecedor de serviço/produto, mediante requisição expressa, conforme regulamentação da ANPD, observados segredos comercial/industrial; **não inclui dados já anonimizados** (§ 7º) |\n| VI Eliminação dos dados tratados com consentimento | ressalvadas hipóteses do art. 16 (conservação) |\n| VII Informação sobre compartilhamento | informação das entidades públicas e privadas com as quais o controlador realizou uso compartilhado |\n| VIII Informação sobre não consentir | informação sobre possibilidade de não fornecer consentimento e consequências da negativa |\n| IX Revogação do consentimento | nos termos do art. 8º, § 5º |\n| § 2º Oposição | opor-se a tratamento fundado em dispensa de consentimento, em caso de descumprimento da LGPD |\n| Art. 20 Revisão de decisão automatizada | solicitar revisão de decisões tomadas **unicamente** com base em tratamento automatizado que afetem seus interesses, incluídas decisões para definir perfil pessoal/profissional/de consumo/crédito ou aspectos da personalidade |\n\n- Requisição ao controlador a qualquer momento; exercício **gratuito** (§ 5º), por meio facilitado. Controlador deve informar de forma imediata aos agentes com quem compartilhou a correção/eliminação/anonimização/bloqueio para que repitam o procedimento, salvo impossibilidade ou esforço desproporcional (§ 6º). Se não puder adotar providência, deve indicar razões de fato ou de direito que impeçam (§ 4º).\n- **Prazos de confirmação/acesso (art. 19):** formato simplificado, **imediatamente**; ou declaração clara e completa (origem, inexistência de registro, critérios e finalidade, observados segredos) em até **15 dias** contados do requerimento. Agente de pequeno porte tem prazos diferenciados/em dobro em regulamento da ANPD.\n- **Acesso facilitado à informação (art. 9º):** finalidade específica, forma e duração (resguardados segredos), identificação do controlador, contato do controlador, informações sobre uso compartilhado e finalidade, responsabilidades dos agentes e direitos do titular. Nulo consentimento quando informações do art. 9º tiverem conteúdo enganoso/abusivo ou não apresentadas previamente com transparência, clareza e inequívoco (§ 1º).\n- **Decisão automatizada (art. 20):** controlador deve fornecer, sempre que solicitado, informações claras e adequadas sobre critérios e procedimentos utilizados, observados segredos. Se não fornecer por segredo comercial/industrial, a ANPD poderá realizar auditoria para verificar aspectos discriminatórios (§ 2º). Não é, em regra, direito a intervenção humana em toda decisão, mas à revisão nos termos da lei/regulamentação.\n- Defesa dos interesses e direitos pode ser exercida em juízo, individual ou coletivamente (art. 22). Titular pode peticionar contra controlador perante a ANPD (art. 18, § 1º) e perante organismos de defesa do consumidor (§ 8º).\n\n## 6. Término do tratamento e conservação (arts. 15–16)\n\nTérmino quando: finalidade alcançada ou dados deixarem de ser necessários/pertinentes; fim do período de tratamento; comunicação do titular (inclusive revogação), resguardado interesse público; ou determinação da ANPD em caso de violação. Após o término, eliminação, autorizada conservação para: cumprimento de obrigação legal/regulatória; estudo por órgão de pesquisa (anonimização sempre que possível); transferência a terceiro, respeitados requisitos de tratamento; ou uso exclusivo do controlador, anonimizados os dados, vedado acesso por terceiro.\n\n## 7. Agentes de tratamento, encarregado e responsabilidade\n\n|  | Controlador | Operador |\n|---|---|---|\n| Definição | pessoa natural/jurídica, pública/privada, a quem competem as **decisões** sobre o tratamento (art. 5º, VI) | pessoa natural/jurídica, pública/privada, que realiza tratamento **em nome do controlador** (art. 5º, VII) |\n| Quem define finalidade/meios essenciais | sim | não; segue instruções do controlador |\n| Base legal, direitos do titular, comunicação de incidente | responsabilidade primária | auxilia; comunica ao controlador; responde se descumprir a LGPD ou instruções lícitas |\n| Exemplo | loja que decide coletar dados de clientes; plataforma quanto aos dados da conta | empresa de nuvem/e-mail marketing contratada que processa segundo instruções |\n| Pegadinha | pode haver **controladores conjuntos** quando decidem em conjunto | operador que passa a decidir finalidade própria pode virar controlador daquele tratamento |\n\n- Agentes de tratamento = controlador + operador (art. 5º, IX). Funcionários subordinados, atuando sob poder diretivo, não são, por si, controladores/operadores autônomos.\n- **Operador (art. 39):** deve realizar tratamento segundo instruções do controlador, que verificará observância das instruções e das normas.\n- **Encarregado / DPO (art. 41):** pessoa indicada pelo controlador para atuar como **canal de comunicação** entre controlador, titulares e ANPD (art. 5º, VIII). Identidade e contato divulgados **publicamente**, de forma clara e objetiva, preferencialmente no sítio eletrônico. Atribuições: aceitar reclamações/comunicações dos titulares e adotar providências; receber comunicações da ANPD e adotar providências; orientar funcionários/contratados; executar demais atribuições determinadas pelo controlador ou em normas complementares. ANPD pode estabelecer hipóteses de dispensa da indicação conforme natureza/porte/volume (art. 41, § 3º) — regulamento dispensa agente de pequeno porte sem tratamento de alto risco, mas exige canal de comunicação com o titular. Encarregado pode ser pessoa natural ou jurídica, funcionário ou externo; a lei **não exige** formação específica nem vínculo empregatício, nem o torna, por si, responsável pessoal pelas infrações do controlador.\n- **Registro das operações (art. 37):** controlador e operador devem manter registro das operações de tratamento que realizarem, especialmente quando baseadas em legítimo interesse.\n- **RIPD (art. 38):** ANPD pode determinar ao controlador a elaboração de relatório de impacto, inclusive de dados sensíveis, nos termos de regulamento, observados segredos comercial/industrial. Conteúdo mínimo: descrição dos tipos de dados, metodologia de coleta/garantia de segurança e análise de medidas, salvaguardas e mecanismos de mitigação de risco.\n- **Responsabilidade civil (arts. 42–45):** controlador/operador que, em razão do exercício de atividade de tratamento, causar dano patrimonial, moral, individual ou coletivo em violação à LGPD, deve repará-lo. Operador responde **solidariamente** quando descumprir obrigações da LGPD ou não seguir instruções lícitas do controlador (equiparado ao controlador, ressalvado regresso). Controladores diretamente envolvidos respondem solidariamente. Não há responsabilidade quando provarem: não realizaram o tratamento atribuído; embora realizado, não houve violação; ou dano decorre de culpa exclusiva do titular ou de terceiros. Juiz pode inverter ônus da prova em favor do titular quando verossímil a alegação ou hipossuficiência. Defesa do consumidor continua aplicável nas relações de consumo (art. 45).\n\n## 8. Poder público (arts. 23–32) — síntese\n\nTratamento por pessoa jurídica de direito público deve atender à finalidade pública, na persecução do interesse público, com objetivo de executar competências legais ou cumprir atribuições legais do serviço público. Deve ser informado ao titular (hipóteses de dispensa: art. 23, § 2º), indicado encarregado, e o uso compartilhado deve atender a finalidades específicas de execução de políticas públicas e atribuição legal, com publicidade. Vedada, em regra, transferência a entidade privada de dados de banco público, salvo exceções legais (art. 26, § 1º). ANPD pode solicitar RIPD e sugerir medidas de adequação (art. 32). Sanções pecuniárias não se aplicam da mesma forma a órgãos públicos (ver art. 52, § 3º).\n\n## 9. Transferência internacional (arts. 33–36)\n\nTransferência internacional é transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro (art. 5º, XV). **Somente** é permitida nas hipóteses do art. 33:\n\n1. país/organismo que proporcione **grau de proteção adequado** (decisão de adequação da ANPD — art. 34 avalia normas, natureza dos dados, observância de princípios/direitos, medidas de segurança etc.);\n2. controlador oferece/comprova garantias de cumprimento de princípios, direitos e regime da LGPD por: cláusulas contratuais específicas; **cláusulas-padrão contratuais** aprovadas pela ANPD; normas corporativas globais; selos, certificados e códigos de conduta regularmente emitidos;\n3. cooperação jurídica internacional entre órgãos públicos de inteligência/investigação/persecução, conforme instrumentos de direito internacional;\n4. proteção da vida/incolumidade física do titular ou terceiro;\n5. autorização específica da ANPD;\n6. compromisso assumido em acordo de cooperação internacional;\n7. execução de política pública ou atribuição legal do serviço público, com publicidade;\n8. **consentimento específico e em destaque** do titular, com informação prévia sobre o caráter internacional da operação;\n9. cumprimento de obrigação legal/regulatória, execução de contrato ou procedimentos preliminares a pedido do titular, ou exercício regular de direitos em processo.\n\n- Conteúdo das cláusulas-padrão e verificação de cláusulas específicas/normas corporativas globais são definidos/aprovados pela ANPD (arts. 35–36; Regulamento de Transferência Internacional, Resolução CD/ANPD nº 19/2024). Transferência não dispensa base legal do tratamento nem princípios: são camadas cumulativas.\n- Pegadinha: servidor no exterior, por si, não torna ilícito; o que importa é enquadrar em hipótese do art. 33 e garantir direitos. Consentimento genérico não basta para a hipótese do inciso VIII.\n\n## 10. Segurança, boas práticas e incidentes (arts. 46–51)\n\n- **Segurança (art. 46):** agentes devem adotar medidas de segurança, técnicas e administrativas aptas a proteger dados de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado/ilícito. Medidas devem ser observadas desde a fase de concepção do produto/serviço até a execução (*privacy by design/default* — art. 46, § 2º).\n- **Sigilo (art. 47):** qualquer pessoa que intervenha em fase do tratamento deve garantir segurança da informação, mesmo após término.\n- **Boas práticas e governança (art. 50):** controladores/operadores podem formular regras de boas práticas e governança (organização, procedimentos, normas de segurança, padrões técnicos, obrigações específicas, mecanismos de supervisão/mitigação, ações educativas, supervisão interna, etc.). ANPD pode reconhecer e divulgar regras; adoção é considerada na aplicação de sanções. Programa de governança em privacidade deve, entre outros, demonstrar comprometimento, aplicar-se a todo o conjunto de dados sob controle, ser adaptado à estrutura/escala/volume e aos riscos, estabelecer políticas/salvaguardas, contar com planos de resposta a incidentes e ser atualizado/monitorado (art. 50, § 2º).\n- **Comunicação de incidente (art. 48):** controlador deve comunicar à **ANPD e ao titular** a ocorrência de incidente de segurança que possa acarretar **risco ou dano relevante** aos titulares. Comunicação em prazo razoável, conforme definido pela ANPD, com, no mínimo: descrição da natureza dos dados afetados; informações sobre titulares envolvidos; indicação de medidas técnicas e de segurança utilizadas; riscos relacionados; motivos da demora, se não imediata; medidas adotadas/a adotar para reverter ou mitigar efeitos.\n- **Regulamento de Comunicação de Incidente (Resolução CD/ANPD nº 15/2024):** prazo de **3 dias úteis** para comunicar ANPD e titulares, contado do **conhecimento** de que o incidente afetou dados pessoais (ressalvado prazo específico em outra lei); complementação fundamentada em até **20 dias úteis** da comunicação; agente de pequeno porte tem prazos em dobro nas hipóteses do regulamento. Incidente = evento adverso confirmado que viole confidencialidade, integridade, disponibilidade ou autenticidade de dados pessoais. Risco/dano relevante exige potencial de afetar significativamente interesses/direitos fundamentais **e** envolver, p.ex., dados sensíveis, de crianças/adolescentes/idosos, financeiros, de autenticação, protegidos por sigilo, ou em larga escala. Manter registro do incidente por no mínimo **5 anos**, inclusive o não comunicado.\n- ANPD verificará gravidade e pode determinar ao controlador adoção de providências, como ampla divulgação do fato em meios de comunicação e medidas para reverter/mitigar efeitos, se necessário para salvaguardar direitos (art. 48, § 2º). Nem todo incidente é comunicável: o gatilho legal é risco ou dano relevante — mas a avaliação deve ser documentada.\n- Operador que detecta incidente deve informar o controlador para que este cumpra o art. 48; a obrigação legal de comunicar ANPD/titular é do **controlador**.\n\n## 11. ANPD: natureza, estrutura e competências\n\n- **Natureza atual:** **Agência Nacional de Proteção de Dados — ANPD**, **autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública**, dotada de autonomia funcional, técnica, decisória, administrativa e financeira, patrimônio próprio, sede e foro no Distrito Federal, nos termos da Lei nº 13.848/2019 (lei das agências reguladoras) — art. 55-A da LGPD, na redação da MP nº 1.317/2025 convertida na **Lei nº 15.352/2026**. Trajetória: criada como Autoridade Nacional (órgão, 2018/2019), transformada em autarquia de natureza especial pela Lei nº 14.460/2022 e em agência reguladora em 2025/2026, com carreira própria de Regulação e Fiscalização de Proteção de Dados (Especialista em Regulação de Proteção de Dados).\n- **Finalidade:** zelar pela proteção de dados pessoais; e, com o ECA Digital, também proteger direitos de crianças, adolescentes e mulheres no ambiente digital, regulando/fiscalizando deveres de plataformas digitais e empresas de tecnologia quanto a direitos dos usuários.\n- **Estrutura (art. 55-C):** Conselho Diretor (órgão máximo, 5 membros indicados pelo Presidente da República, aprovados pelo Senado, mandato de 4 anos — art. 55-D); Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (consultivo, composição multissetorial); Corregedoria; Ouvidoria; Procuradoria; Auditoria; unidades administrativas e especializadas. Ausência de subordinação hierárquica é característica da natureza especial; vinculação a ministério não é subordinação.\n- **Competências (art. 55-J), em síntese:** zelar pela proteção de dados; elaborar diretrizes para Política Nacional de Proteção de Dados Pessoais e da Privacidade; fiscalizar e aplicar sanções; deliberar sobre interpretação da LGPD e casos omissos; requisitar informações de controladores/operadores (públicos e privados); regulamentar prazos/procedimentos de direitos do titular, padrões de interoperabilidade, relatórios de impacto, comunicação de incidentes, transferência internacional, encarregado, agentes de pequeno porte; promover cooperação com autoridades estrangeiras; celebrar compromissos/termos de ajustamento de conduta; promover estudos, educação e conscientização; ouvir agentes e sociedade; articular-se com órgãos de defesa do consumidor, concorrência e regulação setorial.\n- ANPD **não** é órgão do Poder Judiciário, não substitui o Judiciário na reparação de danos ao titular e suas decisões administrativas são passíveis de controle judicial. Também não exerce, sozinha, toda a regulação de plataformas: há competências do Judiciário, do TSE (eleitoral), de órgãos de defesa do consumidor, do CADE (concorrência) e setoriais.\n\n## 12. Fiscalização e sanções administrativas (arts. 52–54)\n\n| Sanção (art. 52) | Detalhe |\n|---|---|\n| I Advertência | com indicação de prazo para adoção de medidas corretivas |\n| II Multa simples | até **2% do faturamento** da pessoa jurídica de direito privado, grupo ou conglomerado **no Brasil**, no último exercício, **excluídos os tributos**, limitada a **R$ 50 milhões por infração** |\n| III Multa diária | observado o mesmo limite total do inciso II; valor fundamentado, conforme gravidade e extensão do dano (art. 54) |\n| IV Publicização da infração | após devidamente apurada e confirmada sua ocorrência |\n| V Bloqueio dos dados pessoais | a que se refere a infração, até regularização |\n| VI Eliminação dos dados pessoais | a que se refere a infração |\n| X Suspensão parcial do funcionamento do banco de dados | máximo de **6 meses**, prorrogável por igual período, até regularização |\n| XI Suspensão do exercício da atividade de tratamento | máximo de **6 meses**, prorrogável por igual período |\n| XII Proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados | sanção mais grave |\n\n- Aplicação após **procedimento administrativo com ampla defesa**, de forma gradativa, isolada ou cumulativa, conforme peculiaridades e critérios: gravidade/natureza e direitos afetados; boa-fé; vantagem auferida/pretendida; condição econômica; reincidência; grau do dano; cooperação; adoção de mecanismos/procedimentos internos de minimização de danos; política de boas práticas e governança; pronta adoção de medidas corretivas; proporcionalidade (art. 52, § 1º).\n- Sanções da LGPD **não substituem** sanções administrativas, civis ou penais do CDC e de legislação específica (§ 2º). A órgãos/entidades públicos aplicam-se apenas advertência, publicização, bloqueio, eliminação, suspensão parcial de banco, suspensão e proibição de tratamento (incisos I, IV, V, VI, X, XI, XII), sem prejuízo das leis de improbidade, acesso à informação e regime dos servidores (§ 3º) — **multa não se aplica a órgão público** por essa via.\n- Produto das multas vai ao Fundo de Defesa de Direitos Difusos (§ 5º). Metodologia de cálculo/dosimetria é regulamentada pela ANPD (art. 53; Regulamento de Dosimetria e Aplicação de Sanções, Resolução CD/ANPD nº 4/2023).\n- Pegadinhas de número: 2% (não 4%); faturamento **no Brasil** (não mundial); **excluídos tributos**; teto de **R$ 50 milhões por infração** (não por processo nem por titular); multa diária também respeita o teto.\n\n## 13. Marco Civil da Internet e obrigações das plataformas\n\n### 13.1 Fundamentos, princípios e direitos (arts. 2º–7º MCI)\n\n- Fundamentos: liberdade de expressão; reconhecimento da escala mundial da rede; direitos humanos, desenvolvimento da personalidade e exercício da cidadania em meios digitais; pluralidade e diversidade; abertura e colaboração; livre iniciativa, livre concorrência e defesa do consumidor; finalidade social da rede.\n- Princípios: garantia da liberdade de expressão/comunicação/manifestação de pensamento; proteção da privacidade; proteção dos dados pessoais; preservação e garantia da neutralidade de rede; preservação da estabilidade, segurança e funcionalidade; responsabilização dos agentes conforme suas atividades; preservação da natureza participativa; liberdade dos modelos de negócios promovidos na internet, desde que não conflitem com os demais princípios.\n- Direitos do usuário (art. 7º): inviolabilidade da intimidade/vida privada e indenização por dano material/moral decorrente de violação; inviolabilidade e sigilo do fluxo de comunicações e das comunicações privadas armazenadas, salvo ordem judicial; não suspensão da conexão salvo débito; manutenção da qualidade contratada; informações claras sobre coleta/uso/armazenamento/tratamento/proteção de dados; não fornecimento a terceiros de dados pessoais, inclusive registros de conexão/acesso, salvo consentimento livre, expresso e informado ou hipóteses legais; exclusão definitiva dos dados pessoais fornecidos a aplicação ao término da relação, ressalvada guarda obrigatória de registros; publicidade e clareza de políticas de uso; acessibilidade; aplicação das normas de defesa do consumidor nas relações de consumo realizadas na internet.\n\n### 13.2 Neutralidade, registros e privacidade (arts. 9º–17 MCI)\n\n- **Neutralidade de rede (art. 9º):** responsável pela transmissão/comutação/roteamento deve tratar de forma **isonômica** quaisquer pacotes de dados, sem distinção por conteúdo, origem/destino, serviço, terminal ou aplicação. Discriminação/degradação só por requisitos técnicos indispensáveis ou priorização de serviços de emergência, com transparência e sem dano aos usuários. Vedado bloquear, monitorar, filtrar ou analisar conteúdo dos pacotes no provimento de conexão, ressalvadas hipóteses legais.\n- **Registros:** provedor de **conexão** deve manter registros de conexão (IP, data/hora de início/término), sob sigilo, em ambiente controlado e seguro, por **1 ano** (art. 13). Provedor de **aplicações** constituído como pessoa jurídica, com fins econômicos, deve manter registros de acesso a aplicações (IP, data/hora de uso) por **6 meses** (art. 15). Guarda não autoriza acesso livre: disponibilização de registros/dados pessoais exige, em regra, **ordem judicial** (art. 10, § 1º); dados cadastrais (filiação, endereço, qualificação pessoal) podem ser requisitados por autoridades administrativas com competência legal (art. 10, § 3º). Autoridade policial/administrativa ou Ministério Público podem requerer cautelarmente guarda por prazo superior (art. 13, § 2º; art. 15, § 2º).\n- Provedor de conexão **não pode guardar** registros de acesso a aplicações (art. 14); provedor de aplicações não pode guardar dados pessoais excessivos em relação à finalidade (art. 16, II), nem dados pessoais de quem não consentiu, salvo hipóteses legais (art. 16, I). Na provisão de conexão, onerosa ou gratuita, vedado guardar registros de acesso a aplicações.\n- **Sigilo e acesso a dados:** provedor deve preservar intimidade, vida privada, honra e imagem dos envolvidos direta ou indiretamente (art. 10). Ordem judicial de disponibilização deve conter fundados indícios do ilícito, justificativa motivada da utilidade e período a que se referem os registros (art. 22).\n\n### 13.3 Responsabilidade por conteúdo de terceiros (arts. 18–21 MCI + STF)\n\n- **Provedor de conexão (art. 18):** não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.\n- **Texto original do art. 19:** provedor de aplicações só responderia se, após **ordem judicial específica**, não tornasse indisponível o conteúdo infringente no prazo assinalado, nos limites técnicos do serviço.\n- **Art. 21 (exceção originária):** divulgação não autorizada de imagens/vídeos/outros materiais com cenas de nudez ou atos sexuais de caráter privado: provedor que disponibiliza conteúdo gerado por terceiros responde **subsidiariamente** se, após notificação do participante ou representante legal, não promover, com diligência e nos limites técnicos, a indisponibilização. Notificação deve conter elementos que permitam identificação específica do material e verificação da legitimidade (parágrafo único).\n- **STF, Temas 987 e 533 (RE 1.037.396 e RE 1.057.258), julgamento concluído em 26/6/2025:** art. 19 é **parcialmente inconstitucional** (inconstitucionalidade parcial e progressiva), por proteção insuficiente a direitos fundamentais e à democracia. Enquanto não sobrevier nova legislação, em síntese:\n  - regra geral: provedor de aplicações responde civilmente, no modelo do **art. 21** (notificação), por danos de conteúdos gerados por terceiros em casos de **crime ou ato ilícito**, sem prejuízo do dever de remoção;\n  - **crimes contra a honra** (calúnia, difamação, injúria): mantém-se exigência de ordem judicial para responsabilização, sem prejuízo de remoção voluntária após notificação extrajudicial; conteúdo idêntico já reconhecido ilícito por decisão judicial deve ser removido após notificação, sem nova ordem;\n  - **anúncios/impulsionamentos pagos e rede artificial de distribuição (robôs/chatbots):** presunção de responsabilidade por conteúdo ilícito, afastável se o provedor comprovar atuação diligente e em tempo razoável;\n  - **crimes graves em rol taxativo** (p.ex., atos antidemocráticos, terrorismo, induzimento/auxílio a suicídio ou automutilação, discriminação, crimes contra crianças/adolescentes, violência contra a mulher, pornografia infantil): dever de indisponibilização imediata; responsabilidade por **falha sistêmica** (não adoção de medidas adequadas de prevenção/remoção), não por cada conteúdo isolado em si;\n  - **e-mail, mensageria privada e reuniões fechadas por voz/vídeo:** art. 19 continua aplicável às comunicações interpessoais;\n  - **marketplaces:** respondem conforme o CDC;\n  - **não há responsabilidade objetiva** na tese; deveres de transparência, canais de notificação/reclamação, devido processo (contraditório ao usuário que publicou, ressalvadas hipóteses) e relatórios periódicos integram o modelo.\n- Pegadinha central: afirmar hoje, sem ressalva, que \"plataforma só responde após ordem judicial\" está **errado** como regra geral. E afirmar \"responde objetivamente por todo conteúdo de terceiro\" também está errado.\n\n### 13.4 Outras obrigações de plataformas\n\n- **Transparência e devido processo na moderação:** políticas de uso claras (art. 7º, XI MCI), canais de denúncia, informação ao usuário sobre remoção/restrição e possibilidade de contestação — reforçados pela tese do STF e, para crianças/adolescentes, pelo ECA Digital (deveres de prevenção, design seguro, verificação etária proporcional, canais de denúncia e remoção de conteúdos violadores).\n- **Dados pessoais:** plataforma é, em regra, **controladora** dos dados de conta, perfil, navegação e publicidade que decide tratar; deve ter base legal (consentimento não é a única, mas publicidade comportamental e perfilamento exigem transparência, oposição/revogação quando cabíveis e respeito à finalidade/necessidade). Compartilhamento para publicidade não se legitima por cláusula genérica.\n- **Proteção do consumidor e concorrência:** CDC nas relações de consumo (oferta, publicidade enganosa/abusiva, responsabilidade por vício/fato do serviço, marketplaces); defesa da concorrência quanto a abuso de posição dominante/autopreferência é do CADE, não da ANPD.\n- **Eleições:** legislação eleitoral e normas do TSE têm regime próprio para propaganda/desinformação, ressalvado na tese do STF.\n- **Sanções do MCI (art. 12):** advertência, multa de até **10% do faturamento do grupo econômico no Brasil** no último exercício, excluídos tributos (não confundir com os 2% da LGPD), suspensão temporária das atividades de coleta/armazenamento/guarda/tratamento de registros/dados/comunicações e proibição de exercício dessas atividades — aplicadas conforme gravidade, reincidência, antecedentes e condição econômica, sem prejuízo de sanções civis, criminais e administrativas de outras leis.\n\n## 14. Pegadinhas Cebraspe\n\n1. Consentimento é a base principal/obrigatória → **falso**: é uma entre dez (art. 7º) e nem sempre a adequada.\n2. Dado público pode ser usado para qualquer finalidade → **falso**: finalidade, boa-fé e interesse público (art. 7º, §§ 3º-4º).\n3. Legítimo interesse autoriza dado sensível → **falso**: não está no art. 11.\n4. Proteção do crédito autoriza dado sensível → **falso**: idem.\n5. Operador decide finalidade → **falso**: quem decide é o controlador; operador segue instruções.\n6. Encarregado deve ser funcionário com formação jurídica → **falso**: lei não exige; pode ser externo, pessoa natural ou jurídica.\n7. ANPD é órgão subordinado da Presidência → **falso hoje**: autarquia especial/agência reguladora vinculada ao MJSP, sem subordinação hierárquica.\n8. Multa da LGPD: 2% do faturamento mundial até R$ 50 milhões por processo → **falso**: Brasil, excluídos tributos, por infração.\n9. Multa do MCI também é 2% → **falso**: até 10% do faturamento do grupo no Brasil (art. 12 MCI).\n10. Incidente: comunicar em 72 horas corridas da ocorrência → **falso**: 3 dias úteis do conhecimento de que afetou dados pessoais, se risco/dano relevante (Res. 15/2024).\n11. Todo incidente deve ser comunicado → **falso**: só o que possa acarretar risco ou dano relevante; registrar todos por 5 anos.\n12. Acesso do titular: sempre 15 dias → **falso**: simplificado é imediato; completo, até 15 dias (art. 19).\n13. Revogação apaga retroativamente tratamentos anteriores → **falso**: ratificados até a revogação.\n14. Portabilidade inclui dados anonimizados e segredos industriais → **falso**: exclui anonimizados e observa segredos.\n15. Dado anonimizado é dado pessoal sensível → **falso**: em regra nem é dado pessoal (art. 12).\n16. Pseudoanonimizado deixou de ser dado pessoal → **falso**: reversível com informação adicional.\n17. Plataforma só responde após ordem judicial → **falso como regra geral** após STF Temas 987/533; honra e mensageria privada mantêm ordem judicial.\n18. Plataforma responde objetivamente por conteúdo de terceiro → **falso**: tese afasta responsabilidade objetiva.\n19. Provedor de conexão responde por conteúdo de terceiro → **falso**: art. 18 MCI.\n20. Registros: conexão 6 meses e aplicação 1 ano → **invertido**: conexão 1 ano, aplicação 6 meses.\n21. Autoridade pode pedir qualquer registro sem ordem judicial → **falso**: em regra ordem judicial; dados cadastrais são a exceção administrativa.\n22. Criança: consentimento de ambos os pais → **falso**: pelo menos um dos pais ou responsável legal, específico e em destaque.\n23. Sanção da LGPD substitui CDC/penal → **falso**: não substitui (art. 52, § 2º).\n24. Órgão público paga multa da LGPD → **falso**: incisos pecuniários fora do rol aplicável (art. 52, § 3º).\n\n## 15. Revisão rápida\n\n- LGPD: art. 2º fundamentos; art. 3º âmbito; art. 4º exclusões; art. 5º definições; art. 6º 10 princípios; art. 7º 10 bases; art. 8º consentimento; art. 9º informação; art. 10 legítimo interesse; art. 11 sensíveis; art. 14 crianças; arts. 15–16 término/conservação; arts. 17–22 direitos; arts. 23–32 poder público; arts. 33–36 transferência internacional; art. 37 registro; art. 38 RIPD; art. 39 operador; art. 41 encarregado; arts. 42–45 responsabilidade; arts. 46–51 segurança/incidente; arts. 52–54 sanções; arts. 55-A ss. ANPD.\n- Números que caem: **15 dias** (declaração completa de acesso); **3 dias úteis** (incidente ANPD/titular); **20 dias úteis** (complementação); **5 anos** (registro de incidente); **2% / R$ 50 milhões por infração** (multa LGPD); **6 meses + 6** (suspensões); **1 ano / 6 meses** (registros MCI conexão/aplicação); **10%** (multa MCI).\n- Frase-mestra: sem base legal não há tratamento lícito; sensível tem rol próprio e mais restrito; controlador decide, operador executa, encarregado comunica; ANPD regula/fiscaliza/sanciona, Judiciário repara; plataforma não é imune nem objetivamente responsável — responde por omissão após notificação, com exceções da honra e da mensageria privada.\n",
+  "secoes": [
+    {
+      "titulo": "Fundamentos, âmbito, definições e princípios",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "A autodeterminação informativa é fundamento expresso da disciplina da proteção de dados pessoais na LGPD, ao lado, entre outros, da liberdade de expressão e do desenvolvimento econômico e tecnológico.",
+          "resposta": "C",
+          "comentario": "Autodeterminação informativa, liberdade de expressão e desenvolvimento econômico/tecnológico são fundamentos do art. 2º da LGPD."
+        },
+        {
+          "n": 2,
+          "texto": "A LGPD aplica-se apenas ao tratamento de dados pessoais realizado em meios digitais, ficando fora de seu alcance o tratamento em suporte físico.",
+          "resposta": "E",
+          "comentario": "A LGPD alcança tratamento inclusive nos meios digitais (art. 1º); suporte físico também está abrangido. Correção: não se limita ao meio digital."
+        },
+        {
+          "n": 3,
+          "texto": "Empresa sediada no exterior que oferece serviços a indivíduos localizados no Brasil e trata dados deles pode estar sujeita à LGPD, ainda que o tratamento ocorra fora do território nacional.",
+          "resposta": "C",
+          "comentario": "Art. 3º, II: aplica-se ao tratamento com objetivo de oferecer bens/serviços ou tratar dados de indivíduos localizados no Brasil, mesmo por agente no exterior."
+        },
+        {
+          "n": 4,
+          "texto": "O tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos está integralmente sujeito à LGPD, sem qualquer exclusão legal.",
+          "resposta": "E",
+          "comentario": "Art. 4º, I exclui o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos. Correção: essa hipótese está fora da LGPD."
+        },
+        {
+          "n": 5,
+          "texto": "Dado anonimizado, em regra, não é considerado dado pessoal para os fins da LGPD, salvo se o processo de anonimização puder ser revertido com esforços razoáveis ou for efetivamente revertido.",
+          "resposta": "C",
+          "comentario": "Art. 12: dado anonimizado não é dado pessoal, salvo reversão possível com esforços razoáveis ou efetivamente realizada."
+        },
+        {
+          "n": 6,
+          "texto": "Na pseudoanonimização, como a associação ao indivíduo depende de informação adicional mantida separadamente, o dado deixa de ser dado pessoal e sai do alcance da LGPD.",
+          "resposta": "E",
+          "comentario": "Pseudoanonimizado continua dado pessoal, pois é reversível com a informação adicional (art. 13, § 4º). Correção: permanece sob a LGPD."
+        },
+        {
+          "n": 7,
+          "texto": "Pelo princípio da necessidade, o tratamento deve limitar-se ao mínimo necessário para a realização de suas finalidades, com dados pertinentes, proporcionais e não excessivos.",
+          "resposta": "C",
+          "comentario": "É a definição do princípio da necessidade (art. 6º, III): minimização ao estritamente necessário."
+        },
+        {
+          "n": 8,
+          "texto": "O princípio da transparência obriga o controlador a revelar ao titular, sem qualquer ressalva, seus segredos comercial e industrial relacionados ao tratamento.",
+          "resposta": "E",
+          "comentario": "Transparência resguarda segredos comercial e industrial (art. 6º, VI). Correção: não há dever de revelá-los sem ressalva."
+        },
+        {
+          "n": 9,
+          "texto": "Segurança e prevenção são princípios distintos: o primeiro exige medidas aptas a proteger os dados contra acessos não autorizados e situações ilícitas ou acidentais; o segundo, medidas para prevenir a ocorrência de danos em virtude do tratamento.",
+          "resposta": "C",
+          "comentario": "Distinção correta entre segurança (art. 6º, VII) e prevenção (art. 6º, VIII)."
+        },
+        {
+          "n": 10,
+          "texto": "Informada uma finalidade específica ao titular, o princípio da finalidade permite tratamento posterior incompatível com ela, desde que o novo uso seja útil ao controlador.",
+          "resposta": "E",
+          "comentario": "Finalidade veda tratamento posterior incompatível com os propósitos informados (art. 6º, I). Correção: utilidade ao controlador não autoriza desvio de finalidade."
+        },
+        {
+          "n": 11,
+          "texto": "O princípio da qualidade assegura ao titular exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade e para o cumprimento da finalidade do tratamento.",
+          "resposta": "C",
+          "comentario": "É o princípio da qualidade dos dados (art. 6º, V)."
+        },
+        {
+          "n": 12,
+          "texto": "O número de CNPJ de uma empresa, isoladamente, sem relação com pessoa natural identificada ou identificável, é dado pessoal sensível nos termos da LGPD.",
+          "resposta": "E",
+          "comentario": "CNPJ isolado não se refere a pessoa natural, logo não é dado pessoal, muito menos sensível (art. 5º, I e II). Correção: só seria dado pessoal se relacionado a pessoa natural identificada/identificável."
+        }
+      ]
+    },
+    {
+      "titulo": "Bases legais, consentimento e legítimo interesse",
+      "questoes": [
+        {
+          "n": 13,
+          "texto": "O consentimento é apenas uma das hipóteses legais de tratamento de dados pessoais comuns, de modo que nem todo tratamento lícito depende dele.",
+          "resposta": "C",
+          "comentario": "Art. 7º traz dez bases legais; consentimento (inciso I) é apenas uma delas."
+        },
+        {
+          "n": 14,
+          "texto": "Autorização genérica para o tratamento de dados pessoais é válida, desde que o titular tenha assinado o documento em que ela consta.",
+          "resposta": "E",
+          "comentario": "Autorizações genéricas são nulas (art. 8º, § 4º). Correção: consentimento deve ser para finalidades determinadas."
+        },
+        {
+          "n": 15,
+          "texto": "O consentimento pode ser revogado a qualquer momento, mediante procedimento gratuito e facilitado, ratificados os tratamentos realizados sob o consentimento anteriormente manifestado até a revogação.",
+          "resposta": "C",
+          "comentario": "Art. 8º, § 5º: revogação a qualquer momento, gratuita e facilitada, sem retroagir sobre tratamentos anteriores."
+        },
+        {
+          "n": 16,
+          "texto": "Em caso de controvérsia, cabe ao titular comprovar que não consentiu com o tratamento, pois o ônus da prova do consentimento é de quem alega sua ausência.",
+          "resposta": "E",
+          "comentario": "O ônus da prova do consentimento é do controlador (art. 8º, § 2º). Correção: cabe ao controlador comprovar que o obteve em conformidade com a lei."
+        },
+        {
+          "n": 17,
+          "texto": "Loja que conserva notas e dados de clientes para cumprir obrigação fiscal prevista em lei pode fundamentar esse tratamento no cumprimento de obrigação legal, sem depender de consentimento para essa finalidade.",
+          "resposta": "C",
+          "comentario": "Cumprimento de obrigação legal/regulatória é base do art. 7º, II e dispensa consentimento para essa finalidade."
+        },
+        {
+          "n": 18,
+          "texto": "A base legal da execução de contrato autoriza qualquer tratamento que interesse economicamente ao controlador, ainda que não relacionado a contrato do qual o titular seja parte nem realizado a pedido do titular.",
+          "resposta": "E",
+          "comentario": "Execução de contrato exige contrato do qual o titular seja parte ou procedimentos preliminares a pedido do titular (art. 7º, V). Correção: interesse econômico genérico do controlador não basta."
+        },
+        {
+          "n": 19,
+          "texto": "O legítimo interesse somente autoriza o tratamento de dados pessoais estritamente necessários para a finalidade pretendida, devendo o controlador adotar medidas de transparência e garantir as legítimas expectativas e os direitos fundamentais do titular.",
+          "resposta": "C",
+          "comentario": "Art. 10: legítimo interesse exige dados estritamente necessários, transparência e garantia de legítimas expectativas e direitos fundamentais."
+        },
+        {
+          "n": 20,
+          "texto": "Por ser fundamento interno do controlador, o legítimo interesse dispensa transparência perante o titular quanto ao tratamento realizado com base nele.",
+          "resposta": "E",
+          "comentario": "Transparência é requisito expresso do legítimo interesse (art. 10, § 2º). Correção: o titular deve ser informado do tratamento."
+        },
+        {
+          "n": 21,
+          "texto": "A proteção do crédito é hipótese legal autônoma de tratamento de dados pessoais comuns prevista na LGPD, inclusive nos termos da legislação pertinente.",
+          "resposta": "C",
+          "comentario": "Proteção do crédito é a base do art. 7º, X, inclusive nos termos da legislação pertinente."
+        },
+        {
+          "n": 22,
+          "texto": "Dados tornados manifestamente públicos pelo titular podem ser tratados para qualquer finalidade, sem observância dos princípios da LGPD, pois a publicidade afasta a proteção legal.",
+          "resposta": "E",
+          "comentario": "Dado público não é livre para qualquer uso: devem ser observados finalidade, boa-fé, interesse público, direitos do titular e princípios (art. 7º, §§ 3º-4º). Correção: publicidade dispensa consentimento em certos casos, não a LGPD."
+        },
+        {
+          "n": 23,
+          "texto": "A tutela da saúde, como base legal para dados comuns, somente pode ser invocada em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+          "resposta": "C",
+          "comentario": "Art. 7º, VIII restringe a tutela da saúde a profissionais/serviços de saúde ou autoridade sanitária."
+        },
+        {
+          "n": 24,
+          "texto": "Se o consentimento for fornecido por escrito em contrato, a cláusula de consentimento pode estar diluída entre as demais cláusulas, sem destaque, desde que o contrato seja assinado.",
+          "resposta": "E",
+          "comentario": "Consentimento por escrito em contrato deve constar de cláusula destacada das demais (art. 8º, § 1º). Correção: destaque é obrigatório."
+        },
+        {
+          "n": 25,
+          "texto": "No tratamento para realização de estudos por órgão de pesquisa, deve ser garantida, sempre que possível, a anonimização dos dados pessoais.",
+          "resposta": "C",
+          "comentario": "Art. 7º, IV: estudos por órgão de pesquisa, garantida sempre que possível a anonimização."
+        },
+        {
+          "n": 26,
+          "texto": "Empresa privada de marketing pode invocar, para campanhas comerciais próprias, a base legal do tratamento pela administração pública para execução de políticas públicas.",
+          "resposta": "E",
+          "comentario": "A base de políticas públicas (art. 7º, III) é da administração pública. Correção: empresa privada não a invoca para marketing próprio."
+        }
+      ]
+    },
+    {
+      "titulo": "Dados sensíveis, crianças e adolescentes",
+      "questoes": [
+        {
+          "n": 27,
+          "texto": "Dados referentes à saúde, à vida sexual, à opinião política e dados genéticos ou biométricos vinculados a pessoa natural são exemplos de dados pessoais sensíveis.",
+          "resposta": "C",
+          "comentario": "São exemplos do rol de dados sensíveis do art. 5º, II."
+        },
+        {
+          "n": 28,
+          "texto": "Dado financeiro, por si só, integra a definição legal de dado pessoal sensível, ao lado de origem racial e convicção religiosa.",
+          "resposta": "E",
+          "comentario": "Dado financeiro não consta da definição de sensível (art. 5º, II), embora possa implicar risco relevante. Correção: o rol legal é o do art. 5º, II."
+        },
+        {
+          "n": 29,
+          "texto": "Dado pessoal sensível pode ser tratado sem consentimento do titular quando indispensável ao cumprimento de obrigação legal ou regulatória pelo controlador.",
+          "resposta": "C",
+          "comentario": "Art. 11, II, \"a\": sensível sem consentimento quando indispensável a obrigação legal/regulatória."
+        },
+        {
+          "n": 30,
+          "texto": "O legítimo interesse do controlador é base legal suficiente para o tratamento de dados pessoais sensíveis, desde que haja balanceamento documentado.",
+          "resposta": "E",
+          "comentario": "Legítimo interesse não está entre as bases do art. 11 para dados sensíveis. Correção: exige-se consentimento específico e destacado ou hipótese do art. 11, II."
+        },
+        {
+          "n": 31,
+          "texto": "A garantia da prevenção à fraude e à segurança do titular, nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, é hipótese de tratamento de dado sensível sem consentimento, quando indispensável.",
+          "resposta": "C",
+          "comentario": "Art. 11, II, \"g\": prevenção à fraude e segurança do titular em identificação/autenticação de cadastro eletrônico."
+        },
+        {
+          "n": 32,
+          "texto": "Operadora de plano privado de assistência à saúde pode tratar dados de saúde de beneficiários para seleção de riscos na contratação, desde que obtenha consentimento específico e destacado.",
+          "resposta": "E",
+          "comentario": "É vedado à operadora de plano privado de saúde tratar dados de saúde para seleção de riscos ou exclusão de beneficiários (art. 11, § 5º). Correção: consentimento não afasta a vedação."
+        },
+        {
+          "n": 33,
+          "texto": "O tratamento de dados pessoais de crianças deve ser realizado com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal, ressalvadas as exceções legais.",
+          "resposta": "C",
+          "comentario": "Art. 14, § 1º: consentimento específico e em destaque de pelo menos um dos pais ou responsável legal, ressalvadas exceções."
+        },
+        {
+          "n": 34,
+          "texto": "A LGPD exige, em qualquer hipótese, o consentimento conjunto de ambos os pais para o tratamento de dados pessoais de criança, sendo inválido o consentimento de apenas um deles ou do responsável legal.",
+          "resposta": "E",
+          "comentario": "Basta pelo menos um dos pais ou o responsável legal (art. 14, § 1º). Correção: não se exige consentimento conjunto de ambos."
+        },
+        {
+          "n": 35,
+          "texto": "É vedado ao controlador condicionar a participação de criança em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade.",
+          "resposta": "C",
+          "comentario": "Art. 14, § 4º veda condicionar participação de criança ao fornecimento de dados além do estritamente necessário."
+        },
+        {
+          "n": 36,
+          "texto": "Dado pessoal sensível somente pode ser tratado com consentimento específico e destacado do titular, não havendo hipótese legal de tratamento sem consentimento.",
+          "resposta": "E",
+          "comentario": "Art. 11, II prevê hipóteses de tratamento de sensível sem consentimento, quando indispensável. Correção: consentimento específico e destacado é uma via, não a única."
+        }
+      ]
+    },
+    {
+      "titulo": "Direitos do titular",
+      "questoes": [
+        {
+          "n": 37,
+          "texto": "A confirmação da existência de tratamento ou o acesso aos dados deve ser providenciado, mediante requisição do titular, em formato simplificado e imediatamente, ou por declaração clara e completa no prazo de até quinze dias contados do requerimento.",
+          "resposta": "C",
+          "comentario": "Art. 19: simplificado, imediatamente; declaração clara e completa em até 15 dias do requerimento."
+        },
+        {
+          "n": 38,
+          "texto": "Mesmo quando o titular pede confirmação ou acesso em formato simplificado, o controlador tem sempre o prazo de quinze dias para responder, pois esse é o prazo único previsto na LGPD.",
+          "resposta": "E",
+          "comentario": "Formato simplificado é imediato (art. 19, I); 15 dias é o prazo da declaração completa. Correção: não há prazo único."
+        },
+        {
+          "n": 39,
+          "texto": "O titular tem direito à correção de dados incompletos, inexatos ou desatualizados tratados pelo controlador.",
+          "resposta": "C",
+          "comentario": "Direito de correção previsto no art. 18, III."
+        },
+        {
+          "n": 40,
+          "texto": "O direito à portabilidade abrange também os dados que já tenham sido anonimizados pelo controlador, que devem ser entregues ao novo fornecedor.",
+          "resposta": "E",
+          "comentario": "Portabilidade não inclui dados já anonimizados (art. 18, § 7º). Correção: anonimizados ficam fora da portabilidade."
+        },
+        {
+          "n": 41,
+          "texto": "O titular pode obter a eliminação dos dados pessoais tratados com o seu consentimento, ressalvadas as hipóteses legais de conservação dos dados.",
+          "resposta": "C",
+          "comentario": "Art. 18, VI, ressalvadas hipóteses de conservação do art. 16."
+        },
+        {
+          "n": 42,
+          "texto": "O exercício dos direitos do titular perante o controlador depende do pagamento de taxa proporcional ao volume de dados tratados.",
+          "resposta": "E",
+          "comentario": "Direitos do art. 18 são exercidos gratuitamente (art. 18, § 5º). Correção: não cabe taxa do controlador."
+        },
+        {
+          "n": 43,
+          "texto": "O titular pode opor-se a tratamento realizado com fundamento em hipótese de dispensa de consentimento, em caso de descumprimento do disposto na LGPD.",
+          "resposta": "C",
+          "comentario": "Direito de oposição do art. 18, § 2º, em caso de descumprimento da LGPD."
+        },
+        {
+          "n": 44,
+          "texto": "A revisão de decisões automatizadas prevista na LGPD alcança apenas decisões que definam perfil de crédito, excluídas as que definam perfil de consumo ou aspectos da personalidade.",
+          "resposta": "E",
+          "comentario": "Art. 20 abrange perfil pessoal, profissional, de consumo e de crédito e aspectos da personalidade. Correção: não se limita a crédito."
+        },
+        {
+          "n": 45,
+          "texto": "O titular tem direito a obter informação das entidades públicas e privadas com as quais o controlador realizou uso compartilhado de seus dados.",
+          "resposta": "C",
+          "comentario": "Direito à informação sobre uso compartilhado (art. 18, VII)."
+        },
+        {
+          "n": 46,
+          "texto": "Contra o controlador que descumpre a LGPD, o titular somente pode recorrer ao Poder Judiciário, sendo vedada petição à ANPD sobre o tratamento de seus dados.",
+          "resposta": "E",
+          "comentario": "Titular pode peticionar contra o controlador perante a ANPD (art. 18, § 1º), além de ir a juízo. Correção: via administrativa é permitida."
+        },
+        {
+          "n": 47,
+          "texto": "Corrigidos ou eliminados dados a pedido do titular, o controlador deve informar de forma imediata os agentes de tratamento com quem realizou uso compartilhado para que repitam o procedimento, salvo impossibilidade ou esforço desproporcional.",
+          "resposta": "C",
+          "comentario": "Art. 18, § 6º: comunicação imediata aos agentes do uso compartilhado, salvo impossibilidade ou esforço desproporcional."
+        },
+        {
+          "n": 48,
+          "texto": "A informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa não integra os direitos do titular, mas mera faculdade do controlador.",
+          "resposta": "E",
+          "comentario": "Informação sobre não consentir e consequências da negativa é direito do titular (art. 18, VIII). Correção: não é mera faculdade do controlador."
+        }
+      ]
+    },
+    {
+      "titulo": "Agentes de tratamento, encarregado e responsabilidade",
+      "questoes": [
+        {
+          "n": 49,
+          "texto": "Controlador é quem toma as decisões sobre o tratamento de dados pessoais; operador é quem realiza o tratamento em nome do controlador.",
+          "resposta": "C",
+          "comentario": "Definições do art. 5º, VI (controlador decide) e VII (operador trata em nome do controlador)."
+        },
+        {
+          "n": 50,
+          "texto": "Operador é o agente a quem competem as decisões sobre as finalidades e os meios essenciais do tratamento, cabendo ao controlador apenas executar suas instruções.",
+          "resposta": "E",
+          "comentario": "Quem decide finalidades/meios é o controlador; operador segue instruções (arts. 5º e 39). Correção: papéis invertidos no item."
+        },
+        {
+          "n": 51,
+          "texto": "O encarregado atua como canal de comunicação entre o controlador, os titulares e a ANPD, devendo sua identidade e suas informações de contato ser divulgadas publicamente, de forma clara e objetiva.",
+          "resposta": "C",
+          "comentario": "Encarregado é canal de comunicação e seu contato é divulgado publicamente (arts. 5º, VIII e 41, § 1º)."
+        },
+        {
+          "n": 52,
+          "texto": "A LGPD exige que o encarregado seja empregado do controlador e possua formação jurídica específica para o exercício da função.",
+          "resposta": "E",
+          "comentario": "A LGPD não exige vínculo empregatício nem formação jurídica do encarregado; pode ser externo. Correção: exige-se indicação e divulgação de identidade/contato."
+        },
+        {
+          "n": 53,
+          "texto": "O operador responde solidariamente pelos danos causados pelo tratamento quando descumprir as obrigações da LGPD ou não seguir as instruções lícitas do controlador.",
+          "resposta": "C",
+          "comentario": "Art. 42, § 1º, I: operador responde solidariamente se descumprir a LGPD ou instruções lícitas do controlador."
+        },
+        {
+          "n": 54,
+          "texto": "Controladores diretamente envolvidos no tratamento que causar dano ao titular nunca respondem solidariamente entre si, cabendo a cada um apenas a parcela que individualmente causou.",
+          "resposta": "E",
+          "comentario": "Controladores diretamente envolvidos respondem solidariamente (art. 42, § 1º, II). Correção: solidariedade é a regra nessa hipótese, ressalvado regresso."
+        },
+        {
+          "n": 55,
+          "texto": "Controlador e operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseadas no legítimo interesse.",
+          "resposta": "C",
+          "comentario": "Dever de registro das operações do art. 37, especialmente sob legítimo interesse."
+        },
+        {
+          "n": 56,
+          "texto": "A ANPD não pode determinar a elaboração de relatório de impacto à proteção de dados pessoais quando o tratamento envolver dados sensíveis, em razão do sigilo desses dados.",
+          "resposta": "E",
+          "comentario": "ANPD pode determinar RIPD inclusive de dados sensíveis (art. 38), observados segredos. Correção: sensibilidade reforça, não afasta, o relatório."
+        },
+        {
+          "n": 57,
+          "texto": "Não haverá responsabilidade do agente de tratamento quando ele provar que o dano decorre de culpa exclusiva do titular dos dados ou de terceiros.",
+          "resposta": "C",
+          "comentario": "Excludente de responsabilidade do art. 43, III."
+        },
+        {
+          "n": 58,
+          "texto": "O empregado que trata dados pessoais no exercício de suas funções, sob o poder diretivo da empresa controladora, é, por si só, controlador autônomo desse tratamento.",
+          "resposta": "E",
+          "comentario": "Empregado subordinado atua sob poder diretivo do controlador, não como controlador autônomo. Correção: controlador é a empresa que decide o tratamento."
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança, governança e comunicação de incidentes",
+      "questoes": [
+        {
+          "n": 59,
+          "texto": "As medidas de segurança devem ser observadas desde a fase de concepção do produto ou do serviço até a sua execução.",
+          "resposta": "C",
+          "comentario": "Art. 46, § 2º: medidas de segurança desde a concepção até a execução (privacidade por desenho)."
+        },
+        {
+          "n": 60,
+          "texto": "O dever de garantir a segurança da informação cessa com o término do tratamento, não alcançando quem interveio em alguma de suas fases após esse momento.",
+          "resposta": "E",
+          "comentario": "Sigilo e segurança devem ser garantidos mesmo após o término do tratamento (art. 47). Correção: dever persiste."
+        },
+        {
+          "n": 61,
+          "texto": "O controlador deve comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares.",
+          "resposta": "C",
+          "comentario": "Art. 48: incidente com risco ou dano relevante deve ser comunicado à ANPD e ao titular."
+        },
+        {
+          "n": 62,
+          "texto": "Pelo regulamento da ANPD, o incidente comunicável deve ser informado em setenta e duas horas corridas contadas da ocorrência do evento, ainda que o controlador só depois saiba que dados pessoais foram afetados.",
+          "resposta": "E",
+          "comentario": "Regulamento (Resolução CD/ANPD nº 15/2024) fixa 3 dias úteis contados do conhecimento de que o incidente afetou dados pessoais. Correção: não são 72 horas corridas da ocorrência."
+        },
+        {
+          "n": 63,
+          "texto": "Se faltarem informações no momento da comunicação do incidente à ANPD, ela pode ser complementada de forma fundamentada no prazo regulamentar de até vinte dias úteis contados da comunicação.",
+          "resposta": "C",
+          "comentario": "Complementação fundamentada em até 20 dias úteis da comunicação, conforme o regulamento de incidentes."
+        },
+        {
+          "n": 64,
+          "texto": "Todo incidente de segurança, ainda que sem possibilidade de risco ou dano relevante aos titulares, deve ser comunicado à ANPD e a todos os titulares.",
+          "resposta": "E",
+          "comentario": "Só é comunicável o incidente que possa acarretar risco ou dano relevante (art. 48). Correção: os demais devem ser registrados, não necessariamente comunicados."
+        },
+        {
+          "n": 65,
+          "texto": "O controlador deve manter registro dos incidentes de segurança por no mínimo cinco anos, inclusive daqueles que não foram comunicados à ANPD por não apresentarem risco ou dano relevante.",
+          "resposta": "C",
+          "comentario": "Regulamento de incidentes exige registro por no mínimo 5 anos, inclusive do incidente não comunicado."
+        },
+        {
+          "n": 66,
+          "texto": "Detectado incidente pelo operador, é ele, e não o controlador, quem tem a obrigação legal de comunicar o fato à ANPD e aos titulares.",
+          "resposta": "E",
+          "comentario": "A obrigação legal de comunicar ANPD e titulares é do controlador (art. 48); operador deve informá-lo. Correção: operador não substitui o controlador nessa comunicação."
+        },
+        {
+          "n": 67,
+          "texto": "Verificada a gravidade do incidente, a ANPD pode determinar ao controlador a ampla divulgação do fato em meios de comunicação e a adoção de medidas para reverter ou mitigar seus efeitos, se necessário para salvaguardar direitos dos titulares.",
+          "resposta": "C",
+          "comentario": "Art. 48, § 2º autoriza a ANPD a determinar divulgação ampla e medidas de reversão/mitigação."
+        },
+        {
+          "n": 68,
+          "texto": "A adoção de política de boas práticas e governança é irrelevante para a aplicação de sanções administrativas pela ANPD, não figurando entre os critérios legais de dosimetria.",
+          "resposta": "E",
+          "comentario": "Política de boas práticas e governança é critério expresso de dosimetria (art. 52, § 1º, IX). Correção: sua adoção pode atenuar a sanção."
+        }
+      ]
+    },
+    {
+      "titulo": "Transferência internacional de dados",
+      "questoes": [
+        {
+          "n": 69,
+          "texto": "A transferência internacional de dados pessoais somente é permitida nas hipóteses previstas na LGPD, não bastando a conveniência operacional do controlador.",
+          "resposta": "C",
+          "comentario": "Art. 33: transferência internacional somente nas hipóteses legais listadas."
+        },
+        {
+          "n": 70,
+          "texto": "O simples armazenamento de dados pessoais em servidor localizado no exterior torna o tratamento ilícito, ainda que presente hipótese legal de transferência internacional e garantidos os direitos do titular.",
+          "resposta": "E",
+          "comentario": "Servidor no exterior não é ilícito por si; basta enquadrar a transferência no art. 33 e garantir direitos. Correção: ilicitude depende da ausência de hipótese/garantias."
+        },
+        {
+          "n": 71,
+          "texto": "Cláusulas-padrão contratuais aprovadas pela ANPD podem servir como garantia para a transferência internacional de dados pessoais.",
+          "resposta": "C",
+          "comentario": "Cláusulas-padrão contratuais são garantia prevista no art. 33, II, \"b\", com conteúdo definido pela ANPD."
+        },
+        {
+          "n": 72,
+          "texto": "Para transferir dados ao exterior com base no consentimento, basta consentimento genérico do titular, sem necessidade de destaque nem de informação prévia sobre o caráter internacional da operação.",
+          "resposta": "E",
+          "comentario": "Consentimento para transferência internacional deve ser específico, em destaque e com informação prévia sobre o caráter internacional (art. 33, VIII). Correção: genérico não basta."
+        },
+        {
+          "n": 73,
+          "texto": "É permitida a transferência internacional para país ou organismo internacional que proporcione grau de proteção de dados pessoais adequado ao previsto na LGPD, avaliado pela ANPD.",
+          "resposta": "C",
+          "comentario": "Art. 33, I: transferência para país/organismo com grau adequado de proteção, avaliado pela ANPD (art. 34)."
+        },
+        {
+          "n": 74,
+          "texto": "Enquadrada a transferência internacional em hipótese legal, fica dispensada a existência de base legal para o tratamento dos dados transferidos.",
+          "resposta": "E",
+          "comentario": "Hipótese de transferência não dispensa base legal do tratamento; são requisitos cumulativos. Correção: é preciso base dos arts. 7º/11 e hipótese do art. 33."
+        },
+        {
+          "n": 75,
+          "texto": "A cooperação jurídica internacional entre órgãos públicos de inteligência, de investigação e de persecução, conforme instrumentos de direito internacional, é hipótese de transferência internacional prevista na LGPD.",
+          "resposta": "C",
+          "comentario": "Cooperação jurídica internacional é hipótese do art. 33, III."
+        },
+        {
+          "n": 76,
+          "texto": "Normas corporativas globais de um grupo empresarial autorizam transferência internacional sem qualquer verificação ou aprovação pela ANPD, por serem normas internas da empresa.",
+          "resposta": "E",
+          "comentario": "Normas corporativas globais dependem de verificação/aprovação pela ANPD (arts. 33, II, \"c\" e 35). Correção: não são autoexecutáveis sem crivo da autoridade."
+        }
+      ]
+    },
+    {
+      "titulo": "ANPD e sanções administrativas",
+      "questoes": [
+        {
+          "n": 77,
+          "texto": "A ANPD é autarquia de natureza especial, agência reguladora vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira.",
+          "resposta": "C",
+          "comentario": "Natureza atual da ANPD (art. 55-A, redação da Lei nº 15.352/2026): autarquia especial/agência reguladora vinculada ao MJSP, com autonomia funcional, técnica, decisória, administrativa e financeira."
+        },
+        {
+          "n": 78,
+          "texto": "Atualmente, a ANPD é órgão sem personalidade jurídica própria, subordinado hierarquicamente à Presidência da República.",
+          "resposta": "E",
+          "comentario": "ANPD hoje tem personalidade jurídica própria como autarquia/agência, sem subordinação hierárquica. Correção: vinculação ao ministério não é subordinação."
+        },
+        {
+          "n": 79,
+          "texto": "Compete à ANPD, entre outras atribuições, zelar pela proteção de dados pessoais, fiscalizar o cumprimento da LGPD, aplicar sanções e regulamentar matérias como comunicação de incidentes e transferência internacional.",
+          "resposta": "C",
+          "comentario": "Competências do art. 55-J incluem zelar, fiscalizar, sancionar e regulamentar incidentes e transferência internacional."
+        },
+        {
+          "n": 80,
+          "texto": "A multa simples da LGPD pode chegar a quatro por cento do faturamento mundial do grupo, sem limite máximo por infração.",
+          "resposta": "E",
+          "comentario": "Multa simples é de até 2% do faturamento no Brasil, excluídos tributos, limitada a R$ 50 milhões por infração (art. 52, II). Correção: não é 4% mundial sem teto."
+        },
+        {
+          "n": 81,
+          "texto": "A multa simples prevista na LGPD é de até dois por cento do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitada a cinquenta milhões de reais por infração.",
+          "resposta": "C",
+          "comentario": "Reproduz o art. 52, II: 2%, Brasil, último exercício, excluídos tributos, teto de R$ 50 milhões por infração."
+        },
+        {
+          "n": 82,
+          "texto": "O teto de cinquenta milhões de reais da multa simples da LGPD é limite global por processo administrativo, ainda que nele sejam apuradas várias infrações distintas.",
+          "resposta": "E",
+          "comentario": "O teto é por infração, não por processo (art. 52, II). Correção: várias infrações podem gerar tetos distintos, observada a dosimetria."
+        },
+        {
+          "n": 83,
+          "texto": "A publicização da infração, como sanção administrativa, somente ocorre após a infração ter sido devidamente apurada e confirmada a sua ocorrência.",
+          "resposta": "C",
+          "comentario": "Publicização só após apuração e confirmação da infração (art. 52, IV)."
+        },
+        {
+          "n": 84,
+          "texto": "As sanções administrativas da LGPD podem ser aplicadas de imediato, sem procedimento administrativo que possibilite a ampla defesa do agente de tratamento.",
+          "resposta": "E",
+          "comentario": "Sanções exigem procedimento administrativo com ampla defesa (art. 52, § 1º). Correção: não há aplicação imediata sem defesa."
+        },
+        {
+          "n": 85,
+          "texto": "A suspensão parcial do funcionamento do banco de dados a que se refere a infração pode durar, no máximo, seis meses, prorrogável por igual período, até a regularização da atividade pelo controlador.",
+          "resposta": "C",
+          "comentario": "Suspensão parcial do banco de dados: máximo de 6 meses, prorrogável por igual período (art. 52, X)."
+        },
+        {
+          "n": 86,
+          "texto": "Órgão público que violar a LGPD está sujeito à multa simples de até dois por cento do faturamento, nos mesmos termos aplicáveis às pessoas jurídicas de direito privado.",
+          "resposta": "E",
+          "comentario": "A órgãos públicos não se aplica multa; cabem apenas os incisos I, IV, V, VI, X, XI e XII do art. 52 (§ 3º). Correção: multa é para agentes privados."
+        }
+      ]
+    },
+    {
+      "titulo": "Marco Civil da Internet e obrigações das plataformas digitais",
+      "questoes": [
+        {
+          "n": 87,
+          "texto": "Pelo princípio da neutralidade de rede, o responsável pela transmissão, comutação ou roteamento deve tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+          "resposta": "C",
+          "comentario": "Neutralidade de rede do art. 9º do MCI: tratamento isonômico de pacotes, sem distinção por conteúdo, origem/destino, serviço, terminal ou aplicação."
+        },
+        {
+          "n": 88,
+          "texto": "A neutralidade de rede permite ao provedor de conexão discriminar ou degradar tráfego conforme o conteúdo acessado pelo usuário, como regra geral de gestão da rede.",
+          "resposta": "E",
+          "comentario": "Discriminação/degradação só é admitida por requisitos técnicos indispensáveis ou priorização de emergência, com transparência (art. 9º, § 1º). Correção: não é regra geral de gestão."
+        },
+        {
+          "n": 89,
+          "texto": "O provedor de conexão deve manter os registros de conexão, sob sigilo, em ambiente controlado e seguro, pelo prazo de um ano.",
+          "resposta": "C",
+          "comentario": "Registros de conexão: guarda por 1 ano, sob sigilo, em ambiente controlado e seguro (art. 13 MCI)."
+        },
+        {
+          "n": 90,
+          "texto": "Os registros de acesso a aplicações de internet devem ser guardados pelo provedor de aplicações por um ano, e os registros de conexão, pelo provedor de conexão, por seis meses.",
+          "resposta": "E",
+          "comentario": "Prazos invertidos: conexão, 1 ano (art. 13); acesso a aplicações, 6 meses (art. 15). Correção: aplicação guarda por menos tempo."
+        },
+        {
+          "n": 91,
+          "texto": "O provedor de conexão à internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+          "resposta": "C",
+          "comentario": "Art. 18 MCI: provedor de conexão não responde civilmente por conteúdo gerado por terceiros."
+        },
+        {
+          "n": 92,
+          "texto": "Após a decisão do STF sobre o art. 19 do Marco Civil da Internet, permanece como regra geral que o provedor de aplicações somente responde por conteúdo ilícito de terceiros após o descumprimento de ordem judicial específica de remoção.",
+          "resposta": "E",
+          "comentario": "STF (Temas 987/533) declarou o art. 19 parcialmente inconstitucional; regra geral passou ao modelo de notificação para crime/ato ilícito. Correção: ordem judicial não é mais requisito geral."
+        },
+        {
+          "n": 93,
+          "texto": "Nos crimes contra a honra, a responsabilização civil do provedor de aplicações continua a depender de ordem judicial, sem prejuízo de a plataforma remover o conteúdo após notificação extrajudicial.",
+          "resposta": "C",
+          "comentario": "Crimes contra a honra mantêm ordem judicial para responsabilização, sem prejuízo de remoção voluntária após notificação extrajudicial, conforme a tese do STF."
+        },
+        {
+          "n": 94,
+          "texto": "Na tese firmada pelo STF sobre a responsabilidade de plataformas por conteúdo de terceiros, foi adotada a responsabilidade objetiva do provedor pelo simples fato de hospedar o conteúdo ilícito.",
+          "resposta": "E",
+          "comentario": "A tese do STF afasta a responsabilidade objetiva; responde-se por omissão/negligência própria. Correção: hospedar, por si, não gera dever de indenizar."
+        },
+        {
+          "n": 95,
+          "texto": "Em anúncios e impulsionamentos pagos de conteúdo ilícito, presume-se a responsabilidade do provedor de aplicações, que pode afastá-la comprovando atuação diligente e em tempo razoável.",
+          "resposta": "C",
+          "comentario": "Anúncios/impulsionamentos pagos geram presunção de responsabilidade, afastável por prova de diligência em tempo razoável."
+        },
+        {
+          "n": 96,
+          "texto": "Para e-mail e mensageria privada, nas comunicações interpessoais, a tese do STF afastou a aplicação do art. 19 do Marco Civil, passando a bastar a notificação extrajudicial para a responsabilização do provedor.",
+          "resposta": "E",
+          "comentario": "E-mail, mensageria privada e reuniões fechadas mantêm o art. 19 nas comunicações interpessoais. Correção: nessas hipóteses, ordem judicial continua exigida para responsabilizar."
+        },
+        {
+          "n": 97,
+          "texto": "Na divulgação não autorizada de material com cenas de nudez ou atos sexuais de caráter privado, o provedor de aplicações responde subsidiariamente se, após notificação do participante ou de seu representante legal, não promover com diligência a indisponibilização do conteúdo.",
+          "resposta": "C",
+          "comentario": "Art. 21 MCI: nudez/atos sexuais privados sem autorização geram responsabilidade subsidiária se, notificado, o provedor não indisponibilizar com diligência."
+        },
+        {
+          "n": 98,
+          "texto": "Autoridades administrativas podem obter, sem ordem judicial, quaisquer registros de conexão e de acesso a aplicações, inclusive para identificar usuários, por se tratar de dados de guarda obrigatória.",
+          "resposta": "E",
+          "comentario": "Registros de conexão/acesso exigem, em regra, ordem judicial para disponibilização (art. 10, § 1º MCI). Correção: guarda obrigatória não é acesso livre."
+        },
+        {
+          "n": 99,
+          "texto": "Dados cadastrais, como filiação, endereço e qualificação pessoal, podem ser requisitados por autoridades administrativas que detenham competência legal para a requisição, independentemente de ordem judicial.",
+          "resposta": "C",
+          "comentario": "Dados cadastrais podem ser requisitados por autoridade administrativa com competência legal, sem ordem judicial (art. 10, § 3º MCI)."
+        },
+        {
+          "n": 100,
+          "texto": "A multa prevista no Marco Civil da Internet para infrações às suas normas de guarda e privacidade é de até dois por cento do faturamento, no mesmo percentual da multa simples da LGPD.",
+          "resposta": "E",
+          "comentario": "Multa do MCI é de até 10% do faturamento do grupo econômico no Brasil, excluídos tributos (art. 12, II). Correção: 2% é o percentual da LGPD."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3066 @@
+{
+  "prova": "2027-04-18",
+  "inicio": "2026-12-28",
+  "fim": "2027-04-09",
+  "dias": [
+    {
+      "data": "2026-12-28",
+      "diaSemana": "Segunda",
+      "semana": 1,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos, âmbito, definições e princípios"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 6,
+            "quantidade": 6
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Interpretação de textos"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 10,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "diaSemana": "Terça",
+      "semana": 1,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "Conceitos e SGBD"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 10,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Organização administrativa"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 12,
+            "quantidade": 12
+          }
+        }
+      ]
+    },
+    {
+      "data": "2026-12-30",
+      "diaSemana": "Quarta",
+      "semana": 1,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Conceitos, tríade CID e princípios"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 6,
+            "quantidade": 6
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos, princípios, objetivos e definições do Marco Civil"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 12,
+            "quantidade": 12
+          }
+        }
+      ]
+    },
+    {
+      "data": "2026-12-31",
+      "diaSemana": "Quinta",
+      "semana": 1,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos e topologias"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 10,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Estrutura do texto dissertativo-argumentativo (1–20)"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 13,
+            "quantidade": 13
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-01-01",
+      "diaSemana": "Sexta",
+      "semana": 1,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos da computação"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 8,
+            "quantidade": 8
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Banco de dados, BI e dados"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 25,
+            "quantidade": 25
+          },
+          "observacao": "Simulado misto/revisão dos pontos fracos da semana; faixa indicada é a do material do Passo Estratégico."
+        }
+      ],
+      "observacao": "feriado (Ano-Novo) — bloco opcional/reposição"
+    },
+    {
+      "data": "2027-01-04",
+      "diaSemana": "Segunda",
+      "semana": 2,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Lógica de programação e algoritmos"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 10,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Regulação: conceito e fundamentos"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 15,
+            "quantidade": 15
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-05",
+      "diaSemana": "Terça",
+      "semana": 2,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos de inteligência artificial"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 15,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Elementos constitutivos e funções da linguagem; textualidade"
+          ],
+          "questoes": {
+            "inicio": 11,
+            "fim": 18,
+            "quantidade": 8
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-06",
+      "diaSemana": "Quarta",
+      "semana": 2,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos, âmbito, definições e princípios"
+          ],
+          "questoes": {
+            "inicio": 7,
+            "fim": 12,
+            "quantidade": 6
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 13,
+            "quantidade": 13
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-07",
+      "diaSemana": "Quinta",
+      "semana": 2,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Conceitos, tríade CID e princípios"
+          ],
+          "questoes": {
+            "inicio": 7,
+            "fim": 10,
+            "quantidade": 4
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "08-etica-publica",
+          "nomeAtlas": "Ética Pública",
+          "tipo": "conteudo",
+          "secoes": [
+            "Princípios, regras deontológicas e âmbito do Código",
+            "Deveres fundamentais do servidor público"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 25,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-08",
+      "diaSemana": "Sexta",
+      "semana": 2,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "Modelagem e modelo relacional"
+          ],
+          "questoes": {
+            "inicio": 11,
+            "fim": 17,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "11-criancas-adolescentes-digital",
+          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos, âmbito de aplicação e direitos",
+            "Deveres das plataformas, privacidade por padrão e supervisão parental"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 25,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-11",
+      "diaSemana": "Segunda",
+      "semana": 3,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Modelos OSI e TCP/IP"
+          ],
+          "questoes": {
+            "inicio": 11,
+            "fim": 17,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Atos administrativos"
+          ],
+          "questoes": {
+            "inicio": 13,
+            "fim": 24,
+            "quantidade": 12
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-12",
+      "diaSemana": "Terça",
+      "semana": 3,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Fundamentos da computação"
+          ],
+          "questoes": {
+            "inicio": 9,
+            "fim": 15,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Direitos dos usuários, privacidade e dados pessoais"
+          ],
+          "questoes": {
+            "inicio": 13,
+            "fim": 28,
+            "quantidade": 16
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-13",
+      "diaSemana": "Quarta",
+      "semana": 3,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Estruturas de dados"
+          ],
+          "questoes": {
+            "inicio": 11,
+            "fim": 17,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Sintaxe"
+          ],
+          "questoes": {
+            "inicio": 19,
+            "fim": 25,
+            "quantidade": 7
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-14",
+      "diaSemana": "Quinta",
+      "semana": 3,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Bases legais, consentimento e legítimo interesse"
+          ],
+          "questoes": {
+            "inicio": 13,
+            "fim": 19,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Aprendizado de máquina: paradigmas e processo"
+          ],
+          "questoes": {
+            "inicio": 16,
+            "fim": 25,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-15",
+      "diaSemana": "Sexta",
+      "semana": 3,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Gestão de riscos"
+          ],
+          "questoes": {
+            "inicio": 11,
+            "fim": 20,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Estrutura do texto dissertativo-argumentativo (1–20)",
+            "Critérios de correção (21–40)"
+          ],
+          "questoes": {
+            "inicio": 14,
+            "fim": 25,
+            "quantidade": 12
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-01-18",
+      "diaSemana": "Segunda",
+      "semana": 4,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "Modelagem e modelo relacional"
+          ],
+          "questoes": {
+            "inicio": 18,
+            "fim": 24,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Falhas de mercado"
+          ],
+          "questoes": {
+            "inicio": 16,
+            "fim": 25,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-19",
+      "diaSemana": "Terça",
+      "semana": 4,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
+            "Marco Civil da Internet"
+          ],
+          "questoes": {
+            "inicio": 14,
+            "fim": 25,
+            "quantidade": 12
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Estruturas de dados"
+          ],
+          "questoes": {
+            "inicio": 18,
+            "fim": 22,
+            "quantidade": 5
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-20",
+      "diaSemana": "Quarta",
+      "semana": 4,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Arquitetura de computadores"
+          ],
+          "questoes": {
+            "inicio": 16,
+            "fim": 25,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Bases legais, consentimento e legítimo interesse"
+          ],
+          "questoes": {
+            "inicio": 20,
+            "fim": 26,
+            "quantidade": 7
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-21",
+      "diaSemana": "Quinta",
+      "semana": 4,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Modelos OSI e TCP/IP"
+          ],
+          "questoes": {
+            "inicio": 18,
+            "fim": 25,
+            "quantidade": 8
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "05-computacao-forense",
+          "nomeAtlas": "Computação Forense",
+          "tipo": "conteudo",
+          "secoes": [
+            "1. Fundamentos e cadeia de custódia",
+            "2. Aquisição e preservação de evidências digitais"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 25,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-22",
+      "diaSemana": "Sexta",
+      "semana": 4,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "ISO/IEC 27001 e 27002 — SGSI"
+          ],
+          "questoes": {
+            "inicio": 21,
+            "fim": 25,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "07-engenharia-de-software-apis-rest",
+          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "tipo": "conteudo",
+          "secoes": [
+            "Princípios e restrições do REST",
+            "Recursos, URIs e representações"
+          ],
+          "questoes": {
+            "inicio": 1,
+            "fim": 25,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-25",
+      "diaSemana": "Segunda",
+      "semana": 5,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Dados sensíveis, crianças e adolescentes"
+          ],
+          "questoes": {
+            "inicio": 27,
+            "fim": 31,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Sintaxe"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 32,
+            "quantidade": 7
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-26",
+      "diaSemana": "Terça",
+      "semana": 5,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "SQL"
+          ],
+          "questoes": {
+            "inicio": 25,
+            "fim": 33,
+            "quantidade": 9
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Poderes administrativos"
+          ],
+          "questoes": {
+            "inicio": 25,
+            "fim": 35,
+            "quantidade": 11
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-27",
+      "diaSemana": "Quarta",
+      "semana": 5,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "ISO/IEC 27001 e 27002 — SGSI"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 30,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Neutralidade de rede"
+          ],
+          "questoes": {
+            "inicio": 29,
+            "fim": 38,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-01-28",
+      "diaSemana": "Quinta",
+      "semana": 5,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Equipamentos de rede"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 35,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Critérios de correção (21–40)"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 40,
+            "quantidade": 15
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-01-29",
+      "diaSemana": "Sexta",
+      "semana": 5,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Arquitetura de computadores"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 35,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Desenvolvimento de software",
+            "Redes de computadores"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 50,
+            "quantidade": 25
+          },
+          "observacao": "Simulado misto/revisão dos pontos fracos da semana; faixa indicada é a do material do Passo Estratégico."
+        }
+      ]
+    },
+    {
+      "data": "2027-02-01",
+      "diaSemana": "Segunda",
+      "semana": 6,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Programação orientada a objetos"
+          ],
+          "questoes": {
+            "inicio": 23,
+            "fim": 34,
+            "quantidade": 12
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Falhas de mercado"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 35,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-02",
+      "diaSemana": "Terça",
+      "semana": 6,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Aprendizado de máquina: paradigmas e processo"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 35,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Pontuação"
+          ],
+          "questoes": {
+            "inicio": 33,
+            "fim": 42,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-03",
+      "diaSemana": "Quarta",
+      "semana": 6,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Dados sensíveis, crianças e adolescentes"
+          ],
+          "questoes": {
+            "inicio": 32,
+            "fim": 36,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Marco Civil da Internet"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 35,
+            "quantidade": 10
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-04",
+      "diaSemana": "Quinta",
+      "semana": 6,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Criptografia, hash, assinatura, PKI e TLS"
+          ],
+          "questoes": {
+            "inicio": 31,
+            "fim": 38,
+            "quantidade": 8
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "08-etica-publica",
+          "nomeAtlas": "Ética Pública",
+          "tipo": "conteudo",
+          "secoes": [
+            "Deveres fundamentais do servidor público",
+            "Vedações ao servidor público"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 50,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-05",
+      "diaSemana": "Sexta",
+      "semana": 6,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "SQL"
+          ],
+          "questoes": {
+            "inicio": 34,
+            "fim": 42,
+            "quantidade": 9
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "11-criancas-adolescentes-digital",
+          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "tipo": "conteudo",
+          "secoes": [
+            "Deveres das plataformas, privacidade por padrão e supervisão parental",
+            "Verificação e aferição de idade"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 50,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-08",
+      "diaSemana": "Segunda",
+      "semana": 7,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Protocolos de transporte e de suporte"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 45,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Processo administrativo (Lei nº 9.784/1999)",
+            "Agentes públicos (Lei nº 8.112/1990)"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 50,
+            "quantidade": 15
+          }
+        }
+      ],
+      "observacao": "feriado (Carnaval) — bloco opcional/reposição"
+    },
+    {
+      "data": "2027-02-09",
+      "diaSemana": "Terça",
+      "semana": 7,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 42,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Registros de conexão e de acesso, dados cadastrais e guarda"
+          ],
+          "questoes": {
+            "inicio": 39,
+            "fim": 50,
+            "quantidade": 12
+          }
+        }
+      ],
+      "observacao": "feriado (Carnaval) — bloco opcional/reposição"
+    },
+    {
+      "data": "2027-02-10",
+      "diaSemana": "Quarta",
+      "semana": 7,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Linguagens de programação: Java e Python"
+          ],
+          "questoes": {
+            "inicio": 35,
+            "fim": 44,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Classes de palavras — pronomes"
+          ],
+          "questoes": {
+            "inicio": 43,
+            "fim": 50,
+            "quantidade": 8
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-11",
+      "diaSemana": "Quinta",
+      "semana": 7,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Direitos do titular"
+          ],
+          "questoes": {
+            "inicio": 37,
+            "fim": 44,
+            "quantidade": 8
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Generalização, sobreajuste e métricas de avaliação"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 50,
+            "quantidade": 15
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-12",
+      "diaSemana": "Sexta",
+      "semana": 7,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Criptografia, hash, assinatura, PKI e TLS"
+          ],
+          "questoes": {
+            "inicio": 39,
+            "fim": 45,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Técnica de redação e argumentação (41–65)"
+          ],
+          "questoes": {
+            "inicio": 41,
+            "fim": 50,
+            "quantidade": 10
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-02-15",
+      "diaSemana": "Segunda",
+      "semana": 8,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "SQL"
+          ],
+          "questoes": {
+            "inicio": 43,
+            "fim": 49,
+            "quantidade": 7
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Modelos de regulação"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 50,
+            "quantidade": 15
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-16",
+      "diaSemana": "Terça",
+      "semana": 8,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "COBIT 2019"
+          ],
+          "questoes": {
+            "inicio": 36,
+            "fim": 50,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Desenvolvimento web: HTML, CSS e JavaScript"
+          ],
+          "questoes": {
+            "inicio": 45,
+            "fim": 50,
+            "quantidade": 6
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-17",
+      "diaSemana": "Quarta",
+      "semana": 8,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização"
+          ],
+          "questoes": {
+            "inicio": 43,
+            "fim": 50,
+            "quantidade": 8
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Direitos do titular"
+          ],
+          "questoes": {
+            "inicio": 45,
+            "fim": 48,
+            "quantidade": 4
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-18",
+      "diaSemana": "Quinta",
+      "semana": 8,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "IP, endereçamento e roteamento"
+          ],
+          "questoes": {
+            "inicio": 46,
+            "fim": 50,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "05-computacao-forense",
+          "nomeAtlas": "Computação Forense",
+          "tipo": "conteudo",
+          "secoes": [
+            "2. Aquisição e preservação de evidências digitais",
+            "3. Análise forense de arquivos e artefatos"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 50,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-19",
+      "diaSemana": "Sexta",
+      "semana": 8,
+      "fase": 1,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Autenticação e controle de acesso"
+          ],
+          "questoes": {
+            "inicio": 46,
+            "fim": 50,
+            "quantidade": 5
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "07-engenharia-de-software-apis-rest",
+          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "tipo": "conteudo",
+          "secoes": [
+            "Métodos HTTP, segurança e idempotência",
+            "Status codes e tratamento de erros"
+          ],
+          "questoes": {
+            "inicio": 26,
+            "fim": 50,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-22",
+      "diaSemana": "Segunda",
+      "semana": 9,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Agentes de tratamento, encarregado e responsabilidade",
+            "Segurança, governança e comunicação de incidentes"
+          ],
+          "questoes": {
+            "inicio": 49,
+            "fim": 63,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Classes de palavras — adjetivos e advérbios",
+            "Classes de palavras — verbos"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 66,
+            "quantidade": 16
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-23",
+      "diaSemana": "Terça",
+      "semana": 9,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "Transações e concorrência",
+            "CSV, XML e JSON"
+          ],
+          "questoes": {
+            "inicio": 50,
+            "fim": 69,
+            "quantidade": 20
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Agentes públicos (Lei nº 8.112/1990)",
+            "Licitações (Lei nº 14.133/2021)",
+            "Contratos administrativos"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 75,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-24",
+      "diaSemana": "Quarta",
+      "semana": 9,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Autenticação e controle de acesso",
+            "Segurança em redes, firewall, IDS/IPS e VPN"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 65,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Registros de conexão e de acesso, dados cadastrais e guarda",
+            "Responsabilidade dos provedores por conteúdo de terceiros",
+            "Requisições judiciais, sanções e atuação do poder público"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 78,
+            "quantidade": 28
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-02-25",
+      "diaSemana": "Quinta",
+      "semana": 9,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "IP, endereçamento e roteamento"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 65,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Técnica de redação e argumentação (41–65)",
+            "Gramática aplicada ao texto (66–85)"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 75,
+            "quantidade": 25
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-02-26",
+      "diaSemana": "Sexta",
+      "semana": 9,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização",
+            "Gerência de memória e sistema de arquivos"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 67,
+            "quantidade": 17
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Redes de computadores",
+            "Segurança da informação",
+            "Sistemas operacionais, infraestrutura e ITIL 4",
+            "Temas atuais: nuvem, blockchain, IA generativa e deep web"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 100,
+            "quantidade": 50
+          },
+          "observacao": "Simulado misto/revisão dos pontos fracos da semana; faixa indicada é a do material do Passo Estratégico."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-01",
+      "diaSemana": "Segunda",
+      "semana": 10,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Desenvolvimento web: HTML, CSS e JavaScript",
+            "Frameworks e bibliotecas",
+            "APIs e serviços web"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 68,
+            "quantidade": 18
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Agências reguladoras: natureza, autonomia, governança e dirigentes",
+            "Lei nº 13.848/2019: processo decisório e controle"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 75,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-02",
+      "diaSemana": "Terça",
+      "semana": 10,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Generalização, sobreajuste e métricas de avaliação",
+            "Redes neurais e aprendizado profundo"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 75,
+            "quantidade": 25
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Semântica",
+            "Ortografia",
+            "Morfologia"
+          ],
+          "questoes": {
+            "inicio": 67,
+            "fim": 85,
+            "quantidade": 19
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-03",
+      "diaSemana": "Quarta",
+      "semana": 10,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Segurança, governança e comunicação de incidentes",
+            "Transferência internacional de dados"
+          ],
+          "questoes": {
+            "inicio": 64,
+            "fim": 76,
+            "quantidade": 13
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "COBIT 2019",
+            "ITIL 4"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 75,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-04",
+      "diaSemana": "Quinta",
+      "semana": 10,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Malware e ataques"
+          ],
+          "questoes": {
+            "inicio": 66,
+            "fim": 75,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "08-etica-publica",
+          "nomeAtlas": "Ética Pública",
+          "tipo": "conteudo",
+          "secoes": [
+            "Vedações ao servidor público",
+            "Comissões de Ética, Sistema de Gestão da Ética e processo",
+            "Responsabilidade, sanções e relação com os regimes disciplinar e de improbidade"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 100,
+            "quantidade": 50
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-05",
+      "diaSemana": "Sexta",
+      "semana": 10,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "BI e Data Warehouse"
+          ],
+          "questoes": {
+            "inicio": 70,
+            "fim": 81,
+            "quantidade": 12
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "11-criancas-adolescentes-digital",
+          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "tipo": "conteudo",
+          "secoes": [
+            "Publicidade, jogos e monetização",
+            "Conteúdos nocivos, reporte, retirada e transparência",
+            "Relação com o ECA e com a LGPD (art. 14)",
+            "Governança, fiscalização e sanções"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 100,
+            "quantidade": 50
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-08",
+      "diaSemana": "Segunda",
+      "semana": 11,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Redes sem fio",
+            "Serviços de rede e protocolos de aplicação"
+          ],
+          "questoes": {
+            "inicio": 66,
+            "fim": 83,
+            "quantidade": 18
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "conteudo",
+          "secoes": [
+            "Contratos administrativos",
+            "Controle da Administração",
+            "Responsabilidade civil do Estado"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 100,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-09",
+      "diaSemana": "Terça",
+      "semana": 11,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Gerência de memória e sistema de arquivos",
+            "Linux"
+          ],
+          "questoes": {
+            "inicio": 68,
+            "fim": 85,
+            "quantidade": 18
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "conteudo",
+          "secoes": [
+            "Regulamento de Comunicação de Incidente de Segurança (ANPD)"
+          ],
+          "questoes": {
+            "inicio": 79,
+            "fim": 100,
+            "quantidade": 22
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-10",
+      "diaSemana": "Quarta",
+      "semana": 11,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Banco de dados aplicado ao desenvolvimento",
+            "Testes de software"
+          ],
+          "questoes": {
+            "inicio": 69,
+            "fim": 84,
+            "quantidade": 16
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "conteudo",
+          "secoes": [
+            "Acentuação gráfica",
+            "Formação de palavras",
+            "Fonética e fonologia"
+          ],
+          "questoes": {
+            "inicio": 86,
+            "fim": 100,
+            "quantidade": 15
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-11",
+      "diaSemana": "Quinta",
+      "semana": 11,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "ANPD e sanções administrativas"
+          ],
+          "questoes": {
+            "inicio": 77,
+            "fim": 86,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "conteudo",
+          "secoes": [
+            "Processamento de linguagem natural e IA generativa",
+            "Riscos, vieses, explicabilidade, privacidade e governança"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 100,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-12",
+      "diaSemana": "Sexta",
+      "semana": 11,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Segurança de aplicações e OWASP Top 10"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 85,
+            "quantidade": 10
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "conteudo",
+          "secoes": [
+            "Gramática aplicada ao texto (66–85)",
+            "Conteúdo dos temas prováveis: proteção de dados, regulação e tecnologia (86–100)"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 100,
+            "quantidade": 25
+          },
+          "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-15",
+      "diaSemana": "Segunda",
+      "semana": 12,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "conteudo",
+          "secoes": [
+            "Big Data e NoSQL",
+            "Mineração de dados e aprendizado de máquina aplicado",
+            "Administração, segurança e otimização"
+          ],
+          "questoes": {
+            "inicio": 82,
+            "fim": 100,
+            "quantidade": 19
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "conteudo",
+          "secoes": [
+            "Lei nº 13.848/2019: processo decisório e controle",
+            "ANPD como agência reguladora"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 100,
+            "quantidade": 25
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-16",
+      "diaSemana": "Terça",
+      "semana": 12,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "conteudo",
+          "secoes": [
+            "Gestão de projetos e PMBOK",
+            "Legislação aplicada à TI e ao setor público"
+          ],
+          "questoes": {
+            "inicio": 76,
+            "fim": 100,
+            "quantidade": 25
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "conteudo",
+          "secoes": [
+            "Git e controle de versão",
+            "DevOps e CI/CD",
+            "Desenvolvimento seguro e qualidade de software"
+          ],
+          "questoes": {
+            "inicio": 85,
+            "fim": 100,
+            "quantidade": 16
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-17",
+      "diaSemana": "Quarta",
+      "semana": 12,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "conteudo",
+          "secoes": [
+            "Windows",
+            "Virtualização e containers"
+          ],
+          "questoes": {
+            "inicio": 86,
+            "fim": 100,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "conteudo",
+          "secoes": [
+            "Marco Civil da Internet e obrigações das plataformas digitais"
+          ],
+          "questoes": {
+            "inicio": 87,
+            "fim": 100,
+            "quantidade": 14
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-18",
+      "diaSemana": "Quinta",
+      "semana": 12,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "conteudo",
+          "secoes": [
+            "Serviços de rede e protocolos de aplicação",
+            "Análise de tráfego",
+            "SDN e virtualização de redes",
+            "Nuvem aplicada a redes",
+            "Gerência de redes",
+            "Segurança em redes (noções)"
+          ],
+          "questoes": {
+            "inicio": 84,
+            "fim": 100,
+            "quantidade": 17
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "05-computacao-forense",
+          "nomeAtlas": "Computação Forense",
+          "tipo": "conteudo",
+          "secoes": [
+            "3. Análise forense de arquivos e artefatos",
+            "4. Análise forense de redes e logs",
+            "5. Análise forense de dispositivos móveis e memória",
+            "6. Laudos, normas, boas práticas e aspectos legais"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 100,
+            "quantidade": 50
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-19",
+      "diaSemana": "Sexta",
+      "semana": 12,
+      "fase": 2,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "conteudo",
+          "secoes": [
+            "Zero Trust e desenvolvimento seguro",
+            "Incidentes, continuidade e privacidade"
+          ],
+          "questoes": {
+            "inicio": 86,
+            "fim": 100,
+            "quantidade": 15
+          }
+        },
+        {
+          "periodo": 2,
+          "slug": "07-engenharia-de-software-apis-rest",
+          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "tipo": "conteudo",
+          "secoes": [
+            "Status codes e tratamento de erros",
+            "Formatos, content negotiation, cache, HATEOAS e paginação",
+            "Autenticação, autorização e segurança",
+            "Versionamento, boas práticas e comparações"
+          ],
+          "questoes": {
+            "inicio": 51,
+            "fim": 100,
+            "quantidade": 50
+          }
+        }
+      ]
+    },
+    {
+      "data": "2027-03-22",
+      "diaSemana": "Segunda",
+      "semana": 13,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos, âmbito, definições e princípios",
+            "Bases legais, consentimento e legítimo interesse",
+            "Dados sensíveis, crianças e adolescentes",
+            "Direitos do titular",
+            "Agentes de tratamento, encarregado e responsabilidade",
+            "Segurança, governança e comunicação de incidentes",
+            "Transferência internacional de dados",
+            "ANPD e sanções administrativas",
+            "Marco Civil da Internet e obrigações das plataformas digitais"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "revisao",
+          "secoes": [
+            "Interpretação de textos",
+            "Elementos constitutivos e funções da linguagem; textualidade",
+            "Sintaxe",
+            "Pontuação",
+            "Classes de palavras — pronomes",
+            "Classes de palavras — adjetivos e advérbios",
+            "Classes de palavras — verbos",
+            "Semântica",
+            "Ortografia",
+            "Morfologia",
+            "Acentuação gráfica",
+            "Formação de palavras",
+            "Fonética e fonologia"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-23",
+      "diaSemana": "Terça",
+      "semana": 13,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "revisao",
+          "secoes": [
+            "Conceitos, tríade CID e princípios",
+            "Gestão de riscos",
+            "ISO/IEC 27001 e 27002 — SGSI",
+            "Criptografia, hash, assinatura, PKI e TLS",
+            "Autenticação e controle de acesso",
+            "Segurança em redes, firewall, IDS/IPS e VPN",
+            "Malware e ataques",
+            "Segurança de aplicações e OWASP Top 10",
+            "Zero Trust e desenvolvimento seguro",
+            "Incidentes, continuidade e privacidade"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "02-direito-administrativo",
+          "nomeAtlas": "Direito Administrativo",
+          "tipo": "revisao",
+          "secoes": [
+            "Organização administrativa",
+            "Atos administrativos",
+            "Poderes administrativos",
+            "Processo administrativo (Lei nº 9.784/1999)",
+            "Agentes públicos (Lei nº 8.112/1990)",
+            "Licitações (Lei nº 14.133/2021)",
+            "Contratos administrativos",
+            "Controle da Administração",
+            "Responsabilidade civil do Estado"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-24",
+      "diaSemana": "Quarta",
+      "semana": 13,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "revisao",
+          "secoes": [
+            "Conceitos e SGBD",
+            "Modelagem e modelo relacional",
+            "SQL",
+            "Transações e concorrência",
+            "CSV, XML e JSON",
+            "BI e Data Warehouse",
+            "Big Data e NoSQL",
+            "Mineração de dados e aprendizado de máquina aplicado",
+            "Administração, segurança e otimização"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "10-marco-civil-incidentes",
+          "nomeAtlas": "Marco Civil + Incidentes",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos, princípios, objetivos e definições do Marco Civil",
+            "Direitos dos usuários, privacidade e dados pessoais",
+            "Neutralidade de rede",
+            "Registros de conexão e de acesso, dados cadastrais e guarda",
+            "Responsabilidade dos provedores por conteúdo de terceiros",
+            "Requisições judiciais, sanções e atuação do poder público",
+            "Regulamento de Comunicação de Incidente de Segurança (ANPD)"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-25",
+      "diaSemana": "Quinta",
+      "semana": 13,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos e topologias",
+            "Modelos OSI e TCP/IP",
+            "Equipamentos de rede",
+            "Protocolos de transporte e de suporte",
+            "IP, endereçamento e roteamento",
+            "Redes sem fio",
+            "Serviços de rede e protocolos de aplicação",
+            "Análise de tráfego",
+            "SDN e virtualização de redes",
+            "Nuvem aplicada a redes",
+            "Gerência de redes",
+            "Segurança em redes (noções)"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "revisao",
+          "secoes": [
+            "Estrutura do texto dissertativo-argumentativo (1–20)",
+            "Critérios de correção (21–40)",
+            "Técnica de redação e argumentação (41–65)",
+            "Gramática aplicada ao texto (66–85)",
+            "Conteúdo dos temas prováveis: proteção de dados, regulação e tecnologia (86–100)"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Treino completo de redação + revisão das questões erradas da matéria (faixa já vista: 1–100)."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-26",
+      "diaSemana": "Sexta",
+      "semana": 13,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "revisao",
+          "secoes": [
+            "Banco de dados, BI e dados",
+            "Desenvolvimento de software",
+            "Redes de computadores",
+            "Segurança da informação",
+            "Sistemas operacionais, infraestrutura e ITIL 4",
+            "Temas atuais: nuvem, blockchain, IA generativa e deep web"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Simulado misto (matérias variadas), cronometrado, com correção e anotação dos erros; faixa 1–100 do Passo Estratégico como referência de revisão."
+        },
+        {
+          "periodo": 2,
+          "slug": "16-governanca-de-ti",
+          "nomeAtlas": "Governança de TI",
+          "tipo": "revisao",
+          "secoes": [
+            "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
+            "Marco Civil da Internet",
+            "COBIT 2019",
+            "ITIL 4",
+            "Gestão de projetos e PMBOK",
+            "Legislação aplicada à TI e ao setor público"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ],
+      "observacao": "feriado (Sexta-feira Santa) — bloco opcional/reposição"
+    },
+    {
+      "data": "2027-03-29",
+      "diaSemana": "Segunda",
+      "semana": 14,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "revisao",
+          "secoes": [
+            "Lógica de programação e algoritmos",
+            "Estruturas de dados",
+            "Programação orientada a objetos",
+            "Linguagens de programação: Java e Python",
+            "Desenvolvimento web: HTML, CSS e JavaScript",
+            "Frameworks e bibliotecas",
+            "APIs e serviços web",
+            "Banco de dados aplicado ao desenvolvimento",
+            "Testes de software",
+            "Git e controle de versão",
+            "DevOps e CI/CD",
+            "Desenvolvimento seguro e qualidade de software"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "14-regulacao-agencias",
+          "nomeAtlas": "Regulação e Agências Reguladoras",
+          "tipo": "revisao",
+          "secoes": [
+            "Regulação: conceito e fundamentos",
+            "Falhas de mercado",
+            "Modelos de regulação",
+            "Agências reguladoras: natureza, autonomia, governança e dirigentes",
+            "Lei nº 13.848/2019: processo decisório e controle",
+            "ANPD como agência reguladora"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-30",
+      "diaSemana": "Terça",
+      "semana": 14,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos da computação",
+            "Arquitetura de computadores",
+            "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização",
+            "Gerência de memória e sistema de arquivos",
+            "Linux",
+            "Windows",
+            "Virtualização e containers"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "09-inteligencia-artificial",
+          "nomeAtlas": "Inteligência Artificial",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos de inteligência artificial",
+            "Aprendizado de máquina: paradigmas e processo",
+            "Generalização, sobreajuste e métricas de avaliação",
+            "Redes neurais e aprendizado profundo",
+            "Processamento de linguagem natural e IA generativa",
+            "Riscos, vieses, explicabilidade, privacidade e governança"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-03-31",
+      "diaSemana": "Quarta",
+      "semana": 14,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos, âmbito, definições e princípios",
+            "Bases legais, consentimento e legítimo interesse",
+            "Dados sensíveis, crianças e adolescentes",
+            "Direitos do titular",
+            "Agentes de tratamento, encarregado e responsabilidade",
+            "Segurança, governança e comunicação de incidentes",
+            "Transferência internacional de dados",
+            "ANPD e sanções administrativas",
+            "Marco Civil da Internet e obrigações das plataformas digitais"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "08-etica-publica",
+          "nomeAtlas": "Ética Pública",
+          "tipo": "revisao",
+          "secoes": [
+            "Princípios, regras deontológicas e âmbito do Código",
+            "Deveres fundamentais do servidor público",
+            "Vedações ao servidor público",
+            "Comissões de Ética, Sistema de Gestão da Ética e processo",
+            "Responsabilidade, sanções e relação com os regimes disciplinar e de improbidade"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-01",
+      "diaSemana": "Quinta",
+      "semana": 14,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "revisao",
+          "secoes": [
+            "Conceitos, tríade CID e princípios",
+            "Gestão de riscos",
+            "ISO/IEC 27001 e 27002 — SGSI",
+            "Criptografia, hash, assinatura, PKI e TLS",
+            "Autenticação e controle de acesso",
+            "Segurança em redes, firewall, IDS/IPS e VPN",
+            "Malware e ataques",
+            "Segurança de aplicações e OWASP Top 10",
+            "Zero Trust e desenvolvimento seguro",
+            "Incidentes, continuidade e privacidade"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "11-criancas-adolescentes-digital",
+          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos, âmbito de aplicação e direitos",
+            "Deveres das plataformas, privacidade por padrão e supervisão parental",
+            "Verificação e aferição de idade",
+            "Publicidade, jogos e monetização",
+            "Conteúdos nocivos, reporte, retirada e transparência",
+            "Relação com o ECA e com a LGPD (art. 14)",
+            "Governança, fiscalização e sanções"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-02",
+      "diaSemana": "Sexta",
+      "semana": 14,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "17-discursiva",
+          "nomeAtlas": "Discursiva",
+          "tipo": "revisao",
+          "secoes": [
+            "Estrutura do texto dissertativo-argumentativo (1–20)",
+            "Critérios de correção (21–40)",
+            "Técnica de redação e argumentação (41–65)",
+            "Gramática aplicada ao texto (66–85)",
+            "Conteúdo dos temas prováveis: proteção de dados, regulação e tecnologia (86–100)"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Treino completo de redação + revisão das questões erradas da matéria (faixa já vista: 1–100)."
+        },
+        {
+          "periodo": 2,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "revisao",
+          "secoes": [
+            "Banco de dados, BI e dados",
+            "Desenvolvimento de software",
+            "Redes de computadores",
+            "Segurança da informação",
+            "Sistemas operacionais, infraestrutura e ITIL 4",
+            "Temas atuais: nuvem, blockchain, IA generativa e deep web"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Simulado misto (matérias variadas), cronometrado, com correção e anotação dos erros; faixa 1–100 do Passo Estratégico como referência de revisão."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-05",
+      "diaSemana": "Segunda",
+      "semana": 15,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "12-protecao-de-dados-lgpd",
+          "nomeAtlas": "Proteção de Dados / LGPD",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos, âmbito, definições e princípios",
+            "Bases legais, consentimento e legítimo interesse",
+            "Dados sensíveis, crianças e adolescentes",
+            "Direitos do titular",
+            "Agentes de tratamento, encarregado e responsabilidade",
+            "Segurança, governança e comunicação de incidentes",
+            "Transferência internacional de dados",
+            "ANPD e sanções administrativas",
+            "Marco Civil da Internet e obrigações das plataformas digitais"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "04-banco-de-dados",
+          "nomeAtlas": "Banco de Dados",
+          "tipo": "revisao",
+          "secoes": [
+            "Conceitos e SGBD",
+            "Modelagem e modelo relacional",
+            "SQL",
+            "Transações e concorrência",
+            "CSV, XML e JSON",
+            "BI e Data Warehouse",
+            "Big Data e NoSQL",
+            "Mineração de dados e aprendizado de máquina aplicado",
+            "Administração, segurança e otimização"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-06",
+      "diaSemana": "Terça",
+      "semana": 15,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "15-seguranca-da-informacao",
+          "nomeAtlas": "Segurança da Informação",
+          "tipo": "revisao",
+          "secoes": [
+            "Conceitos, tríade CID e princípios",
+            "Gestão de riscos",
+            "ISO/IEC 27001 e 27002 — SGSI",
+            "Criptografia, hash, assinatura, PKI e TLS",
+            "Autenticação e controle de acesso",
+            "Segurança em redes, firewall, IDS/IPS e VPN",
+            "Malware e ataques",
+            "Segurança de aplicações e OWASP Top 10",
+            "Zero Trust e desenvolvimento seguro",
+            "Incidentes, continuidade e privacidade"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "13-redes-de-computadores",
+          "nomeAtlas": "Redes de Computadores",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos e topologias",
+            "Modelos OSI e TCP/IP",
+            "Equipamentos de rede",
+            "Protocolos de transporte e de suporte",
+            "IP, endereçamento e roteamento",
+            "Redes sem fio",
+            "Serviços de rede e protocolos de aplicação",
+            "Análise de tráfego",
+            "SDN e virtualização de redes",
+            "Nuvem aplicada a redes",
+            "Gerência de redes",
+            "Segurança em redes (noções)"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-07",
+      "diaSemana": "Quarta",
+      "semana": 15,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "01-lingua-portuguesa",
+          "nomeAtlas": "Língua Portuguesa",
+          "tipo": "revisao",
+          "secoes": [
+            "Interpretação de textos",
+            "Elementos constitutivos e funções da linguagem; textualidade",
+            "Sintaxe",
+            "Pontuação",
+            "Classes de palavras — pronomes",
+            "Classes de palavras — adjetivos e advérbios",
+            "Classes de palavras — verbos",
+            "Semântica",
+            "Ortografia",
+            "Morfologia",
+            "Acentuação gráfica",
+            "Formação de palavras",
+            "Fonética e fonologia"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "06-desenvolvimento-de-software",
+          "nomeAtlas": "Desenvolvimento de Software",
+          "tipo": "revisao",
+          "secoes": [
+            "Lógica de programação e algoritmos",
+            "Estruturas de dados",
+            "Programação orientada a objetos",
+            "Linguagens de programação: Java e Python",
+            "Desenvolvimento web: HTML, CSS e JavaScript",
+            "Frameworks e bibliotecas",
+            "APIs e serviços web",
+            "Banco de dados aplicado ao desenvolvimento",
+            "Testes de software",
+            "Git e controle de versão",
+            "DevOps e CI/CD",
+            "Desenvolvimento seguro e qualidade de software"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-08",
+      "diaSemana": "Quinta",
+      "semana": 15,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "03-arquitetura-sistemas-operacionais",
+          "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+          "tipo": "revisao",
+          "secoes": [
+            "Fundamentos da computação",
+            "Arquitetura de computadores",
+            "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização",
+            "Gerência de memória e sistema de arquivos",
+            "Linux",
+            "Windows",
+            "Virtualização e containers"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "05-computacao-forense",
+          "nomeAtlas": "Computação Forense",
+          "tipo": "revisao",
+          "secoes": [
+            "1. Fundamentos e cadeia de custódia",
+            "2. Aquisição e preservação de evidências digitais",
+            "3. Análise forense de arquivos e artefatos",
+            "4. Análise forense de redes e logs",
+            "5. Análise forense de dispositivos móveis e memória",
+            "6. Laudos, normas, boas práticas e aspectos legais"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        }
+      ]
+    },
+    {
+      "data": "2027-04-09",
+      "diaSemana": "Sexta",
+      "semana": 15,
+      "fase": 3,
+      "blocos": [
+        {
+          "periodo": 1,
+          "slug": "07-engenharia-de-software-apis-rest",
+          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "tipo": "revisao",
+          "secoes": [
+            "Princípios e restrições do REST",
+            "Recursos, URIs e representações",
+            "Métodos HTTP, segurança e idempotência",
+            "Status codes e tratamento de erros",
+            "Formatos, content negotiation, cache, HATEOAS e paginação",
+            "Autenticação, autorização e segurança",
+            "Versionamento, boas práticas e comparações"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
+        },
+        {
+          "periodo": 2,
+          "slug": "18-passo-estrategico-ti",
+          "nomeAtlas": "Passo Estratégico de TI",
+          "tipo": "revisao",
+          "secoes": [
+            "Banco de dados, BI e dados",
+            "Desenvolvimento de software",
+            "Redes de computadores",
+            "Segurança da informação",
+            "Sistemas operacionais, infraestrutura e ITIL 4",
+            "Temas atuais: nuvem, blockchain, IA generativa e deep web"
+          ],
+          "questoes": {
+            "revisao": true,
+            "inicio": 1,
+            "fim": 100,
+            "quantidade": 100
+          },
+          "observacao": "Simulado misto (matérias variadas), cronometrado, com correção e anotação dos erros; faixa 1–100 do Passo Estratégico como referência de revisão."
+        }
+      ]
+    }
+  ]
+}

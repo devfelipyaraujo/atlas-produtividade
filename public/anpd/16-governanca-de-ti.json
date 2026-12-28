@@ -1,0 +1,639 @@
+{
+  "slug": "16-governanca-de-ti",
+  "numero": 16,
+  "nomeMaterial": "Governança de TI e Legislação Aplicada",
+  "nomeAtlas": "Governança de TI",
+  "resumoMd": "# 16 — Governança de TI e Legislação Aplicada — Resumo\n\n> Material original de estudo, estilo Cebraspe (certo/errado). Não reproduz questões nem textos de cursinhos ou da banca. COBIT tratado na versão 2019 e ITIL na versão 4, em termos estáveis; legislação em noções aplicadas, sem depender de número de instrução normativa ou de prazo sujeito a alteração.\n\n## 1. Governança e gestão de TI — conceitos\n\n- **Governança de TI (GTI):** sistema pelo qual o uso atual e futuro da TI é **dirigido e controlado**; avalia necessidades das partes interessadas, define direção/prioridades, monitora desempenho e conformidade. É responsabilidade da **alta administração** (conselho, dirigente máximo, colegiado), não apenas da área de TI.\n- **Gestão de TI:** planeja, constrói/adquire, executa/opera e monitora atividades **dentro da direção** definida pela governança. Cuida do *como*; a governança decide *o quê, para onde e com que limites de risco*.\n- **Objetivos clássicos da GTI:** alinhamento estratégico, entrega de valor, gestão de riscos, gestão de recursos e mensuração de desempenho. Valor = benefícios em equilíbrio com custos e riscos — não é só \"entregar projeto no prazo\".\n- **Governança corporativa × governança de TI:** a corporativa trata da direção e do controle da organização inteira (proprietários, conselho, executivos, transparência, prestação de contas, equidade, responsabilidade). A de TI é parte integrante dela, voltada a informação e tecnologia; **não é um apêndice autônomo da área técnica**. No setor público, somam-se legalidade, impessoalidade, publicidade, eficiência, controle externo e accountability.\n- **Accountability:** obrigação de prestar contas e responder por decisões/resultados; transparência é meio, não sinônimo completo.\n- **Conformidade (compliance):** aderência a leis, normas, políticas e contratos. Governança não se reduz a compliance nem a auditoria: auditar verifica; governar direciona e monitora.\n\n| Aspecto | Governança | Gestão |\n|---|---|---|\n| Verbos | Avaliar, direcionar, monitorar | Planejar, construir, executar, monitorar atividades |\n| Quem lidera | Alta administração / colegiado | Executivos e gestores das áreas |\n| Pergunta | O que deve ser feito e por quê? | Como fazer, com quem e quando? |\n| Horizonte | Estratégico, apetite a risco, valor | Tático-operacional, entregas e operação |\n| Exemplos | Aprovar PDTI, priorizar portfólio, definir apetite a risco | Executar projeto, operar serviço, gerenciar incidentes |\n\n### Alinhamento estratégico\n- TI alinhada = investimentos, projetos e serviços de TI sustentam objetivos institucionais e, reciprocamente, a estratégia considera capacidades/limites da tecnologia (alinhamento é **bidirecional**, não subordinação cega).\n- Instrumentos: planejamento estratégico institucional (PEI), PDTI/PDI de TI, portfólio, arquitetura corporativa, indicadores, gestão de benefícios.\n- **Portfólio** = conjunto de programas/projetos/serviços gerenciado para otimizar valor e risco; **programa** = projetos relacionados coordenados para benefícios que isolados não gerariam; **projeto** = esforço temporário para resultado único.\n\n### PDTI (Plano Diretor de Tecnologia da Informação)\n- Instrumento de planejamento que traduz a estratégia institucional em **necessidades, metas, ações, prioridades e recursos de TI** para um período definido, com acompanhamento e revisão.\n- Deve ser aprovado pela instância de governança, dialogar com orçamento e contratações e orientar priorização — **não é lista de compras** nem inventário de equipamentos.\n- Conteúdo típico: diagnóstico/situação atual, alinhamento estratégico, inventário de necessidades, metas e ações, plano de investimentos/contratações, plano de gestão de pessoas/capacitação, riscos e monitoramento.\n- PDTI vencido ou desconectado do PEI enfraquece justificativa de contratações e priorização.\n\n### Comitês e estruturas\n- **Comitê de governança de TI / comitê gestor de TI:** colegiado com representação das áreas finalísticas e da TI que apoia/decide priorização, políticas e investimentos. Se só a TI participa, vira reunião técnica, não governança.\n- Comitê **assessora ou decide conforme seu ato de instituição** — não se presume poder decisório ilimitado; dirigente máximo mantém responsabilidade.\n- Estruturas correlatas: comitê de segurança da informação, comitê de privacidade/proteção de dados, escritório de projetos (PMO), área de arquitetura, gestão de riscos, auditoria interna (independente da gestão).\n- **Segregação de funções:** quem solicita, quem aprova, quem executa e quem fiscaliza não devem se confundir sem controles compensatórios.\n\n### Gestão de riscos de TI\n- Risco = efeito da incerteza nos objetivos (pode ser ameaça ou oportunidade). Etapas: identificar, analisar (probabilidade × impacto), avaliar/priorizar, tratar, monitorar e comunicar.\n- Tratamentos: **evitar, mitigar/reduzir, transferir/compartilhar, aceitar** (aceite consciente, dentro do apetite, com registro — não é ignorar).\n- **Apetite a risco** = quantidade/tipo de risco que a organização aceita perseguir/reter; definido pela governança. **Tolerância** = variação aceitável em torno de um objetivo.\n- Risco residual permanece após controles; controle reduz risco, raramente o elimina.\n- Em TI: riscos de segurança, privacidade, continuidade, fornecedor/dependência, obsolescência, projeto, conformidade e reputação.\n\n### Gestão de serviços (noções)\n- **Serviço:** meio de entregar valor facilitando resultados que o cliente quer, sem que ele assuma custos/riscos específicos da operação.\n- Gestão de serviços organiza capacidades (pessoas, processos, tecnologia, parceiros) para criar valor com qualidade, custo e risco equilibrados.\n- Conceitos: catálogo de serviços, nível de serviço (SLA/acordo), disponibilidade, capacidade, continuidade, incidentes × problemas × requisições, mudança, liberação/implantação, central de serviços (service desk).\n- **Incidente** = interrupção/redução não planejada da qualidade; **problema** = causa (ou causa potencial) de incidentes; **requisição** = pedido padrão do usuário. Restaurar serviço ≠ eliminar causa-raiz.\n\n## 2. Marco Civil da Internet — Lei nº 12.965/2014 (noções aplicadas)\n\n- Estabelece princípios, garantias, direitos e deveres para uso da internet no Brasil. Fundamentos: liberdade de expressão, reconhecimento da escala mundial da rede, direitos humanos/desenvolvimento da personalidade, pluralidade e diversidade, abertura e colaboração, livre iniciativa/concorrência/defesa do consumidor.\n- **Princípios (art. 3º):** garantia da liberdade de expressão, comunicação e manifestação do pensamento; proteção da privacidade; proteção dos dados pessoais; preservação e garantia da neutralidade de rede; preservação da estabilidade, segurança e funcionalidade da rede; responsabilização dos agentes conforme suas atividades; preservação da natureza participativa da rede; liberdade dos modelos de negócios promovidos na internet.\n- **Neutralidade de rede:** responsável pela transmissão deve tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem/destino, serviço, terminal ou aplicação; discriminação/degradação só nas hipóteses regulamentadas (requisitos técnicos indispensáveis e priorização de serviços de emergência). Vedado bloquear, monitorar, filtrar ou analisar conteúdo dos pacotes no gerenciamento de tráfego ressalvadas hipóteses legais.\n- **Privacidade e dados:** inviolabilidade da intimidade/vida privada e do sigilo das comunicações; registros de conexão e de acesso a aplicações só por ordem judicial, nas hipóteses legais. Provedor de conexão deve guardar registros de conexão pelo prazo legal; provedor de aplicação, registros de acesso — guardar registro **não autoriza** seu uso livre nem dispensa ordem judicial para fornecimento, salvo dados cadastrais nas hipóteses previstas em lei.\n- **Responsabilidade por conteúdo de terceiros:** em regra, provedor de aplicações só responde civilmente por danos de conteúdo gerado por terceiros se, após **ordem judicial específica**, não tomar providências para indisponibilizar o conteúdo apontado. Exceções relevantes: divulgação não autorizada de imagens/vídeos com nudez/atos sexuais de caráter privado — indisponibilização após notificação do participante/representante; e regras próprias de direitos autorais fora do regime geral. Não há dever geral de monitoramento prévio de todo conteúdo.\n- **Direitos do usuário:** inviolabilidade/sigilo, não suspensão da conexão salvo débito, manutenção da qualidade contratada, informações claras sobre coleta/uso/armazenamento de dados, consentimento para coleta/utilização quando exigido, exclusão definitiva de dados pessoais fornecidos ao término da relação (ressalvada guarda obrigatória).\n- **Poder público:** deve promover inclusão digital, governo aberto, uso preferencial de tecnologias/padrões/formatos abertos e livres, interoperabilidade, acessibilidade e participação.\n- Marco Civil **não substitui a LGPD**: ele trata do uso da internet; a LGPD disciplina tratamento de dados pessoais de forma geral. Os diplomas se complementam.\n\n## 3. COBIT 2019\n\n- Framework da **ISACA** para governança e gestão de informação e tecnologia **em toda a empresa** (enterprise), não só no departamento de TI. Não é norma técnica de produto nem metodologia única de projeto/serviço: ele **orquestra** outros frameworks (ITIL, PMBOK, normas ISO etc.).\n- **Seis princípios do sistema de governança:** (1) fornecer valor às partes interessadas; (2) abordagem holística; (3) sistema de governança dinâmico; (4) governança distinta da gestão; (5) adaptado às necessidades da empresa; (6) sistema de governança de ponta a ponta.\n- **Três princípios do framework de governança:** baseado em modelo conceitual; aberto e flexível; alinhado às principais normas e frameworks.\n- **Sete componentes** (no COBIT 5, \"habilitadores\"): processos; estruturas organizacionais; princípios, políticas e procedimentos; informação; cultura, ética e comportamento; pessoas, habilidades e competências; serviços, infraestrutura e aplicações. Objetivo não se alcança só com processo desenhado.\n- **Fatores de desenho (design factors):** contexto que adapta o sistema — estratégia, metas, perfil de risco, questões de TI, cenário de ameaças, requisitos de conformidade, papel da TI, modelo de sourcing, métodos de implementação, estratégia de adoção de tecnologia e tamanho da empresa. Logo, **não se implementam os 40 objetivos de forma idêntica** em toda organização.\n- **Cascata de metas:** necessidades das partes interessadas → metas da empresa → metas de alinhamento → objetivos de governança/gestão.\n- **40 objetivos em 5 domínios:**\n\n| Domínio | Natureza | Qtd. | Foco |\n|---|---|---|---|\n| EDM — Avaliar, Direcionar e Monitorar | Governança | 5 | Estrutura de governança, entrega de benefícios, otimização de riscos e de recursos, engajamento das partes interessadas |\n| APO — Alinhar, Planejar e Organizar | Gestão | 14 | Estratégia, arquitetura, inovação, portfólio, orçamento, pessoas, relacionamentos, acordos, fornecedores, qualidade, risco, segurança, dados |\n| BAI — Construir, Adquirir e Implementar | Gestão | 11 | Programas, requisitos, soluções, disponibilidade/capacidade, mudança organizacional e de TI, aceitação/transição, conhecimento, ativos, configuração, projetos |\n| DSS — Entregar, Servir e Suportar | Gestão | 6 | Operações, requisições/incidentes, problemas, continuidade, segurança de serviços, controles de processos de negócio |\n| MEA — Monitorar, Avaliar e Analisar | Gestão | 4 | Desempenho/conformidade, controle interno, conformidade externa, asseguração (assurance) |\n\n- Nomenclatura: objetivos de governança no padrão \"assegurado(a)…\" e de gestão \"gerenciado(a)…\".\n- **Gestão de desempenho:** níveis de capacidade (0 a 5) inspirados no CMMI para processos e níveis de maturidade para áreas de foco; medir capacidade não é o mesmo que certificar a empresa.\n- **Áreas de foco:** agrupamentos de objetivos para tema/contexto específico (ex.: segurança da informação, DevOps, pequenas/médias empresas), com variantes dos componentes.\n\n## 4. ITIL 4\n\n- Framework de **gestão de serviços** (PeopleCert/AXELOS), orientado à **cocriação de valor** com clientes e partes interessadas. Valor é percebido pelo consumidor a partir de resultados, custos e riscos — não é o que o provedor declara entregar.\n- **Sistema de Valor de Serviço (SVS):** descreve como componentes e atividades da organização trabalham juntos para possibilitar criação de valor. Entradas: **oportunidade e demanda**; saída: **valor**. Cinco componentes: **princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua**.\n- **Governança no ITIL 4:** avaliar, dirigir e monitorar — a organização é dirigida/controlada por seu órgão de governança, que avalia necessidades, define direção/políticas e monitora desempenho/conformidade.\n- **Cadeia de valor de serviço:** modelo operacional com **6 atividades** combináveis em fluxos de valor (value streams): **planejar; melhorar; engajar; desenhar e transicionar; obter/construir; entregar e suportar**. Não é uma linha de montagem fixa nem o ciclo de vida sequencial do ITIL v3.\n- **Quatro dimensões da gestão de serviços:** organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos. Desconsiderar uma dimensão gera visão parcial (ex.: só tecnologia).\n- **Sete princípios orientadores:** (1) foco no valor; (2) comece onde você está; (3) progrida iterativamente com feedback; (4) colabore e promova visibilidade; (5) pense e trabalhe holisticamente; (6) mantenha simples e prático; (7) otimize e automatize.\n  - \"Comece onde você está\" = avaliar estado atual e reaproveitar o que funciona, não descartar tudo.\n  - \"Otimize e automatize\" = otimizar antes de automatizar; automatizar processo ruim só acelera o desperdício.\n- **34 práticas de gestão** (prática = conjunto de recursos organizacionais para realizar trabalho ou atingir objetivo; mais ampla que \"processo\"): **14 de gestão geral** (ex.: gestão de portfólio, de riscos, financeira, de fornecedores, melhoria contínua, gestão de projetos), **17 de gestão de serviços** (ex.: central de serviços, gestão de incidentes, de problemas, de requisições, de nível de serviço, catálogo, habilitação de mudança, liberação, monitoramento de eventos, disponibilidade, capacidade/desempenho, continuidade, segurança da informação) e **3 de gestão técnica** (gestão de implantação, de infraestrutura e plataforma, desenvolvimento e gestão de software).\n- **Conceitos cobrados:** utilidade (adequação ao propósito — \"o que faz\") × garantia/warranty (adequação ao uso — disponibilidade, capacidade, segurança, continuidade: \"como se comporta\"); saída (output) × resultado (outcome); custo e risco podem ser removidos do consumidor ou impostos a ele pelo serviço.\n- **Incidente × problema × requisição × mudança:** incidente restaura serviço o quanto antes; problema investiga causa; requisição atende pedido padrão pré-aprovado; habilitação de mudança avalia/autoriza mudanças equilibrando risco e velocidade (mudanças padrão pré-autorizadas; emergenciais com processo acelerado, sem dispensar registro).\n- **Melhoria contínua:** componente do SVS, atividade da cadeia de valor e prática — registro de melhorias (CIR), modelo em etapas (qual é a visão? onde estamos? onde queremos chegar? como chegar? agir; chegamos? manter o impulso).\n\n## 5. Gestão de projetos — PMBOK (7ª edição, termos estáveis)\n\n- **Projeto:** esforço temporário empreendido para criar produto, serviço ou resultado único. **Operação** é contínua/repetitiva. Temporário refere-se ao esforço, não necessariamente ao resultado.\n- **PMBOK 7** organiza-se em **12 princípios de entrega de projetos** e **8 domínios de desempenho**, com foco em **valor e resultados**, não apenas em entregáveis; deixou de ser centrado nos antigos grupos de processos/áreas de conhecimento da 6ª edição (que seguem como referência de processos, não como estrutura da 7ª).\n- **12 princípios:** ser um administrador diligente, respeitoso e cuidadoso (stewardship); criar ambiente colaborativo de equipe; envolver efetivamente as partes interessadas; focar no valor; reconhecer/avaliar/responder às interações do sistema; demonstrar comportamentos de liderança; adaptar conforme o contexto (tailoring); incorporar qualidade em processos e entregáveis; navegar na complexidade; otimizar respostas a riscos; abraçar adaptabilidade e resiliência; possibilitar mudança para alcançar o estado futuro.\n- **8 domínios de desempenho:** partes interessadas; equipe; abordagem de desenvolvimento e ciclo de vida; planejamento; trabalho do projeto; entrega; medição; incerteza. Domínios são áreas inter-relacionadas de atividade, **não fases sequenciais**.\n- **Abordagens de desenvolvimento:**\n\n| Aspecto | Preditiva (cascata) | Ágil/adaptativa | Híbrida |\n|---|---|---|---|\n| Requisitos | Bem definidos e estáveis no início | Evoluem; descobertos com feedback | Combina elementos conforme o componente |\n| Entrega | Ao final ou em grandes marcos | Incrementos frequentes utilizáveis | Mista |\n| Mudança | Controlada formalmente, custo crescente | Esperada e incorporada em ciclos curtos | Tratada por componente |\n| Indicada quando | Escopo claro, baixa incerteza, exigência regulatória rígida | Alta incerteza, necessidade de aprendizado rápido | Parte estável e parte incerta |\n| Risco típico | Entregar tarde algo que não serve mais | Perda de visão/arquitetura sem governança | Complexidade de coordenação |\n\n- Ágil não é ausência de planejamento nem de documentação: planeja-se em horizontes (release, iteração, dia) e documenta-se o suficiente. Preditivo não é \"ultrapassado\": é adequado a contextos estáveis.\n- **Tailoring:** adaptar abordagem, processos e artefatos ao contexto; não aplicar o guia como receita obrigatória integral.\n- Restrições interdependentes: escopo, cronograma, custo, qualidade, recursos, riscos — mudar uma afeta as outras. Linha de base (baseline) é referência aprovada para medir desvios; mudança aprovada pode re-baselinar.\n- Patrocinador (sponsor) provê recursos e apoio e defende o projeto; gerente de projeto integra e lidera a entrega; partes interessadas podem apoiar ou se opor e devem ser engajadas, não apenas \"informadas\".\n- Riscos e incerteza: identificar, analisar, responder e monitorar; reservas de contingência (riscos conhecidos) × reserva de gestão (desconhecidos, sob controle da gestão superior).\n\n## 6. Legislação aplicada à TI e ao setor público\n\n### LGPD — Lei nº 13.709/2018 (noções)\n- Disciplina tratamento de dados pessoais (pessoa natural identificada/identificável), inclusive em meios digitais, por pessoas físicas/jurídicas de direito público ou privado. Dado anonimizado, em regra, não é dado pessoal, salvo reversão com esforços razoáveis.\n- **Princípios:** finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, responsabilização e prestação de contas.\n- Tratamento exige **base legal** (ex.: consentimento, cumprimento de obrigação legal/regulatória, execução de políticas públicas pela administração, legítimo interesse ponderado). Consentimento não é a única base nem a preferencial para o poder público.\n- Papéis: **controlador** decide sobre o tratamento; **operador** trata em nome do controlador; **encarregado (DPO)** é canal de comunicação com titulares e ANPD. A **ANPD** é a autoridade nacional de proteção de dados.\n- Segurança e incidentes: medidas técnicas/administrativas de proteção; incidente de segurança com risco/dano relevante deve ser comunicado à ANPD e ao titular nos termos da regulamentação. Privacy by design/default: proteção desde a concepção e por padrão.\n\n### LAI — Lei nº 12.527/2011\n- Regula o acesso a informações públicas: **publicidade é a regra, sigilo é a exceção**. Aplica-se à administração direta/indireta dos Poderes e entes federativos, inclusive entidades controladas.\n- **Transparência ativa:** divulgação espontânea (sítios, portais) de informações de interesse coletivo; **transparência passiva:** atendimento a pedidos de acesso (SIC), sem necessidade de o requerente motivar o pedido.\n- Restrições: informações pessoais (intimidade, vida privada, honra, imagem) e informações classificadas por risco à segurança da sociedade/do Estado (reservada, secreta, ultrassecreta, com prazos e autoridades competentes). Negativa deve ser fundamentada e cabe recurso.\n- LAI × LGPD: acesso à informação pública não autoriza exposição indevida de dados pessoais; faz-se ponderação e, quando cabível, tarjamento/anonimização parcial em vez de negativa total.\n\n### Lei do Governo Digital — Lei nº 14.129/2021\n- Princípios, regras e instrumentos para governo digital e aumento da eficiência pública: desburocratização, inovação, transformação digital e participação do cidadão, observadas LAI, LGPD e demais normas.\n- Diretrizes: serviços digitais acessíveis (inclusive por dispositivos móveis), plataforma única de acesso, autosserviço sem necessidade presencial (sem prejuízo do atendimento presencial quando indispensável), transparência e monitoramento da qualidade, linguagem clara, interoperabilidade, dados abertos, governo como plataforma, adoção preferencial de tecnologias/padrões/formatos abertos e livres.\n- Instrumentos: Estratégia Nacional de Governo Digital, plataforma de governo digital, compartilhamento de dados entre órgãos com salvaguardas legais e de privacidade (evitar pedir ao cidadão dado que o Estado já possui, respeitadas as restrições), assinatura eletrônica e identificação digital nos termos legais.\n- Digitalizar não é só pôr formulário em PDF: é redesenhar serviço com foco no usuário, acessibilidade e inclusão.\n\n### Contratações de TI no setor público (IN SGD/ME, termos estáveis)\n- As contratações de soluções de TIC da administração federal seguem instrução normativa da Secretaria de Governo Digital (SGD/ME) que disciplina o processo em fases encadeadas: **planejamento da contratação, seleção do fornecedor e gestão do contrato**.\n- Planejamento: instituição da equipe de planejamento (integrantes requisitante, técnico e administrativo), estudo técnico preliminar (ETP) com análise de viabilidade/necessidades e alternativas, termo de referência/projeto básico, análise de riscos e alinhamento ao PDTI e ao plano anual de contratações.\n- Vedado, em regra, terceirizar atividades estratégicas de planejamento, coordenação, supervisão e controle nem delegar a contratada a gestão/governança da TI do órgão; fiscalização e gestão contratual permanecem com a administração (gestor e fiscais designados).\n- Medição por resultados/níveis de serviço quando cabível, evitando pagamento meramente por homem-hora sem vínculo com entrega; especificação não deve direcionar marca sem justificativa técnica/legal.\n- Segurança, privacidade (LGPD), transferência de conhecimento, direitos sobre dados/produtos e plano de saída/transição devem ser previstos para evitar dependência indevida do fornecedor (lock-in).\n- A IN complementa a lei geral de licitações e contratos; não a substitui. Número/prazos da IN mudam por atualização normativa — em prova, o estável é a lógica das fases, papéis e vedações.\n\n| Framework | Pergunta central | Foco | Não confundir com |\n|---|---|---|---|\n| COBIT 2019 | A TI está governada e gerenciada para gerar valor com risco controlado? | Governança e gestão de informação/tecnologia na empresa inteira | Metodologia de serviço ou de projeto |\n| ITIL 4 | Como cocriamos valor por serviços? | Gestão de serviços, SVS, cadeia de valor, práticas | Governança corporativa completa |\n| PMBOK | Como entregamos projetos que geram valor? | Princípios e domínios de desempenho de projetos | Gestão de serviços em operação |\n| ISO/IEC 27001 (referência) | Como gerenciamos segurança da informação? | SGSI, controles de segurança | Framework geral de governança de TI |\n\n## Pegadinhas Cebraspe\n- Trocar governança por gestão: quem \"executa/opera\" é gestão; governança avalia, direciona e monitora.\n- Dizer que GTI é responsabilidade exclusiva do CIO/área de TI — é da alta administração, com participação das áreas.\n- PDTI como \"lista de compras\" ou documento só da TI, sem aprovação colegiada nem vínculo com estratégia/orçamento.\n- Comitê só com pessoal de TI apresentado como governança; ou comitê com poder ilimitado sobre o dirigente.\n- Risco aceito = risco ignorado. Aceite é decisão registrada dentro do apetite.\n- Marco Civil: provedor de aplicação obrigado a remover qualquer conteúdo só com notificação comum (regra geral é ordem judicial específica); neutralidade como proibição absoluta sem exceções regulamentadas; guarda de registros como autorização de acesso livre.\n- COBIT: 37 processos (é COBIT 5) em vez de 40 objetivos; 5 princípios (COBIT 5) em vez de 6 do sistema + 3 do framework; \"habilitadores\" em vez de componentes; implementar todos os objetivos igualmente sem fatores de desenho.\n- ITIL 4: cadeia de valor como sequência fixa; 26 processos do v3 em vez de 34 práticas; princípios orientadores trocados pelos do COBIT; utilidade × garantia invertidas; incidente × problema confundidos.\n- PMBOK 7: cobrar grupos de processos/áreas de conhecimento como estrutura vigente; domínios de desempenho como fases; ágil como \"sem planejamento/documentação\"; híbrido como \"metade cascata, metade bagunça\".\n- LAI: exigir motivação do pedido; sigilo como regra; transparência ativa = responder pedidos (é passiva).\n- LGPD: consentimento como única base legal; operador decidindo finalidades (é controlador); dado anonimizado sempre dado pessoal.\n- Governo digital: extinguir atendimento presencial em qualquer hipótese; compartilhar dados entre órgãos sem salvaguardas.\n- Contratação de TI: terceirizar governança/fiscalização; pagar por homem-hora sem resultado como regra; IN substituindo a lei de licitações.\n\n## Revisão rápida\n- Governança: avaliar–direcionar–monitorar (alta administração). Gestão: planejar–construir–executar–monitorar.\n- GTI busca valor com risco/custo equilibrados, alinhada à estratégia; PDTI traduz estratégia em necessidades/metas/ações de TI e orienta contratações.\n- Marco Civil: liberdade de expressão, privacidade, proteção de dados, neutralidade; remoção de conteúdo de terceiros, em regra, após ordem judicial específica.\n- COBIT 2019: 6 princípios do sistema + 3 do framework; 7 componentes; 40 objetivos (EDM 5, APO 14, BAI 11, DSS 6, MEA 4); fatores de desenho adaptam.\n- ITIL 4: SVS (princípios, governança, cadeia de valor, práticas, melhoria contínua); cadeia com 6 atividades; 7 princípios orientadores; 34 práticas (14+17+3); 4 dimensões.\n- PMBOK 7: 12 princípios, 8 domínios de desempenho, foco em valor, tailoring; preditivo/ágil/híbrido conforme incerteza e estabilidade.\n- LGPD: base legal + princípios + papéis (controlador/operador/encarregado) + ANPD. LAI: publicidade regra, sigilo exceção, ativa × passiva. Governo Digital: serviços digitais, plataforma única, interoperabilidade, dados abertos, sem abolir presencial indispensável. Contratações de TIC: planejar (ETP, PDTI, riscos) → selecionar → gerir/fiscalizar, sem terceirizar governança.\n",
+  "secoes": [
+    {
+      "titulo": "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "A governança de TI avalia as necessidades das partes interessadas, define direção e prioridades e monitora desempenho e conformidade, sendo responsabilidade da alta administração, e não apenas da área de TI.",
+          "resposta": "C",
+          "comentario": "Governança avalia, direciona e monitora; é responsabilidade da alta administração, com participação das áreas."
+        },
+        {
+          "n": 2,
+          "texto": "Por tratar de tecnologia, a governança de TI é responsabilidade exclusiva do dirigente da área de TI, cabendo às áreas finalísticas apenas receber os serviços entregues.",
+          "resposta": "E",
+          "comentario": "Erro: exclusividade da área de TI. Correção: governança é da alta administração/colegiado, com áreas finalísticas participando das prioridades."
+        },
+        {
+          "n": 3,
+          "texto": "O alinhamento estratégico é bidirecional: os investimentos de TI devem sustentar os objetivos institucionais e, ao mesmo tempo, a estratégia deve considerar as capacidades e os limites da tecnologia.",
+          "resposta": "C",
+          "comentario": "Alinhamento é bidirecional: TI sustenta a estratégia e a estratégia considera capacidades e limites da TI."
+        },
+        {
+          "n": 4,
+          "texto": "O PDTI é essencialmente uma lista de equipamentos e softwares a adquirir, elaborada pela área de TI sem necessidade de aprovação por instância de governança.",
+          "resposta": "E",
+          "comentario": "Erro: reduzir o PDTI a lista de compras sem aprovação. Correção: é instrumento de planejamento aprovado pela governança, com necessidades, metas, ações e recursos."
+        },
+        {
+          "n": 5,
+          "texto": "Um comitê de governança de TI deve contar com representação das áreas finalísticas, e não somente de profissionais de TI, para apoiar a priorização de investimentos e políticas.",
+          "resposta": "C",
+          "comentario": "Comitê só de TI vira reunião técnica; governança exige representação das áreas finalísticas."
+        },
+        {
+          "n": 6,
+          "texto": "São formas de tratamento de riscos evitá-los, mitigá-los, transferi-los ou compartilhá-los e aceitá-los conscientemente dentro do apetite a risco da organização.",
+          "resposta": "C",
+          "comentario": "Evitar, mitigar, transferir/compartilhar e aceitar são os tratamentos clássicos de risco."
+        },
+        {
+          "n": 7,
+          "texto": "Aceitar um risco significa ignorá-lo, dispensando registro, monitoramento e qualquer decisão formal a respeito.",
+          "resposta": "E",
+          "comentario": "Erro: aceitar = ignorar. Correção: aceite é decisão consciente, registrada, dentro do apetite e monitorada."
+        },
+        {
+          "n": 8,
+          "texto": "O apetite a risco, que expressa a quantidade e o tipo de risco que a organização aceita perseguir ou reter, deve ser definido pela governança.",
+          "resposta": "C",
+          "comentario": "Apetite a risco é definido pela governança e orienta as decisões de tratamento."
+        },
+        {
+          "n": 9,
+          "texto": "Na gestão de serviços, o incidente tem por finalidade eliminar a causa-raiz das falhas, enquanto o problema busca restaurar o serviço o mais rápido possível.",
+          "resposta": "E",
+          "comentario": "Erro: conceitos invertidos. Correção: incidente restaura o serviço; problema investiga a causa de incidentes."
+        },
+        {
+          "n": 10,
+          "texto": "Um serviço entrega valor ao facilitar resultados desejados pelo cliente sem que este assuma os custos e riscos específicos da operação que o sustenta.",
+          "resposta": "C",
+          "comentario": "O serviço facilita resultados sem transferir ao cliente os custos/riscos específicos da operação."
+        },
+        {
+          "n": 11,
+          "texto": "A governança de TI é um sistema autônomo e independente da governança corporativa, sem relação com transparência, prestação de contas ou direção da organização.",
+          "resposta": "E",
+          "comentario": "Erro: autonomia em relação à governança corporativa. Correção: a governança de TI integra a corporativa, com transparência e prestação de contas."
+        },
+        {
+          "n": 12,
+          "texto": "O portfólio reúne programas, projetos e serviços gerenciados em conjunto para otimizar valor e risco, ao passo que um programa coordena projetos relacionados em busca de benefícios que isolados não gerariam.",
+          "resposta": "C",
+          "comentario": "Portfólio otimiza valor/risco do conjunto; programa coordena projetos relacionados para benefícios conjuntos."
+        },
+        {
+          "n": 13,
+          "texto": "A segregação de funções recomenda que solicitar, aprovar, executar e fiscalizar não se concentrem nas mesmas pessoas sem controles compensatórios.",
+          "resposta": "C",
+          "comentario": "Segregação de funções evita concentração de solicitar, aprovar, executar e fiscalizar sem controles compensatórios."
+        },
+        {
+          "n": 14,
+          "texto": "Governança de TI e conformidade são sinônimos, de modo que governar se reduz a verificar o cumprimento de normas e contratos.",
+          "resposta": "E",
+          "comentario": "Erro: igualar governança a compliance. Correção: conformidade é parte; governar também direciona, prioriza e monitora valor e risco."
+        },
+        {
+          "n": 15,
+          "texto": "Entregar um projeto dentro do prazo comprova, por si só, a entrega de valor, ainda que o resultado não gere benefício algum para a instituição.",
+          "resposta": "E",
+          "comentario": "Erro: prazo como prova de valor. Correção: valor exige benefícios em equilíbrio com custos e riscos."
+        },
+        {
+          "n": 16,
+          "texto": "Um PDTI consistente contempla diagnóstico da situação atual, necessidades, metas e ações, investimentos e contratações previstos, além de mecanismos de monitoramento e revisão.",
+          "resposta": "C",
+          "comentario": "Diagnóstico, necessidades, metas/ações, investimentos e monitoramento compõem um PDTI consistente."
+        },
+        {
+          "n": 17,
+          "texto": "Todo comitê de TI possui, por natureza, poder decisório ilimitado sobre o dirigente máximo da organização, independentemente do ato que o instituiu.",
+          "resposta": "E",
+          "comentario": "Erro: poder ilimitado por natureza. Correção: o comitê assessora ou decide conforme seu ato de instituição; o dirigente mantém responsabilidade."
+        },
+        {
+          "n": 18,
+          "texto": "Controles reduzem riscos, mas em geral não os eliminam, remanescendo um risco residual que deve ser conhecido e monitorado.",
+          "resposta": "C",
+          "comentario": "Controles reduzem o risco; o residual permanece e deve ser monitorado."
+        },
+        {
+          "n": 19,
+          "texto": "Para ser eficiente, a auditoria interna deve executar as atividades de gestão que depois avaliará, acumulando execução e fiscalização sobre o próprio trabalho.",
+          "resposta": "E",
+          "comentario": "Erro: auditoria executando o que avalia. Correção: auditoria interna deve ser independente da gestão avaliada."
+        },
+        {
+          "n": 20,
+          "texto": "Um acordo de nível de serviço formaliza expectativas mensuráveis sobre a qualidade do serviço prestado, como disponibilidade e prazos de atendimento.",
+          "resposta": "C",
+          "comentario": "SLA formaliza expectativas mensuráveis de qualidade do serviço."
+        }
+      ]
+    },
+    {
+      "titulo": "Marco Civil da Internet",
+      "questoes": [
+        {
+          "n": 21,
+          "texto": "A neutralidade de rede impõe proibição absoluta de qualquer discriminação ou degradação de tráfego, sem exceção regulamentada.",
+          "resposta": "E",
+          "comentario": "Erro: proibição absoluta. Correção: há exceções regulamentadas, como requisitos técnicos indispensáveis e serviços de emergência."
+        },
+        {
+          "n": 22,
+          "texto": "Entre os princípios do uso da internet no Brasil estão a proteção da privacidade, a proteção dos dados pessoais e a preservação e garantia da neutralidade de rede.",
+          "resposta": "C",
+          "comentario": "Privacidade, proteção de dados pessoais e neutralidade de rede são princípios do Marco Civil."
+        },
+        {
+          "n": 23,
+          "texto": "Como regra geral, o provedor de aplicações é obrigado a remover conteúdo gerado por terceiros mediante simples notificação de qualquer interessado, sob pena de responder civilmente pelo dano.",
+          "resposta": "E",
+          "comentario": "Erro: remoção por simples notificação como regra. Correção: em regra, exige-se ordem judicial específica para responsabilizar o provedor de aplicações."
+        },
+        {
+          "n": 24,
+          "texto": "Em regra, o provedor de aplicações só responde civilmente por danos decorrentes de conteúdo de terceiros se, após ordem judicial específica, não tomar as providências para indisponibilizar o conteúdo apontado.",
+          "resposta": "C",
+          "comentario": "É a regra geral de responsabilidade do provedor de aplicações por conteúdo de terceiros."
+        },
+        {
+          "n": 25,
+          "texto": "Na divulgação não autorizada de imagens ou vídeos com nudez ou atos sexuais de caráter privado, o provedor deve indisponibilizar o conteúdo após notificação do participante ou de seu representante legal.",
+          "resposta": "C",
+          "comentario": "Nudez/atos sexuais privados divulgados sem autorização: indisponibilização após notificação do participante ou representante."
+        },
+        {
+          "n": 26,
+          "texto": "O dever legal de guarda de registros de conexão e de acesso autoriza o provedor a fornecê-los livremente a qualquer interessado, dispensada ordem judicial.",
+          "resposta": "E",
+          "comentario": "Erro: guarda como autorização de acesso livre. Correção: registros só são fornecidos nas hipóteses legais, em regra por ordem judicial."
+        },
+        {
+          "n": 27,
+          "texto": "São direitos do usuário da internet, entre outros, o sigilo de suas comunicações, a manutenção da qualidade contratada da conexão e informações claras sobre coleta, uso e armazenamento de seus dados.",
+          "resposta": "C",
+          "comentario": "Sigilo, qualidade contratada e informações claras sobre dados são direitos do usuário."
+        },
+        {
+          "n": 28,
+          "texto": "O Marco Civil da Internet substituiu a Lei Geral de Proteção de Dados Pessoais, tornando desnecessária uma disciplina geral do tratamento de dados pessoais.",
+          "resposta": "E",
+          "comentario": "Erro: substituição da LGPD. Correção: Marco Civil trata do uso da internet; a LGPD disciplina o tratamento de dados pessoais em geral — complementam-se."
+        },
+        {
+          "n": 29,
+          "texto": "Provedor de conexão e provedor de aplicações guardam exatamente os mesmos registros, pois ambos têm o dever de armazenar os registros de acesso a aplicações de internet.",
+          "resposta": "E",
+          "comentario": "Erro: mesmos registros. Correção: provedor de conexão guarda registros de conexão; provedor de aplicações, registros de acesso a aplicações."
+        },
+        {
+          "n": 30,
+          "texto": "Cabe ao poder público promover, no uso da internet, inclusão digital, interoperabilidade e adoção preferencial de tecnologias, padrões e formatos abertos e livres.",
+          "resposta": "C",
+          "comentario": "Inclusão digital, interoperabilidade e padrões abertos/livres são diretrizes para o poder público."
+        },
+        {
+          "n": 31,
+          "texto": "A liberdade de expressão é fundamento do Marco Civil, mas não figura entre os princípios que disciplinam o uso da internet no Brasil.",
+          "resposta": "E",
+          "comentario": "Erro: excluir a liberdade de expressão dos princípios. Correção: ela é fundamento e também princípio do uso da internet."
+        },
+        {
+          "n": 32,
+          "texto": "A discriminação ou degradação do tráfego pode ocorrer, nas hipóteses regulamentadas, por requisitos técnicos indispensáveis à prestação adequada dos serviços ou para priorização de serviços de emergência.",
+          "resposta": "C",
+          "comentario": "São as hipóteses regulamentadas de discriminação/degradação de tráfego."
+        },
+        {
+          "n": 33,
+          "texto": "O provedor pode suspender a conexão do usuário por qualquer motivo administrativo, ainda que não haja débito decorrente de sua utilização.",
+          "resposta": "E",
+          "comentario": "Erro: suspensão por qualquer motivo. Correção: é direito do usuário a não suspensão da conexão, salvo débito decorrente de sua utilização."
+        },
+        {
+          "n": 34,
+          "texto": "Ao término da relação entre usuário e provedor, é assegurada a exclusão definitiva dos dados pessoais fornecidos, ressalvadas as hipóteses de guarda obrigatória previstas em lei.",
+          "resposta": "C",
+          "comentario": "Exclusão definitiva ao término da relação, ressalvada guarda obrigatória legal."
+        },
+        {
+          "n": 35,
+          "texto": "O Marco Civil impõe aos provedores de aplicações um dever geral de monitoramento prévio de todo o conteúdo publicado por terceiros.",
+          "resposta": "E",
+          "comentario": "Erro: dever geral de monitoramento prévio. Correção: o Marco Civil não impõe monitoramento prévio de todo conteúdo de terceiros."
+        }
+      ]
+    },
+    {
+      "titulo": "COBIT 2019",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "O COBIT 2019, framework da ISACA, trata da governança e da gestão da informação e da tecnologia em toda a empresa, e não apenas no departamento de TI.",
+          "resposta": "C",
+          "comentario": "COBIT 2019 cobre informação e tecnologia em toda a empresa, não só o departamento de TI."
+        },
+        {
+          "n": 37,
+          "texto": "O COBIT 2019 é composto por 37 processos e 5 princípios de governança, estrutura que manteve inalterada em relação à versão anterior.",
+          "resposta": "E",
+          "comentario": "Erro: números do COBIT 5. Correção: o COBIT 2019 tem 40 objetivos, 6 princípios do sistema e 3 do framework."
+        },
+        {
+          "n": 38,
+          "texto": "O COBIT 2019 apresenta seis princípios do sistema de governança e três princípios do framework de governança, entre estes o de ser aberto e flexível e alinhado às principais normas e frameworks.",
+          "resposta": "C",
+          "comentario": "São 6 princípios do sistema de governança e 3 do framework, incluindo abertura/flexibilidade e alinhamento a normas."
+        },
+        {
+          "n": 39,
+          "texto": "Processos, estruturas organizacionais, informação, cultura, ética e comportamento e pessoas, habilidades e competências estão entre os sete componentes do sistema de governança do COBIT 2019.",
+          "resposta": "C",
+          "comentario": "Os itens citados estão entre os 7 componentes do sistema de governança."
+        },
+        {
+          "n": 40,
+          "texto": "Para aplicar corretamente o COBIT 2019, toda organização deve implementar os 40 objetivos com a mesma intensidade, sem adaptação ao seu contexto.",
+          "resposta": "E",
+          "comentario": "Erro: implementação uniforme dos 40 objetivos. Correção: fatores de desenho adaptam o sistema ao contexto da empresa."
+        },
+        {
+          "n": 41,
+          "texto": "O domínio EDM, de avaliar, direcionar e monitorar, reúne os cinco objetivos de governança do COBIT 2019, incluindo a otimização de riscos e a entrega de benefícios.",
+          "resposta": "C",
+          "comentario": "EDM reúne os 5 objetivos de governança, incluindo benefícios, riscos e recursos."
+        },
+        {
+          "n": 42,
+          "texto": "No COBIT 2019, os domínios APO, BAI, DSS e MEA são de governança, enquanto o EDM concentra os objetivos de gestão.",
+          "resposta": "E",
+          "comentario": "Erro: domínios invertidos. Correção: EDM é governança; APO, BAI, DSS e MEA são gestão."
+        },
+        {
+          "n": 43,
+          "texto": "O domínio APO possui 11 objetivos e o domínio BAI, 14 objetivos, totalizando, com os demais domínios, 40 objetivos.",
+          "resposta": "E",
+          "comentario": "Erro: quantidades trocadas. Correção: APO tem 14 objetivos e BAI, 11 (EDM 5, DSS 6, MEA 4)."
+        },
+        {
+          "n": 44,
+          "texto": "A cascata de metas do COBIT relaciona necessidades das partes interessadas, metas da empresa, metas de alinhamento e objetivos de governança e gestão.",
+          "resposta": "C",
+          "comentario": "É a cascata de metas: partes interessadas → metas da empresa → metas de alinhamento → objetivos."
+        },
+        {
+          "n": 45,
+          "texto": "No COBIT 2019, os antigos componentes passaram a ser chamados de habilitadores, termo que substituiu o usado no COBIT 5.",
+          "resposta": "E",
+          "comentario": "Erro: troca de termos invertida. Correção: \"habilitadores\" era o termo do COBIT 5; no 2019 são \"componentes\"."
+        },
+        {
+          "n": 46,
+          "texto": "Estratégia, perfil de risco, requisitos de conformidade e papel da TI são exemplos de fatores de desenho usados para adaptar o sistema de governança às necessidades da empresa.",
+          "resposta": "C",
+          "comentario": "Estratégia, risco, conformidade e papel da TI são fatores de desenho do COBIT 2019."
+        },
+        {
+          "n": 47,
+          "texto": "O domínio DSS abrange objetivos ligados a operações, requisições e incidentes, problemas, continuidade e segurança dos serviços.",
+          "resposta": "C",
+          "comentario": "DSS trata de entrega, serviço e suporte: operações, incidentes, problemas, continuidade e segurança."
+        },
+        {
+          "n": 48,
+          "texto": "O COBIT 2019 não contempla objetivo de asseguração, pois a verificação independente é matéria exclusiva da auditoria externa e estranha ao modelo.",
+          "resposta": "E",
+          "comentario": "Erro: negar objetivo de asseguração. Correção: o MEA04 trata de asseguração gerenciada no COBIT 2019."
+        },
+        {
+          "n": 49,
+          "texto": "A gestão de desempenho do COBIT 2019 utiliza níveis de capacidade de 0 a 5 inspirados no CMMI para avaliar processos.",
+          "resposta": "C",
+          "comentario": "Capacidade de processos é medida em níveis de 0 a 5, inspirados no CMMI."
+        },
+        {
+          "n": 50,
+          "texto": "Por ser um framework completo, o COBIT dispensa o uso de referenciais como ITIL e PMBOK, que devem ser abandonados quando ele é adotado.",
+          "resposta": "E",
+          "comentario": "Erro: COBIT substituindo os demais. Correção: ele orquestra frameworks como ITIL e PMBOK, sem dispensá-los."
+        },
+        {
+          "n": 51,
+          "texto": "As áreas de foco do COBIT 2019 obrigam a organização a aplicar todos os objetivos do modelo central, vedadas variantes dos componentes para temas específicos.",
+          "resposta": "E",
+          "comentario": "Erro: áreas de foco obrigando tudo e vedando variantes. Correção: áreas de foco agrupam objetivos para um tema e admitem variantes dos componentes."
+        },
+        {
+          "n": 52,
+          "texto": "No COBIT 2019, os objetivos de governança seguem o padrão de algo \"assegurado\", enquanto os de gestão seguem o padrão de algo \"gerenciado\".",
+          "resposta": "C",
+          "comentario": "Governança: \"assegurado\"; gestão: \"gerenciado\" é o padrão de nomenclatura do COBIT 2019."
+        },
+        {
+          "n": 53,
+          "texto": "O princípio de que a governança é distinta da gestão significa que governança e gestão não devem interagir nem trocar informações.",
+          "resposta": "E",
+          "comentario": "Erro: distinção como isolamento. Correção: governança e gestão são distintas, mas interagem continuamente."
+        },
+        {
+          "n": 54,
+          "texto": "A abordagem holística do COBIT 2019 reconhece que um objetivo de governança ou gestão é alcançado pela combinação de componentes de vários tipos, e não só por processos.",
+          "resposta": "C",
+          "comentario": "Abordagem holística: componentes de vários tipos funcionam juntos para alcançar o objetivo."
+        },
+        {
+          "n": 55,
+          "texto": "Um sistema de governança dinâmico é aquele que muda de direção a qualquer momento, sem considerar fatores de desenho nem o impacto das mudanças.",
+          "resposta": "E",
+          "comentario": "Erro: dinamismo sem critério. Correção: sistema dinâmico reage a mudanças nos fatores de desenho, avaliando impactos."
+        }
+      ]
+    },
+    {
+      "titulo": "ITIL 4",
+      "questoes": [
+        {
+          "n": 56,
+          "texto": "No Sistema de Valor de Serviço do ITIL 4, o valor é a entrada do sistema e a oportunidade e a demanda são suas saídas.",
+          "resposta": "E",
+          "comentario": "Erro: entradas e saída invertidas. Correção: entram oportunidade e demanda; sai valor."
+        },
+        {
+          "n": 57,
+          "texto": "O Sistema de Valor de Serviço do ITIL 4 é composto por princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua.",
+          "resposta": "C",
+          "comentario": "Princípios orientadores, governança, cadeia de valor, práticas e melhoria contínua compõem o SVS."
+        },
+        {
+          "n": 58,
+          "texto": "A cadeia de valor de serviço do ITIL 4 compreende seis atividades: planejar, melhorar, engajar, desenhar e transicionar, obter ou construir e entregar e suportar.",
+          "resposta": "C",
+          "comentario": "São as 6 atividades da cadeia de valor de serviço do ITIL 4."
+        },
+        {
+          "n": 59,
+          "texto": "As atividades da cadeia de valor de serviço devem ser executadas sempre na mesma sequência fixa, como uma linha de montagem, para qualquer demanda.",
+          "resposta": "E",
+          "comentario": "Erro: sequência fixa. Correção: atividades se combinam em fluxos de valor conforme a demanda."
+        },
+        {
+          "n": 60,
+          "texto": "Foco no valor, comece onde você está, progrida iterativamente com feedback e otimize e automatize estão entre os sete princípios orientadores do ITIL 4.",
+          "resposta": "C",
+          "comentario": "Os itens citados estão entre os 7 princípios orientadores do ITIL 4."
+        },
+        {
+          "n": 61,
+          "texto": "O princípio \"comece onde você está\" recomenda descartar as capacidades atuais e reconstruir os serviços do zero, sem avaliar o estado existente.",
+          "resposta": "E",
+          "comentario": "Erro: descartar tudo. Correção: \"comece onde você está\" manda avaliar o atual e reaproveitar o que funciona."
+        },
+        {
+          "n": 62,
+          "texto": "O ITIL 4 descreve 34 práticas de gestão, sendo 14 de gestão geral, 17 de gestão de serviços e 3 de gestão técnica.",
+          "resposta": "C",
+          "comentario": "34 práticas: 14 de gestão geral, 17 de gestão de serviços e 3 de gestão técnica."
+        },
+        {
+          "n": 63,
+          "texto": "No ITIL 4, utilidade é a adequação ao uso, ligada a disponibilidade e segurança, enquanto garantia é a adequação ao propósito, ligada ao que o serviço faz.",
+          "resposta": "E",
+          "comentario": "Erro: utilidade e garantia invertidas. Correção: utilidade é adequação ao propósito; garantia, adequação ao uso."
+        },
+        {
+          "n": 64,
+          "texto": "Saída e resultado são equivalentes no ITIL 4, pois tudo o que o provedor produz gera automaticamente o resultado desejado pelo consumidor.",
+          "resposta": "E",
+          "comentario": "Erro: saída igual a resultado. Correção: output é o que se produz; outcome é o resultado para o consumidor, que pode não se realizar."
+        },
+        {
+          "n": 65,
+          "texto": "A gestão de incidentes busca restaurar o serviço o quanto antes, enquanto a gestão de problemas investiga as causas de incidentes, atuais ou potenciais.",
+          "resposta": "C",
+          "comentario": "Incidente restaura; problema investiga causas atuais ou potenciais."
+        },
+        {
+          "n": 66,
+          "texto": "Requisições de serviço são pedidos padrão, em geral pré-aprovados, e mudanças padrão também podem ser pré-autorizadas dentro de limites definidos.",
+          "resposta": "C",
+          "comentario": "Requisições e mudanças padrão podem ser pré-aprovadas/pré-autorizadas dentro de limites."
+        },
+        {
+          "n": 67,
+          "texto": "O princípio \"otimize e automatize\" determina automatizar primeiro os processos existentes e só depois avaliar se eles precisam ser otimizados.",
+          "resposta": "E",
+          "comentario": "Erro: automatizar antes de otimizar. Correção: otimiza-se primeiro; automatizar processo ruim acelera o desperdício."
+        },
+        {
+          "n": 68,
+          "texto": "As quatro dimensões da gestão de serviços no ITIL 4 são organizações e pessoas, informação e tecnologia, parceiros e fornecedores e fluxos de valor e processos.",
+          "resposta": "C",
+          "comentario": "São as 4 dimensões da gestão de serviços do ITIL 4."
+        },
+        {
+          "n": 69,
+          "texto": "No ITIL 4, a governança é exercida pelo órgão de governança executando diretamente o atendimento de incidentes e requisições dos usuários.",
+          "resposta": "E",
+          "comentario": "Erro: governança executando atendimento. Correção: governança avalia, dirige e monitora; a operação atende incidentes e requisições."
+        },
+        {
+          "n": 70,
+          "texto": "A melhoria contínua aparece no ITIL 4 como componente do Sistema de Valor de Serviço, como atividade da cadeia de valor e como prática de gestão.",
+          "resposta": "C",
+          "comentario": "Melhoria contínua é componente do SVS, atividade da cadeia e prática."
+        },
+        {
+          "n": 71,
+          "texto": "No ITIL 4, prática é sinônimo de um único processo documentado, sem envolver pessoas, tecnologia, informações ou parceiros.",
+          "resposta": "E",
+          "comentario": "Erro: prática como processo único. Correção: prática é conjunto de recursos organizacionais — pessoas, processos, tecnologia, informações, parceiros."
+        },
+        {
+          "n": 72,
+          "texto": "O valor de um serviço é definido exclusivamente pelo provedor, independentemente da percepção do consumidor sobre resultados, custos e riscos.",
+          "resposta": "E",
+          "comentario": "Erro: valor definido só pelo provedor. Correção: valor é percebido pelo consumidor a partir de resultados, custos e riscos."
+        },
+        {
+          "n": 73,
+          "texto": "Mudanças emergenciais podem seguir processo de avaliação e autorização acelerado, sem que isso dispense o registro adequado da mudança.",
+          "resposta": "C",
+          "comentario": "Mudança emergencial tem processo acelerado, sem dispensar registro."
+        },
+        {
+          "n": 74,
+          "texto": "A central de serviços limita-se a registrar chamados, sendo vedada a comunicação com os usuários sobre o andamento de suas demandas.",
+          "resposta": "E",
+          "comentario": "Erro: central de serviços sem comunicação. Correção: ela é ponto de contato e comunicação com os usuários."
+        },
+        {
+          "n": 75,
+          "texto": "O ITIL 4 orienta-se à cocriação de valor com clientes e partes interessadas, considerando resultados, custos e riscos para o consumidor do serviço.",
+          "resposta": "C",
+          "comentario": "Cocriação de valor com resultados, custos e riscos é o centro do ITIL 4."
+        }
+      ]
+    },
+    {
+      "titulo": "Gestão de projetos e PMBOK",
+      "questoes": [
+        {
+          "n": 76,
+          "texto": "Projeto é um esforço temporário empreendido para criar produto, serviço ou resultado único, diferindo das operações, que são contínuas e repetitivas.",
+          "resposta": "C",
+          "comentario": "Projeto é temporário e produz resultado único; operação é contínua e repetitiva."
+        },
+        {
+          "n": 77,
+          "texto": "A sétima edição do PMBOK organiza-se principalmente em grupos de processos e áreas de conhecimento, mantendo a estrutura central da edição anterior.",
+          "resposta": "E",
+          "comentario": "Erro: estrutura da 6ª edição. Correção: o PMBOK 7 organiza-se em 12 princípios e 8 domínios de desempenho, com foco em valor."
+        },
+        {
+          "n": 78,
+          "texto": "Os oito domínios de desempenho do PMBOK são fases sequenciais do projeto, executadas uma após a outra, do início ao encerramento.",
+          "resposta": "E",
+          "comentario": "Erro: domínios como fases. Correção: domínios são áreas inter-relacionadas de atividade, não etapas sequenciais."
+        },
+        {
+          "n": 79,
+          "texto": "Entre os princípios de entrega de projetos do PMBOK estão focar no valor, envolver efetivamente as partes interessadas e adaptar a abordagem ao contexto.",
+          "resposta": "C",
+          "comentario": "Foco no valor, engajamento de partes interessadas e adaptação ao contexto são princípios do PMBOK."
+        },
+        {
+          "n": 80,
+          "texto": "A abordagem ágil dispensa planejamento e documentação, pois o trabalho é conduzido apenas por reações imediatas às demandas do cliente.",
+          "resposta": "E",
+          "comentario": "Erro: ágil sem planejamento/documentação. Correção: planeja-se em horizontes curtos e documenta-se o suficiente."
+        },
+        {
+          "n": 81,
+          "texto": "A abordagem preditiva é indicada quando os requisitos são bem definidos e estáveis e há baixa incerteza sobre o resultado a entregar.",
+          "resposta": "C",
+          "comentario": "Requisitos estáveis e baixa incerteza favorecem a abordagem preditiva."
+        },
+        {
+          "n": 82,
+          "texto": "A abordagem híbrida combina elementos preditivos e ágeis, podendo aplicar cada um a componentes diferentes do mesmo projeto conforme suas características.",
+          "resposta": "C",
+          "comentario": "Híbrido combina preditivo e ágil conforme as características de cada componente."
+        },
+        {
+          "n": 83,
+          "texto": "Por ser mais antiga, a abordagem preditiva é sempre inferior à ágil e deve ser abolida de qualquer tipo de projeto.",
+          "resposta": "E",
+          "comentario": "Erro: preditivo sempre inferior. Correção: a abordagem adequada depende do contexto; preditivo serve bem a escopos estáveis."
+        },
+        {
+          "n": 84,
+          "texto": "Escopo, cronograma, custo, qualidade, recursos e riscos são restrições interdependentes, e a linha de base aprovada serve de referência para medir desvios do projeto.",
+          "resposta": "C",
+          "comentario": "Restrições são interdependentes e a linha de base é referência para medir desvios."
+        },
+        {
+          "n": 85,
+          "texto": "O patrocinador do projeto executa diariamente as tarefas da equipe, cabendo ao gerente de projetos apenas reportar o andamento à direção.",
+          "resposta": "E",
+          "comentario": "Erro: papéis trocados. Correção: patrocinador provê recursos e apoio; gerente de projetos integra e lidera a entrega."
+        },
+        {
+          "n": 86,
+          "texto": "A reserva de contingência cobre riscos desconhecidos e fica sob controle da gestão superior, enquanto a reserva de gestão cobre riscos conhecidos identificados no planejamento.",
+          "resposta": "E",
+          "comentario": "Erro: reservas invertidas. Correção: contingência cobre riscos conhecidos; reserva de gestão, desconhecidos, sob a gestão superior."
+        },
+        {
+          "n": 87,
+          "texto": "A incerteza é um domínio de desempenho do PMBOK, que abrange riscos, ambiguidade e complexidade que podem afetar a entrega de valor do projeto.",
+          "resposta": "C",
+          "comentario": "Incerteza é domínio de desempenho que trata de riscos, ambiguidade e complexidade."
+        },
+        {
+          "n": 88,
+          "texto": "Adaptar a abordagem ao contexto, no PMBOK, significa aplicar integralmente todos os processos e artefatos do guia, sem qualquer ajuste ao projeto.",
+          "resposta": "E",
+          "comentario": "Erro: tailoring como aplicação integral. Correção: adaptar é ajustar abordagem, processos e artefatos ao contexto."
+        },
+        {
+          "n": 89,
+          "texto": "Na abordagem ágil, requisitos evoluem e são refinados com feedback frequente, com entregas incrementais utilizáveis ao longo do projeto.",
+          "resposta": "C",
+          "comentario": "Ágil refina requisitos com feedback e entrega incrementos utilizáveis."
+        },
+        {
+          "n": 90,
+          "texto": "Projetos híbridos dispensam governança e coordenação entre as frentes preditivas e ágeis, pois cada frente se autogerencia sem integração.",
+          "resposta": "E",
+          "comentario": "Erro: híbrido sem integração. Correção: frentes preditivas e ágeis exigem governança e coordenação."
+        }
+      ]
+    },
+    {
+      "titulo": "Legislação aplicada à TI e ao setor público",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "Na LGPD, o consentimento do titular é a única base legal que autoriza o tratamento de dados pessoais, inclusive pela administração pública.",
+          "resposta": "E",
+          "comentario": "Erro: consentimento como única base. Correção: há outras bases legais, como obrigação legal e execução de políticas públicas."
+        },
+        {
+          "n": 92,
+          "texto": "Na LGPD, o controlador decide sobre o tratamento de dados pessoais, o operador trata dados em nome do controlador e o encarregado atua como canal de comunicação com titulares e com a ANPD.",
+          "resposta": "C",
+          "comentario": "Controlador decide, operador trata em seu nome e encarregado é o canal com titulares e ANPD."
+        },
+        {
+          "n": 93,
+          "texto": "Dado anonimizado é sempre considerado dado pessoal para fins da LGPD, mesmo quando a reidentificação do titular é impossível com esforços razoáveis.",
+          "resposta": "E",
+          "comentario": "Erro: anonimizado sempre dado pessoal. Correção: em regra, dado anonimizado não é dado pessoal, salvo reversão com esforços razoáveis."
+        },
+        {
+          "n": 94,
+          "texto": "Pela Lei de Acesso à Informação, a publicidade é a regra e o sigilo é a exceção, e o requerente não precisa motivar o pedido de acesso à informação pública.",
+          "resposta": "C",
+          "comentario": "Publicidade é a regra, sigilo é exceção e o pedido de acesso não precisa de motivação."
+        },
+        {
+          "n": 95,
+          "texto": "Transparência ativa consiste em responder aos pedidos de acesso dos cidadãos, enquanto transparência passiva é a divulgação espontânea de informações em sítios e portais oficiais.",
+          "resposta": "E",
+          "comentario": "Erro: ativa e passiva invertidas. Correção: ativa é divulgação espontânea; passiva é responder a pedidos."
+        },
+        {
+          "n": 96,
+          "texto": "A Lei do Governo Digital extinguiu o atendimento presencial em qualquer hipótese, obrigando todos os cidadãos a usar exclusivamente canais digitais.",
+          "resposta": "E",
+          "comentario": "Erro: fim do presencial. Correção: serviços digitais sem prejuízo do presencial quando indispensável."
+        },
+        {
+          "n": 97,
+          "texto": "São diretrizes do governo digital a disponibilização de serviços em plataforma única, a interoperabilidade, o uso de linguagem clara e a promoção de dados abertos.",
+          "resposta": "C",
+          "comentario": "Plataforma única, interoperabilidade, linguagem clara e dados abertos são diretrizes do governo digital."
+        },
+        {
+          "n": 98,
+          "texto": "A instrução normativa da SGD/ME sobre contratações de soluções de TIC substitui a lei geral de licitações e contratos e autoriza terceirizar a governança de TI do órgão à contratada.",
+          "resposta": "E",
+          "comentario": "Erro: IN substituindo a lei e terceirizando governança. Correção: a IN complementa a lei de licitações e veda delegar governança/gestão de TI à contratada."
+        },
+        {
+          "n": 99,
+          "texto": "O processo de contratação de soluções de TIC na administração federal estrutura-se em planejamento da contratação, seleção do fornecedor e gestão do contrato, devendo o planejamento alinhar-se ao PDTI e considerar análise de riscos.",
+          "resposta": "C",
+          "comentario": "Planejamento, seleção e gestão do contrato, com alinhamento ao PDTI e análise de riscos."
+        },
+        {
+          "n": 100,
+          "texto": "Nas contratações de TI do setor público, a regra preferencial é o pagamento por homem-hora sem vínculo com resultados, admitida a indicação de marca sem justificativa técnica ou legal.",
+          "resposta": "E",
+          "comentario": "Erro: homem-hora sem resultado e marca sem justificativa como regra. Correção: busca-se medição por resultados/níveis de serviço e especificação sem direcionamento injustificado."
+        }
+      ]
+    }
+  ]
+}

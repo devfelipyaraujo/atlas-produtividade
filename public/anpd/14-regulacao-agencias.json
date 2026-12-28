@@ -1,0 +1,639 @@
+{
+  "slug": "14-regulacao-agencias",
+  "numero": 14,
+  "nomeMaterial": "Regulação e Agências Reguladoras",
+  "nomeAtlas": "Regulação e Agências Reguladoras",
+  "resumoMd": "# 14 — Regulação e Agências Reguladoras — Resumo\n\n> Material original de estudo, estilo Cebraspe (certo/errado). Não reproduz questões de banca/cursinho.\n> **Ressalva temporal importante:** a ANPD passou por três fases — órgão da Presidência (2019), autarquia de natureza especial (2022) e **agência reguladora** (MP nº 1.317/2025, convertida na Lei nº 15.352/2026). Confira sempre a data do edital: material antigo diz \"Autoridade\" e mandato de 4 anos; o regime atual é o da Lei nº 13.848/2019, com mandato de 5 anos para as novas nomeações.\n\n## 1. Regulação: conceito e fundamentos\n\n**Regulação** é a intervenção estatal (normativa, fiscalizatória, sancionatória, adjudicatória e de fomento) sobre atividades econômicas e sociais para corrigir falhas de mercado, proteger direitos e assegurar bens públicos, sem necessariamente prestar diretamente o serviço. O Estado regulador substitui, em parte, o Estado empresário/prestador: ele **normatiza, fiscaliza e sanciona** agentes públicos e privados, em vez de executar.\n\nDistinções que caem:\n\n| Conceito | Essência |\n|---|---|\n| Regulação | Disciplinar atividade (em geral privada ou delegada) por normas, fiscalização e sanção |\n| Regulamentação | Ato de expedir regulamento (decreto) para fiel execução da lei (CF, art. 84, IV) — espécie, não sinônimo |\n| Autorregulação | Disciplina pelo próprio setor (códigos, entidades privadas), com ou sem reconhecimento estatal |\n| Corregulação | Combinação: Estado fixa balizas; setor detalha/aplica |\n| Desregulação | Retirada/redução de normas — não significa ausência total de Estado |\n| Fiscalização/polícia administrativa | Controle concreto do cumprimento; é instrumento da regulação, não o todo |\n| Fomento | Incentivo (crédito, benefício) sem coerção direta |\n\n**Fundamentos constitucionais:** CF, art. 174 (Estado como agente normativo e regulador da atividade econômica: fiscalização, incentivo e planejamento — este, determinante para o setor público e indicativo para o privado); art. 170 (ordem econômica: livre iniciativa, livre concorrência, defesa do consumidor, função social da propriedade etc.); art. 175 (serviços públicos, concessão/permissão); arts. 21, XI e 177, §2º, III (órgãos reguladores de telecomunicações e petróleo — previsão constitucional expressa); art. 5º, LXXIX (proteção de dados pessoais como direito fundamental, EC 115/2022).\n\n**Funções típicas da regulação:** (i) normativa — editar normas técnicas/setoriais dentro da lei (poder normativo delegado, sem inovar contra a lei); (ii) fiscalizatória — monitorar, inspecionar, requisitar informações; (iii) sancionatória — multar, suspender, cassar autorização; (iv) adjudicatória/compositiva — decidir conflitos entre agentes/usuários, mediar; (v) de outorga — autorizar, licenciar, conceder; (vi) informacional/orientativa — guias, recomendações, transparência (regulação por informação/\"nudges\").\n\n**Princípios/limites:** legalidade (agência não cria tributo, crime ou obrigação sem base legal); proporcionalidade/adequação meios-fins (Lei 13.848, art. 4º: vedada imposição superior à necessária ao interesse público); motivação (art. 5º: indicar pressupostos de fato e de direito, inclusive para não editar norma); devido processo, contraditório e ampla defesa nas sanções; segurança jurídica e proteção da confiança (transição, não retroatividade gravosa); subsidiariedade/mínima intervenção quando a lei assim exige (ex.: LGPD, art. 55-J, §1º).\n\n**Teorias da regulação (para itens conceituais):**\n- **Interesse público:** regulação corrige falhas e protege a coletividade.\n- **Captura (Stigler):** regulado influencia o regulador (informação, lobby, porta giratória) e a norma passa a servir ao setor.\n- **Escolha pública (public choice):** agentes públicos também maximizam interesses próprios — daí desenho institucional (mandatos, colegialidade, transparência).\n- **Teoria econômica da regulação / grupos de interesse:** benefícios concentrados × custos difusos explicam pressão organizada.\n- **Regulação responsiva (Ayres & Braithwaite):** pirâmide de respostas — persuasão na base, sanções crescentes no topo; escalar conforme cooperação do regulado.\n- **Regulação baseada em risco:** priorizar fiscalização onde probabilidade × impacto são maiores; não fiscalizar tudo igual.\n- **Comando-e-controle × incentivos:** prescrever conduta/tecnologia × fixar resultado e deixar o meio ao agente (ex.: teto de preço, metas).\n\n## 2. Falhas de mercado\n\nMercado ideal (concorrência perfeita) pressupõe muitos agentes, produto homogêneo, informação perfeita, sem externalidades. Quando falha, abre-se justificativa — **não automática** — para regular; é preciso comparar com **falhas de governo/regulação** (captura, custo de conformidade, burocracia, erro regulatório). Regular mal pode ser pior que não regular.\n\n| Falha | Mecanismo | Exemplo | Resposta regulatória típica |\n|---|---|---|---|\n| **Monopólio natural** | Custo médio cai com escala; uma rede atende mais barato que duas (economias de escala/escopo, custo fixo alto, custo marginal baixo) | Rede de distribuição de energia/água, trilhos | Concessão, tarifa regulada (price cap / custo do serviço), acesso de terceiros à rede essencial, metas de qualidade |\n| **Externalidades** | Custo/benefício recai sobre terceiro sem preço | Negativa: poluição, vazamento de dados, spam. Positiva: vacinação, segurança da informação que protege terceiros | Imposto pigouviano, limite/quotas, padrão mínimo, responsabilização, subsídio (positiva) |\n| **Assimetria de informação** | Uma parte sabe mais: seleção adversa (antes) e risco moral/moral hazard (depois) | Seguros/saúde (seleção adversa); agente descuida após contratar (risco moral); usuário não sabe como seus dados são tratados | Dever de informar/transparência, padrões mínimos, licenciamento, auditoria, sinalização (certificação), fiscalização |\n| **Bens públicos** | Não excludente + não rival → carona (free rider) | Defesa, iluminação pública, conhecimento | Financiamento público, obrigação legal |\n| **Poder de mercado / concentração** | Poucos agentes elevam preço/reduzem qualidade | Cartel, abuso de posição dominante | Defesa da concorrência (Cade), controle de concentrações |\n| **Mercados incompletos / irracionalidade** | Ausência de oferta, vieses cognitivos | Seguro para risco catastrófico; consentimento \"clicado\" sem leitura | Obrigatoriedade, desenho de escolha, proibição de práticas abusivas |\n\nDetalhes Cebraspe:\n- Monopólio natural **não** é todo monopólio: é estrutura de custos. Pode haver competição **pelo** mercado (licitação da concessão) mesmo sem competição **no** mercado.\n- Preço = custo marginal em monopólio natural pode gerar prejuízo (custo médio > marginal); daí tarifa em duas partes, subsídio ou preço = custo médio regulado.\n- Externalidade negativa: custo social > custo privado → produção **acima** do ótimo. Positiva: benefício social > privado → produção **abaixo** do ótimo.\n- Coase: com direitos bem definidos e custo de transação baixo, negociação privada pode internalizar externalidade sem regulação direta.\n- Seleção adversa ≠ risco moral: a primeira é informação oculta **prévia** (tipo do agente); o segundo, ação oculta **posterior**.\n- Em dados pessoais: assimetria forte (titular não observa coleta/compartilhamento), externalidades (vazamento afeta terceiros, efeito rede/perfilamento) e poder de plataforma fundamentam regulação da ANPD — mas a ANPD **não** é órgão de defesa da concorrência (Cade) nem de defesa do consumidor em geral (Senacon/Procons), embora coopere.\n\n\n## 3. Modelos de regulação\n\n| Modelo | Como funciona | Vantagem | Risco |\n|---|---|---|---|\n| Comando-e-controle (prescritivo) | Norma detalha conduta/tecnologia proibida/exigida + sanção | Clareza, fiscalização simples | Rigidez, obsolescência, custo |\n| Por desempenho/resultado | Fixa meta (qualidade, teto), agente escolhe meios | Inovação, eficiência | Medição difícil, gaming |\n| Por incentivos econômicos | Preço-teto (price cap RPI-X), receita-teto, yardstick (comparação entre empresas), leilões | Eficiência produtiva | Qualidade pode cair sem metas |\n| Custo do serviço (rate of return) | Tarifa cobre custo + retorno sobre capital | Investimento assegurado | Sobreinvestimento (efeito Averch-Johnson), pouca eficiência |\n| Autorregulação / corregulação | Setor edita/aplica códigos sob balizas estatais | Expertise, agilidade | Captura, conflito de interesse |\n| Regulação responsiva / escalonada | Persuasão → advertência → multa → suspensão/cassação | Proporcionalidade, cooperação | Exige discricionariedade bem calibrada |\n| Baseada em risco / princípios | Fiscaliza por risco; normas por princípios (accountability) | Foco no relevante, flexibilidade | Insegurança interpretativa |\n| Sandbox regulatório | Ambiente controlado e temporário para testar inovação com flexibilização monitorada | Aprender antes de regular em definitivo | Arbitragem regulatória, risco ao usuário se mal desenhado |\n\nOutros pares: **ex ante** (autorização prévia, norma antes do dano) × **ex post** (responsabilização depois); regulação **setorial** (agência do setor) × **transversal/geral** (concorrência, consumidor, dados — a ANPD é transversal quanto a setores, específica quanto ao tema); **hard law** (norma vinculante) × **soft law** (guias, recomendações — orientam, não sancionam por si).\n\nCiclo regulatório: problema → **AIR (Análise de Impacto Regulatório)** → consulta pública → norma → implementação/fiscalização → avaliação ex post (ARR — Análise de Resultado Regulatório) → revisão. Agenda regulatória planeja os temas prioritários do período.\n\n## 4. Agências reguladoras: natureza, autonomia, governança\n\n**Natureza jurídica:** autarquia sob **regime especial** (autarquia especial), pessoa jurídica de direito público, integrante da administração **indireta**, criada por lei específica, com patrimônio e receitas próprios. Não é órgão (administração direta), não é empresa pública/sociedade de economia mista, não é fundação. Agência reguladora ≠ **agência executiva** (qualificação de autarquia/fundação por contrato de gestão, Lei 9.649/1998, arts. 51-52 — ex.: Inmetro qualificado; não regula setor com mandato de dirigentes nos moldes da Lei 9.986/2000).\n\n**Natureza especial (Lei 13.848/2019, art. 3º):** ausência de tutela ou subordinação hierárquica; autonomia **funcional, decisória, administrativa e financeira**; investidura a termo dos dirigentes com estabilidade durante o mandato. Vinculação a ministério é para fins de supervisão/política setorial e prestação de contas — **não** é hierarquia: ministro não revoga decisão técnica da agência nem exonera diretor ad nutum. O que a agência **não** tem: soberania, imunidade a controle judicial/externo, poder de legislar contra a lei, orçamento fora das leis orçamentárias (autonomia financeira ≠ fora do orçamento; contingenciamento é tema de disputa, mas a agência integra o orçamento da União).\n\n**Autonomia administrativa (art. 3º, §2º):** solicitar diretamente concursos/provimento/alterações de quadro; conceder diárias/passagens e autorizar afastamentos; celebrar/prorrogar contratos de custeio independentemente do valor. Gestão de riscos, controle interno e **programa de integridade** obrigatórios (art. 3º, §3º).\n\n**Dirigentes (Lei 9.986/2000, com redação da Lei 13.848/2019):**\n- Órgão máximo: **Conselho Diretor ou Diretoria Colegiada** = 1 presidente/diretor-presidente/diretor-geral + **até 4** diretores/conselheiros (total até 5).\n- Nomeação: Presidente da República, **após aprovação do Senado Federal** (CF, art. 52, III, \"f\" — sabatina). Requisitos: brasileiro, reputação ilibada, formação superior e experiência/capacidade técnica (detalhes e vedações na Lei 9.986, arts. 5º e 8º-A: ex., vedada indicação de quem atuou em estrutura decisória de partido/campanha nos últimos 36 meses, de controlador/dirigente de empresa regulada etc.).\n- **Mandato de 5 anos, vedada a recondução**; mandatos **não coincidentes** (ideal: um termina a cada ano); mandato não provido no ano da vacância tem duração reduzida para preservar a não coincidência; o prazo corre **imediatamente após o fim do mandato anterior**, independentemente de indicação/aprovação/posse (regra contra vacância prolongada \"esticar\" mandato).\n- Vacância no curso: sucessor completa o **prazo remanescente**; recondução admitida **só** se o remanescente for **≤ 2 anos**.\n- **Perda do mandato apenas** por: renúncia; condenação judicial transitada em julgado; condenação em processo administrativo disciplinar; infringência das vedações legais (art. 9º). Não há exoneração ad nutum nem por discordância política.\n- **Quarentena:** 6 meses após exoneração/término sem exercer atividade ou prestar serviço no setor regulado, com **remuneração compensatória** (art. 8º). Objetivo: combater porta giratória/captura.\n- Estabilidade do mandato protege decisão técnica de ciclo eleitoral, mas não é vitaliciedade: há hipóteses legais de perda e controle judicial.\n\n**Governança:** colegialidade (decisão por maioria absoluta), reuniões públicas gravadas, pauta prévia, ouvidoria independente, agenda regulatória, plano estratégico quadrienal, plano de gestão anual, relatório anual, AIR/consulta pública, transparência ativa. Desenho busca reduzir captura e personalismo: nenhum diretor decide sozinho matéria regulatória (delegação interna é possível, com reexame pelo colegiado).\n\n**Controle:** externo — **Congresso Nacional com auxílio do TCU** (Lei 13.848, art. 14; CF, arts. 49, X, e 70-71); judicial — legalidade/proporcionalidade/devido processo (Judiciário não substitui mérito técnico discricionário válido, mas anula ilegalidade); social — consultas, audiências, ouvidoria, relatório anual; interno — corregedoria, auditoria, controle interno; Ministério Público pode investigar/ajuizar. Autonomia **não** exclui controle; exclui subordinação hierárquica.\n\n\n## 5. Lei nº 13.848/2019 — Lei Geral das Agências Reguladoras\n\nDispõe sobre **gestão, organização, processo decisório e controle social** das agências. Rol do art. 2º (12 agências, com a ANPD incluída em 2025/2026): Aneel, ANP, Anatel, Anvisa, ANS, ANA, Antaq, ANTT, Ancine, Anac, ANM e **ANPD (XII)**. Aplica-se também, ressalvada legislação específica, a autarquias especiais caracterizadas como agências criadas após sua vigência. A lei **não** cria as agências nem unifica suas competências setoriais — harmoniza governança; a competência material continua na lei específica de cada uma.\n\n### Processo decisório (arts. 4º-13)\n- **Proporcionalidade** (art. 4º) e **motivação** (art. 5º), inclusive para decidir não editar norma.\n- **AIR** prévia à adoção/alteração de atos normativos de interesse geral (art. 6º): contém efeitos possíveis; regulamento define conteúdo/metodologia e hipóteses de dispensa; colegiado se manifesta sobre adequação; sem AIR, disponibiliza-se ao menos nota técnica/documento equivalente.\n- **Colegialidade** (art. 7º): decisão regulatória colegiada, por **maioria absoluta**; delegação interna facultada, com direito de reexame pelo colegiado.\n- **Reuniões deliberativas públicas e gravadas** (art. 8º): pauta divulgada com **≥ 3 dias úteis**; só se delibera matéria pautada; gravação disponível em **até 15 dias úteis**; ata em **até 5 dias úteis** após aprovação; exceções: urgência/relevância (pauta), documentos sigilosos e matéria administrativa (publicidade).\n- **Consulta pública obrigatória** para minutas/propostas de alteração de atos normativos de interesse geral (art. 9º): escrita, por quaisquer interessados; duração **mínima de 45 dias** (salvo urgência/relevância motivada ou prazo diverso em lei específica/tratado); AIR/estudos disponíveis no início; contribuições publicadas em **até 10 dias úteis** após o fim; posicionamento da agência em **até 30 dias úteis** após a deliberação final.\n- **Audiência pública facultativa** (art. 10): decisão colegiada, para matéria relevante; manifestação **oral** em sessão pública; aviso com **≥ 5 dias úteis**; documentos com ≥ 5 dias úteis. Consulta = escrita e obrigatória (norma de interesse geral); audiência = oral e facultativa. Outros meios de participação: art. 11; relatórios em até 30 dias úteis (prorrogável uma vez por igual período se grande complexidade — art. 12).\n- Decidir nos prazos da legislação ou, na omissão, do regimento interno (art. 13).\n\n### Prestação de contas e controle social (arts. 14-24)\n- Controle externo: Congresso + TCU (art. 14).\n- **Relatório anual circunstanciado** (art. 15): cumprimento da política setorial (definida por Legislativo/Executivo) e dos planos; encaminhado em **até 90 dias após a abertura da sessão legislativa** ao ministro vinculado, Senado, Câmara e TCU, e publicado. Dever do presidente da agência, sob pena de responsabilidade.\n- Plano de comunicação anual (art. 16).\n- **Plano estratégico quadrienal** (art. 17): objetivos/metas/resultados, compatível com o PPA, revisto periodicamente, publicado em até 10 dias úteis da aprovação.\n- **Plano de gestão anual** (arts. 18-20): alinhado ao estratégico, aprovado com **≥ 10 dias úteis** de antecedência, ciência a Senado/Câmara/TCU e publicação em até 20 dias úteis; metas administrativas/operacionais e de fiscalização, estimativa orçamentária e cronograma.\n- **Agenda regulatória** (art. 21): temas normativos prioritários da vigência, alinhada ao plano estratégico e integrante do plano de gestão anual; aprovada pelo colegiado e publicada.\n- **Ouvidoria** (arts. 22-24): 1 ouvidor, **sem subordinação hierárquica**, sem acumulação; zela por qualidade/tempestividade, acompanha denúncias/reclamações contra a agência, relatório anual de ouvidoria; acesso a todos os processos; sigilo do reservado; relatórios **sem caráter impositivo** (colegiado delibera em última instância e pode se manifestar em 20 dias úteis; depois, ouvidor encaminha a ministro, Câmara, Senado e TCU e divulga). Ouvidor nomeado pelo Presidente da República após aprovação do Senado; **mandato de 3 anos, vedada recondução** (sucessor por vacância completa o remanescente, com recondução se ≤ 2 anos); perda só por renúncia/condenação judicial transitada/PAD; vedada participação em empresa regulada.\n\n### Articulação (arts. 25-33, em linhas gerais)\n- **Concorrência:** cooperação com órgãos de defesa da concorrência; agência monitora práticas e comunica fato que possa ser infração à ordem econômica; quem aplica a Lei de Defesa da Concorrência (12.529/2011), analisa concentrações e instrui infrações são os órgãos de defesa da concorrência (Cade) — agência pode dar parecer técnico; Cade notifica a agência em até **48 horas** da publicação do acórdão sobre condutas/concentrações.\n- **Agências entre si:** atos normativos **conjuntos** para agentes sujeitos a mais de uma regulação, aprovados por cada colegiado; comitês de intercâmbio.\n- **Consumidor/meio ambiente:** zelar, em articulação com o SNDC, pelo cumprimento da legislação de defesa do consumidor no setor; convênios permitidos, **vedada delegação** de competência atribuída por lei específica de defesa do consumidor no setor regulado.\n- **TAC:** agência pode celebrar termo de ajustamento de conduta com força de título executivo extrajudicial; durante sua vigência, fica **suspensa** a aplicação de sanções pelos fatos que o ensejaram.\n\n## 6. ANPD como agência reguladora\n\n### Linha do tempo (decorar — pegadinha clássica)\n| Data | Marco |\n|---|---|\n| 14/08/2018 | LGPD (Lei 13.709/2018) |\n| 27/12/2018 | MP 869/2018 cria a ANPD |\n| 08/07/2019 | Lei 13.853/2019: **Autoridade** Nacional de Proteção de Dados, órgão da administração direta (Presidência da República), autonomia técnica e decisória, natureza transitória |\n| 13/06/2022 | MP 1.124/2022 transforma em autarquia de natureza especial |\n| 25/10/2022 | Lei 14.460/2022 confirma a transformação (administração indireta) |\n| 2023 | Vinculação passa ao Ministério da Justiça e Segurança Pública (MJSP) |\n| 17/09/2025 | MP 1.317/2025 transforma em **Agência** Nacional de Proteção de Dados, agência reguladora; Lei 15.211/2025 (ECA Digital) e Decreto 12.622/2025 ampliam atribuições |\n| 25/02/2026 | Lei 15.352/2026 converte a MP, insere a ANPD no rol da Lei 13.848/2019 (12ª agência) e cria a Carreira de Regulação e Fiscalização de Proteção de Dados (Especialista em Regulação de Proteção de Dados) |\n| 18/03/2026 | Decreto 12.881/2026 aprova a estrutura regimental da Agência |\n\n> Ressalva: atos de 2025/2026 são recentes; se o edital for anterior ou cobrar só o regime clássico, responda pelo enunciado. Para concurso da própria ANPD pós-2026, o regime vigente é o de agência reguladora.\n\n**Natureza atual (LGPD, art. 55-A, redação da Lei 15.352/2026):** Agência Nacional de Proteção de Dados, **autarquia de natureza especial vinculada ao MJSP**, autonomia **funcional, técnica, decisória, administrativa e financeira**, patrimônio próprio, sede e foro no Distrito Federal, nos termos da Lei 13.848/2019. Vinculação ≠ subordinação: o MJSP não revoga decisões da ANPD.\n\n**Estrutura (LGPD, art. 55-C + Decreto 12.881/2026):** Conselho Diretor (órgão máximo de decisão); Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (órgão **consultivo**); órgãos seccionais (Corregedoria, Ouvidoria, Procuradoria Federal Especializada, Auditoria); Superintendências (órgãos específicos singulares — ex.: Fiscalização, Regulação, Inovação Tecnológica, Relações Institucionais e Internacionais, Gestão Interna e Executiva, conforme regimento). Regimento interno aprovado pelo Conselho Diretor.\n\n**Conselho Diretor:** 5 membros (Diretor-Presidente + 4 diretores), nomeados pelo Presidente da República após aprovação do Senado; reputação ilibada, nível superior e elevado conceito na especialidade. **Mandatos não coincidentes de 5 anos, vedada recondução** (regra atual, Lei 9.986/2000; exceção do remanescente ≤ 2 anos). **Transição:** mandatos em curso na entrada em vigor da Lei 15.352/2026 mantêm o término original (regime anterior: 4 anos, LGPD, art. 55-D, §3º, redação antiga; primeiros mandatos escalonados de 2 a 6 anos). Perda do mandato só nas hipóteses legais (renúncia, condenação judicial transitada, demissão em PAD, infringência de vedações). Quarentena de 6 meses no setor regulado, com remuneração compensatória, pelo regime das agências.\n\n**Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (arts. 58-A/58-B):** órgão consultivo, composição multissetorial (Poder Público, sociedade civil, instituições científicas/tecnológicas/de inovação, setor empresarial, setor laboral etc.); propõe diretrizes estratégicas e subsídios à Política Nacional e à atuação da ANPD, elabora relatórios anuais de avaliação, sugere ações. **Não** decide sanção nem substitui o Conselho Diretor. Participação é serviço público relevante não remunerado; mandato de 2 anos, permitida 1 recondução (regra do art. 58-A — confira o texto vigente no edital).\n\n\n**Competências da ANPD (LGPD, art. 55-J — núcleo estável):** zelar pela proteção de dados pessoais; zelar por segredos comercial/industrial observada a proteção de dados; elaborar diretrizes para a Política Nacional de Proteção de Dados Pessoais e da Privacidade; **fiscalizar e aplicar sanções** mediante processo administrativo com contraditório, ampla defesa e recurso; apreciar petições de titular contra controlador após comprovação de tentativa prévia sem solução no prazo regulamentar; promover conhecimento público das normas/políticas; promover cooperação com autoridades de outros países; requisitar informações ao controlador (observados segredos); implementar mecanismos simplificados/eletrônicos de reclamação; comunicar órgãos de controle interno sobre descumprimento por órgãos/entidades federais; articular-se com reguladores setoriais; editar regulamentos e procedimentos (inclusive sobre relatório de impacto, quando o tratamento representar alto risco); ouvir agentes e sociedade; celebrar compromissos/termos de ajustamento nos termos legais; dispor sobre formas de publicidade das operações de tratamento, padrões de interoperabilidade/portabilidade e prazos de conservação/eliminação, nos limites da LGPD. É o **órgão central de interpretação da LGPD** e estabelece normas/diretrizes de implementação. Mínima intervenção ao impor condicionantes a agente privado (art. 55-J, §1º), preservados fundamentos, princípios e direitos dos titulares.\n\nAmpliações recentes (verificar edital): **ECA Digital** (Lei 15.211/2025; Decreto 12.622/2025 designa a ANPD como autoridade administrativa autônoma para zelar, regulamentar e fiscalizar direitos de crianças/adolescentes no ambiente digital) e decretos de 2026 sobre Marco Civil da Internet/proteção das mulheres no ambiente digital (Decretos 12.975 e 12.976/2026, segundo o portal oficial da ANPD). Não confundir: competência nova não apaga a competência originária da LGPD.\n\n**O que a ANPD não faz:** não julga crimes (Judiciário/MP), não substitui o Cade em concentração/cartel, não é Procon geral, não concede indenização individual ao titular (sanção administrativa ≠ reparação civil, que é judicial), não pode criar obrigação tributária/penal por resolução, não está subordinada ao MJSP.\n\n**Comparação final:**\n\n| Traço | Agência reguladora | Autarquia comum | Agência executiva | Órgão da direta |\n|---|---|---|---|---|\n| Personalidade | Direito público, indireta | Direito público, indireta | Autarquia/fundação qualificada | Sem personalidade própria |\n| Dirigentes | Mandato fixo, Senado, estabilidade | Em regra cargo em comissão ad nutum | Contrato de gestão, metas | Nomeação livre |\n| Hierarquia | Sem tutela/subordinação | Supervisão ministerial | Supervisão + contrato | Subordinação hierárquica |\n| Exemplo | ANPD, Anatel, Aneel | INSS (autarquia) | Inmetro (qualificado) | Secretaria de ministério |\n\n## Pegadinhas Cebraspe\n\n1. **\"Autoridade\" × \"Agência\":** nome antigo Autoridade Nacional; atual, Agência Nacional de Proteção de Dados — mesma sigla ANPD.\n2. **Mandato 4 × 5 anos:** 4 era o regime LGPD pré-agência (transição preserva término); novas nomeações, 5 anos sem recondução. Ouvidor: 3 anos. Conselho Nacional: 2 anos + 1 recondução.\n3. **Vinculada ≠ subordinada:** vinculação ao MJSP não permite revogar decisão nem exonerar diretor.\n4. **Autonomia ≠ ausência de controle:** TCU/Congresso, Judiciário, ouvidoria e relatório anual continuam.\n5. **Consulta × audiência:** consulta é escrita, obrigatória p/ norma de interesse geral, mínimo 45 dias; audiência é oral, facultativa, aviso ≥5 dias úteis.\n6. **AIR dispensa:** pode ser dispensada nos casos do regulamento, mas exige ao menos nota técnica equivalente — não é \"sem fundamentação\".\n7. **Recondução vedada** tem exceção estreita: completar remanescente ≤2 anos (dirigente e ouvidor).\n8. **Quarentena 6 meses** com remuneração compensatória — não é 1 ano nem sem remuneração.\n9. **Perda de mandato** só nas hipóteses legais; discordância do governo não basta.\n10. **Cade × agência:** agência monitora/comunica e dá parecer; Cade aplica a lei de concorrência e julga concentrações/infrações.\n11. **TAC suspende sanção** pelos fatos abrangidos enquanto vigente — não extingue automaticamente nem vale para fatos futuros estranhos.\n12. **Monopólio natural** decorre de custo, não de proibição legal (monopólio legal) nem de sucesso comercial.\n13. **Seleção adversa (antes, tipo oculto) × risco moral (depois, ação oculta).**\n14. **Externalidade positiva gera subprodução; negativa, sobreprodução.**\n15. **Plano estratégico é quadrienal** (compatível com PPA); plano de gestão é anual; agenda regulatória integra o plano de gestão anual.\n16. **Relatório anual:** até 90 dias após abertura da sessão legislativa, a ministro, Senado, Câmara e TCU.\n17. **Reunião deliberativa:** pauta ≥3 dias úteis, gravação ≤15 dias úteis, ata ≤5 dias úteis após aprovação; urgência afasta pauta prévia, sigilo/administrativo afasta publicidade.\n18. **Lei 13.848 não cria competências setoriais** nem substitui a lei específica de cada agência.\n19. **Conselho Nacional da ANPD é consultivo** — quem decide é o Conselho Diretor.\n20. **Sanção da ANPD exige processo** com contraditório/ampla defesa/recurso; não é automática nem indeniza o titular.\n\n## Revisão rápida\n\n- Regulação = normatizar + fiscalizar + sancionar + compor conflitos, sem prestar diretamente; base CF arts. 170, 174, 175.\n- Falhas: monopólio natural (custo), externalidades (±), assimetria (seleção adversa/risco moral), bens públicos, poder de mercado → comparar com falha de governo/captura.\n- Modelos: comando-e-controle, desempenho, incentivos (price cap), custo do serviço, autorregulação, responsiva, risco, sandbox; ciclo AIR → consulta → norma → fiscalização → ARR.\n- Agência = autarquia especial, indireta, sem hierarquia, autonomia funcional/decisória/administrativa/financeira, dirigentes com mandato.\n- Dirigente: Senado + Presidente, 5 anos, sem recondução (exceção remanescente ≤2), não coincidentes, perda só legal, quarentena 6 meses remunerada.\n- Lei 13.848/2019: proporcionalidade, motivação, AIR, colegiado maioria absoluta, reuniões públicas, consulta 45 dias, audiência facultativa, relatório anual 90 dias, plano estratégico quadrienal, gestão anual, agenda, ouvidor 3 anos sem poder impositivo, controle externo Congresso/TCU.\n- ANPD: 2019 órgão → 2022 autarquia especial (Lei 14.460) → 2025/2026 agência reguladora (MP 1.317/Lei 15.352), vinculada ao MJSP, Conselho Diretor de 5, Conselho Nacional consultivo, competências do art. 55-J da LGPD + ECA Digital.\n",
+  "secoes": [
+    {
+      "titulo": "Regulação: conceito e fundamentos",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "A regulação estatal compreende normatizar, fiscalizar e sancionar agentes de determinada atividade, sem que isso implique, necessariamente, a prestação direta do serviço pelo Estado.",
+          "resposta": "C",
+          "comentario": "Regular é disciplinar a atividade por normas, fiscalização e sanção; prestação direta é atuação empresarial/estatal distinta."
+        },
+        {
+          "n": 2,
+          "texto": "Regulação e regulamentação são sinônimos perfeitos, pois ambas designam exclusivamente a edição de decreto pelo Presidente da República para fiel execução da lei.",
+          "resposta": "E",
+          "comentario": "Erro: iguala os conceitos. Correção: regulamentação é expedir regulamento para executar a lei; regulação é mais ampla e inclui fiscalizar, sancionar e compor conflitos."
+        },
+        {
+          "n": 3,
+          "texto": "Nos termos da Constituição Federal, o Estado atua como agente normativo e regulador da atividade econômica, exercendo funções de fiscalização, incentivo e planejamento.",
+          "resposta": "C",
+          "comentario": "CF, art. 174: fiscalização, incentivo e planejamento são as funções do Estado regulador da atividade econômica."
+        },
+        {
+          "n": 4,
+          "texto": "O planejamento estatal previsto no art. 174 da Constituição Federal é determinante tanto para o setor público quanto para o setor privado.",
+          "resposta": "E",
+          "comentario": "Erro: estende o caráter determinante ao setor privado. Correção: planejamento é determinante para o setor público e indicativo para o privado."
+        },
+        {
+          "n": 5,
+          "texto": "A autorregulação ocorre quando o próprio setor disciplina condutas por códigos e entidades próprias, podendo coexistir com balizas fixadas pelo Estado na chamada corregulação.",
+          "resposta": "C",
+          "comentario": "Autorregulação é disciplina pelo setor; com balizas estatais, fala-se em corregulação."
+        },
+        {
+          "n": 6,
+          "texto": "A desregulação de um setor significa reduzir ou retirar normas específicas, sem que isso implique, necessariamente, a ausência completa do Estado, que pode manter normas gerais de concorrência, consumidor e responsabilidade civil.",
+          "resposta": "C",
+          "comentario": "Desregular reduz normas específicas, sem apagar necessariamente o arcabouço geral de concorrência, consumidor e responsabilidade."
+        },
+        {
+          "n": 7,
+          "texto": "O poder normativo das agências reguladoras permite-lhes inovar na ordem jurídica contra disposição expressa de lei, desde que a norma seja tecnicamente fundamentada.",
+          "resposta": "E",
+          "comentario": "Erro: admite norma contra a lei. Correção: poder normativo da agência é delegado e subordinado à lei; não inova contra ela."
+        },
+        {
+          "n": 8,
+          "texto": "A função adjudicatória ou compositiva da regulação manifesta-se, por exemplo, na decisão de conflitos entre agentes regulados e usuários, dentro das competências legais da agência.",
+          "resposta": "C",
+          "comentario": "Compor/decidir conflitos entre regulados e usuários, nos limites legais, é função típica das agências."
+        },
+        {
+          "n": 9,
+          "texto": "Pela teoria da captura, as agências reguladoras são institucionalmente imunes à influência do setor regulado, razão pela qual mandatos, colegialidade e transparência são irrelevantes.",
+          "resposta": "E",
+          "comentario": "Erro: nega a captura. Correção: a teoria da captura alerta justamente para a influência do regulado sobre o regulador; mandatos, colegialidade e transparência mitigam esse risco."
+        },
+        {
+          "n": 10,
+          "texto": "Na regulação responsiva, a resposta estatal tende a escalar de medidas persuasivas para sanções mais gravosas conforme a cooperação e a gravidade da conduta do regulado.",
+          "resposta": "C",
+          "comentario": "A pirâmide responsiva escala da persuasão às sanções graves conforme cooperação e gravidade."
+        },
+        {
+          "n": 11,
+          "texto": "A regulação baseada em risco exige fiscalização idêntica e simultânea de todos os agentes, independentemente da probabilidade e do impacto das infrações.",
+          "resposta": "E",
+          "comentario": "Erro: exige fiscalização uniforme. Correção: regulação por risco prioriza probabilidade e impacto, sem tratar tudo igualmente."
+        },
+        {
+          "n": 12,
+          "texto": "Soft law, como guias e recomendações de uma agência, pode orientar condutas, mas não fundamenta, por si só, sanção como se fosse norma vinculante.",
+          "resposta": "C",
+          "comentario": "Soft law orienta; sanção exige norma vinculante com base legal."
+        },
+        {
+          "n": 13,
+          "texto": "A regulação ex ante caracteriza-se por atuar somente após a ocorrência do dano, por meio de responsabilização do infrator.",
+          "resposta": "E",
+          "comentario": "Erro: descreve regulação ex post. Correção: ex ante atua antes do dano (autorização, norma prévia); ex post responsabiliza depois."
+        },
+        {
+          "n": 14,
+          "texto": "A mínima intervenção, quando exigida pela lei de regência, não elimina a competência regulatória, mas condiciona a imposição de limites e encargos à preservação de direitos e à necessidade da medida.",
+          "resposta": "C",
+          "comentario": "Mínima intervenção condiciona encargos à necessidade e aos direitos, sem extinguir a competência (ex.: LGPD, art. 55-J, §1º)."
+        },
+        {
+          "n": 15,
+          "texto": "A defesa da livre concorrência e a defesa do consumidor são princípios estranhos à ordem econômica constitucional, por pertencerem apenas à legislação infraconstitucional.",
+          "resposta": "E",
+          "comentario": "Erro: retira os princípios da Constituição. Correção: livre concorrência e defesa do consumidor estão no art. 170 da CF."
+        }
+      ]
+    },
+    {
+      "titulo": "Falhas de mercado",
+      "questoes": [
+        {
+          "n": 16,
+          "texto": "No monopólio natural, a estrutura de custos faz com que uma única rede atenda ao mercado a custo total menor do que duas redes concorrentes.",
+          "resposta": "C",
+          "comentario": "Economias de escala e custo fixo elevado tornam uma só rede mais barata: é o núcleo do monopólio natural."
+        },
+        {
+          "n": 17,
+          "texto": "Todo monopólio existente em um mercado é, por definição, um monopólio natural.",
+          "resposta": "E",
+          "comentario": "Erro: generaliza. Correção: monopólio pode ser legal, por patente ou por poder de mercado; natural decorre da estrutura de custos."
+        },
+        {
+          "n": 18,
+          "texto": "Mesmo em monopólio natural, pode haver competição pelo mercado, como na licitação periódica de uma concessão, ainda que não haja competição no mercado durante a vigência contratual.",
+          "resposta": "C",
+          "comentario": "Licitar a concessão é competir pelo mercado, mesmo sem concorrentes durante a operação."
+        },
+        {
+          "n": 19,
+          "texto": "Em monopólio natural com custo marginal inferior ao custo médio, fixar o preço igual ao custo marginal pode gerar prejuízo ao prestador se não houver subsídio ou outra forma de cobertura dos custos fixos.",
+          "resposta": "C",
+          "comentario": "Se preço = custo marginal < custo médio, há prejuízo sem subsídio, tarifa em duas partes ou preço regulado pelo custo médio."
+        },
+        {
+          "n": 20,
+          "texto": "Externalidade negativa faz o custo social ser menor que o custo privado, gerando produção abaixo do nível socialmente ótimo.",
+          "resposta": "E",
+          "comentario": "Erro: inverte sinais. Correção: externalidade negativa gera custo social maior que o privado e produção acima do ótimo."
+        },
+        {
+          "n": 21,
+          "texto": "A poluição gerada por uma fábrica e suportada por moradores vizinhos sem compensação pelo preço é exemplo típico de externalidade negativa.",
+          "resposta": "C",
+          "comentario": "Poluição suportada por terceiros sem preço/compensação é externalidade negativa clássica."
+        },
+        {
+          "n": 22,
+          "texto": "Externalidade positiva tende a gerar produção acima do ótimo social, porque o produtor captura integralmente todos os benefícios gerados a terceiros.",
+          "resposta": "E",
+          "comentario": "Erro: inverte o efeito. Correção: benefício social maior que o privado gera produção abaixo do ótimo (subprodução)."
+        },
+        {
+          "n": 23,
+          "texto": "Imposto pigouviano e padrões mínimos de emissão são instrumentos possíveis para internalizar externalidades negativas.",
+          "resposta": "C",
+          "comentario": "Tributo pigouviano e padrões/limites internalizam o custo externo."
+        },
+        {
+          "n": 24,
+          "texto": "Pelo teorema de Coase, com direitos bem definidos e custos de transação elevados, a negociação privada sempre dispensa qualquer arranjo institucional.",
+          "resposta": "E",
+          "comentario": "Erro: exige custos de transação elevados. Correção: Coase pressupõe direitos definidos e custos de transação baixos para a negociação privada funcionar."
+        },
+        {
+          "n": 25,
+          "texto": "Seleção adversa e risco moral são fenômenos idênticos, pois ambos descrevem ação oculta posterior à celebração do contrato.",
+          "resposta": "E",
+          "comentario": "Erro: iguala os fenômenos. Correção: seleção adversa é tipo oculto prévio; risco moral é ação oculta posterior."
+        },
+        {
+          "n": 26,
+          "texto": "A seleção adversa relaciona-se à informação oculta prévia sobre o tipo ou o risco do agente, como quando segurados de maior risco procuram mais intensamente determinado seguro.",
+          "resposta": "C",
+          "comentario": "Quem tem maior risco busca mais o seguro: informação oculta prévia à contratação."
+        },
+        {
+          "n": 27,
+          "texto": "O risco moral ocorre antes da contratação e consiste apenas em o agente omitir seu tipo ao contratar.",
+          "resposta": "E",
+          "comentario": "Erro: antecipa o risco moral. Correção: risco moral é comportamento oculto após contratar (ex.: descuido por estar segurado)."
+        },
+        {
+          "n": 28,
+          "texto": "Bens públicos puros, por serem não excludentes e não rivais, tendem a gerar o problema do carona, dificultando seu financiamento voluntário pelo mercado.",
+          "resposta": "C",
+          "comentario": "Não excludente e não rival gera carona e subfinanciamento voluntário."
+        },
+        {
+          "n": 29,
+          "texto": "A assimetria de informação entre plataforma e titular de dados, somada a externalidades de vazamentos sobre terceiros, fundamenta regulação de proteção de dados e transforma a ANPD em órgão geral de defesa da concorrência, substituindo o Cade.",
+          "resposta": "E",
+          "comentario": "Erro: transforma a ANPD em órgão de concorrência. Correção: assimetria e externalidades fundamentam a regulação de dados, mas concorrência geral é do Cade; a ANPD coopera e se articula."
+        },
+        {
+          "n": 30,
+          "texto": "A existência de uma falha de mercado não torna automaticamente desejável qualquer regulação, pois custos de conformidade e riscos de captura podem superar os benefícios esperados.",
+          "resposta": "C",
+          "comentario": "Deve-se comparar falha de mercado com falha de governo; regular mal pode piorar o resultado."
+        },
+        {
+          "n": 31,
+          "texto": "O acesso de terceiros a uma rede essencial é vedado em qualquer hipótese, ainda que possa introduzir competição em segmentos potencialmente competitivos ligados a um monopólio natural.",
+          "resposta": "E",
+          "comentario": "Erro: veda o acesso. Correção: acesso regulado à rede essencial pode viabilizar competição nos segmentos competitivos."
+        },
+        {
+          "n": 32,
+          "texto": "Em mercado com poder de mercado, a elevação de preços acima do nível competitivo e a redução de qualidade são preocupações típicas da defesa da concorrência e da regulação setorial.",
+          "resposta": "C",
+          "comentario": "Preço elevado e qualidade reduzida são efeitos típicos do poder de mercado."
+        },
+        {
+          "n": 33,
+          "texto": "Deveres de transparência, certificações e padrões mínimos são instrumentos vedados para enfrentar assimetria de informação, pois só a fixação estatal de preços pode corrigi-la.",
+          "resposta": "E",
+          "comentario": "Erro: veda instrumentos clássicos. Correção: transparência, certificação e padrões mínimos enfrentam assimetria de informação."
+        },
+        {
+          "n": 34,
+          "texto": "Se um prejuízo recai apenas sobre a própria empresa que o causou, sem afetar titulares ou terceiros, não se configura, necessariamente, externalidade negativa.",
+          "resposta": "C",
+          "comentario": "Externalidade exige efeito sobre terceiro sem compensação pelo preço; prejuízo só do causador não basta."
+        },
+        {
+          "n": 35,
+          "texto": "Custos de conformidade desproporcionais e captura do regulador não devem ser ponderados no desenho regulatório, pois falhas de governo são irrelevantes diante de falhas de mercado.",
+          "resposta": "E",
+          "comentario": "Erro: despreza falhas de governo. Correção: custo de conformidade e captura devem entrar no desenho e na AIR."
+        }
+      ]
+    },
+    {
+      "titulo": "Modelos de regulação",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "No modelo de comando-e-controle, a norma tende a prescrever condutas ou tecnologias específicas, com fiscalização e sanção pelo descumprimento.",
+          "resposta": "C",
+          "comentario": "Comando-e-controle prescreve conduta/tecnologia e sanciona o descumprimento."
+        },
+        {
+          "n": 37,
+          "texto": "Na regulação por desempenho, a agência deve prescrever detalhadamente o meio técnico a ser usado, sendo vedado fixar apenas o resultado a alcançar.",
+          "resposta": "E",
+          "comentario": "Erro: inverte o modelo. Correção: por desempenho fixa-se o resultado e o agente escolhe os meios."
+        },
+        {
+          "n": 38,
+          "texto": "O regime de preço-teto (price cap) busca incentivar eficiência ao limitar reajustes por índice e fator de produtividade, permitindo ao prestador reter ganhos de eficiência no período.",
+          "resposta": "C",
+          "comentario": "Price cap limita reajuste (índice menos fator X) e premia eficiência no período."
+        },
+        {
+          "n": 39,
+          "texto": "O regime de custo do serviço elimina qualquer risco de sobreinvestimento, pois remunerar o capital investido sempre induz o prestador a investir o mínimo necessário.",
+          "resposta": "E",
+          "comentario": "Erro: nega o sobreinvestimento. Correção: remunerar capital pode induzir excesso de investimento (efeito Averch-Johnson)."
+        },
+        {
+          "n": 40,
+          "texto": "A comparação de desempenho entre empresas semelhantes (yardstick competition) pode subsidiar metas e tarifas mesmo sem concorrência direta no mesmo mercado.",
+          "resposta": "C",
+          "comentario": "Yardstick compara empresas semelhantes para definir metas/tarifas sem concorrência direta."
+        },
+        {
+          "n": 41,
+          "texto": "Sandbox regulatório é autorização permanente e irrestrita para inovar fora da lei, sem monitoramento nem prazo.",
+          "resposta": "E",
+          "comentario": "Erro: torna o sandbox permanente e sem controle. Correção: é ambiente temporário, controlado e monitorado para testar inovação."
+        },
+        {
+          "n": 42,
+          "texto": "A Análise de Impacto Regulatório deve subsidiar a decisão normativa com informações sobre possíveis efeitos da proposta, antes de sua adoção.",
+          "resposta": "C",
+          "comentario": "AIR subsidia ex ante a decisão com efeitos possíveis da norma (Lei 13.848, art. 6º)."
+        },
+        {
+          "n": 43,
+          "texto": "A Análise de Resultado Regulatório volta-se a avaliar, após a vigência, se a norma alcançou seus objetivos e se deve ser mantida, ajustada ou revogada.",
+          "resposta": "C",
+          "comentario": "ARR avalia ex post resultados e a conveniência de manter, ajustar ou revogar a norma."
+        },
+        {
+          "n": 44,
+          "texto": "A agenda regulatória é instrumento sigiloso de planejamento interno, cuja publicação é vedada para preservar a estratégia da agência.",
+          "resposta": "E",
+          "comentario": "Erro: impõe sigilo. Correção: agenda regulatória é aprovada pelo colegiado e disponibilizada publicamente (art. 21)."
+        },
+        {
+          "n": 45,
+          "texto": "Regulação transversal, como a de proteção de dados, pode incidir sobre agentes de diversos setores econômicos, diferentemente de regulação estritamente setorial.",
+          "resposta": "C",
+          "comentario": "Proteção de dados incide transversalmente sobre vários setores, ao contrário de regulação só setorial."
+        },
+        {
+          "n": 46,
+          "texto": "Normas baseadas em princípios eliminam a necessidade de fiscalização, pois a flexibilidade interpretativa torna impossível verificar descumprimento.",
+          "resposta": "E",
+          "comentario": "Erro: elimina a fiscalização. Correção: princípios exigem interpretação e accountability, mas o descumprimento pode ser verificado e sancionado."
+        },
+        {
+          "n": 47,
+          "texto": "Incentivos econômicos e sanções podem ser combinados em um mesmo desenho regulatório, conforme o comportamento esperado dos agentes.",
+          "resposta": "C",
+          "comentario": "Desenhos reais combinam incentivos, persuasão e sanção."
+        },
+        {
+          "n": 48,
+          "texto": "Na autorregulação pura, o Estado fixa detalhadamente todas as normas e aplica diretamente todas as sanções, sem participação do setor.",
+          "resposta": "E",
+          "comentario": "Erro: descreve regulação estatal direta. Correção: autorregulação pura é disciplina pelo próprio setor."
+        },
+        {
+          "n": 49,
+          "texto": "A escolha entre regulação ex ante e ex post envolve ponderar prevenção de danos, custo de autorização prévia, detectabilidade da infração e reparabilidade do prejuízo.",
+          "resposta": "C",
+          "comentario": "Prevenção, custo prévio, detectabilidade e reparabilidade orientam a escolha ex ante/ex post."
+        },
+        {
+          "n": 50,
+          "texto": "Guias orientativos de uma agência têm a mesma força vinculante de resolução normativa e podem criar, sozinhos, nova infração sancionável.",
+          "resposta": "E",
+          "comentario": "Erro: equipara guia a resolução. Correção: guia orienta; infração sancionável exige norma vinculante com base legal."
+        }
+      ]
+    },
+    {
+      "titulo": "Agências reguladoras: natureza, autonomia, governança e dirigentes",
+      "questoes": [
+        {
+          "n": 51,
+          "texto": "Agência reguladora federal é autarquia sob regime especial, integrante da administração indireta, criada por lei específica.",
+          "resposta": "C",
+          "comentario": "Agência reguladora é autarquia especial da administração indireta, criada por lei específica."
+        },
+        {
+          "n": 52,
+          "texto": "Agência reguladora e agência executiva são a mesma figura, diferindo apenas pelo nome adotado na lei de criação.",
+          "resposta": "E",
+          "comentario": "Erro: iguala as figuras. Correção: agência executiva é qualificação por contrato de gestão (Lei 9.649/1998); agência reguladora regula setor com dirigentes mandatados."
+        },
+        {
+          "n": 53,
+          "texto": "A natureza especial da agência reguladora caracteriza-se, entre outros traços, pela ausência de tutela ou subordinação hierárquica e pela autonomia funcional, decisória, administrativa e financeira.",
+          "resposta": "C",
+          "comentario": "É a definição do art. 3º da Lei 13.848/2019."
+        },
+        {
+          "n": 54,
+          "texto": "A vinculação de uma agência a um ministério autoriza o ministro a revogar decisões técnicas do colegiado e a exonerar diretores por discordância política.",
+          "resposta": "E",
+          "comentario": "Erro: confunde vinculação com hierarquia. Correção: ministro não revoga decisão técnica nem exonera diretor ad nutum."
+        },
+        {
+          "n": 55,
+          "texto": "A autonomia financeira da agência não a retira do orçamento público nem a autoriza a criar tributos por resolução.",
+          "resposta": "C",
+          "comentario": "Autonomia financeira não exclui orçamento público nem cria poder tributário."
+        },
+        {
+          "n": 56,
+          "texto": "Os dirigentes das agências reguladoras são nomeados pelo Presidente da República independentemente de aprovação do Senado Federal.",
+          "resposta": "E",
+          "comentario": "Erro: dispensa o Senado. Correção: nomeação pelo Presidente após aprovação do Senado (CF, art. 52, III, \"f\")."
+        },
+        {
+          "n": 57,
+          "texto": "O órgão máximo da agência reguladora é colegiado, composto por presidente ou diretor-presidente e até quatro diretores ou conselheiros.",
+          "resposta": "C",
+          "comentario": "Presidente/diretor-presidente mais até quatro diretores/conselheiros (Lei 9.986, art. 4º)."
+        },
+        {
+          "n": 58,
+          "texto": "O mandato dos membros do conselho diretor ou da diretoria colegiada das agências reguladoras é de quatro anos, permitida uma recondução.",
+          "resposta": "E",
+          "comentario": "Erro: prazo e recondução. Correção: mandato de 5 anos, vedada a recondução, salvo completar remanescente ≤2 anos."
+        },
+        {
+          "n": 59,
+          "texto": "Os mandatos dos dirigentes devem ser não coincidentes, de modo que, sempre que possível, a cada ano ocorra o término de um mandato.",
+          "resposta": "C",
+          "comentario": "Mandatos não coincidentes preservam continuidade e reduzem captura por um só governo."
+        },
+        {
+          "n": 60,
+          "texto": "O prazo do mandato do dirigente só começa a fluir na data de sua posse, ainda que a vaga tenha surgido anos antes pelo término do mandato anterior.",
+          "resposta": "E",
+          "comentario": "Erro: faz o prazo correr da posse. Correção: corre imediatamente após o fim do mandato anterior, independentemente de indicação, aprovação ou posse."
+        },
+        {
+          "n": 61,
+          "texto": "Em caso de vacância no curso do mandato, o sucessor completa o prazo remanescente, admitida recondução se esse prazo for igual ou inferior a dois anos.",
+          "resposta": "C",
+          "comentario": "Sucessor completa o remanescente; recondução só se ele for igual ou inferior a dois anos."
+        },
+        {
+          "n": 62,
+          "texto": "A estabilidade durante o mandato impede a exoneração ad nutum do dirigente, sem significar vitaliciedade.",
+          "resposta": "C",
+          "comentario": "Estabilidade protege contra exoneração livre, mas há hipóteses legais de perda do mandato."
+        },
+        {
+          "n": 63,
+          "texto": "O dirigente de agência reguladora pode perder o mandato por simples perda de confiança do Presidente da República, independentemente de renúncia, condenação ou infringência de vedação legal.",
+          "resposta": "E",
+          "comentario": "Erro: admite perda de confiança. Correção: perda só por renúncia, condenação judicial transitada, condenação em PAD ou infringência de vedações."
+        },
+        {
+          "n": 64,
+          "texto": "Após deixar o cargo, o ex-dirigente fica impedido, por seis meses, de exercer atividade ou prestar serviço no setor regulado, assegurada remuneração compensatória.",
+          "resposta": "C",
+          "comentario": "Quarentena de seis meses no setor regulado, com remuneração compensatória (Lei 9.986, art. 8º)."
+        },
+        {
+          "n": 65,
+          "texto": "A quarentena dos ex-dirigentes é de dois anos e não admite remuneração compensatória.",
+          "resposta": "E",
+          "comentario": "Erro: prazo e remuneração. Correção: são seis meses, com remuneração compensatória."
+        },
+        {
+          "n": 66,
+          "texto": "A colegialidade e a publicidade das deliberações são mecanismos de governança destinados, entre outros fins, a reduzir personalismo e captura.",
+          "resposta": "C",
+          "comentario": "Colegialidade e publicidade reduzem personalismo, captura e decisões opacas."
+        },
+        {
+          "n": 67,
+          "texto": "A autonomia decisória da agência exclui o controle judicial de legalidade de seus atos.",
+          "resposta": "E",
+          "comentario": "Erro: exclui o Judiciário. Correção: autonomia não impede controle judicial de legalidade, proporcionalidade e devido processo."
+        },
+        {
+          "n": 68,
+          "texto": "O controle externo das agências reguladoras é exercido pelo Congresso Nacional, com auxílio do Tribunal de Contas da União.",
+          "resposta": "C",
+          "comentario": "Lei 13.848, art. 14: Congresso Nacional com auxílio do TCU."
+        },
+        {
+          "n": 69,
+          "texto": "Agência reguladora, por ser autarquia especial, possui soberania e pode afastar a aplicação de lei federal ao setor regulado quando entender tecnicamente conveniente.",
+          "resposta": "E",
+          "comentario": "Erro: atribui soberania à agência. Correção: agência está submetida à lei e à Constituição; conveniência técnica não afasta lei federal."
+        },
+        {
+          "n": 70,
+          "texto": "As agências devem adotar práticas de gestão de riscos e controle interno e elaborar e divulgar programa de integridade.",
+          "resposta": "C",
+          "comentario": "Gestão de riscos, controle interno e programa de integridade são exigidos pelo art. 3º, §3º, da Lei 13.848/2019."
+        }
+      ]
+    },
+    {
+      "titulo": "Lei nº 13.848/2019: processo decisório e controle",
+      "questoes": [
+        {
+          "n": 71,
+          "texto": "A Lei nº 13.848/2019 criou todas as agências reguladoras federais e unificou suas competências materiais setoriais.",
+          "resposta": "E",
+          "comentario": "Erro: atribui criação e unificação à lei geral. Correção: a Lei 13.848 harmoniza gestão, organização, processo decisório e controle social; competências materiais estão nas leis específicas."
+        },
+        {
+          "n": 72,
+          "texto": "Segundo a Lei nº 13.848/2019, é vedada a imposição de obrigações, restrições e sanções em medida superior à necessária ao atendimento do interesse público.",
+          "resposta": "C",
+          "comentario": "Proporcionalidade expressa no art. 4º da Lei 13.848/2019."
+        },
+        {
+          "n": 73,
+          "texto": "A agência reguladora só precisa motivar a edição de ato normativo, sendo dispensada de indicar pressupostos quando decide não editar norma.",
+          "resposta": "E",
+          "comentario": "Erro: dispensa motivação para não regular. Correção: o art. 5º exige pressupostos de fato e de direito inclusive para editar ou não atos normativos."
+        },
+        {
+          "n": 74,
+          "texto": "A adoção e as propostas de alteração de atos normativos de interesse geral devem ser precedidas, nos termos de regulamento, de Análise de Impacto Regulatório, ressalvadas hipóteses regulamentares de dispensa.",
+          "resposta": "C",
+          "comentario": "AIR prévia é a regra do art. 6º, com dispensa apenas nas hipóteses regulamentares."
+        },
+        {
+          "n": 75,
+          "texto": "Dispensada a Análise de Impacto Regulatório, a agência fica dispensada de disponibilizar qualquer nota técnica ou documento equivalente que fundamente a proposta.",
+          "resposta": "E",
+          "comentario": "Erro: dispensa fundamentação. Correção: sem AIR, disponibiliza-se ao menos nota técnica ou documento equivalente."
+        },
+        {
+          "n": 76,
+          "texto": "O processo de decisão referente à regulação tem caráter colegiado e o colegiado delibera por maioria absoluta de seus membros.",
+          "resposta": "C",
+          "comentario": "Decisão regulatória colegiada, por maioria absoluta (art. 7º)."
+        },
+        {
+          "n": 77,
+          "texto": "É vedada qualquer delegação interna de decisão nas agências reguladoras, ainda que assegurado reexame pelo colegiado.",
+          "resposta": "E",
+          "comentario": "Erro: veda delegação. Correção: delegação interna é facultada, assegurado reexame pelo colegiado."
+        },
+        {
+          "n": 78,
+          "texto": "As reuniões deliberativas do colegiado são, em regra, públicas e gravadas em meio eletrônico, com pauta divulgada com antecedência mínima de três dias úteis.",
+          "resposta": "C",
+          "comentario": "Reuniões públicas e gravadas, pauta com antecedência mínima de três dias úteis (art. 8º)."
+        },
+        {
+          "n": 79,
+          "texto": "A gravação da reunião deliberativa deve ser disponibilizada em até cinco dias úteis, e a ata, em até quinze dias úteis após sua aprovação.",
+          "resposta": "E",
+          "comentario": "Erro: inverte os prazos. Correção: gravação em até quinze dias úteis; ata em até cinco dias úteis após aprovação."
+        },
+        {
+          "n": 80,
+          "texto": "Minutas e propostas de alteração de atos normativos de interesse geral devem ser submetidas a consulta pública prévia, com duração mínima de quarenta e cinco dias, ressalvada urgência e relevância devidamente motivada.",
+          "resposta": "C",
+          "comentario": "Consulta pública prévia obrigatória, mínimo de quarenta e cinco dias, salvo urgência/relevância motivada (art. 9º)."
+        },
+        {
+          "n": 81,
+          "texto": "A audiência pública é obrigatória para todo ato normativo e substitui a consulta pública, por ser realizada oralmente em sessão pública.",
+          "resposta": "E",
+          "comentario": "Erro: torna audiência obrigatória e substitutiva. Correção: audiência é facultativa e oral; consulta escrita é a obrigatória para norma de interesse geral."
+        },
+        {
+          "n": 82,
+          "texto": "O relatório anual circunstanciado de atividades deve ser encaminhado, em até noventa dias após a abertura da sessão legislativa, ao ministro vinculado, ao Senado Federal, à Câmara dos Deputados e ao Tribunal de Contas da União.",
+          "resposta": "C",
+          "comentario": "Relatório anual em até noventa dias após a abertura da sessão legislativa, aos destinatários indicados (art. 15)."
+        },
+        {
+          "n": 83,
+          "texto": "O plano estratégico da agência é anual, e o plano de gestão é quadrienal, devendo este ser compatível com o Plano Plurianual.",
+          "resposta": "E",
+          "comentario": "Erro: inverte os planos. Correção: plano estratégico é quadrienal e compatível com o PPA; plano de gestão é anual."
+        },
+        {
+          "n": 84,
+          "texto": "A agenda regulatória contém os temas prioritários a serem regulamentados durante sua vigência, deve alinhar-se ao plano estratégico e integrar o plano de gestão anual.",
+          "resposta": "C",
+          "comentario": "Agenda regulatória: temas prioritários, alinhada ao estratégico e integrante do plano de gestão anual (art. 21)."
+        },
+        {
+          "n": 85,
+          "texto": "O ouvidor da agência atua subordinado hierarquicamente ao diretor-presidente e seus relatórios têm caráter impositivo sobre o colegiado.",
+          "resposta": "E",
+          "comentario": "Erro: subordina o ouvidor e torna relatórios impositivos. Correção: ouvidor atua sem subordinação hierárquica e relatórios não têm caráter impositivo; colegiado delibera em última instância."
+        }
+      ]
+    },
+    {
+      "titulo": "ANPD como agência reguladora",
+      "questoes": [
+        {
+          "n": 86,
+          "texto": "A ANPD foi criada inicialmente como órgão da administração direta e posteriormente transformada em autarquia de natureza especial, antes de se tornar agência reguladora.",
+          "resposta": "C",
+          "comentario": "Trajetória: órgão da direta (2019), autarquia especial (Lei 14.460/2022) e agência reguladora (MP 1.317/2025, Lei 15.352/2026)."
+        },
+        {
+          "n": 87,
+          "texto": "A ANPD sempre foi agência reguladora desde a edição da LGPD, em 2018, constando desde então do rol da Lei nº 13.848/2019.",
+          "resposta": "E",
+          "comentario": "Erro: antecipa a agência para 2018. Correção: a ANPD só entrou no rol da Lei 13.848/2019 com a MP 1.317/2025, convertida na Lei 15.352/2026."
+        },
+        {
+          "n": 88,
+          "texto": "Atualmente, a ANPD é a Agência Nacional de Proteção de Dados, autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, com autonomia funcional, técnica, decisória, administrativa e financeira.",
+          "resposta": "C",
+          "comentario": "Natureza e autonomia atuais constam do art. 55-A da LGPD, redação da Lei 15.352/2026, com vinculação ao MJSP."
+        },
+        {
+          "n": 89,
+          "texto": "Por estar vinculada ao Ministério da Justiça e Segurança Pública, a ANPD está subordinada hierarquicamente ao ministro, que pode rever suas decisões sancionatórias.",
+          "resposta": "E",
+          "comentario": "Erro: confunde vinculação com subordinação. Correção: o ministro não revê decisões da ANPD; não há hierarquia."
+        },
+        {
+          "n": 90,
+          "texto": "O Conselho Diretor é o órgão máximo de decisão da ANPD e é composto por cinco membros, incluído o Diretor-Presidente.",
+          "resposta": "C",
+          "comentario": "Conselho Diretor: cinco membros, incluído o Diretor-Presidente, órgão máximo de decisão."
+        },
+        {
+          "n": 91,
+          "texto": "O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade é o órgão máximo de direção da ANPD, cabendo-lhe aplicar sanções aos agentes de tratamento.",
+          "resposta": "E",
+          "comentario": "Erro: troca os conselhos. Correção: Conselho Nacional é consultivo; quem dirige e sanciona, pelo processo legal, é a ANPD por seu Conselho Diretor e estrutura competente."
+        },
+        {
+          "n": 92,
+          "texto": "Compete à ANPD fiscalizar e aplicar sanções por tratamento de dados em descumprimento à legislação, mediante processo administrativo que assegure contraditório, ampla defesa e direito de recurso.",
+          "resposta": "C",
+          "comentario": "Competência fiscalizatória e sancionatória do art. 55-J, IV, da LGPD, com contraditório, ampla defesa e recurso."
+        },
+        {
+          "n": 93,
+          "texto": "A ANPD pode aplicar sanção administrativa sem processo prévio e, com a multa, indenizar diretamente cada titular pelos danos morais sofridos.",
+          "resposta": "E",
+          "comentario": "Erro: dispensa processo e cria indenização administrativa. Correção: sanção exige processo; reparação de danos ao titular é, em regra, judicial, distinta da multa administrativa."
+        },
+        {
+          "n": 94,
+          "texto": "Entre as competências da ANPD estão elaborar diretrizes para a Política Nacional de Proteção de Dados Pessoais e da Privacidade e zelar pela proteção de dados pessoais nos termos da legislação.",
+          "resposta": "C",
+          "comentario": "Zelar pela proteção de dados e elaborar diretrizes da Política Nacional são competências expressas do art. 55-J."
+        },
+        {
+          "n": 95,
+          "texto": "A ANPD substitui o Cade na análise de atos de concentração e no julgamento de cartéis que envolvam dados pessoais.",
+          "resposta": "E",
+          "comentario": "Erro: substitui o Cade. Correção: concentrações e cartéis são do sistema de defesa da concorrência; a ANPD coopera e se articula."
+        },
+        {
+          "n": 96,
+          "texto": "A ANPD deve articular-se com autoridades reguladoras públicas para exercer suas competências em setores específicos sujeitos à regulação.",
+          "resposta": "C",
+          "comentario": "Articulação com reguladores setoriais é competência prevista no art. 55-J da LGPD."
+        },
+        {
+          "n": 97,
+          "texto": "Os mandatos dos membros do Conselho Diretor da ANPD em curso na transformação em agência foram automaticamente prorrogados por cinco anos, independentemente de seu término original.",
+          "resposta": "E",
+          "comentario": "Erro: prorroga mandatos em curso. Correção: mandatos em curso foram mantidos até o término original; o novo regime vale para nomeações subsequentes."
+        },
+        {
+          "n": 98,
+          "texto": "Para as nomeações posteriores à transformação da ANPD em agência reguladora, aplicam-se as regras das agências, com mandatos não coincidentes de cinco anos e vedação de recondução, ressalvada a hipótese legal do mandato remanescente.",
+          "resposta": "C",
+          "comentario": "Novas nomeações seguem o regime das agências: cinco anos, não coincidentes, sem recondução, salvo remanescente ≤2 anos."
+        },
+        {
+          "n": 99,
+          "texto": "A ANPD, como agência reguladora, pode criar por resolução novo tributo sobre operações de tratamento de dados e nova infração penal para vazamentos.",
+          "resposta": "E",
+          "comentario": "Erro: cria tributo e crime por resolução. Correção: tributo e infração penal exigem lei; resolução da ANPD está subordinada à LGPD e à Constituição."
+        },
+        {
+          "n": 100,
+          "texto": "A ANPD é órgão central de interpretação da LGPD, cabendo-lhe estabelecer normas e diretrizes para sua implementação e zelar pela proteção dos direitos dos titulares.",
+          "resposta": "C",
+          "comentario": "A ANPD é o órgão central de interpretação da LGPD, com normas e diretrizes de implementação e proteção dos titulares."
+        }
+      ]
+    }
+  ]
+}

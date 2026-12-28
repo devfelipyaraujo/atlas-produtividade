@@ -16,6 +16,7 @@ import {
   Plus,
   Loader2,
   CheckCircle2,
+  ListChecks,
 } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import {
@@ -40,6 +41,7 @@ import {
 } from '@/lib/dates';
 import { EmptyState, PageLoader, toast } from '@/components/ui/Primitives';
 import type { StudyActivityType, StudySessionMode } from '@/types/database';
+import { anpdSlugForAtlasName } from '@/features/anpd/anpdData';
 
 function playGentleChime() {
   try {
@@ -100,6 +102,7 @@ export function TimerPage() {
 
   const [nowMs, setNowMs] = useState(() => Date.now());
   const [busy, setBusy] = useState(false);
+  const [finishedAnpd, setFinishedAnpd] = useState<{ slug: string; nome: string } | null>(null);
   const lastCompletedPomodoroRef = useRef(0);
 
   // Sincronizar defaults de settings
@@ -306,6 +309,7 @@ export function TimerPage() {
 
   async function handleFinish() {
     if (!activeBundle) return;
+    const finishedSubject = subjectMap.get(activeBundle.session.subject_id);
     setBusy(true);
     try {
       const { netSeconds } = await finishLiveStudySession({
@@ -323,6 +327,11 @@ export function TimerPage() {
         'Sessão salva com sucesso!',
         'success',
         `Tempo líquido contabilizado: ${formatSecondsClock(netSeconds)} (pausas descontadas).`,
+      );
+      // Material ANPD: oferece as questões do conteúdo do dia da matéria.
+      const anpdSlug = anpdSlugForAtlasName(finishedSubject?.name);
+      setFinishedAnpd(
+        anpdSlug && finishedSubject ? { slug: anpdSlug, nome: finishedSubject.name } : null,
       );
     } catch (err) {
       toast('Erro ao finalizar sessão', 'error', err instanceof Error ? err.message : undefined);
@@ -368,6 +377,35 @@ export function TimerPage() {
   const completedToday = recentSessions.filter((s) => s.status === 'completed').slice(0, 8);
 
   return (
+    <div className="space-y-5">
+      {finishedAnpd && (
+        <div className="atlas-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 border-[var(--accent)]/40">
+          <div className="min-w-0">
+            <p className="font-display text-sm font-bold text-[var(--text-primary)]">
+              Sessão de {finishedAnpd.nome} finalizada
+            </p>
+            <p className="text-xs text-[var(--text-secondary)] mt-0.5">
+              As questões do conteúdo estudado hoje já estão separadas para você praticar.
+            </p>
+          </div>
+          <div className="flex items-center gap-2">
+            <Link
+              to={`/anpd?materia=${finishedAnpd.slug}&aba=questoes`}
+              className="atlas-btn-primary px-4 py-2.5 text-xs inline-flex items-center gap-1.5"
+            >
+              <ListChecks className="h-4 w-4" />
+              Questões do conteúdo de hoje
+            </Link>
+            <button
+              type="button"
+              onClick={() => setFinishedAnpd(null)}
+              className="atlas-btn-secondary px-3 py-2.5 text-xs"
+            >
+              Agora não
+            </button>
+          </div>
+        </div>
+      )}
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
       {/* Coluna principal do Cronômetro */}
       <div className="lg:col-span-7 space-y-5">
@@ -812,6 +850,7 @@ export function TimerPage() {
           )}
         </div>
       </div>
+    </div>
     </div>
   );
 }

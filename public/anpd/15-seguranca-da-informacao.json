@@ -1,0 +1,659 @@
+{
+  "slug": "15-seguranca-da-informacao",
+  "numero": 15,
+  "nomeMaterial": "Segurança da Informação",
+  "nomeAtlas": "Segurança da Informação",
+  "resumoMd": "# 15 — Segurança da Informação — Resumo direcionado (Cebraspe)\n\n> Material original de estudo. Foco: definições precisas, comparações, inversões de conceitos e absolutos (\"sempre\", \"nunca\", \"garante\", \"elimina\", \"dispensa\") — principais fontes de erro em itens certo/errado.\n\n## 1. Conceitos fundamentais e princípios\n\n**Segurança da informação** protege a informação em qualquer suporte (digital, papel, oral) e durante todo o ciclo de vida (criação, uso, armazenamento, transmissão, descarte). Segurança cibernética é parte dela, voltada ao ambiente digital/redes; não são sinônimos perfeitos.\n\n### Tríade CID (CIA)\n- **Confidencialidade:** acesso apenas por pessoas/processos autorizados. Controles: criptografia, controle de acesso, classificação da informação.\n- **Integridade:** informação exata, completa e não alterada indevidamente (nem acidental nem maliciosamente). Controles: hash, assinatura digital, controle de mudanças, checksums.\n- **Disponibilidade:** acesso tempestivo por quem é autorizado quando necessário. Controles: redundância, backup, balanceamento, proteção contra DDoS, manutenção.\n\n### Princípios complementares\n- **Autenticidade:** garantia da origem/identidade de quem produziu ou enviou. Não se confunde com confidencialidade: uma mensagem assinada pode ser pública e autêntica.\n- **Não repúdio (irretratabilidade):** impossibilidade de negar autoria/envio/recebimento; assinatura digital é o mecanismo típico. HMAC com chave compartilhada **não** gera não repúdio perante terceiros, pois ambos os lados conhecem a chave.\n- **Legalidade/conformidade, privacidade, auditabilidade/rastreabilidade** (registros/logs de quem fez o quê e quando).\n- **Menor privilégio:** cada usuário/processo só com permissões mínimas necessárias. **Necessidade de saber (need-to-know):** acesso só ao necessário à função, mesmo com credencial válida. **Segregação de funções:** ninguém executa sozinho todas as etapas críticas (ex.: quem solicita pagamento não aprova). **Defesa em profundidade:** camadas independentes; a falha de uma não expõe tudo. **Falha segura (fail-safe):** em erro, o sistema nega por padrão.\n\n### Vocabulário que a banca troca\n- **Ativo:** tudo de valor — informação, pessoas, processos, hardware, software, reputação, serviços.\n- **Ameaça:** causa potencial de incidente (ator malicioso, desastre natural, falha humana). **Vulnerabilidade:** fraqueza que pode ser explorada (software sem patch, senha fraca, processo falho). **Risco:** combinação da probabilidade de a ameaça explorar a vulnerabilidade com o impacto. **Incidente:** evento adverso que compromete ou ameaça comprometer CID. **Evento:** ocorrência observável; nem todo evento é incidente.\n- **Classificação da informação:** rotular por sensibilidade/impacto do vazamento (pública, interna, confidencial, secreta), considerando dano legal, financeiro, operacional e reputacional — não só valor monetário direto. Define quem acessa, como armazena/transmite e por quanto tempo retém.\n- Não existe segurança absoluta: controles reduzem risco a nível aceitável; custo do controle deve ser proporcional ao valor do ativo e ao risco.\n\n## 2. Gestão de riscos\n\nCiclo (ISO 27005 / ISO 31000, em linhas gerais): estabelecer contexto e critérios → **identificar** ativos, ameaças, vulnerabilidades e controles existentes → **analisar** probabilidade e impacto → **avaliar** (comparar com critérios/apetite) → **tratar** → monitorar e revisar continuamente; comunicação com partes interessadas em todo o processo.\n\n- **Risco inerente:** antes dos controles. **Risco residual:** o que resta após os controles — é ele que se compara ao apetite. Se residual > apetite, tratam-se mais ou escala-se a decisão.\n- **Apetite/tolerância ao risco:** nível de risco que a organização aceita perseguir/suportar para atingir objetivos. Definido pela alta direção, não pela TI sozinha.\n- **Análise qualitativa:** escalas descritivas (baixo/médio/alto), matriz probabilidade × impacto; rápida, subjetiva. **Quantitativa:** valores numéricos/monetários (ex.: perda esperada anual = expectativa de perda por evento × frequência anual); mais precisa, exige dados. Podem ser combinadas.\n- **Tratamento — 4 opções:** **mitigar/reduzir** (controles), **transferir/compartilhar** (seguro, terceirização — transfere parte do impacto financeiro, **não** a responsabilidade pela segurança nem pela conformidade), **evitar** (descontinuar a atividade), **aceitar/reter** (decisão consciente, registrada, monitorada e aprovada por quem tem alçada — aceitar não é ignorar).\n- Eliminar 100% do risco raramente é viável/econômico; a meta é risco residual dentro do apetite. Controles podem ser preventivos, detectivos, corretivos, dissuasórios e compensatórios.\n\n## 3. ISO/IEC 27001 e 27002 (SGSI)\n\n- **ISO/IEC 27001:** especifica **requisitos** de um Sistema de Gestão de Segurança da Informação (SGSI/ISMS); é a norma **certificável**. Estrutura de alto nível (Anexo SL): contexto da organização, liderança, planejamento, apoio, operação, avaliação de desempenho, melhoria — lógica PDCA e melhoria contínua. Núcleo: avaliação de riscos com critérios definidos, tratamento de riscos, objetivos de segurança, auditoria interna, análise crítica pela direção, tratamento de não conformidades.\n- **ISO/IEC 27002:** **guia de boas práticas** com controles e orientações de implementação; **não** é certificável nem impõe requisitos obrigatórios por si só.\n- **Versões estáveis:** 27001:2022 e 27002:2022. Na revisão de 2022, os controles do Anexo A da 27001 (detalhados na 27002) passaram de 114 controles em 14 domínios (edição 2013) para **93 controles em 4 temas: organizacionais, de pessoas, físicos e tecnológicos**. Item que cita \"114 controles/14 domínios\" descreve a edição antiga.\n- **Declaração de Aplicabilidade (SoA):** documento obrigatório do SGSI que lista os controles do Anexo A, indica quais são aplicáveis/implementados e **justifica inclusões e exclusões**. Nem todo controle do Anexo A é obrigatoriamente implementado: selecionam-se os necessários ao tratamento dos riscos (podem-se adotar controles fora do Anexo A).\n- Escopo do SGSI deve ser definido e documentado; certificação atesta conformidade do sistema de gestão no escopo, **não** garante ausência de incidentes nem segurança absoluta de produtos.\n- Normas vizinhas: 27005 (gestão de riscos de SI), 27017 (nuvem), 27018 (dados pessoais em nuvem pública), 27701 (gestão de privacidade — extensão da 27001/27002).\n\n## 4. Criptografia\n\nObjetivos: confidencialidade (cifragem), integridade (hash/HMAC), autenticidade e não repúdio (assinatura). Criptografia não resolve, sozinha, controle de acesso, malware no endpoint nem engenharia social.\n\n| Aspecto | Simétrica | Assimétrica (chave pública) |\n|---|---|---|\n| Chaves | Uma única chave secreta compartilhada | Par: pública (divulgável) + privada (secreta) |\n| Uso típico | Cifrar grandes volumes de dados | Troca de chaves, assinatura, cifrar chaves de sessão |\n| Desempenho | Rápida | Lenta (ordens de magnitude) |\n| Problema central | Distribuição segura da chave | Gestão/confiança nas chaves públicas (PKI) |\n| Exemplos | AES (128/192/256), ChaCha20; DES/3DES obsoletos | RSA, ECC (curvas elípticas), Diffie-Hellman/ECDHE (acordo de chaves) |\n\nNa prática usa-se **criptografia híbrida**: assimétrica/acordo de chaves estabelece uma chave de sessão simétrica que cifra os dados (é o modelo do TLS).\n\n- **DES** (chave de 56 bits) está quebrado por força bruta; **3DES** também deprecated. **AES** é o padrão simétrico atual.\n- **Hash (função de resumo):** unidirecional, saída de tamanho fixo, efeito avalanche; propriedades: resistência a pré-imagem, a segunda pré-imagem e a colisões. Serve a integridade e armazenamento de senhas (com funções próprias, abaixo). Hash **não é cifragem**: não há chave nem decifragem. **MD5 e SHA-1** têm colisões práticas — não usar em assinaturas/integridade sensível; família **SHA-2** (SHA-256/384/512) e **SHA-3** são as referências.\n- **HMAC:** hash com chave secreta; garante integridade **e** autenticidade entre quem compartilha a chave, mas não não repúdio.\n- **Senhas:** armazenar com função lenta e salt único por usuário — **Argon2, bcrypt, scrypt, PBKDF2**. Hash rápido (SHA-256 puro) facilita força bruta offline; texto claro ou cifragem reversível são erros graves.\n- **Assinatura digital:** assina-se (em regra) o hash do documento com a **chave privada** do signatário; verifica-se com a **chave pública**. Garante integridade, autenticidade e não repúdio — **não** confidencialidade (documento assinado pode ser lido por todos). Inversão clássica da banca: \"assina com a pública, verifica com a privada\" é o fluxo de **cifragem** assimétrica (cifra com a pública do destinatário, decifra com a privada dele).\n- **Certificado digital (X.509):** vincula uma chave pública a uma identidade; é assinado por uma **Autoridade Certificadora (AC/CA)**. Contém titular, chave pública, emissor, validade, usos permitidos. Certificado atesta o vínculo identidade–chave; não garante que o titular seja honesto nem que o conteúdo/serviço seja seguro.\n- **PKI/ICP:** conjunto de ACs (raiz e intermediárias), **Autoridade de Registro (AR/RA)** que valida identidade, políticas, repositórios e revogação. Revogação antes do vencimento: **CRL/LCR** (lista de certificados revogados) e **OCSP** (consulta online de status). No Brasil, a **ICP-Brasil** é a infraestrutura oficial; certificados A1 (arquivo, 1 ano) e A3 (token/smartcard, até 5 anos) são os tipos usuais para pessoas/empresas.\n- **TLS** (sucessor do SSL, hoje em desuso/inseguro): handshake autentica o servidor via certificado e estabelece chaves de sessão (em TLS 1.3, com sigilo futuro — *forward secrecy* — via ECDHE e remoção de algoritmos fracos/opções legadas); dados da aplicação são cifrados com chave simétrica. HTTPS = HTTP sobre TLS. Erros de validação de certificado (expirado, domínio divergente, AC não confiável) não devem ser ignorados — são sinal clássico de interceptação (MitM).\n- **Sigilo futuro (PFS):** o vazamento da chave privada de longo prazo não decifra sessões passadas, pois as chaves de sessão eram efêmeras.\n\n## 5. Autenticação e controle de acesso\n\nFatores de autenticação: **algo que você sabe** (senha, PIN), **algo que você tem** (token, celular, smartcard), **algo que você é** (biometria), e ainda contexto/localização/comportamento. **MFA** exige fatores de **categorias diferentes**; duas senhas não são MFA. 2FA é o caso de dois fatores. OTP por SMS é mais fraco (SIM swap, interceptação) que aplicativo autenticador (TOTP) ou chave física (FIDO2/WebAuthn, resistente a phishing).\n\n| Modelo | Quem decide / critério | Exemplo |\n|---|---|---|\n| **DAC** (discricionário) | Proprietário do recurso concede acesso | Compartilhamento de arquivo pelo dono |\n| **MAC** (mandatório) | Política central, rótulos de sensibilidade × habilitação do usuário | Ambientes militares/classificados |\n| **RBAC** (papéis) | Função/cargo do usuário | \"Analista\", \"Gerente\", \"Auditor\" |\n| **ABAC** (atributos) | Atributos do usuário, recurso, ação e contexto (hora, local, dispositivo) | Permitir se departamento=X, horário comercial e dispositivo gerenciado |\n| **ReBAC** | Relações entre entidades | Dono, editor, visualizador de documento |\n\n- **AAA:** autenticação (quem é), autorização (o que pode), accounting/auditoria (registro do que fez). Autenticar ≠ autorizar.\n- **SSO** (single sign-on): uma autenticação acessa vários sistemas; reduz fadiga de senhas, mas concentra risco no provedor de identidade (IdP) e na sessão — exige MFA e proteção forte. Protocolos: **SAML, OAuth 2.0** (autorização delegada) e **OpenID Connect** (autenticação sobre OAuth 2.0). OAuth, sozinho, é autorização, não autenticação.\n- **Biometria:** compara amostra com template cadastrado; métricas: **FAR** (falsa aceitação — impostor aceito) e **FRR** (falsa rejeição — legítimo recusado); endurecer o limiar reduz FAR e aumenta FRR. Vantagens: conveniência, difícil de esquecer/compartilhar. Limites: não é secreta nem revogável como senha (não se troca o dedo), exige prova de vida (*liveness*) contra falsificação, templates vazados são problema permanente. Biometria não é infalível.\n- Contas compartilhadas destroem rastreabilidade; contas privilegiadas exigem cofre de senhas (PAM), rotação, sessão gravada e uso temporário (*just-in-time*). Revisão periódica de acessos e desligamento imediato (joiner/mover/leaver) são controles básicos cobrados.\n\n## 6. Segurança em redes: firewall, IDS/IPS, VPN\n\n- **Firewall:** filtra tráfego conforme política (origem, destino, porta, protocolo; os de nova geração — NGFW — inspecionam aplicação e identidade). Tipos: filtro de pacotes, stateful (acompanha conexões), proxy/aplicação, WAF (protege aplicação web, camada 7). Firewall de rede tradicional **não** inspeciona o conteúdo de uma requisição HTTP cifrada nem bloqueia, por si só, SQL Injection — isso é papel de WAF e, principalmente, de código seguro. Regra padrão: negar tudo e liberar só o necessário, inclusive na saída (egress), para dificultar exfiltração e comando-e-controle (C2).\n- **NAT** traduz endereços; pode mascarar a rede interna, mas **não** é mecanismo de segurança suficiente nem substitui firewall.\n- **Segmentação e DMZ:** separar redes por criticidade; serviços públicos (web, e-mail) ficam em DMZ, sem acesso direto à rede interna; microssegmentação refina isso por carga de trabalho. Reduz movimento lateral do invasor.\n\n| Aspecto | IDS | IPS |\n|---|---|---|\n| Função | Detecta e alerta | Detecta e **bloqueia** |\n| Posição | Fora do caminho (cópia do tráfego, span/tap) | **Inline**, no caminho do tráfego |\n| Risco próprio | Falsos positivos geram ruído | Falso positivo pode interromper serviço legítimo |\n| Técnicas | Assinaturas e anomalias/comportamento | Idem |\n\n- **VPN:** túnel cifrado sobre rede não confiável (ex.: IPsec, TLS/OpenVPN, WireGuard); protege confidencialidade/integridade em trânsito e pode dar acesso remoto à rede corporativa. VPN **não** torna o endpoint seguro, não remove malware, não garante anonimato absoluto e não substitui autenticação forte do usuário/dispositivo.\n- **DDoS:** inundação para esgotar banda/recursos, atacando a disponibilidade; mitigação com capacidade absorvente (anycast/CDN), limitação de taxa, filtragem no provedor e plano de resposta. Amplificação/reflexão usa servidores legítimos mal configurados para multiplicar tráfego.\n- Outros pontos: **DNS seguro/DoH/DoT** (privacidade e integridade de resolução), **802.1X/NAC** (controle de admissão de dispositivos), **WPA2/WPA3** em Wi-Fi (WEP é quebrado), proxy web com filtragem, e-mail com **SPF, DKIM e DMARC** contra falsificação de remetente (spoofing).\n\n## 7. Malware e ataques\n\n| Tipo | Traço definidor |\n|---|---|\n| **Vírus** | Anexa-se a arquivo/programa hospedeiro; precisa de execução desse hospedeiro para se propagar |\n| **Worm** | Autorreplica-se pela rede explorando vulnerabilidades, sem precisar de hospedeiro nem de ação do usuário |\n| **Trojan (cavalo de Troia)** | Disfarça-se de programa legítimo; não se autorreplica por definição; abre porta para outras ações |\n| **Ransomware** | Cifra dados (e/ou ameaça vazar) e exige resgate; pagar não garante recuperação nem exclusão dos dados |\n| **Spyware / keylogger** | Coleta informações/teclas digitadas sem consentimento |\n| **Rootkit** | Oculta a presença de si e de outros malwares, com privilégios elevados |\n| **Botnet** | Rede de dispositivos infectados sob comando remoto (C2); usada em DDoS, spam, mineração |\n| **Backdoor** | Acesso oculto que contorna autenticação normal |\n| **Adware / scareware** | Publicidade abusiva / falso alerta para assustar e vender \"solução\" |\n\n- **Engenharia social:** explora pessoas, não só técnica. **Phishing** (isca em massa), **spear phishing** (alvo específico, personalizado), **whaling** (executivos), **vishing** (voz), **smishing** (SMS), **pretexting** (pretexto inventado), **baiting** (isca física, ex.: pendrive). MFA resistente a phishing e cultura de verificação são defesas centrais.\n- **Ataques a credenciais:** força bruta, dicionário, *credential stuffing* (testar pares usuário/senha vazados de outros serviços — funciona por reuso de senha), *password spraying* (poucas senhas comuns em muitas contas). Defesas: MFA, senhas únicas/longas, gerenciador de senhas, bloqueio progressivo, monitoramento de vazamentos.\n- **MitM (man-in-the-middle):** intercepta/relê comunicação entre partes; mitigado por TLS com validação correta de certificado e HSTS.\n- **APT:** ator avançado e persistente, com objetivo específico e longa permanência; exige detecção comportamental (EDR/XDR, SIEM/SOC), não só antivírus por assinatura.\n- **Zero-day:** vulnerabilidade desconhecida do fabricante, sem correção disponível; gestão de patches cobre o conhecido, defesa em profundidade e segmentação limitam o desconhecido.\n- Antivírus/EDR, patch, menor privilégio, backup offline/imutável e conscientização são camadas complementares; nenhum controle isolado \"elimina\" malware.\n\n## 8. Segurança de aplicações e OWASP Top 10\n\n**OWASP Top 10** (edição 2021) é documento de conscientização com os riscos mais críticos em aplicações web — **não** é lista exaustiva de todas as vulnerabilidades nem norma de conformidade. Categorias 2021: 1) Broken Access Control; 2) Cryptographic Failures; 3) Injection; 4) Insecure Design; 5) Security Misconfiguration; 6) Vulnerable and Outdated Components; 7) Identification and Authentication Failures; 8) Software and Data Integrity Failures; 9) Security Logging and Monitoring Failures; 10) SSRF.\n\n- **Broken Access Control / IDOR:** usuário acessa objeto/função sem autorização (trocar o `id` na URL e ver dado alheio). Correção: verificar autorização **no servidor, a cada requisição e por objeto**; esconder botão na interface não é controle.\n- **Injection (SQLi, comando, LDAP):** dado do usuário interpretado como código/comando. Correção principal: **consultas parametrizadas/prepared statements** e APIs seguras; validação de entrada é complementar. Validação só no cliente (navegador) é contornável — regra vale sempre no servidor.\n- **XSS:** script injetado executa no navegador da vítima; tipos refletido, armazenado e DOM. Correção: codificação de saída conforme contexto, frameworks com escape automático, CSP como defesa em profundidade, cookies HttpOnly.\n- **CSRF:** navegador da vítima, já autenticado, envia requisição forjada por site atacante. Defesas: token anti-CSRF, cookies SameSite, reautenticação em ações sensíveis.\n- **SSRF:** servidor é induzido a fazer requisições a destinos escolhidos pelo atacante, inclusive serviços internos e metadados de nuvem. Correção: lista de destinos permitidos, bloquear faixas internas, validar redirecionamentos.\n- **Falhas criptográficas:** senhas em texto claro/hash rápido sem salt, dados sensíveis sem cifragem, algoritmos fracos. **Componentes desatualizados:** bibliotecas com CVE conhecido — inventário (SBOM) e atualização contínua. **Configuração insegura:** padrões de fábrica, mensagens de erro verbosas, serviços desnecessários, listagem de diretórios. **Logs insuficientes:** sem registro/monitoramento, o ataque passa despercebido.\n- Princípios: validar toda entrada (lista de permitidos), codificar saída, menor privilégio da conta da aplicação no banco, mensagens de erro genéricas ao usuário, cabeçalhos de segurança (HSTS, CSP, X-Content-Type-Options), testes de segurança no ciclo de vida.\n\n## 9. Zero Trust e desenvolvimento seguro\n\n- **Zero Trust:** \"nunca confiar, sempre verificar\". Não há rede interna confiável por localização: cada acesso é autenticado e autorizado com base em identidade, dispositivo, contexto e risco, com menor privilégio e microssegmentação; verificação é contínua, não só no login. Não é um produto único nem sinônimo de VPN/firewall de perímetro — é arquitetura/estratégia (referência: NIST SP 800-207).\n- **Desenvolvimento seguro (SSDLC/DevSecOps):** segurança desde requisitos e desenho — modelagem de ameaças, requisitos de segurança, codificação segura, revisão de código, testes, implantação e operação monitorada; \"shift-left\" = antecipar verificações.\n- **SAST:** análise estática do código-fonte/binário sem executar. **DAST:** testa a aplicação em execução, de fora, como atacante. **SCA:** inventaria dependências e CVEs. **Pentest:** exploração manual/automatizada autorizada para demonstrar impacto real. Nenhum substitui todos os outros.\n- **Segredos:** senhas/chaves fora do código e do repositório; cofre de segredos, rotação, acesso mínimo e auditoria. Segredo commitado deve ser considerado vazado e rotacionado, mesmo que apagado depois do histórico.\n- **Cadeia de suprimentos de software:** dependências, imagens e pipeline são superfície de ataque; assinatura de artefatos, SBOM e verificação de integridade mitigam.\n\n## 10. Incidentes, continuidade e privacidade\n\n- **Resposta a incidentes:** preparação → detecção e análise → contenção → erradicação → recuperação → lições aprendidas (modelo NIST). Preservar evidências e cadeia de custódia; formatar a máquina de imediato, sem registrar/preservar, destrói prova e aprendizado. Comunicação e obrigações legais (ex.: notificação à ANPD e aos titulares em incidente com dados pessoais, conforme a LGPD) fazem parte do plano.\n- **Backup:** regra **3-2-1** (3 cópias, 2 mídias/tipos, 1 fora do local); acrescenta-se cópia **offline ou imutável** contra ransomware. Backup sem **teste de restauração** é hipótese, não garantia. Definir retenção, cifragem das cópias e quem pode restaurá-las.\n- **RTO:** tempo máximo tolerável para restaurar o serviço após o desastre. **RPO:** perda máxima tolerável de dados, medida em tempo (de quanto tempo atrás é o último dado recuperável). Inversão clássica da banca.\n- **BCP (plano de continuidade de negócios):** mantém funções essenciais do negócio durante a crise (pessoas, processos, fornecedores). **DRP (plano de recuperação de desastres):** restaura infraestrutura e sistemas de TI. **BIA** (análise de impacto nos negócios) identifica processos críticos e define RTO/RPO. Planos precisam de testes/exercícios periódicos; plano nunca testado tende a falhar na crise.\n- **Privacidade e proteção de dados:** privacidade é direito/controle sobre informações pessoais; segurança é meio de protegê-la, mas não são sinônimos. **Privacy by design:** privacidade desde a concepção; **by default:** configurações padrão mais protetivas. **Minimização:** coletar só o necessário à finalidade. **Pseudonimização:** substituir identificadores, mas com possibilidade de reidentificação com informação adicional — o dado **continua sendo dado pessoal** (LGPD). **Anonimização:** processo pelo qual o dado perde a possibilidade de associação a um indivíduo, considerando meios técnicos razoáveis — dado efetivamente anonimizado sai do âmbito da LGPD. Técnicas: cifragem, controle de acesso, mascaramento, tokenização, gestão de consentimento e de direitos do titular, registro de operações de tratamento, RIPD/DPIA para tratamentos de alto risco.\n\n## Pegadinhas Cebraspe\n\n1. **Troca de definições da tríade:** integridade descrita como disponibilidade, autenticidade como sigilo.\n2. **Absolutos:** \"garante\", \"elimina totalmente\", \"dispensa\", \"sempre\", \"nunca\", \"infalível\" — quase sempre tornam o item errado (certificação ISO, VPN, firewall, biometria, pagamento de resgate, backup não testado).\n3. **Inversões:** assina com chave pública (errado); vírus sem hospedeiro × worm com hospedeiro (errado); RTO × RPO; BCP × DRP; IDS bloqueia × IPS só alerta; DAC × MAC; risco inerente × residual; qualitativa × quantitativa.\n4. **27001 × 27002:** certificável é a 27001; 27002 é guia. **114 controles/14 domínios** = edição 2013; 2022 = **93 controles/4 temas**.\n5. **Anexo A obrigatório por inteiro:** errado — seleciona-se pelo risco e justifica-se na SoA.\n6. **Hash como cifragem reversível** e **assinatura gerando confidencialidade**: ambos errados.\n7. **Duas senhas = MFA:** errado, mesmo fator. **OAuth = autenticação:** errado, é autorização (OIDC autentica).\n8. **NAT, VPN ou firewall como solução completa** de segurança/anonimato: errado.\n9. **Validação só no cliente** e **esconder botão como controle de acesso**: errados.\n10. **Pseudonimizado fora da LGPD:** errado; só o anonimizado efetivo sai do âmbito.\n11. **Transferir risco transfere responsabilidade:** errado.\n12. **OWASP Top 10 exaustivo/obrigatório:** errado; é conscientização. Na edição 2021, **Broken Access Control é o nº 1**.\n13. **Zero Trust = produto** ou confiança automática na rede interna: errado.\n14. **SAST executa a aplicação:** errado, é estático; quem testa em execução é o DAST.\n\n## Revisão rápida\n\n- CID + autenticidade + não repúdio; ameaça × vulnerabilidade × risco × incidente.\n- Risco = probabilidade × impacto; inerente → controles → residual ≤ apetite; tratar = mitigar, transferir, evitar, aceitar (registrado).\n- 27001 requisitos/certificável; 27002 guia; 2022: 93 controles, 4 temas; SoA justifica inclusões/exclusões.\n- Simétrica rápida (AES); assimétrica lenta (RSA/ECC); híbrida no TLS. Hash unidirecional (SHA-2/3); MD5/SHA-1 fora. Assinatura: privada assina, pública verifica; sem sigilo. Certificado X.509 liga identidade à chave pública; AC assina, CRL/OCSP revogam.\n- MFA = categorias diferentes; RBAC papéis, ABAC atributos/contexto, DAC dono, MAC rótulos/política central.\n- IDS detecta/alerta; IPS inline bloqueia. VPN cifra o caminho, não saneia o endpoint. DMZ/segmentação contêm movimento lateral.\n- Vírus precisa de hospedeiro; worm se autorreplica; trojan se disfarça; ransomware extorque — backup offline/imutável testado é a resposta.\n- OWASP 2021 nº 1: Broken Access Control. SQLi → parametrizar; XSS → codificar saída; CSRF → token/SameSite; SSRF → lista de destinos; autorização no servidor, por objeto.\n- Zero Trust: nunca confiar, sempre verificar, menor privilégio, microssegmentação. SAST estático, DAST em execução, SCA dependências, pentest impacto real.\n- Incidente: preparar, detectar, conter, erradicar, recuperar, aprender — preservando evidências. Backup 3-2-1 + offline + teste. RTO tempo, RPO perda de dados. BCP negócio, DRP TI.\n- Pseudonimizado ainda é dado pessoal; anonimizado efetivo não é. Privacy by design e by default; minimização sempre.\n",
+  "secoes": [
+    {
+      "titulo": "Conceitos, tríade CID e princípios",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "A confidencialidade assegura que a informação seja acessada somente por pessoas ou processos devidamente autorizados.",
+          "resposta": "C",
+          "comentario": "Confidencialidade é exatamente o acesso restrito a quem é autorizado."
+        },
+        {
+          "n": 2,
+          "texto": "A integridade corresponde à garantia de que sistemas e informações estejam acessíveis aos usuários autorizados sempre que necessários.",
+          "resposta": "E",
+          "comentario": "O enunciado descreve disponibilidade. Integridade é exatidão e não alteração indevida da informação."
+        },
+        {
+          "n": 3,
+          "texto": "A disponibilidade pressupõe que usuários autorizados tenham acesso tempestivo à informação e aos recursos quando deles necessitarem.",
+          "resposta": "C",
+          "comentario": "Disponibilidade é acesso tempestivo por usuários autorizados quando necessário."
+        },
+        {
+          "n": 4,
+          "texto": "A autenticidade de uma mensagem, por si só, garante que seu conteúdo permaneça sigiloso para terceiros.",
+          "resposta": "E",
+          "comentario": "Autenticidade atesta origem/identidade, não sigilo; mensagem autêntica pode ser pública. Sigilo é confidencialidade."
+        },
+        {
+          "n": 5,
+          "texto": "O não repúdio impede que o autor de uma comunicação negue posteriormente tê-la produzido, sendo a assinatura digital um mecanismo típico para alcançá-lo.",
+          "resposta": "C",
+          "comentario": "Não repúdio impede negar a autoria; a assinatura digital é o mecanismo típico."
+        },
+        {
+          "n": 6,
+          "texto": "Vulnerabilidade é a ameaça já concretizada em um incidente que comprometeu a informação.",
+          "resposta": "E",
+          "comentario": "Vulnerabilidade é a fraqueza explorável, anterior ao incidente. A concretização adversa é o incidente."
+        },
+        {
+          "n": 7,
+          "texto": "O risco de segurança decorre da combinação entre a probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto decorrente dessa exploração.",
+          "resposta": "C",
+          "comentario": "Risco combina probabilidade de exploração da vulnerabilidade pela ameaça e impacto resultante."
+        },
+        {
+          "n": 8,
+          "texto": "Com a instalação de um firewall corretamente configurado, uma organização alcança segurança absoluta contra incidentes.",
+          "resposta": "E",
+          "comentario": "Não existe segurança absoluta; firewall é uma camada entre várias e não cobre, por exemplo, engenharia social."
+        },
+        {
+          "n": 9,
+          "texto": "Ativos de informação abrangem não apenas dados e equipamentos, mas também pessoas, processos e a reputação da organização.",
+          "resposta": "C",
+          "comentario": "Ativos incluem dados, pessoas, processos, infraestrutura e reputação."
+        },
+        {
+          "n": 10,
+          "texto": "A classificação da informação deve considerar exclusivamente o valor monetário direto do dado, desconsiderando danos legais ou reputacionais de eventual vazamento.",
+          "resposta": "E",
+          "comentario": "A classificação considera impacto amplo do vazamento: dano legal, operacional e reputacional, não só valor monetário direto."
+        }
+      ]
+    },
+    {
+      "titulo": "Gestão de riscos",
+      "questoes": [
+        {
+          "n": 11,
+          "texto": "Na análise de riscos, o nível de risco é função da probabilidade de ocorrência do evento e da magnitude de seu impacto.",
+          "resposta": "C",
+          "comentario": "Nível de risco é função de probabilidade e impacto."
+        },
+        {
+          "n": 12,
+          "texto": "A eliminação completa de todos os riscos é sempre a opção de tratamento preferível e economicamente viável.",
+          "resposta": "E",
+          "comentario": "Eliminar todo risco é em geral inviável ou desproporcional; busca-se risco residual dentro do apetite."
+        },
+        {
+          "n": 13,
+          "texto": "Mitigar, transferir, evitar e aceitar são opções reconhecidas de tratamento de riscos.",
+          "resposta": "C",
+          "comentario": "Mitigar, transferir, evitar e aceitar são as quatro opções clássicas de tratamento."
+        },
+        {
+          "n": 14,
+          "texto": "Ao aceitar um risco, a organização fica dispensada de registrá-lo e de monitorá-lo, pois a decisão encerra o processo.",
+          "resposta": "E",
+          "comentario": "Aceitar é decisão consciente, registrada, aprovada e monitorada; não é ignorar o risco."
+        },
+        {
+          "n": 15,
+          "texto": "Risco residual é aquele que permanece após a implementação dos controles de tratamento.",
+          "resposta": "C",
+          "comentario": "Risco residual é o que resta após os controles de tratamento."
+        },
+        {
+          "n": 16,
+          "texto": "A análise qualitativa de riscos caracteriza-se pelo uso obrigatório de valores monetários precisos para expressar as perdas esperadas.",
+          "resposta": "E",
+          "comentario": "Valores monetários precisos caracterizam a análise quantitativa. A qualitativa usa escalas descritivas, como baixo/médio/alto."
+        },
+        {
+          "n": 17,
+          "texto": "O apetite ao risco expressa o nível de risco que a organização está disposta a aceitar para atingir seus objetivos.",
+          "resposta": "C",
+          "comentario": "Apetite ao risco é o nível de risco aceito para perseguir os objetivos."
+        },
+        {
+          "n": 18,
+          "texto": "A transferência de risco por meio de seguro elimina a responsabilidade da organização pela segurança da informação e pela conformidade legal.",
+          "resposta": "E",
+          "comentario": "O seguro transfere parte do impacto financeiro, mas a responsabilidade pela segurança e pela conformidade permanece da organização."
+        },
+        {
+          "n": 19,
+          "texto": "A avaliação de riscos envolve identificar ativos, ameaças, vulnerabilidades e controles já existentes.",
+          "resposta": "C",
+          "comentario": "Identificar ativos, ameaças, vulnerabilidades e controles existentes integra a avaliação de riscos."
+        },
+        {
+          "n": 20,
+          "texto": "Risco inerente é o risco remanescente depois de aplicados os controles existentes.",
+          "resposta": "E",
+          "comentario": "O descrito é o risco residual. Risco inerente é o anterior aos controles."
+        }
+      ]
+    },
+    {
+      "titulo": "ISO/IEC 27001 e 27002 — SGSI",
+      "questoes": [
+        {
+          "n": 21,
+          "texto": "A ISO/IEC 27001 especifica requisitos para um sistema de gestão de segurança da informação e é a norma certificável dessa família.",
+          "resposta": "C",
+          "comentario": "A 27001 traz requisitos do SGSI e é certificável."
+        },
+        {
+          "n": 22,
+          "texto": "A ISO/IEC 27002 estabelece requisitos obrigatórios e permite a certificação direta da organização em seu sistema de gestão.",
+          "resposta": "E",
+          "comentario": "A 27002 é guia de boas práticas de controles; não impõe requisitos nem é certificável. Certificável é a 27001."
+        },
+        {
+          "n": 23,
+          "texto": "O SGSI da ISO/IEC 27001:2022 estrutura-se em contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria contínua.",
+          "resposta": "C",
+          "comentario": "É a estrutura de alto nível da 27001:2022, com lógica de melhoria contínua."
+        },
+        {
+          "n": 24,
+          "texto": "Na edição de 2022, o Anexo A da ISO/IEC 27001 passou a reunir 114 controles organizados em 14 domínios.",
+          "resposta": "E",
+          "comentario": "114 controles em 14 domínios é a edição de 2013. A de 2022 tem 93 controles em 4 temas."
+        },
+        {
+          "n": 25,
+          "texto": "A ISO/IEC 27002:2022 organiza 93 controles nos temas organizacional, de pessoas, físico e tecnológico.",
+          "resposta": "C",
+          "comentario": "27002:2022: 93 controles nos temas organizacional, pessoas, físico e tecnológico."
+        },
+        {
+          "n": 26,
+          "texto": "A Declaração de Aplicabilidade deve listar apenas os controles implementados, sendo dispensável justificar a exclusão de controles do Anexo A.",
+          "resposta": "E",
+          "comentario": "A Declaração de Aplicabilidade deve justificar inclusões e exclusões de controles do Anexo A."
+        },
+        {
+          "n": 27,
+          "texto": "A avaliação e o tratamento de riscos, com critérios previamente definidos, constituem o núcleo do SGSI.",
+          "resposta": "C",
+          "comentario": "Avaliação e tratamento de riscos com critérios definidos são o núcleo do SGSI."
+        },
+        {
+          "n": 28,
+          "texto": "A certificação ISO/IEC 27001 garante que a organização não sofrerá incidentes de segurança.",
+          "resposta": "E",
+          "comentario": "Certificação atesta o sistema de gestão no escopo, não garante ausência de incidentes."
+        },
+        {
+          "n": 29,
+          "texto": "A ISO/IEC 27001 exige auditoria interna do SGSI e análise crítica pela direção.",
+          "resposta": "C",
+          "comentario": "Auditoria interna e análise crítica pela direção são requisitos da 27001."
+        },
+        {
+          "n": 30,
+          "texto": "Todos os controles do Anexo A da ISO/IEC 27001 devem ser implementados integralmente por qualquer organização certificada, independentemente de seus riscos.",
+          "resposta": "E",
+          "comentario": "Os controles do Anexo A são selecionados conforme os riscos e justificados na SoA; não há implementação integral obrigatória."
+        }
+      ]
+    },
+    {
+      "titulo": "Criptografia, hash, assinatura, PKI e TLS",
+      "questoes": [
+        {
+          "n": 31,
+          "texto": "Na criptografia simétrica, a mesma chave secreta é usada para cifrar e decifrar, o que a torna adequada e rápida para grandes volumes de dados.",
+          "resposta": "C",
+          "comentario": "Simétrica usa uma única chave compartilhada e é rápida para grandes volumes."
+        },
+        {
+          "n": 32,
+          "texto": "Na criptografia assimétrica, emissor e receptor compartilham uma única chave secreta, idêntica para cifrar e decifrar.",
+          "resposta": "E",
+          "comentario": "Assimétrica usa par de chaves pública/privada. Chave única compartilhada é a simétrica."
+        },
+        {
+          "n": 33,
+          "texto": "AES é algoritmo simétrico, enquanto RSA e criptografia de curvas elípticas são exemplos de criptografia assimétrica.",
+          "resposta": "C",
+          "comentario": "AES é simétrico; RSA e curvas elípticas são assimétricos."
+        },
+        {
+          "n": 34,
+          "texto": "O DES, com chave de 56 bits, é atualmente recomendado para proteger informações sensíveis por sua resistência à força bruta.",
+          "resposta": "E",
+          "comentario": "O DES, de 56 bits, é vulnerável à força bruta e está obsoleto; o padrão simétrico atual é o AES."
+        },
+        {
+          "n": 35,
+          "texto": "Funções de hash são unidirecionais e produzem resumo de tamanho fixo, sendo utilizadas para verificação de integridade.",
+          "resposta": "C",
+          "comentario": "Hash é unidirecional, de saída fixa, e serve à verificação de integridade."
+        },
+        {
+          "n": 36,
+          "texto": "O hash é uma forma de cifragem reversível, na qual o dado original é recuperado mediante a chave adequada.",
+          "resposta": "E",
+          "comentario": "Hash não é cifragem: não há chave nem recuperação do dado original."
+        },
+        {
+          "n": 37,
+          "texto": "A assinatura digital, produzida com a chave privada do signatário, assegura integridade, autenticidade e não repúdio, mas não confidencialidade.",
+          "resposta": "C",
+          "comentario": "Assinatura com chave privada garante integridade, autenticidade e não repúdio, sem sigilo do conteúdo."
+        },
+        {
+          "n": 38,
+          "texto": "Para assinar digitalmente um documento, o signatário utiliza sua chave pública, e a verificação é feita com sua chave privada.",
+          "resposta": "E",
+          "comentario": "Assina-se com a chave privada e verifica-se com a pública; o enunciado inverte o fluxo."
+        },
+        {
+          "n": 39,
+          "texto": "O certificado digital vincula uma chave pública à identidade de seu titular e é assinado por uma autoridade certificadora.",
+          "resposta": "C",
+          "comentario": "O certificado X.509 vincula chave pública e identidade, assinado pela autoridade certificadora."
+        },
+        {
+          "n": 40,
+          "texto": "Um certificado digital válido garante que seu titular seja honesto e que o serviço por ele oferecido seja seguro.",
+          "resposta": "E",
+          "comentario": "O certificado atesta o vínculo identidade–chave; não garante honestidade do titular nem segurança do serviço."
+        },
+        {
+          "n": 41,
+          "texto": "A infraestrutura de chaves públicas compreende autoridades certificadoras e de registro, além de mecanismos de revogação como CRL e OCSP.",
+          "resposta": "C",
+          "comentario": "PKI inclui ACs, autoridades de registro e revogação via CRL e OCSP."
+        },
+        {
+          "n": 42,
+          "texto": "No TLS, os dados da aplicação são cifrados exclusivamente com criptografia assimétrica, por ser ela mais rápida que a simétrica.",
+          "resposta": "E",
+          "comentario": "No TLS os dados são cifrados com chave simétrica de sessão; a assimétrica atua no estabelecimento/autenticação, por ser mais lenta."
+        },
+        {
+          "n": 43,
+          "texto": "O TLS 1.3 emprega sigilo futuro e removeu algoritmos e opções legadas considerados fracos.",
+          "resposta": "C",
+          "comentario": "TLS 1.3 impõe sigilo futuro e removeu opções legadas fracas."
+        },
+        {
+          "n": 44,
+          "texto": "MD5 e SHA-1 são atualmente recomendados para assinaturas digitais por sua resistência comprovada a colisões.",
+          "resposta": "E",
+          "comentario": "MD5 e SHA-1 têm colisões práticas e não devem ser usados em assinaturas; usam-se SHA-2/SHA-3."
+        },
+        {
+          "n": 45,
+          "texto": "O HMAC, por empregar chave secreta compartilhada, assegura integridade e autenticidade entre as partes, mas não não repúdio perante terceiros.",
+          "resposta": "C",
+          "comentario": "HMAC com chave compartilhada dá integridade e autenticidade entre as partes, mas qualquer detentor da chave poderia gerar a marca, logo sem não repúdio."
+        }
+      ]
+    },
+    {
+      "titulo": "Autenticação e controle de acesso",
+      "questoes": [
+        {
+          "n": 46,
+          "texto": "A autenticação multifator exige fatores pertencentes a categorias distintas, como conhecimento, posse e biometria.",
+          "resposta": "C",
+          "comentario": "MFA combina fatores de categorias diferentes: saber, ter, ser."
+        },
+        {
+          "n": 47,
+          "texto": "O uso de duas senhas diferentes em sequência caracteriza autenticação multifator.",
+          "resposta": "E",
+          "comentario": "Duas senhas pertencem ao mesmo fator (conhecimento); não configuram MFA."
+        },
+        {
+          "n": 48,
+          "texto": "No RBAC, as permissões são atribuídas a papéis associados às funções dos usuários, e não diretamente a cada indivíduo.",
+          "resposta": "C",
+          "comentario": "No RBAC, permissões ligam-se a papéis funcionais atribuídos aos usuários."
+        },
+        {
+          "n": 49,
+          "texto": "No ABAC, a decisão de acesso baseia-se exclusivamente no cargo ocupado pelo usuário.",
+          "resposta": "E",
+          "comentario": "ABAC decide por atributos do usuário, do recurso e do contexto (hora, local, dispositivo); cargo isolado é lógica de RBAC."
+        },
+        {
+          "n": 50,
+          "texto": "O princípio do menor privilégio determina que usuários e processos recebam apenas as permissões estritamente necessárias às suas tarefas.",
+          "resposta": "C",
+          "comentario": "Menor privilégio é conceder só as permissões estritamente necessárias."
+        },
+        {
+          "n": 51,
+          "texto": "No modelo MAC, é o proprietário do recurso quem decide discricionariamente quem pode acessá-lo, enquanto no DAC a decisão decorre de política central com rótulos de sensibilidade.",
+          "resposta": "E",
+          "comentario": "Está invertido: no DAC decide o proprietário; no MAC, política central com rótulos de sensibilidade."
+        },
+        {
+          "n": 52,
+          "texto": "Sistemas biométricos comparam a amostra apresentada a um modelo previamente cadastrado e estão sujeitos a falsas aceitações e falsas rejeições.",
+          "resposta": "C",
+          "comentario": "Biometria compara amostra e modelo cadastrado, com FAR (falsa aceitação) e FRR (falsa rejeição)."
+        },
+        {
+          "n": 53,
+          "texto": "A biometria é infalível e dispensa mecanismos de prova de vida contra falsificações.",
+          "resposta": "E",
+          "comentario": "Biometria falha e pode ser falsificada; prova de vida é defesa necessária."
+        },
+        {
+          "n": 54,
+          "texto": "O single sign-on reduz a multiplicidade de senhas, mas concentra risco no provedor de identidade e na sessão autenticada.",
+          "resposta": "C",
+          "comentario": "SSO concentra risco no provedor de identidade e na sessão, exigindo proteção reforçada."
+        },
+        {
+          "n": 55,
+          "texto": "O compartilhamento de uma conta administrativa entre vários técnicos melhora a rastreabilidade das ações realizadas.",
+          "resposta": "E",
+          "comentario": "Conta compartilhada destrói a rastreabilidade individual das ações."
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança em redes, firewall, IDS/IPS e VPN",
+      "questoes": [
+        {
+          "n": 56,
+          "texto": "O firewall filtra o tráfego conforme política definida, mas, isoladamente, não assegura a proteção completa da rede.",
+          "resposta": "C",
+          "comentario": "Firewall é uma camada de defesa; sozinho não protege completamente a rede."
+        },
+        {
+          "n": 57,
+          "texto": "Um firewall de rede tradicional inspeciona o conteúdo cifrado das requisições HTTP e bloqueia, por si só, ataques de SQL Injection.",
+          "resposta": "E",
+          "comentario": "Firewall de rede tradicional não lê conteúdo HTTP cifrado nem bloqueia SQL Injection; isso cabe a WAF e a código seguro."
+        },
+        {
+          "n": 58,
+          "texto": "O IDS detecta e alerta sobre atividades suspeitas, enquanto o IPS, posicionado no caminho do tráfego, pode bloquear o tráfego malicioso.",
+          "resposta": "C",
+          "comentario": "IDS detecta e alerta; IPS, inline, pode bloquear."
+        },
+        {
+          "n": 59,
+          "texto": "Por definição, o IDS atua inline e bloqueia automaticamente todo o tráfego identificado como malicioso.",
+          "resposta": "E",
+          "comentario": "Quem atua inline bloqueando é o IPS. O IDS detecta e alerta, fora do caminho do tráfego."
+        },
+        {
+          "n": 60,
+          "texto": "A VPN cria túnel cifrado sobre rede não confiável, protegendo o tráfego em trânsito, sem tornar seguro um dispositivo final comprometido.",
+          "resposta": "C",
+          "comentario": "VPN protege o tráfego em trânsito, mas não saneia endpoint comprometido."
+        },
+        {
+          "n": 61,
+          "texto": "O uso de VPN garante anonimato absoluto ao usuário e elimina o risco de infecção por malware.",
+          "resposta": "E",
+          "comentario": "VPN não garante anonimato absoluto nem impede malware no dispositivo."
+        },
+        {
+          "n": 62,
+          "texto": "A segmentação de rede e o uso de DMZ reduzem a superfície de ataque e dificultam o movimento lateral de um invasor.",
+          "resposta": "C",
+          "comentario": "Segmentação e DMZ reduzem superfície e dificultam movimento lateral."
+        },
+        {
+          "n": 63,
+          "texto": "O NAT constitui mecanismo de segurança suficiente e substitui a necessidade de firewall.",
+          "resposta": "E",
+          "comentario": "NAT traduz endereços; não é controle de segurança suficiente nem substitui firewall."
+        },
+        {
+          "n": 64,
+          "texto": "Ataques distribuídos de negação de serviço comprometem principalmente a disponibilidade e podem ser mitigados com limitação de taxa, filtragem e capacidade de absorção de tráfego.",
+          "resposta": "C",
+          "comentario": "DDoS ataca a disponibilidade; mitigação inclui limitação de taxa, filtragem e absorção de tráfego."
+        },
+        {
+          "n": 65,
+          "texto": "Liberar irrestritamente o tráfego de saída da rede corporativa não apresenta risco, pois ataques relevantes ocorrem apenas no sentido de entrada.",
+          "resposta": "E",
+          "comentario": "Saída irrestrita facilita exfiltração de dados e comunicação de comando e controle do malware."
+        }
+      ]
+    },
+    {
+      "titulo": "Malware e ataques",
+      "questoes": [
+        {
+          "n": 66,
+          "texto": "O ransomware cifra dados da vítima e exige pagamento para sua recuperação, sendo cópias de segurança offline ou imutáveis uma defesa importante.",
+          "resposta": "C",
+          "comentario": "Ransomware cifra e extorque; backup offline/imutável é defesa central."
+        },
+        {
+          "n": 67,
+          "texto": "O vírus dispensa arquivo hospedeiro para se propagar, ao passo que o worm depende da execução de um programa hospedeiro infectado.",
+          "resposta": "E",
+          "comentario": "Invertido: o vírus precisa de hospedeiro; o worm se autorreplica pela rede sem hospedeiro."
+        },
+        {
+          "n": 68,
+          "texto": "O worm autorreplica-se pela rede explorando vulnerabilidades, sem depender necessariamente de ação do usuário.",
+          "resposta": "C",
+          "comentario": "Worm se propaga explorando vulnerabilidades, sem depender de ação do usuário."
+        },
+        {
+          "n": 69,
+          "texto": "O cavalo de Troia caracteriza-se por autorreplicar-se pela rede da mesma forma que um worm.",
+          "resposta": "E",
+          "comentario": "Trojan se disfarça de programa legítimo e não se autorreplica por definição; autorreplicação é traço do worm."
+        },
+        {
+          "n": 70,
+          "texto": "No spear phishing, a mensagem fraudulenta é direcionada e personalizada para uma vítima ou grupo específico.",
+          "resposta": "C",
+          "comentario": "Spear phishing é direcionado e personalizado para vítima ou grupo específico."
+        },
+        {
+          "n": 71,
+          "texto": "O pagamento do resgate exigido por ransomware garante a recuperação integral dos dados e a exclusão de cópias vazadas.",
+          "resposta": "E",
+          "comentario": "Pagar não garante recuperação nem exclusão de dados vazados, e ainda financia o crime."
+        },
+        {
+          "n": 72,
+          "texto": "O rootkit busca ocultar sua presença e a de outros códigos maliciosos, frequentemente com privilégios elevados.",
+          "resposta": "C",
+          "comentario": "Rootkit oculta a si e a outros malwares, em geral com privilégios elevados."
+        },
+        {
+          "n": 73,
+          "texto": "Spyware e keylogger somente coletam informações do usuário quando há consentimento expresso deste.",
+          "resposta": "E",
+          "comentario": "Spyware e keylogger coletam sem consentimento; é justamente o que os define como maliciosos."
+        },
+        {
+          "n": 74,
+          "texto": "O ataque man-in-the-middle intercepta a comunicação entre duas partes e pode ser mitigado por TLS com validação correta do certificado.",
+          "resposta": "C",
+          "comentario": "MitM intercepta a comunicação; TLS com validação correta de certificado o mitiga."
+        },
+        {
+          "n": 75,
+          "texto": "No credential stuffing, pares de usuário e senha vazados de outros serviços são testados contra novas contas, explorando o reuso de senhas.",
+          "resposta": "C",
+          "comentario": "Credential stuffing testa credenciais vazadas explorando o reuso de senhas."
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança de aplicações e OWASP Top 10",
+      "questoes": [
+        {
+          "n": 76,
+          "texto": "Na edição de 2021 do OWASP Top 10, a categoria de maior risco é a quebra de controle de acesso (Broken Access Control).",
+          "resposta": "C",
+          "comentario": "No OWASP Top 10 de 2021, Broken Access Control ocupa a primeira posição."
+        },
+        {
+          "n": 77,
+          "texto": "O OWASP Top 10 é uma lista exaustiva de todas as vulnerabilidades existentes em aplicações web.",
+          "resposta": "E",
+          "comentario": "É documento de conscientização sobre riscos mais críticos, não lista exaustiva de vulnerabilidades."
+        },
+        {
+          "n": 78,
+          "texto": "Consultas parametrizadas (prepared statements) são a defesa principal contra SQL Injection.",
+          "resposta": "C",
+          "comentario": "Consultas parametrizadas separam código de dado e são a defesa principal contra SQL Injection."
+        },
+        {
+          "n": 79,
+          "texto": "A validação de entradas realizada apenas no navegador do usuário é suficiente para proteger a aplicação.",
+          "resposta": "E",
+          "comentario": "Validação no navegador é contornável pelo atacante; a regra deve valer no servidor."
+        },
+        {
+          "n": 80,
+          "texto": "No XSS, scripts injetados executam no navegador da vítima, sendo a codificação adequada da saída uma defesa central.",
+          "resposta": "C",
+          "comentario": "XSS executa script no navegador da vítima; codificação de saída conforme o contexto é defesa central."
+        },
+        {
+          "n": 81,
+          "texto": "Tokens anti-CSRF são inúteis porque o navegador nunca envia credenciais automaticamente em requisições forjadas.",
+          "resposta": "E",
+          "comentario": "É justamente o envio automático de credenciais pelo navegador que viabiliza o CSRF; tokens anti-CSRF são defesa clássica."
+        },
+        {
+          "n": 82,
+          "texto": "No SSRF, o servidor é induzido a realizar requisições a destinos escolhidos pelo atacante, podendo alcançar serviços internos.",
+          "resposta": "C",
+          "comentario": "SSRF induz o servidor a requisitar destinos do atacante, inclusive serviços internos e metadados de nuvem."
+        },
+        {
+          "n": 83,
+          "texto": "Senhas de usuários devem ser armazenadas em texto claro ou com hash rápido sem salt, para facilitar sua recuperação.",
+          "resposta": "E",
+          "comentario": "Senhas exigem função lenta com salt (Argon2, bcrypt); texto claro ou hash rápido facilita o comprometimento em massa."
+        },
+        {
+          "n": 84,
+          "texto": "A autorização de acesso a cada objeto deve ser verificada no servidor a cada requisição, prevenindo falhas como o IDOR.",
+          "resposta": "C",
+          "comentario": "Autorização por objeto deve ser verificada no servidor a cada requisição, contra falhas como IDOR."
+        },
+        {
+          "n": 85,
+          "texto": "Ocultar um botão na interface do usuário constitui controle de acesso suficiente para impedir a ação correspondente.",
+          "resposta": "E",
+          "comentario": "Esconder botão é apenas interface; o atacante pode chamar diretamente a função, que precisa de autorização no servidor."
+        }
+      ]
+    },
+    {
+      "titulo": "Zero Trust e desenvolvimento seguro",
+      "questoes": [
+        {
+          "n": 86,
+          "texto": "Na arquitetura Zero Trust, nenhum acesso é confiável apenas pela localização na rede; identidade, dispositivo e contexto devem ser verificados.",
+          "resposta": "C",
+          "comentario": "Zero Trust verifica identidade, dispositivo e contexto, sem confiança pela localização na rede."
+        },
+        {
+          "n": 87,
+          "texto": "Zero Trust é um produto único de perímetro que, uma vez instalado, dispensa controles de identidade.",
+          "resposta": "E",
+          "comentario": "Zero Trust é arquitetura/estratégia, não produto único de perímetro, e reforça — não dispensa — controles de identidade."
+        },
+        {
+          "n": 88,
+          "texto": "Microssegmentação e menor privilégio são elementos compatíveis com a estratégia Zero Trust.",
+          "resposta": "C",
+          "comentario": "Microssegmentação e menor privilégio são pilares compatíveis com Zero Trust."
+        },
+        {
+          "n": 89,
+          "texto": "No modelo Zero Trust, após a autenticação inicial, o usuário passa a ter confiança ilimitada dentro da rede interna.",
+          "resposta": "E",
+          "comentario": "A verificação é contínua e por acesso; não há confiança ilimitada pós-login."
+        },
+        {
+          "n": 90,
+          "texto": "O desenvolvimento seguro incorpora modelagem de ameaças, revisão de código e testes de segurança ao longo do ciclo de vida do software.",
+          "resposta": "C",
+          "comentario": "Desenvolvimento seguro integra modelagem de ameaças, revisão e testes em todo o ciclo de vida."
+        },
+        {
+          "n": 91,
+          "texto": "O SAST executa a aplicação em produção e substitui integralmente o DAST e o teste de invasão.",
+          "resposta": "E",
+          "comentario": "SAST é análise estática, sem executar; quem testa em execução é o DAST, e nenhum substitui integralmente o pentest."
+        },
+        {
+          "n": 92,
+          "texto": "Segredos como chaves e senhas devem ficar fora do código-fonte, em cofre apropriado, com rotação e acesso mínimo.",
+          "resposta": "C",
+          "comentario": "Segredos ficam em cofre, fora do código, com rotação e acesso mínimo."
+        }
+      ]
+    },
+    {
+      "titulo": "Incidentes, continuidade e privacidade",
+      "questoes": [
+        {
+          "n": 93,
+          "texto": "A resposta a incidentes compreende preparação, detecção e análise, contenção, erradicação, recuperação e lições aprendidas.",
+          "resposta": "C",
+          "comentario": "São as fases clássicas da resposta a incidentes, da preparação às lições aprendidas."
+        },
+        {
+          "n": 94,
+          "texto": "Diante de um incidente, a primeira medida deve ser formatar imediatamente os equipamentos, antes de registrar ou preservar evidências.",
+          "resposta": "E",
+          "comentario": "Formatar de imediato destrói evidências e compromete análise e cadeia de custódia; primeiro contém-se e preserva-se."
+        },
+        {
+          "n": 95,
+          "texto": "A regra 3-2-1 de backup, combinada a cópia offline ou imutável e a testes de restauração, aumenta a resiliência contra ransomware e desastres.",
+          "resposta": "C",
+          "comentario": "3-2-1 com cópia offline/imutável e testes de restauração eleva a resiliência."
+        },
+        {
+          "n": 96,
+          "texto": "Um backup nunca testado garante a recuperação dos dados quando necessário.",
+          "resposta": "E",
+          "comentario": "Backup não testado é hipótese; só o teste de restauração comprova a recuperação."
+        },
+        {
+          "n": 97,
+          "texto": "O RTO define o tempo máximo tolerável para restaurar um serviço, e o RPO, a perda máxima tolerável de dados medida em tempo.",
+          "resposta": "C",
+          "comentario": "RTO é tempo de restauração tolerável; RPO, perda de dados tolerável medida em tempo."
+        },
+        {
+          "n": 98,
+          "texto": "O plano de continuidade de negócios trata exclusivamente da recuperação da infraestrutura de TI, enquanto o plano de recuperação de desastres cuida dos processos de negócio.",
+          "resposta": "E",
+          "comentario": "Invertido: BCP mantém funções e processos do negócio; DRP recupera infraestrutura e sistemas de TI."
+        },
+        {
+          "n": 99,
+          "texto": "Dados pseudonimizados, por permitirem reidentificação com informação adicional, continuam sendo dados pessoais.",
+          "resposta": "C",
+          "comentario": "Pseudonimizado pode ser reidentificado com informação adicional, logo continua dado pessoal."
+        },
+        {
+          "n": 100,
+          "texto": "Pseudonimização e anonimização são sinônimos, e dados pseudonimizados estão fora do âmbito da LGPD.",
+          "resposta": "E",
+          "comentario": "Pseudonimização não é anonimização; só o dado efetivamente anonimizado sai do âmbito da LGPD."
+        }
+      ]
+    }
+  ]
+}

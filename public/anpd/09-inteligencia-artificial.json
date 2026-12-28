@@ -1,0 +1,639 @@
+{
+  "slug": "09-inteligencia-artificial",
+  "numero": 9,
+  "nomeMaterial": "Inteligência Artificial",
+  "nomeAtlas": "Inteligência Artificial",
+  "resumoMd": "# 09 — Inteligência Artificial — Resumo Direcionado (Cebraspe)\n\n> Material original de estudo. Foco: conceitos estáveis, comparações e armadilhas de troca de conceito. Sem reprodução de questões ou textos de terceiros.\n\n## 1. Fundamentos\n\n**Inteligência Artificial (IA)** é o campo que busca construir sistemas capazes de realizar tarefas que, se feitas por humanos, exigiriam inteligência: perceber, raciocinar, aprender, planejar, usar linguagem e decidir sob incerteza. IA é o **guarda-chuva**; aprendizado de máquina (ML) é um subcampo; aprendizado profundo (DL) é um subcampo de ML. Nem toda IA usa ML (sistemas especialistas baseados em regras são IA clássica/simbólica) e nem todo ML usa redes neurais.\n\n- **IA fraca/estreita (narrow):** especializada em tarefa delimitada (classificar imagem, traduzir). É o estado atual dos sistemas em uso.\n- **IA geral (AGI):** hipótese de sistema com capacidade ampla e transferível entre domínios, comparável à humana. Não é sinônimo de modelo grande nem de LLM.\n- **Agente inteligente:** percebe o ambiente por sensores, age por atuadores e busca maximizar uma medida de desempenho. Racionalidade ≠ onisciência: o agente racional decide com a informação disponível, podendo errar no resultado.\n- **IA simbólica:** conhecimento explícito em regras/lógica; tende a ser mais interpretável, mas frágil diante de ruído, exceções e conhecimento tácito difícil de codificar.\n- **IA conexionista/estatística:** aprende padrões de dados; robusta a ruído, mas depende de dados representativos e pode ser opaca.\n- **Teste de Turing:** avalia indistinguibilidade conversacional, não prova consciência, compreensão semântica nem inteligência geral. O argumento do **Quarto Chinês** (Searle) critica a ideia de que manipulação sintática de símbolos equivale a compreensão.\n- **Sistema especialista:** base de conhecimento + motor de inferência (+ interface). Explica pela cadeia de regras disparadas.\n- **Busca e otimização:** muitos problemas de IA são formulados como busca em espaço de estados ou otimização de função objetivo com restrições. Heurística admissível (A*) nunca superestima o custo restante.\n- **Representação do conhecimento:** lógica proposicional/de primeira ordem, redes semânticas, ontologias, grafos de conhecimento. Inferência dedutiva preserva verdade das premissas; indutiva generaliza de exemplos (sem garantia lógica); abdutiva propõe melhor explicação.\n\n## 2. Aprendizado de máquina — paradigmas\n\nML é indução de modelo a partir de dados/experiência, com objetivo de **generalizar** para casos não vistos, não apenas memorizar o treino.\n\n| Paradigma | Sinal de treino | Objetivo típico | Exemplos | Armadilha |\n|---|---|---|---|---|\n| Supervisionado | Pares entrada–rótulo | Prever rótulo/valor | Classificação, regressão | Rótulo não é “verdade do mundo”: pode conter erro/viés humano |\n| Não supervisionado | Sem rótulos | Descobrir estrutura | Agrupamento, redução de dimensionalidade, associação | Cluster ≠ classe verdadeira; depende de métrica/escala |\n| Semissupervisionado | Poucos rotulados + muitos não rotulados | Aproveitar estrutura dos não rotulados | Propagação de rótulos, pseudo-rotulagem | Pseudo-rótulo errado se auto-reforça |\n| Por reforço | Recompensa/penalidade sequencial | Maximizar retorno acumulado | Jogos, robótica, controle | Recompensa esparsa/atrasada; exploração × explotação |\n| Autossupervisionado | Rótulo derivado dos próprios dados | Aprender representação | Prever token mascarado/seguinte | É forma de supervisão construída, não “sem sinal” |\n| Aprendizado ativo | Modelo consulta oráculo nos casos informativos | Reduzir custo de rotulagem | Amostragem por incerteza | Amostra consultada não é aleatória representativa |\n| Transferência / fine-tuning | Pré-treino em tarefa/fonte + ajuste | Reaproveitar representação | Ajuste de LLM, visão | Transferência negativa é possível se domínios divergem |\n\n- **Classificação:** saída discreta (spam/não spam; multiclasse; multirrótulo = vários rótulos simultâneos, diferente de multiclasse exclusiva).\n- **Regressão:** saída contínua (preço, demanda). Árvore de decisão pode servir a ambos; regressão logística, apesar do nome, é classificador (estima probabilidade).\n- **Agrupamento (clustering):** k-means exige escolher k e é sensível a escala/outliers; DBSCAN usa densidade e marca ruído; hierárquico constrói dendrograma.\n- **Redução de dimensionalidade:** PCA (linear, maximiza variância, componentes ortogonais) ≠ seleção de atributos (mantém variáveis originais). t-SNE/UMAP servem sobretudo à visualização; distâncias globais neles não devem ser lidas literalmente.\n- **Associação:** regras do tipo “se A então B”, avaliadas por suporte, confiança e lift. Associação não implica causalidade.\n- **Detecção de anomalias:** pode ser supervisionada, semissupervisionada ou não supervisionada; anomalia ≠ fraude confirmada.\n- **Reforço:** agente, ambiente, estado, ação, recompensa, política. **On-policy** aprende da política em execução; **off-policy** aprende de outra política/dados históricos. Função valor estima retorno futuro esperado; Q-learning é off-policy clássico.\n\n## 3. Processo, dados e validação\n\nPipeline típico: definição do problema → coleta → limpeza → engenharia/seleção de atributos → divisão treino/validação/teste → treino → ajuste de hiperparâmetros → avaliação final → implantação → monitoramento (deriva).\n\n- **Treino:** ajusta parâmetros do modelo.\n- **Validação:** escolhe modelo/hiperparâmetros e estima desempenho durante o desenvolvimento.\n- **Teste:** avaliação final, idealmente tocado uma vez, com dados não usados em nenhuma decisão anterior. Usar teste repetidamente para escolher modelo o transforma, na prática, em validação e enviesa a estimativa.\n- **Parâmetro** é aprendido dos dados (pesos); **hiperparâmetro** é definido antes/fora do ajuste (taxa de aprendizado, profundidade máxima, k, regularização).\n- **Validação cruzada k-fold:** particiona em k dobras, treina k vezes; reduz variância da estimativa em relação a uma única divisão. Estratificada preserva proporções das classes. Em séries temporais, embaralhar aleatoriamente vaza futuro para o passado: usar divisão temporal (treino no passado, teste no futuro).\n- **Vazamento de dados (leakage):** informação do alvo/futuro/teste entra no treino (ex.: normalizar com média de todo o conjunto antes de dividir; atributo que só existe após o evento). Infla desempenho e colapsa em produção.\n- **Pré-processamento deve ser ajustado só no treino** (imputação, escala, codificação) e aplicado a validação/teste.\n- **Desbalanceamento:** acurácia alta pode esconder fracasso na classe rara. Estratégias: métricas adequadas, pesos de classe, limiar de decisão, reamostragem (cuidado com vazamento ao gerar sintéticos antes da divisão).\n- **Engenharia de atributos:** conhecimento de domínio pode valer mais que modelo complexo. One-hot para categóricas nominais; codificação ordinal impõe ordem que pode não existir.\n- **Deriva (drift):** mudança na distribuição dos dados (covariate drift), da relação entrada–saída (concept drift) ou dos rótulos. Exige monitoramento e retreino governado, não apenas “mais dados”.\n\n## 4. Generalização, overfitting e viés–variância\n\n- **Overfitting (sobreajuste):** ótimo no treino, ruim em dados novos; modelo memoriza ruído/particularidades. Sinais: erro de treino muito menor que o de validação.\n- **Underfitting (subajuste):** modelo simples demais ou treino insuficiente; erro alto até no treino.\n- **Viés (bias estatístico):** erro sistemático por suposições simplificadoras. **Variância:** sensibilidade a flutuações da amostra de treino. Modelos muito flexíveis tendem a baixo viés e alta variância; regularização troca um pouco de viés por redução de variância.\n- Atenção à polissemia: **viés estatístico** ≠ **viés discriminatório** (seção 8), embora ambos possam coexistir.\n- **Mitigações de overfitting:** mais dados representativos, regularização L1/L2, poda/limite de profundidade, parada antecipada (early stopping) guiada por validação, dropout, aumento de dados (data augmentation) que preserve o rótulo, ensembles, simplificação do modelo, validação cruzada para selecionar.\n  - **L1 (lasso):** tende a zerar coeficientes (esparsidade/seleção). **L2 (ridge):** encolhe coeficientes sem necessariamente zerá-los.\n  - **Dropout:** desliga neurônios aleatoriamente no treino; na inferência usa-se a rede completa com escala apropriada. Não é “apagar dados de treino”.\n  - **Bagging** (ex.: floresta aleatória) treina em amostras bootstrap e agrega, reduzindo variância. **Boosting** treina sequencialmente corrigindo erros dos anteriores, podendo reduzir viés, mas mais sensível a ruído/outliers. **Stacking** combina modelos com um metamodelo.\n- **Curva de aprendizado:** erro × tamanho do treino ajuda a diagnosticar se mais dados tendem a ajudar (gap treino–validação grande) ou se o gargalo é viés/capacidade/atributos.\n\n## 5. Métricas — escolher pelo custo do erro\n\nMatriz de confusão (binário): VP, FP, VN, FN. Positivo/negativo referem-se à classe de interesse definida, não a “bom/ruim”.\n\n| Métrica | Fórmula (intuição) | Quando importa | Pegadinha |\n|---|---|---|---|\n| Acurácia | acertos/total | Classes balanceadas, custos simétricos | Engana com classe rara: prever sempre a majoritária acerta muito e detecta nada |\n| Precisão | VP/(VP+FP) | Custo alto de falso alarme | Precisão alta com recall baixo = conservador |\n| Revocação/Recall/Sensibilidade | VP/(VP+FN) | Custo alto de perder casos | Recall 100% é trivial prevendo tudo positivo (precisão desaba) |\n| Especificidade | VN/(VN+FP) | Acertar negativos | Complemento da taxa de falsos positivos |\n| F1 | média harmônica precisão–recall | Equilíbrio entre ambos | Ignora VN; não é média aritmética |\n| AUC-ROC | discriminação em todos os limiares | Comparar ordenação de escores | Não mede calibração nem desempenho num limiar específico |\n| AUC-PR | precisão–recall | Classe positiva rara | Linha de base depende da prevalência |\n| MAE / RMSE (regressão) | erro médio absoluto / quadrático | RMSE penaliza erros grandes | RMSE ≥ MAE; unidades: RMSE na unidade do alvo, MSE ao quadrado |\n| R² | variância explicada vs. média | Regressão | Pode ser negativo fora da amostra; alto não prova causalidade |\n| Log loss / Brier | qualidade probabilística | Probabilidades importam | Penaliza confiança errada; acurácia ignora confiança |\n\n- **Limiar de decisão:** mover o limiar troca precisão por recall; o limiar 0,5 não é lei natural, depende de custos e prevalência.\n- **Calibração:** entre casos com probabilidade prevista de 70%, cerca de 70% devem ocorrer. Modelo pode discriminar bem (AUC alta) e calibrar mal.\n- **Multiclasse:** macro-média trata classes igualmente; micro-média agrega contagens (dominada pelas frequentes); ponderada usa suporte. Em problema desbalanceado, macro revela fracasso em classe rara.\n- **Validade ≠ métrica:** otimizar métrica-proxy pode piorar o objetivo real (Lei de Goodhart). Métrica de treino (loss) nem sempre é a métrica de negócio/avaliação.\n\n## 6. Algoritmos clássicos em uma linha\n\n- **Regressão linear:** relação linear, interpretável; sensível a outliers e multicolinearidade. **Logística:** probabilidade via sigmoide, fronteira linear no espaço dos atributos.\n- **k-NN:** preguiçoso (armazena exemplos), decisão por vizinhos; sensível a escala e à maldição da dimensionalidade; inferência pode ser custosa.\n- **SVM:** maximiza margem; kernel permite fronteiras não lineares sem explicitar a transformação; sensível a escala e hiperparâmetros.\n- **Árvore de decisão:** regras interpretáveis, captura interações; instável e propensa a overfitting sem poda/limites.\n- **Floresta aleatória:** bagging de árvores com aleatoriedade de atributos; robusta, menos interpretável que uma árvore.\n- **Gradient boosting:** árvores sequenciais sobre resíduos; alto desempenho tabular, exige ajuste cuidadoso.\n- **Naive Bayes:** supõe independência condicional dos atributos dada a classe; mesmo violada, pode classificar bem; probabilidades podem ser mal calibradas.\n- **Maldição da dimensionalidade:** em alta dimensão, distâncias se concentram e dados ficam esparsos; mais atributos ≠ melhor modelo.\n\n## 7. Redes neurais e deep learning\n\n- **Neurônio artificial:** soma ponderada + viés (bias) → função de ativação. Sem não linearidade, empilhar camadas equivale a uma transformação linear só.\n- **Ativações:** sigmoide (0–1, satura, gradiente evanescente), tanh (−1–1), ReLU (rápida, pode “morrer” com saída sempre zero), softmax na saída multiclasse (distribuição de probabilidades que soma 1).\n- **MLP:** camadas totalmente conectadas; aproxima funções complexas com dados e capacidade suficientes.\n- **Treino:** propagação direta calcula perda; **backpropagation** calcula gradientes pela regra da cadeia; otimizador (SGD, Adam) atualiza pesos na direção contrária ao gradiente. Backprop não é o otimizador, é o cálculo eficiente do gradiente.\n- **Taxa de aprendizado:** alta demais diverge/oscila; baixa demais treina devagar e pode travar. **Época** = passagem completa pelo treino; **lote (batch)** = subconjunto por atualização. Batch maior estabiliza gradiente, mas consome memória e pode generalizar diferente.\n- **Gradiente evanescente/explosivo:** em redes profundas/recorrentes longas; mitigado por ReLU, normalização (batch/layer norm), conexões residuais, inicialização adequada e recorte de gradiente (clipping).\n- **Deep learning:** redes com muitas camadas aprendem representações hierárquicas (bordas → formas → objetos). Exige, em geral, mais dados/computação; não dispensa validação, nem garante interpretabilidade ou ausência de viés.\n\n| Arquitetura | Ideia central | Uso típico | Limite/pegadinha |\n|---|---|---|---|\n| CNN | Convolução com pesos compartilhados e pooling; invariância local a translação | Imagem, áudio, séries locais | Pooling perde posição fina; não é “só para imagem” |\n| RNN/LSTM/GRU | Estado oculto sequencial; LSTM/GRU com portas mitigam gradiente evanescente | Séries, texto (histórico) | Sequencial, difícil paralelizar; memória longa ainda limitada |\n| Transformer | Atenção (self-attention) ponderando relações entre tokens; posicional codifica ordem | PLN, visão (ViT), multimodal | Atenção quadrática no comprimento na forma clássica; sem codificação posicional, é invariante à permutação |\n| Autoencoder | Comprime e reconstrói; gargalo aprende representação | Redução, anomalia, denoising | Reconstruir bem ≠ compreender; pode memorizar se gargalo largo |\n| GAN | Gerador × discriminador em jogo adversarial | Síntese de imagens/dados | Treino instável, colapso de modo; realismo ≠ veracidade |\n| Difusão | Aprende a reverter ruído gradual | Geração de imagem | Custo de amostragem; pode reproduzir viés/memorizar treino |\n| GNN | Passagem de mensagens entre nós | Grafos, moléculas, redes | Sobressuavização em muitas camadas |\n\n- **Atenção:** consultas, chaves e valores (Q, K, V); pesos por similaridade Q–K normalizados por softmax, aplicados a V. Multi-head permite relações de tipos diferentes em paralelo.\n- **Encoder × decoder:** encoder representa entrada (ex.: classificação); decoder gera sequencialmente (ex.: texto), com máscara causal impedindo olhar tokens futuros no treino autoregressivo.\n- **Aprendizado por transferência em DL:** pré-treinar em grande corpus e ajustar (fine-tuning) ou congelar camadas e treinar só a cabeça. Congelar tudo e treinar cabeça é mais barato e exige menos dados rotulados, mas adapta menos.\n\n## 8. PLN e IA generativa\n\n- **PLN:** tokenização, normalização, lematização/stemming (stemming corta por regra e pode gerar forma inexistente; lematização usa vocabulário/morfologia), stopwords (remover nem sempre ajuda: em sentimento/negação pode destruir sentido), bag-of-words/TF-IDF (ignora ordem), n-gramas (capturam contexto local).\n- **Embeddings:** vetores densos em que proximidade reflete similaridade de uso/significado aprendida; permitem busca semântica e transferência. Word2vec é estático (um vetor por palavra); embeddings contextuais (Transformers) variam conforme o contexto — “banco” da praça ≠ “banco” financeiro.\n- **Token:** unidade de subpalavra do vocabulário do modelo; não é palavra nem caractere necessariamente. Limite de contexto é medido em tokens (entrada + saída, conforme o modelo). Números e línguas menos representadas podem ser fragmentados em mais tokens.\n- **LLM:** modelo de linguagem de grande escala, tipicamente Transformer decoder, pré-treinado para prever o próximo token (autorregressivo) em corpora massivos, depois ajustado por instruções e, frequentemente, por feedback humano (RLHF/DPO e variantes) para utilidade/segurança. Prever token plausível não é consultar uma base de fatos verificados.\n- **Decodificação:** temperatura controla aleatoriedade (0 tende ao mais provável/determinístico na prática da implementação; alta aumenta diversidade e erro); top-k/top-p restringem candidatos. Temperatura baixa não elimina alucinação.\n- **Prompt:** instrução/contexto fornecido; engenharia de prompt orienta comportamento, mas não altera pesos nem garante verdade. Few-shot = exemplos no prompt, sem treino (in-context learning).\n- **Janela de contexto:** memória de trabalho da conversa/documentos fornecidos; excedê-la exige truncar/resumir/recuperar. Contexto longo não equivale a memória permanente entre sessões.\n- **RAG (geração aumentada por recuperação):** recupera trechos de base externa (geralmente via embeddings + busca vetorial) e os injeta no prompt para fundamentar a resposta e citar fontes. Reduz, mas não elimina, alucinação: recuperação pode trazer trecho irrelevante/desatualizado e o modelo pode ignorá-lo ou combiná-lo errado. RAG não é fine-tuning: não muda pesos; atualiza conhecimento trocando a base.\n- **Fine-tuning:** ajusta pesos com dados de tarefa/domínio; bom para formato/estilo/comportamento, arriscado para “injetar fatos” pontuais (pode esquecer — esquecimento catastrófico — e memorizar dados sensíveis).\n- **Alucinação:** geração fluente, plausível e falsa/sem suporte (citação inventada, número fabricado). Mitigações: RAG com fontes, pedir abstenção quando sem evidência, verificação externa, decodificação conservadora, avaliação humana, restringir domínio. Fluência e confiança verbal não são evidência de verdade.\n- **IA generativa:** produz conteúdo novo (texto, imagem, áudio, código) a partir de padrões aprendidos; pode reproduzir trechos memorizados, viés e erros do treino. Saída generativa deve ser tratada como rascunho a verificar em usos de alto impacto.\n- **Multimodal:** integra texto, imagem, áudio etc. num mesmo sistema/representação; não implica compreensão humana nem percepção infalível.\n- **Agentes com ferramentas:** LLM + planejamento + chamadas a APIs/bases; ampliam capacidade e superfície de risco (ações irreversíveis exigem confirmação, limites e registro).\n\n## 9. Riscos, vieses, explicabilidade, privacidade e governança\n\n- **Fontes de viés discriminatório:** dados históricos que refletem desigualdade, amostragem não representativa, rótulos enviesados, escolha de atributos-proxy (CEP como proxy de renda/raça), objetivo/métrica mal definidos, implantação em contexto diverso. “Neutro porque é algoritmo/matemática” é falso.\n- **Equidade (fairness):** critérios formais (paridade demográfica, igualdade de oportunidades, calibração por grupo) podem ser mutuamente incompatíveis quando prevalências diferem; escolher critério é decisão normativa e contextual, não só técnica. Remover atributo sensível não basta se proxies o reconstruírem.\n- **Explicabilidade × interpretabilidade:** modelo intrinsecamente interpretável (regressão simples, árvore rasa) difere de explicação pós-hoc de caixa-preta (SHAP, LIME, importância de atributos). Explicação local pode ser fiel só na vizinhança; importância não é causalidade. Explicar a decisão ≠ justificar normativamente a decisão.\n- **Privacidade:** dados de treino podem ser memorizados e extraídos (ataques de inversão/inferência de pertencimento); anonimização malfeita pode ser revertida por cruzamento. Princípios estáveis: minimização, finalidade, base adequada, segurança, retenção limitada, direitos do titular e avaliação de impacto quando cabível. Aprendizado federado treina sem centralizar dados brutos, mas não garante, sozinho, privacidade (gradientes vazam informação; combina-se com privacidade diferencial/criptografia).\n- **Privacidade diferencial:** adiciona ruído calibrado para limitar o que a saída revela sobre um indivíduo, com parâmetro de orçamento de privacidade; mais privacidade tende a custar utilidade.\n- **Segurança adversarial:** exemplos adversariais (perturbação pequena muda predição), envenenamento de dados (poisoning), extração de modelo, injeção de prompt (instrução maliciosa em conteúdo recuperado/página tentando comandar o agente). Defesa é em camadas; nenhum filtro é absoluto.\n- **Robustez e distribuição:** desempenho médio bom pode esconder falha catastrófica em subgrupo ou fora da distribuição de treino (OOD). Avaliar por subgrupos e cenários de estresse.\n- **Governança de IA (termos estáveis):** gestão de risco ao longo do ciclo de vida — inventário de sistemas, classificação por risco/impacto, qualidade e proveniência de dados, validação independente, documentação (model cards/datasheets), monitoramento pós-implantação, supervisão humana proporcional ao risco, trilha de auditoria, canal de contestação/revisão de decisões automatizadas relevantes, resposta a incidentes e descontinuação. Humano “no circuito” só é controle real se tiver informação, tempo, competência e poder de reverter.\n- **Regulação:** abordagens variam por jurisdição e evoluem; em termos estáveis, tendências são abordagem baseada em risco, transparência sobre uso de IA e conteúdo sintético, obrigações reforçadas para usos de alto impacto (saúde, crédito, trabalho, educação, segurança) e articulação com proteção de dados pessoais. Não memorize prazos/valores de propostas em tramitação como se fossem lei vigente; distinga lei vigente, proposta e norma técnica voluntária.\n- **Responsabilidade:** atribuir decisão “ao algoritmo” não elimina responsabilidade de quem desenvolve, contrata e implanta. Documentar dados, versão do modelo, limiares e decisões humanas permite auditoria.\n- **Sustentabilidade:** treino/inferência em larga escala consomem energia/água e hardware; eficiência (modelos menores, quantização, destilação) é também decisão de governança. Destilação: modelo menor (aluno) aprende a imitar maior (professor). Quantização reduz precisão numérica dos pesos para eficiência, com possível perda de qualidade.\n\n## Pegadinhas Cebraspe\n\n1. **“Sempre/nunca/garante/elimina”** em IA quase sempre torna a assertiva errada: RAG não elimina alucinação; mais dados não garantem generalização; remover atributo sensível não elimina viés.\n2. **Troca de métrica:** precisão × recall; acurácia em classe rara; AUC como se medisse calibração ou um limiar.\n3. **Troca de paradigma:** clustering como supervisionado; reforço como “rótulos de recompensa por exemplo”; autossupervisionado como “sem nenhum sinal”.\n4. **Treino/validação/teste:** escolher hiperparâmetro no teste; normalizar antes de dividir; embaralhar série temporal.\n5. **Nome enganoso:** regressão logística é classificação; “aprendizado profundo” não é sinônimo de IA; LLM não é base de dados.\n6. **Correlação → causalidade:** associação, importância de atributo e embedding próximo não provam causa.\n7. **Fluência → verdade:** texto bem escrito, citação formatada e confiança do modelo não verificam fato.\n8. **Explicação → justificativa:** SHAP/LIME descrevem contribuição no modelo, não provam que a decisão é justa/correta.\n9. **Federado/anonimizado → privacidade absoluta:** ambos têm vazamentos residuais.\n10. **Generalização indevida:** resultado num benchmark/conjunto não se transfere automaticamente a outra população, língua ou período.\n\n## Revisão rápida\n\n- IA ⊃ ML ⊃ DL. Supervisionado usa rótulos; não supervisionado busca estrutura; reforço maximiza retorno por recompensa.\n- Generalizar é o objetivo; overfitting = memorizar treino/ruído; regularização, validação e dados representativos combatem.\n- Teste é sagrado: decisão tomada nele contamina a estimativa. Pré-processamento ajusta-se só no treino.\n- Precisão pune falso positivo; recall pune falso negativo; F1 equilibra; acurácia engana no desbalanceamento; AUC ordena, não calibra.\n- CNN explora localidade; RNN processa sequência com estado; Transformer usa atenção + posição; GAN opõe gerador/discriminador; difusão reverte ruído.\n- LLM prevê próximo token; token ≠ palavra; embedding é vetor de significado de uso; RAG recupera e fundamenta sem mudar pesos; fine-tuning muda pesos.\n- Alucinação é fluência sem verdade; mitigar não é eliminar. Viés entra por dados, rótulos, proxies, objetivo e contexto.\n- Governança é ciclo de vida: risco, documentação, validação, supervisão humana real, monitoramento, contestação e auditoria.\n",
+  "secoes": [
+    {
+      "titulo": "Fundamentos de inteligência artificial",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Aprendizado de máquina é um subcampo da inteligência artificial, e aprendizado profundo é um subcampo do aprendizado de máquina.",
+          "resposta": "C",
+          "comentario": "IA é o campo amplo; ML aprende de dados/experiência e DL usa redes profundas dentro de ML."
+        },
+        {
+          "n": 2,
+          "texto": "Todo sistema de inteligência artificial necessariamente aprende a partir de dados, de modo que sistemas baseados em regras explícitas não podem ser considerados sistemas de IA.",
+          "resposta": "E",
+          "comentario": "O erro é exigir aprendizado de dados para toda IA. Sistemas especialistas e outras abordagens simbólicas baseadas em regras são IA clássica."
+        },
+        {
+          "n": 3,
+          "texto": "Um sistema de IA estreita pode superar humanos em uma tarefa delimitada sem possuir capacidade geral transferível para domínios muito diferentes.",
+          "resposta": "C",
+          "comentario": "IA estreita é especializada; desempenho sobre-humano numa tarefa não implica capacidade geral."
+        },
+        {
+          "n": 4,
+          "texto": "No teste de Turing, o desempenho conversacional indistinguível do humano constitui prova de consciência e de compreensão semântica por parte da máquina.",
+          "resposta": "E",
+          "comentario": "O teste avalia indistinguibilidade conversacional. Ele não prova consciência nem compreensão semântica."
+        },
+        {
+          "n": 5,
+          "texto": "Um agente racional é aquele que, dada a informação disponível, escolhe a ação esperada como melhor segundo sua medida de desempenho, ainda que o resultado concreto venha a ser desfavorável.",
+          "resposta": "C",
+          "comentario": "Racionalidade é decidir bem com a informação disponível; incerteza pode produzir mau resultado mesmo após boa decisão."
+        },
+        {
+          "n": 6,
+          "texto": "Em um sistema especialista clássico, a base de conhecimento e o motor de inferência são componentes distintos: a primeira armazena o conhecimento do domínio e o segundo o aplica aos fatos do caso.",
+          "resposta": "C",
+          "comentario": "A base guarda regras/fatos do domínio e o motor de inferência os aplica ao caso concreto."
+        },
+        {
+          "n": 7,
+          "texto": "A inferência indutiva, ao generalizar a partir de exemplos observados, oferece a mesma garantia lógica de preservação da verdade que a inferência dedutiva válida.",
+          "resposta": "E",
+          "comentario": "Indução generaliza sem garantia lógica. Só a dedução válida preserva necessariamente a verdade das premissas."
+        },
+        {
+          "n": 8,
+          "texto": "Heurísticas admissíveis, no algoritmo A*, são aquelas que nunca superestimam o custo restante até o objetivo.",
+          "resposta": "C",
+          "comentario": "Admissibilidade significa nunca superestimar o custo restante, condição clássica de otimalidade do A*."
+        },
+        {
+          "n": 9,
+          "texto": "O argumento do Quarto Chinês sustenta que a manipulação correta de símbolos segundo regras é, por si só, suficiente para demonstrar compreensão do significado desses símbolos.",
+          "resposta": "E",
+          "comentario": "O Quarto Chinês argumenta o contrário: manipulação sintática correta não bastaria para compreensão semântica."
+        },
+        {
+          "n": 10,
+          "texto": "Ontologias e grafos de conhecimento são formas de representar conhecimento e relações entre entidades de modo estruturado e processável por máquina.",
+          "resposta": "C",
+          "comentario": "Ontologias e grafos estruturam entidades, atributos e relações de forma processável."
+        },
+        {
+          "n": 11,
+          "texto": "Um modelo de linguagem de grande escala, apenas por ser grande e fluente, deve ser classificado como inteligência artificial geral.",
+          "resposta": "E",
+          "comentario": "Escala e fluência não equivalem a capacidade geral transferível. LLMs atuais são sistemas estreitos, ainda que versáteis em linguagem."
+        },
+        {
+          "n": 12,
+          "texto": "Sistemas simbólicos baseados em regras tendem a ser, em geral, mais frágeis diante de ruído e exceções não previstas do que abordagens estatísticas treinadas com muitos exemplos, mas isso os torna sempre inferiores em qualquer aplicação.",
+          "resposta": "E",
+          "comentario": "A fragilidade relativa é plausível, mas o “sempre inferiores em qualquer aplicação” é falso. Em domínios bem regrados e auditáveis, regras podem ser superiores."
+        },
+        {
+          "n": 13,
+          "texto": "Em problemas formulados como busca, a escolha da representação do espaço de estados e da função de avaliação influencia diretamente a viabilidade e a qualidade da solução encontrada.",
+          "resposta": "C",
+          "comentario": "Representação e avaliação definem o espaço explorado, o custo computacional e a qualidade das soluções."
+        },
+        {
+          "n": 14,
+          "texto": "Racionalidade de um agente equivale a onisciência, pois o agente racional conhece antecipadamente o resultado de todas as suas ações.",
+          "resposta": "E",
+          "comentario": "Racionalidade não é onisciência. O agente decide sob informação parcial e incerteza."
+        },
+        {
+          "n": 15,
+          "texto": "A distinção entre IA fraca e IA forte, em seu uso clássico na filosofia da mente, não se confunde automaticamente com a distinção prática entre IA estreita e IA geral.",
+          "resposta": "C",
+          "comentario": "IA fraca/forte discute, classicamente, simulação versus mente genuína; estreita/geral discute amplitude de capacidades. São eixos distintos."
+        }
+      ]
+    },
+    {
+      "titulo": "Aprendizado de máquina: paradigmas e processo",
+      "questoes": [
+        {
+          "n": 16,
+          "texto": "No aprendizado supervisionado, o modelo é treinado com exemplos acompanhados de rótulos ou valores-alvo, com o objetivo de prever saídas para casos novos.",
+          "resposta": "C",
+          "comentario": "É a definição do supervisionado: aprender mapeamento entrada→rótulo/valor para generalizar."
+        },
+        {
+          "n": 17,
+          "texto": "No aprendizado não supervisionado de agrupamento, os grupos encontrados correspondem necessariamente às classes verdadeiras dos dados, ainda que não tenham sido fornecidos rótulos.",
+          "resposta": "E",
+          "comentario": "Clusters dependem de métrica, escala e algoritmo e podem não coincidir com classes reais. Sem rótulos, não há garantia dessa correspondência."
+        },
+        {
+          "n": 18,
+          "texto": "O aprendizado por reforço é uma forma de aprendizado supervisionado em que cada ação recebe, de imediato, o rótulo correto da ação que deveria ter sido tomada.",
+          "resposta": "E",
+          "comentario": "Reforço recebe recompensa/penalidade, muitas vezes atrasada, sem o rótulo da ação correta. O agente descobre a política por tentativa e retorno acumulado."
+        },
+        {
+          "n": 19,
+          "texto": "Na classificação multirrótulo, um mesmo exemplo pode receber simultaneamente mais de um rótulo, o que a diferencia da classificação multiclasse exclusiva.",
+          "resposta": "C",
+          "comentario": "Multirrótulo admite vários rótulos simultâneos; multiclasse exclusiva escolhe uma classe entre várias."
+        },
+        {
+          "n": 20,
+          "texto": "A regressão logística, apesar do nome, é tipicamente empregada como modelo de classificação, pois estima a probabilidade de pertencimento a uma classe.",
+          "resposta": "C",
+          "comentario": "A regressão logística estima probabilidade de classe, tipicamente via função sigmoide, sendo usada para classificação."
+        },
+        {
+          "n": 21,
+          "texto": "No aprendizado autossupervisionado, não existe qualquer sinal de treino, razão pela qual o modelo aprende sem objetivo de otimização.",
+          "resposta": "E",
+          "comentario": "Há sinal construído dos próprios dados, como prever token mascarado ou seguinte. Autossupervisionado não é ausência de objetivo."
+        },
+        {
+          "n": 22,
+          "texto": "O aprendizado semissupervisionado combina uma parcela de dados rotulados com outra de dados não rotulados para melhorar o desempenho em relação ao uso exclusivo dos rotulados.",
+          "resposta": "C",
+          "comentario": "A estrutura dos dados não rotulados pode complementar poucos rótulos, desde que as suposições do método se sustentem."
+        },
+        {
+          "n": 23,
+          "texto": "Em regras de associação, a existência de alta confiança na regra “se A, então B” demonstra que A é causa de B.",
+          "resposta": "E",
+          "comentario": "Associação e confiança não demonstram causalidade. Confundidores e correlações espúrias podem explicar a regra."
+        },
+        {
+          "n": 24,
+          "texto": "No aprendizado por reforço, o agente busca maximizar o retorno acumulado ao longo do tempo, e não necessariamente a recompensa imediata de cada ação isolada.",
+          "resposta": "C",
+          "comentario": "O objetivo é o retorno acumulado; uma ação pode sacrificar recompensa imediata por ganho futuro maior."
+        },
+        {
+          "n": 25,
+          "texto": "A análise de componentes principais (PCA) cria novas variáveis como combinações lineares das originais, ao passo que a seleção de atributos mantém um subconjunto das variáveis originais.",
+          "resposta": "C",
+          "comentario": "PCA projeta em componentes novos; seleção mantém variáveis originais escolhidas."
+        },
+        {
+          "n": 26,
+          "texto": "O algoritmo k-means dispensa a escolha prévia do número de grupos e é insensível à escala das variáveis e a valores extremos.",
+          "resposta": "E",
+          "comentario": "k-means exige definir k previamente e é sensível a escala e outliers, pois usa distâncias e médias."
+        },
+        {
+          "n": 27,
+          "texto": "Em detecção de anomalias, todo ponto sinalizado como anômalo pode ser considerado, sem verificação adicional, um caso confirmado de fraude.",
+          "resposta": "E",
+          "comentario": "Anomalia é desvio estatístico ou de padrão, não prova de fraude. Casos legítimos raros também são anômalos e exigem verificação."
+        },
+        {
+          "n": 28,
+          "texto": "O aprendizado por transferência pode produzir resultado pior que o treino do zero quando o domínio de origem e o de destino são suficientemente divergentes.",
+          "resposta": "C",
+          "comentario": "É a transferência negativa: conhecimento de domínio divergente pode prejudicar o destino."
+        },
+        {
+          "n": 29,
+          "texto": "No aprendizado ativo, o modelo seleciona para rotulagem prioritariamente os exemplos que já classifica com maior confiança e menor incerteza, pois são os mais informativos para seu aprimoramento.",
+          "resposta": "E",
+          "comentario": "O aprendizado ativo busca exemplos informativos, tipicamente incertos ou representativos, não os já classificados com maior confiança. Consultar só os fáceis agrega pouca informação nova."
+        },
+        {
+          "n": 30,
+          "texto": "O conjunto de teste deve ser reservado para a avaliação final do modelo, sem ser usado repetidamente para escolher hiperparâmetros ou arquiteturas.",
+          "resposta": "C",
+          "comentario": "Usar o teste para escolhas contamina a estimativa final; para isso serve a validação."
+        },
+        {
+          "n": 31,
+          "texto": "Hiperparâmetros são, por definição, os coeficientes internos aprendidos automaticamente durante o ajuste do modelo aos dados de treino.",
+          "resposta": "E",
+          "comentario": "Hiperparâmetros são definidos fora do ajuste, como taxa de aprendizado e profundidade máxima. Coeficientes aprendidos são parâmetros."
+        },
+        {
+          "n": 32,
+          "texto": "Na validação cruzada estratificada, busca-se preservar, em cada dobra, proporções de classes semelhantes às do conjunto completo.",
+          "resposta": "C",
+          "comentario": "A estratificação preserva aproximadamente as proporções das classes em cada dobra."
+        },
+        {
+          "n": 33,
+          "texto": "Em séries temporais, embaralhar aleatoriamente as observações entre treino e teste é a prática recomendada, pois garante que o futuro esteja representado no treino.",
+          "resposta": "E",
+          "comentario": "Embaralhar série temporal vaza informação do futuro para o treino. O correto é respeitar a ordem: treinar no passado e testar no futuro."
+        },
+        {
+          "n": 34,
+          "texto": "Ajustar a normalização dos dados usando média e desvio calculados sobre todo o conjunto, antes da divisão entre treino e teste, é um exemplo de vazamento de informação do teste para o treino.",
+          "resposta": "C",
+          "comentario": "Estatísticas de pré-processamento devem ser estimadas só no treino. Usar todo o conjunto vaza informação do teste."
+        },
+        {
+          "n": 35,
+          "texto": "A deriva de conceito consiste apenas na mudança da proporção das classes ao longo do tempo, sem qualquer alteração na relação entre as variáveis de entrada e a saída prevista.",
+          "resposta": "E",
+          "comentario": "Deriva de conceito é mudança na relação entrada→saída. Mudança só na proporção das classes é deriva de rótulo/prior, conceito distinto."
+        }
+      ]
+    },
+    {
+      "titulo": "Generalização, sobreajuste e métricas de avaliação",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "Um modelo com erro de treino próximo de zero está, por esse fato, garantidamente bem generalizado para dados futuros.",
+          "resposta": "E",
+          "comentario": "Erro de treino nulo pode indicar memorização. Generalização se avalia em dados não usados no ajuste."
+        },
+        {
+          "n": 37,
+          "texto": "O sobreajuste caracteriza-se por bom desempenho nos dados de treino acompanhado de desempenho substancialmente pior em dados novos da mesma distribuição.",
+          "resposta": "C",
+          "comentario": "É a assinatura clássica do sobreajuste: grande gap entre treino e dados novos."
+        },
+        {
+          "n": 38,
+          "texto": "O subajuste pode manifestar-se por erro elevado inclusive no conjunto de treino, indicando capacidade ou treinamento insuficientes para capturar o padrão.",
+          "resposta": "C",
+          "comentario": "Subajuste erra até no treino, por viés/capacidade insuficiente ou treino inadequado."
+        },
+        {
+          "n": 39,
+          "texto": "A regularização L1 e a L2 têm efeito idêntico de zerar coeficientes, diferindo apenas no nome dado à penalidade.",
+          "resposta": "E",
+          "comentario": "L1 tende a zerar coeficientes e gerar esparsidade; L2 encolhe coeficientes sem necessariamente zerá-los."
+        },
+        {
+          "n": 40,
+          "texto": "A parada antecipada utiliza o desempenho em validação para interromper o treino antes que o modelo passe a memorizar ruído do conjunto de treino.",
+          "resposta": "C",
+          "comentario": "A parada antecipada usa a validação como freio contra a memorização progressiva do ruído."
+        },
+        {
+          "n": 41,
+          "texto": "O dropout consiste em remover definitivamente, antes do treino, uma fração fixa dos exemplos rotulados considerados difíceis.",
+          "resposta": "E",
+          "comentario": "Dropout desliga neurônios aleatoriamente durante o treino da rede. Não remove exemplos rotulados."
+        },
+        {
+          "n": 42,
+          "texto": "No bagging, modelos são treinados sequencialmente de modo que cada novo modelo corrija especificamente os erros do anterior, como ocorre no boosting.",
+          "resposta": "E",
+          "comentario": "A descrição é de boosting. Bagging treina modelos em amostras bootstrap, em geral em paralelo, e agrega as previsões."
+        },
+        {
+          "n": 43,
+          "texto": "A floresta aleatória combina múltiplas árvores treinadas com aleatoriedade, tendendo a reduzir a variância em relação a uma única árvore profunda.",
+          "resposta": "C",
+          "comentario": "Agregar árvores aleatorizadas reduz variância e instabilidade de uma árvore isolada."
+        },
+        {
+          "n": 44,
+          "texto": "Em um problema com 99% de casos negativos, um classificador que prevê sempre a classe negativa obtém 99% de acurácia, embora sua revocação para a classe positiva seja nula.",
+          "resposta": "C",
+          "comentario": "É o paradoxo da acurácia no desbalanceamento: 99% de acertos sem detectar nenhum positivo."
+        },
+        {
+          "n": 45,
+          "texto": "Precisão e revocação medem o mesmo aspecto do classificador, de modo que aumentar uma delas sempre aumenta a outra na mesma proporção.",
+          "resposta": "E",
+          "comentario": "Precisão pune falsos positivos e revocação pune falsos negativos; em geral há trade-off entre elas via limiar."
+        },
+        {
+          "n": 46,
+          "texto": "A precisão é especialmente relevante quando o custo de um falso positivo é alto, pois ela penaliza, entre as previsões positivas, a fração que estava errada.",
+          "resposta": "C",
+          "comentario": "Precisão é VP/(VP+FP): entre os alarmes positivos, quantos eram verdadeiros."
+        },
+        {
+          "n": 47,
+          "texto": "A medida F1 é a média aritmética simples entre precisão e revocação e incorpora também os verdadeiros negativos em seu cálculo.",
+          "resposta": "E",
+          "comentario": "F1 é média harmônica de precisão e revocação e ignora verdadeiros negativos."
+        },
+        {
+          "n": 48,
+          "texto": "A área sob a curva ROC avalia a capacidade de discriminação do modelo ao longo de diferentes limiares de decisão, sem, por si só, garantir boa calibração das probabilidades.",
+          "resposta": "C",
+          "comentario": "AUC-ROC mede discriminação/ordenação entre limiares; calibração probabilística é propriedade separada."
+        },
+        {
+          "n": 49,
+          "texto": "Alterar o limiar de decisão de um classificador binário pode trocar falsos positivos por falsos negativos, razão pela qual o limiar de 0,5 nem sempre é o adequado.",
+          "resposta": "C",
+          "comentario": "O limiar ótimo depende dos custos relativos de FP e FN e da prevalência, não de um 0,5 universal."
+        },
+        {
+          "n": 50,
+          "texto": "Um modelo bem calibrado é aquele em que, entre os casos aos quais atribui probabilidade de 70%, o evento ocorre em aproximadamente 100% das vezes.",
+          "resposta": "E",
+          "comentario": "Bem calibrado significa ocorrência próxima de 70% entre os casos previstos a 70%, não 100%."
+        },
+        {
+          "n": 51,
+          "texto": "O RMSE penaliza erros grandes mais fortemente que o MAE, por elevar os erros ao quadrado antes de agregar e depois extrair a raiz.",
+          "resposta": "C",
+          "comentario": "Ao quadrar os erros, o RMSE penaliza desvios grandes mais que o MAE, mantendo a unidade do alvo após a raiz."
+        },
+        {
+          "n": 52,
+          "texto": "Em regressão, um R² elevado prova que as variáveis de entrada são causas do fenômeno previsto.",
+          "resposta": "E",
+          "comentario": "R² mede ajuste/explicação de variância, não causalidade. Correlações e confundidores podem gerar R² alto."
+        },
+        {
+          "n": 53,
+          "texto": "Na média macro de métricas por classe, classes raras têm peso semelhante ao das frequentes, ao contrário do que ocorre na média micro agregada por contagens.",
+          "resposta": "C",
+          "comentario": "A macro-média iguala o peso das classes; a micro é dominada pelas classes frequentes."
+        },
+        {
+          "n": 54,
+          "texto": "A função de perda usada no treino e a métrica relevante para a decisão real podem divergir, de modo que otimizar apenas a primeira não garante o melhor resultado prático.",
+          "resposta": "C",
+          "comentario": "Loss de treino é proxy; o objetivo real pode envolver custos, equidade, latência e riscos não capturados por ela."
+        },
+        {
+          "n": 55,
+          "texto": "Aumentar indefinidamente o número de atributos sempre melhora o desempenho, pois mais informação de entrada elimina a maldição da dimensionalidade.",
+          "resposta": "E",
+          "comentario": "Mais atributos podem trazer ruído, redundância e esparsidade, agravando a maldição da dimensionalidade e o sobreajuste."
+        }
+      ]
+    },
+    {
+      "titulo": "Redes neurais e aprendizado profundo",
+      "questoes": [
+        {
+          "n": 56,
+          "texto": "Sem funções de ativação não lineares, o empilhamento de camadas em uma rede neural equivale, quanto à função representada, a uma única transformação linear.",
+          "resposta": "C",
+          "comentario": "Composição de transformações lineares é linear; a não linearidade das ativações é o que permite funções complexas."
+        },
+        {
+          "n": 57,
+          "texto": "A retropropagação (backpropagation) calcula gradientes da perda em relação aos parâmetros por meio da regra da cadeia, enquanto o otimizador utiliza esses gradientes para atualizar os pesos.",
+          "resposta": "C",
+          "comentario": "Backpropagation computa gradientes pela regra da cadeia; SGD, Adam etc. fazem a atualização."
+        },
+        {
+          "n": 58,
+          "texto": "A taxa de aprendizado não influencia a convergência do treino, desde que o número de épocas seja suficientemente grande.",
+          "resposta": "E",
+          "comentario": "Taxa alta demais pode divergir e baixa demais pode não convergir em tempo útil. Ela é hiperparâmetro crítico."
+        },
+        {
+          "n": 59,
+          "texto": "Redes neurais convolucionais exploram localidade e compartilhamento de pesos, o que as torna especialmente adequadas a dados com estrutura espacial, como imagens.",
+          "resposta": "C",
+          "comentario": "Convolução com pesos compartilhados explora padrões locais e estrutura espacial dos dados."
+        },
+        {
+          "n": 60,
+          "texto": "O pooling em uma CNN tem por finalidade principal aumentar a resolução espacial dos mapas de características e preservar com precisão absoluta a posição de cada detalhe.",
+          "resposta": "E",
+          "comentario": "Pooling reduz a resolução espacial e resume vizinhanças, perdendo posição fina em troca de invariância e eficiência."
+        },
+        {
+          "n": 61,
+          "texto": "Redes recorrentes processam cada elemento de uma sequência de forma independente dos demais, sem manter estado que carregue informações de passos anteriores.",
+          "resposta": "E",
+          "comentario": "RNNs mantêm estado oculto justamente para carregar contexto de passos anteriores. Processamento independente descreveria, por exemplo, uma MLP aplicada item a item."
+        },
+        {
+          "n": 62,
+          "texto": "Arquiteturas LSTM e GRU foram concebidas, em parte, para mitigar o problema do gradiente evanescente em sequências longas por meio de mecanismos de portas.",
+          "resposta": "C",
+          "comentario": "Portas de esquecimento/entrada/saída (LSTM) e de atualização/reinicialização (GRU) facilitam fluxos de gradiente em sequências longas."
+        },
+        {
+          "n": 63,
+          "texto": "Em um Transformer, a autoatenção, por si só e sem codificação posicional ou mecanismo equivalente, já distingue plenamente a ordem dos tokens de entrada.",
+          "resposta": "E",
+          "comentario": "Sem codificação posicional ou equivalente, a autoatenção é invariante à permutação dos tokens. A ordem precisa ser injetada por mecanismo adicional."
+        },
+        {
+          "n": 64,
+          "texto": "No mecanismo de atenção, consultas, chaves e valores desempenham o mesmo papel, sendo intercambiáveis sem alteração do resultado.",
+          "resposta": "E",
+          "comentario": "Consultas são comparadas às chaves para gerar pesos, aplicados aos valores. Trocar os papéis muda o cálculo."
+        },
+        {
+          "n": 65,
+          "texto": "A função softmax, aplicada à camada de saída de um classificador multiclasse, produz valores que podem ser interpretados como uma distribuição de probabilidades sobre as classes.",
+          "resposta": "C",
+          "comentario": "Softmax normaliza escores em valores positivos que somam 1, interpretáveis como distribuição sobre classes."
+        },
+        {
+          "n": 66,
+          "texto": "Uma época de treino corresponde à atualização dos pesos após o processamento de um único exemplo, independentemente do tamanho do conjunto de dados.",
+          "resposta": "E",
+          "comentario": "Época é a passagem completa pelo conjunto de treino. Um exemplo ou lote gera uma atualização, não uma época."
+        },
+        {
+          "n": 67,
+          "texto": "Conexões residuais e normalização de camada são técnicas empregadas para facilitar o treinamento de redes profundas.",
+          "resposta": "C",
+          "comentario": "Resíduos facilitam o fluxo de gradiente e normalização estabiliza ativações, viabilizando redes mais profundas."
+        },
+        {
+          "n": 68,
+          "texto": "Em uma rede geradora adversarial (GAN), o gerador e o discriminador são treinados com objetivos opostos: um tenta produzir amostras plausíveis e o outro tenta distingui-las das reais.",
+          "resposta": "C",
+          "comentario": "É o jogo adversarial que define as GANs: gerar amostras indistinguíveis versus discriminá-las das reais."
+        },
+        {
+          "n": 69,
+          "texto": "Modelos de difusão geram amostras em um único passo, sem qualquer processo gradual de adição e remoção de ruído durante seu treinamento ou amostragem.",
+          "resposta": "E",
+          "comentario": "Difusão aprende a reverter ruído adicionado gradualmente e amostra por remoção progressiva desse ruído. Não é geração em passo único sem processo de ruído."
+        },
+        {
+          "n": 70,
+          "texto": "O aprendizado profundo dispensa conjuntos de validação, pois redes com muitas camadas não sofrem sobreajuste.",
+          "resposta": "E",
+          "comentario": "Redes profundas também sobreajustam, sobretudo com poucos dados. Validação continua indispensável."
+        },
+        {
+          "n": 71,
+          "texto": "Congelar as camadas pré-treinadas de uma rede e treinar apenas uma nova cabeça classificadora é uma forma de aprendizado por transferência que exige, em geral, menos dados rotulados que o ajuste completo.",
+          "resposta": "C",
+          "comentario": "Reaproveitar representações pré-treinadas e treinar só a cabeça reduz dados e computação necessários."
+        },
+        {
+          "n": 72,
+          "texto": "A ativação ReLU elimina por completo qualquer possibilidade de neurônios inativos durante o treinamento.",
+          "resposta": "E",
+          "comentario": "ReLU pode sofrer neurônios “mortos”, sempre inativos para os dados de treino, com gradiente nulo."
+        },
+        {
+          "n": 73,
+          "texto": "Em autoencoders, o gargalo de dimensionalidade reduzida força a rede a aprender uma representação compacta dos dados para reconstruí-los.",
+          "resposta": "C",
+          "comentario": "O gargalo força compressão em representação útil para reconstrução, base de usos em redução e detecção de anomalias."
+        },
+        {
+          "n": 74,
+          "texto": "Redes neurais em grafos (GNN) aprendem representações usando apenas os atributos isolados de cada nó, sem agregar informações de seus vizinhos.",
+          "resposta": "E",
+          "comentario": "GNNs agregam mensagens dos vizinhos para incorporar a estrutura do grafo. Usar só atributos isolados ignoraria justamente essa estrutura."
+        },
+        {
+          "n": 75,
+          "texto": "O gradiente explosivo pode ser mitigado, entre outras medidas, pelo recorte (clipping) da norma do gradiente durante o treinamento.",
+          "resposta": "C",
+          "comentario": "O clipping limita a norma do gradiente e evita atualizações destrutivas por explosão."
+        }
+      ]
+    },
+    {
+      "titulo": "Processamento de linguagem natural e IA generativa",
+      "questoes": [
+        {
+          "n": 76,
+          "texto": "Em modelos de linguagem modernos, cada token corresponde necessariamente a uma palavra completa da língua, nunca a parte de uma palavra.",
+          "resposta": "E",
+          "comentario": "Tokens são unidades de subpalavra do vocabulário; podem ser fragmentos, palavras inteiras ou símbolos, conforme o tokenizador."
+        },
+        {
+          "n": 77,
+          "texto": "Embeddings representam itens, como palavras ou trechos de texto, como vetores densos em que a proximidade geométrica tende a refletir similaridade de uso ou de significado aprendida dos dados.",
+          "resposta": "C",
+          "comentario": "Embeddings são vetores densos aprendidos; proximidade geométrica tende a refletir similaridade de uso/significado."
+        },
+        {
+          "n": 78,
+          "texto": "Embeddings contextuais atribuem exatamente o mesmo vetor a uma palavra em qualquer frase, independentemente do sentido que ela assume no contexto.",
+          "resposta": "E",
+          "comentario": "Embeddings contextuais variam com o contexto, distinguindo sentidos da mesma palavra. Vetor único por palavra é característica de embeddings estáticos."
+        },
+        {
+          "n": 79,
+          "texto": "Um modelo de linguagem autoregressivo gera texto prevendo, passo a passo, o próximo token condicionado aos tokens anteriores e ao contexto fornecido.",
+          "resposta": "C",
+          "comentario": "É a geração autoregressiva: cada token é previsto a partir dos anteriores e acrescentado à sequência."
+        },
+        {
+          "n": 80,
+          "texto": "A janela de contexto de um modelo delimita a quantidade de tokens que ele consegue considerar de uma só vez, somando, conforme a implementação, entrada e saída.",
+          "resposta": "C",
+          "comentario": "A janela de contexto é o limite de tokens considerados de uma vez, abrangendo entrada e, conforme o sistema, a saída gerada."
+        },
+        {
+          "n": 81,
+          "texto": "Reduzir a temperatura de decodificação a valores próximos de zero elimina a possibilidade de alucinação do modelo de linguagem.",
+          "resposta": "E",
+          "comentario": "Temperatura baixa torna a saída mais determinística, mas o token mais provável ainda pode ser falso. Alucinação não é eliminada."
+        },
+        {
+          "n": 82,
+          "texto": "Na geração aumentada por recuperação (RAG), trechos recuperados de uma base externa são fornecidos ao modelo no contexto para fundamentar a resposta, sem que isso, por si só, altere os pesos do modelo.",
+          "resposta": "C",
+          "comentario": "No RAG, documentos recuperados entram no prompt como contexto; atualizar a base não exige retreinar nem altera pesos."
+        },
+        {
+          "n": 83,
+          "texto": "O RAG elimina a alucinação, pois, havendo documentos recuperados, o modelo passa a ser incapaz de afirmar algo sem suporte nesses documentos.",
+          "resposta": "E",
+          "comentario": "Recuperação pode falhar, trazer trecho inadequado ou ser ignorada/mal combinada pelo modelo. RAG reduz, mas não elimina, alucinação."
+        },
+        {
+          "n": 84,
+          "texto": "O ajuste fino (fine-tuning) e o RAG são o mesmo procedimento, pois ambos consistem apenas em acrescentar documentos ao prompt.",
+          "resposta": "E",
+          "comentario": "Fine-tuning ajusta pesos com dados de treino; RAG injeta documentos recuperados no contexto sem mudar pesos. São procedimentos distintos e combináveis."
+        },
+        {
+          "n": 85,
+          "texto": "Alucinação, em IA generativa, é a produção de conteúdo fluente e plausível, porém falso ou sem suporte, como uma referência bibliográfica inventada.",
+          "resposta": "C",
+          "comentario": "Alucinação é conteúdo plausível e fluente, porém falso ou sem suporte, como citações e números inventados."
+        },
+        {
+          "n": 86,
+          "texto": "A fluência e o tom confiante de uma resposta gerada por IA constituem evidência suficiente de sua veracidade factual.",
+          "resposta": "E",
+          "comentario": "Fluência é propriedade de forma, não de verdade. Verificação exige fonte e evidência externas ao tom da resposta."
+        },
+        {
+          "n": 87,
+          "texto": "Exemplos fornecidos no próprio prompt, sem atualização dos pesos do modelo, caracterizam aprendizado em contexto (in-context learning), como ocorre na técnica few-shot.",
+          "resposta": "C",
+          "comentario": "Few-shot orienta pelo contexto do prompt, sem gradiente nem atualização de parâmetros."
+        },
+        {
+          "n": 88,
+          "texto": "A remoção indiscriminada de palavras de parada (stopwords) pode prejudicar tarefas em que termos como negações carregam informação decisiva para o sentido.",
+          "resposta": "C",
+          "comentario": "Negações e outros termos funcionais podem inverter o sentido; removê-los indiscriminadamente destrói informação."
+        },
+        {
+          "n": 89,
+          "texto": "Sistemas de IA generativa são incapazes de reproduzir vieses ou trechos memorizados dos dados de treinamento, pois geram sempre conteúdo inteiramente novo.",
+          "resposta": "E",
+          "comentario": "Modelos generativos podem memorizar e reproduzir trechos e vieses do treinamento. “Novo” na forma não garante originalidade nem neutralidade."
+        },
+        {
+          "n": 90,
+          "texto": "O ajuste por instruções e por feedback humano, posterior ao pré-treinamento, busca tornar as respostas do modelo mais úteis e alinhadas às preferências e restrições definidas, sem transformar o modelo em uma base de fatos verificados.",
+          "resposta": "C",
+          "comentario": "Ajuste por instruções/feedback alinha comportamento e preferências, mas o modelo continua prevendo tokens, sem virar base de fatos verificados."
+        }
+      ]
+    },
+    {
+      "titulo": "Riscos, vieses, explicabilidade, privacidade e governança",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "Vieses discriminatórios em sistemas de IA podem originar-se, entre outras fontes, de dados históricos desiguais, amostragem não representativa e rótulos humanos enviesados.",
+          "resposta": "C",
+          "comentario": "Dados, amostragem e rótulos são vias clássicas de entrada de viés discriminatório no sistema."
+        },
+        {
+          "n": 92,
+          "texto": "Remover o atributo sensível, como raça ou gênero, dos dados de entrada é suficiente para garantir que o modelo não discrimine com base nesse atributo.",
+          "resposta": "E",
+          "comentario": "Proxies correlacionados podem reconstruir o atributo removido. É preciso auditar resultados por grupo, não só a lista de variáveis."
+        },
+        {
+          "n": 93,
+          "texto": "Atributos aparentemente neutros, como o código postal, podem atuar como proxies de características sensíveis e reproduzir discriminação indireta.",
+          "resposta": "C",
+          "comentario": "Código postal pode correlacionar-se com renda e raça, produzindo discriminação indireta mesmo sem uso explícito do atributo sensível."
+        },
+        {
+          "n": 94,
+          "texto": "Por serem matemáticos, algoritmos de aprendizado de máquina são necessariamente neutros em relação a desigualdades presentes nos dados e nos objetivos que lhes são definidos.",
+          "resposta": "E",
+          "comentario": "Matemática executa dados, objetivos e escolhas humanas; desigualdades neles embutidas podem ser reproduzidas ou amplificadas."
+        },
+        {
+          "n": 95,
+          "texto": "Métodos de explicação pós-hoc, como valores SHAP ou LIME, provam a relação causal entre cada atributo e o fenômeno real previsto, além de justificarem normativamente a decisão tomada.",
+          "resposta": "E",
+          "comentario": "SHAP/LIME explicam contribuições no modelo, em geral localmente, sem provar causalidade no mundo nem justificar normativamente a decisão."
+        },
+        {
+          "n": 96,
+          "texto": "Um modelo intrinsecamente interpretável, como uma árvore de decisão rasa, difere de uma explicação pós-hoc de um modelo caixa-preta, cuja fidelidade pode ser apenas local.",
+          "resposta": "C",
+          "comentario": "Interpretabilidade intrínseca é propriedade do próprio modelo; explicação pós-hoc aproxima um caixa-preta e pode valer só localmente."
+        },
+        {
+          "n": 97,
+          "texto": "O aprendizado federado, por não centralizar os dados brutos, garante sozinho privacidade absoluta, pois nenhuma informação sobre os dados locais pode vazar dos parâmetros ou gradientes compartilhados.",
+          "resposta": "E",
+          "comentario": "Gradientes e parâmetros podem vazar informação sobre dados locais. Federado reduz centralização, mas exige proteções adicionais para privacidade."
+        },
+        {
+          "n": 98,
+          "texto": "A privacidade diferencial protege indivíduos adicionando ruído calibrado às saídas, em geral com algum custo para a utilidade dos resultados.",
+          "resposta": "C",
+          "comentario": "Ruído calibrado limita a revelação sobre indivíduos, com trade-off típico entre privacidade e utilidade."
+        },
+        {
+          "n": 99,
+          "texto": "Manter um humano formalmente no circuito de decisão é controle suficiente, ainda que ele não tenha informação, tempo, competência ou poder para reverter a recomendação do sistema.",
+          "resposta": "E",
+          "comentario": "Supervisão humana só é controle real com informação, tempo, competência e poder de reverter. Presença formal vira carimbo automatizado."
+        },
+        {
+          "n": 100,
+          "texto": "A governança de IA abrange todo o ciclo de vida do sistema, incluindo qualidade e proveniência dos dados, validação, documentação, monitoramento após a implantação e possibilidade de contestação de decisões relevantes.",
+          "resposta": "C",
+          "comentario": "Governança cobre o ciclo de vida inteiro: dados, validação, documentação, monitoramento, auditoria e contestação."
+        }
+      ]
+    }
+  ]
+}

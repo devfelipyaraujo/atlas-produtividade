@@ -1,0 +1,1016 @@
+[
+  {
+    "slug": "01-lingua-portuguesa",
+    "numero": 1,
+    "nomeMaterial": "Língua Portuguesa",
+    "nomeAtlas": "Língua Portuguesa",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Interpretação de textos",
+        "inicio": 1,
+        "fim": 10,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Elementos constitutivos e funções da linguagem; textualidade",
+        "inicio": 11,
+        "fim": 18,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Sintaxe",
+        "inicio": 19,
+        "fim": 32,
+        "quantidade": 14
+      },
+      {
+        "titulo": "Pontuação",
+        "inicio": 33,
+        "fim": 42,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Classes de palavras — pronomes",
+        "inicio": 43,
+        "fim": 50,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Classes de palavras — adjetivos e advérbios",
+        "inicio": 51,
+        "fim": 56,
+        "quantidade": 6
+      },
+      {
+        "titulo": "Classes de palavras — verbos",
+        "inicio": 57,
+        "fim": 66,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Semântica",
+        "inicio": 67,
+        "fim": 74,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Ortografia",
+        "inicio": 75,
+        "fim": 80,
+        "quantidade": 6
+      },
+      {
+        "titulo": "Morfologia",
+        "inicio": 81,
+        "fim": 85,
+        "quantidade": 5
+      },
+      {
+        "titulo": "Acentuação gráfica",
+        "inicio": 86,
+        "fim": 90,
+        "quantidade": 5
+      },
+      {
+        "titulo": "Formação de palavras",
+        "inicio": 91,
+        "fim": 95,
+        "quantidade": 5
+      },
+      {
+        "titulo": "Fonética e fonologia",
+        "inicio": 96,
+        "fim": 100,
+        "quantidade": 5
+      }
+    ]
+  },
+  {
+    "slug": "02-direito-administrativo",
+    "numero": 2,
+    "nomeMaterial": "Noções de Direito Administrativo",
+    "nomeAtlas": "Direito Administrativo",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Organização administrativa",
+        "inicio": 1,
+        "fim": 12,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Atos administrativos",
+        "inicio": 13,
+        "fim": 24,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Poderes administrativos",
+        "inicio": 25,
+        "fim": 35,
+        "quantidade": 11
+      },
+      {
+        "titulo": "Processo administrativo (Lei nº 9.784/1999)",
+        "inicio": 36,
+        "fim": 46,
+        "quantidade": 11
+      },
+      {
+        "titulo": "Agentes públicos (Lei nº 8.112/1990)",
+        "inicio": 47,
+        "fim": 58,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Licitações (Lei nº 14.133/2021)",
+        "inicio": 59,
+        "fim": 71,
+        "quantidade": 13
+      },
+      {
+        "titulo": "Contratos administrativos",
+        "inicio": 72,
+        "fim": 82,
+        "quantidade": 11
+      },
+      {
+        "titulo": "Controle da Administração",
+        "inicio": 83,
+        "fim": 91,
+        "quantidade": 9
+      },
+      {
+        "titulo": "Responsabilidade civil do Estado",
+        "inicio": 92,
+        "fim": 100,
+        "quantidade": 9
+      }
+    ]
+  },
+  {
+    "slug": "03-arquitetura-sistemas-operacionais",
+    "numero": 3,
+    "nomeMaterial": "Arquitetura e Sistemas Operacionais",
+    "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos da computação",
+        "inicio": 1,
+        "fim": 15,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Arquitetura de computadores",
+        "inicio": 16,
+        "fim": 35,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização",
+        "inicio": 36,
+        "fim": 60,
+        "quantidade": 25
+      },
+      {
+        "titulo": "Gerência de memória e sistema de arquivos",
+        "inicio": 61,
+        "fim": 75,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Linux",
+        "inicio": 76,
+        "fim": 85,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Windows",
+        "inicio": 86,
+        "fim": 92,
+        "quantidade": 7
+      },
+      {
+        "titulo": "Virtualização e containers",
+        "inicio": 93,
+        "fim": 100,
+        "quantidade": 8
+      }
+    ]
+  },
+  {
+    "slug": "04-banco-de-dados",
+    "numero": 4,
+    "nomeMaterial": "Banco de Dados",
+    "nomeAtlas": "Banco de Dados",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Conceitos e SGBD",
+        "inicio": 1,
+        "fim": 10,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Modelagem e modelo relacional",
+        "inicio": 11,
+        "fim": 24,
+        "quantidade": 14
+      },
+      {
+        "titulo": "SQL",
+        "inicio": 25,
+        "fim": 49,
+        "quantidade": 25
+      },
+      {
+        "titulo": "Transações e concorrência",
+        "inicio": 50,
+        "fim": 61,
+        "quantidade": 12
+      },
+      {
+        "titulo": "CSV, XML e JSON",
+        "inicio": 62,
+        "fim": 69,
+        "quantidade": 8
+      },
+      {
+        "titulo": "BI e Data Warehouse",
+        "inicio": 70,
+        "fim": 81,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Big Data e NoSQL",
+        "inicio": 82,
+        "fim": 90,
+        "quantidade": 9
+      },
+      {
+        "titulo": "Mineração de dados e aprendizado de máquina aplicado",
+        "inicio": 91,
+        "fim": 95,
+        "quantidade": 5
+      },
+      {
+        "titulo": "Administração, segurança e otimização",
+        "inicio": 96,
+        "fim": 100,
+        "quantidade": 5
+      }
+    ]
+  },
+  {
+    "slug": "05-computacao-forense",
+    "numero": 5,
+    "nomeMaterial": "Computação Forense",
+    "nomeAtlas": "Computação Forense",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "1. Fundamentos e cadeia de custódia",
+        "inicio": 1,
+        "fim": 20,
+        "quantidade": 20
+      },
+      {
+        "titulo": "2. Aquisição e preservação de evidências digitais",
+        "inicio": 21,
+        "fim": 45,
+        "quantidade": 25
+      },
+      {
+        "titulo": "3. Análise forense de arquivos e artefatos",
+        "inicio": 46,
+        "fim": 65,
+        "quantidade": 20
+      },
+      {
+        "titulo": "4. Análise forense de redes e logs",
+        "inicio": 66,
+        "fim": 80,
+        "quantidade": 15
+      },
+      {
+        "titulo": "5. Análise forense de dispositivos móveis e memória",
+        "inicio": 81,
+        "fim": 92,
+        "quantidade": 12
+      },
+      {
+        "titulo": "6. Laudos, normas, boas práticas e aspectos legais",
+        "inicio": 93,
+        "fim": 100,
+        "quantidade": 8
+      }
+    ]
+  },
+  {
+    "slug": "06-desenvolvimento-de-software",
+    "numero": 6,
+    "nomeMaterial": "Desenvolvimento de Software",
+    "nomeAtlas": "Desenvolvimento de Software",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Lógica de programação e algoritmos",
+        "inicio": 1,
+        "fim": 10,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Estruturas de dados",
+        "inicio": 11,
+        "fim": 22,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Programação orientada a objetos",
+        "inicio": 23,
+        "fim": 34,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Linguagens de programação: Java e Python",
+        "inicio": 35,
+        "fim": 44,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Desenvolvimento web: HTML, CSS e JavaScript",
+        "inicio": 45,
+        "fim": 54,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Frameworks e bibliotecas",
+        "inicio": 55,
+        "fim": 60,
+        "quantidade": 6
+      },
+      {
+        "titulo": "APIs e serviços web",
+        "inicio": 61,
+        "fim": 68,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Banco de dados aplicado ao desenvolvimento",
+        "inicio": 69,
+        "fim": 76,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Testes de software",
+        "inicio": 77,
+        "fim": 84,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Git e controle de versão",
+        "inicio": 85,
+        "fim": 90,
+        "quantidade": 6
+      },
+      {
+        "titulo": "DevOps e CI/CD",
+        "inicio": 91,
+        "fim": 95,
+        "quantidade": 5
+      },
+      {
+        "titulo": "Desenvolvimento seguro e qualidade de software",
+        "inicio": 96,
+        "fim": 100,
+        "quantidade": 5
+      }
+    ]
+  },
+  {
+    "slug": "07-engenharia-de-software-apis-rest",
+    "numero": 7,
+    "nomeMaterial": "Engenharia de Software: APIs REST",
+    "nomeAtlas": "Engenharia de Software (APIs REST)",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Princípios e restrições do REST",
+        "inicio": 1,
+        "fim": 15,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Recursos, URIs e representações",
+        "inicio": 16,
+        "fim": 25,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Métodos HTTP, segurança e idempotência",
+        "inicio": 26,
+        "fim": 45,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Status codes e tratamento de erros",
+        "inicio": 46,
+        "fim": 60,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Formatos, content negotiation, cache, HATEOAS e paginação",
+        "inicio": 61,
+        "fim": 75,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Autenticação, autorização e segurança",
+        "inicio": 76,
+        "fim": 85,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Versionamento, boas práticas e comparações",
+        "inicio": 86,
+        "fim": 100,
+        "quantidade": 15
+      }
+    ]
+  },
+  {
+    "slug": "08-etica-publica",
+    "numero": 8,
+    "nomeMaterial": "Ética Pública e Responsabilidade Profissional",
+    "nomeAtlas": "Ética Pública",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Princípios, regras deontológicas e âmbito do Código",
+        "inicio": 1,
+        "fim": 20,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Deveres fundamentais do servidor público",
+        "inicio": 21,
+        "fim": 40,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Vedações ao servidor público",
+        "inicio": 41,
+        "fim": 60,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Comissões de Ética, Sistema de Gestão da Ética e processo",
+        "inicio": 61,
+        "fim": 80,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Responsabilidade, sanções e relação com os regimes disciplinar e de improbidade",
+        "inicio": 81,
+        "fim": 100,
+        "quantidade": 20
+      }
+    ]
+  },
+  {
+    "slug": "09-inteligencia-artificial",
+    "numero": 9,
+    "nomeMaterial": "Inteligência Artificial",
+    "nomeAtlas": "Inteligência Artificial",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos de inteligência artificial",
+        "inicio": 1,
+        "fim": 15,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Aprendizado de máquina: paradigmas e processo",
+        "inicio": 16,
+        "fim": 35,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Generalização, sobreajuste e métricas de avaliação",
+        "inicio": 36,
+        "fim": 55,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Redes neurais e aprendizado profundo",
+        "inicio": 56,
+        "fim": 75,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Processamento de linguagem natural e IA generativa",
+        "inicio": 76,
+        "fim": 90,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Riscos, vieses, explicabilidade, privacidade e governança",
+        "inicio": 91,
+        "fim": 100,
+        "quantidade": 10
+      }
+    ]
+  },
+  {
+    "slug": "10-marco-civil-incidentes",
+    "numero": 10,
+    "nomeMaterial": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
+    "nomeAtlas": "Marco Civil + Incidentes",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos, princípios, objetivos e definições do Marco Civil",
+        "inicio": 1,
+        "fim": 12,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Direitos dos usuários, privacidade e dados pessoais",
+        "inicio": 13,
+        "fim": 28,
+        "quantidade": 16
+      },
+      {
+        "titulo": "Neutralidade de rede",
+        "inicio": 29,
+        "fim": 38,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Registros de conexão e de acesso, dados cadastrais e guarda",
+        "inicio": 39,
+        "fim": 55,
+        "quantidade": 17
+      },
+      {
+        "titulo": "Responsabilidade dos provedores por conteúdo de terceiros",
+        "inicio": 56,
+        "fim": 70,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Requisições judiciais, sanções e atuação do poder público",
+        "inicio": 71,
+        "fim": 78,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Regulamento de Comunicação de Incidente de Segurança (ANPD)",
+        "inicio": 79,
+        "fim": 100,
+        "quantidade": 22
+      }
+    ]
+  },
+  {
+    "slug": "11-criancas-adolescentes-digital",
+    "numero": 11,
+    "nomeMaterial": "Proteção de Crianças e Adolescentes no Ambiente Digital (ECA Digital)",
+    "nomeAtlas": "Crianças e Adolescentes no Digital",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos, âmbito de aplicação e direitos",
+        "inicio": 1,
+        "fim": 15,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Deveres das plataformas, privacidade por padrão e supervisão parental",
+        "inicio": 16,
+        "fim": 35,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Verificação e aferição de idade",
+        "inicio": 36,
+        "fim": 50,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Publicidade, jogos e monetização",
+        "inicio": 51,
+        "fim": 65,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Conteúdos nocivos, reporte, retirada e transparência",
+        "inicio": 66,
+        "fim": 80,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Relação com o ECA e com a LGPD (art. 14)",
+        "inicio": 81,
+        "fim": 90,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Governança, fiscalização e sanções",
+        "inicio": 91,
+        "fim": 100,
+        "quantidade": 10
+      }
+    ]
+  },
+  {
+    "slug": "12-protecao-de-dados-lgpd",
+    "numero": 12,
+    "nomeMaterial": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais (LGPD)",
+    "nomeAtlas": "Proteção de Dados / LGPD",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos, âmbito, definições e princípios",
+        "inicio": 1,
+        "fim": 12,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Bases legais, consentimento e legítimo interesse",
+        "inicio": 13,
+        "fim": 26,
+        "quantidade": 14
+      },
+      {
+        "titulo": "Dados sensíveis, crianças e adolescentes",
+        "inicio": 27,
+        "fim": 36,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Direitos do titular",
+        "inicio": 37,
+        "fim": 48,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Agentes de tratamento, encarregado e responsabilidade",
+        "inicio": 49,
+        "fim": 58,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Segurança, governança e comunicação de incidentes",
+        "inicio": 59,
+        "fim": 68,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Transferência internacional de dados",
+        "inicio": 69,
+        "fim": 76,
+        "quantidade": 8
+      },
+      {
+        "titulo": "ANPD e sanções administrativas",
+        "inicio": 77,
+        "fim": 86,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Marco Civil da Internet e obrigações das plataformas digitais",
+        "inicio": 87,
+        "fim": 100,
+        "quantidade": 14
+      }
+    ]
+  },
+  {
+    "slug": "13-redes-de-computadores",
+    "numero": 13,
+    "nomeMaterial": "Redes de Computadores",
+    "nomeAtlas": "Redes de Computadores",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Fundamentos e topologias",
+        "inicio": 1,
+        "fim": 10,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Modelos OSI e TCP/IP",
+        "inicio": 11,
+        "fim": 25,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Equipamentos de rede",
+        "inicio": 26,
+        "fim": 35,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Protocolos de transporte e de suporte",
+        "inicio": 36,
+        "fim": 45,
+        "quantidade": 10
+      },
+      {
+        "titulo": "IP, endereçamento e roteamento",
+        "inicio": 46,
+        "fim": 65,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Redes sem fio",
+        "inicio": 66,
+        "fim": 73,
+        "quantidade": 8
+      },
+      {
+        "titulo": "Serviços de rede e protocolos de aplicação",
+        "inicio": 74,
+        "fim": 87,
+        "quantidade": 14
+      },
+      {
+        "titulo": "Análise de tráfego",
+        "inicio": 88,
+        "fim": 90,
+        "quantidade": 3
+      },
+      {
+        "titulo": "SDN e virtualização de redes",
+        "inicio": 91,
+        "fim": 93,
+        "quantidade": 3
+      },
+      {
+        "titulo": "Nuvem aplicada a redes",
+        "inicio": 94,
+        "fim": 95,
+        "quantidade": 2
+      },
+      {
+        "titulo": "Gerência de redes",
+        "inicio": 96,
+        "fim": 97,
+        "quantidade": 2
+      },
+      {
+        "titulo": "Segurança em redes (noções)",
+        "inicio": 98,
+        "fim": 100,
+        "quantidade": 3
+      }
+    ]
+  },
+  {
+    "slug": "14-regulacao-agencias",
+    "numero": 14,
+    "nomeMaterial": "Regulação e Agências Reguladoras",
+    "nomeAtlas": "Regulação e Agências Reguladoras",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Regulação: conceito e fundamentos",
+        "inicio": 1,
+        "fim": 15,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Falhas de mercado",
+        "inicio": 16,
+        "fim": 35,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Modelos de regulação",
+        "inicio": 36,
+        "fim": 50,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Agências reguladoras: natureza, autonomia, governança e dirigentes",
+        "inicio": 51,
+        "fim": 70,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Lei nº 13.848/2019: processo decisório e controle",
+        "inicio": 71,
+        "fim": 85,
+        "quantidade": 15
+      },
+      {
+        "titulo": "ANPD como agência reguladora",
+        "inicio": 86,
+        "fim": 100,
+        "quantidade": 15
+      }
+    ]
+  },
+  {
+    "slug": "15-seguranca-da-informacao",
+    "numero": 15,
+    "nomeMaterial": "Segurança da Informação",
+    "nomeAtlas": "Segurança da Informação",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Conceitos, tríade CID e princípios",
+        "inicio": 1,
+        "fim": 10,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Gestão de riscos",
+        "inicio": 11,
+        "fim": 20,
+        "quantidade": 10
+      },
+      {
+        "titulo": "ISO/IEC 27001 e 27002 — SGSI",
+        "inicio": 21,
+        "fim": 30,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Criptografia, hash, assinatura, PKI e TLS",
+        "inicio": 31,
+        "fim": 45,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Autenticação e controle de acesso",
+        "inicio": 46,
+        "fim": 55,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Segurança em redes, firewall, IDS/IPS e VPN",
+        "inicio": 56,
+        "fim": 65,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Malware e ataques",
+        "inicio": 66,
+        "fim": 75,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Segurança de aplicações e OWASP Top 10",
+        "inicio": 76,
+        "fim": 85,
+        "quantidade": 10
+      },
+      {
+        "titulo": "Zero Trust e desenvolvimento seguro",
+        "inicio": 86,
+        "fim": 92,
+        "quantidade": 7
+      },
+      {
+        "titulo": "Incidentes, continuidade e privacidade",
+        "inicio": 93,
+        "fim": 100,
+        "quantidade": 8
+      }
+    ]
+  },
+  {
+    "slug": "16-governanca-de-ti",
+    "numero": 16,
+    "nomeMaterial": "Governança de TI e Legislação Aplicada",
+    "nomeAtlas": "Governança de TI",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
+        "inicio": 1,
+        "fim": 20,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Marco Civil da Internet",
+        "inicio": 21,
+        "fim": 35,
+        "quantidade": 15
+      },
+      {
+        "titulo": "COBIT 2019",
+        "inicio": 36,
+        "fim": 55,
+        "quantidade": 20
+      },
+      {
+        "titulo": "ITIL 4",
+        "inicio": 56,
+        "fim": 75,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Gestão de projetos e PMBOK",
+        "inicio": 76,
+        "fim": 90,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Legislação aplicada à TI e ao setor público",
+        "inicio": 91,
+        "fim": 100,
+        "quantidade": 10
+      }
+    ]
+  },
+  {
+    "slug": "17-discursiva",
+    "numero": 17,
+    "nomeMaterial": "Discursiva",
+    "nomeAtlas": "Discursiva",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Estrutura do texto dissertativo-argumentativo (1–20)",
+        "inicio": 1,
+        "fim": 20,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Critérios de correção (21–40)",
+        "inicio": 21,
+        "fim": 40,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Técnica de redação e argumentação (41–65)",
+        "inicio": 41,
+        "fim": 65,
+        "quantidade": 25
+      },
+      {
+        "titulo": "Gramática aplicada ao texto (66–85)",
+        "inicio": 66,
+        "fim": 85,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Conteúdo dos temas prováveis: proteção de dados, regulação e tecnologia (86–100)",
+        "inicio": 86,
+        "fim": 100,
+        "quantidade": 15
+      }
+    ]
+  },
+  {
+    "slug": "18-passo-estrategico-ti",
+    "numero": 18,
+    "nomeMaterial": "Passo Estratégico de TI (revisão)",
+    "nomeAtlas": "Passo Estratégico de TI",
+    "totalQuestoes": 100,
+    "secoes": [
+      {
+        "titulo": "Banco de dados, BI e dados",
+        "inicio": 1,
+        "fim": 25,
+        "quantidade": 25
+      },
+      {
+        "titulo": "Desenvolvimento de software",
+        "inicio": 26,
+        "fim": 45,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Redes de computadores",
+        "inicio": 46,
+        "fim": 60,
+        "quantidade": 15
+      },
+      {
+        "titulo": "Segurança da informação",
+        "inicio": 61,
+        "fim": 80,
+        "quantidade": 20
+      },
+      {
+        "titulo": "Sistemas operacionais, infraestrutura e ITIL 4",
+        "inicio": 81,
+        "fim": 92,
+        "quantidade": 12
+      },
+      {
+        "titulo": "Temas atuais: nuvem, blockchain, IA generativa e deep web",
+        "inicio": 93,
+        "fim": 100,
+        "quantidade": 8
+      }
+    ]
+  }
+]

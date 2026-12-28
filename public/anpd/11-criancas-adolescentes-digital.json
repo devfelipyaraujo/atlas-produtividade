@@ -1,0 +1,644 @@
+{
+  "slug": "11-criancas-adolescentes-digital",
+  "numero": 11,
+  "nomeMaterial": "Proteção de Crianças e Adolescentes no Ambiente Digital (ECA Digital)",
+  "nomeAtlas": "Crianças e Adolescentes no Digital",
+  "resumoMd": "# 11 — Proteção de Crianças e Adolescentes no Ambiente Digital (ECA Digital)\n\n> Material original de estudo, estilo Cebraspe (certo/errado), para concurso ANPD.\n> Base normativa principal verificada no texto oficial: **Lei nº 15.211, de 17 de setembro de 2025** (Estatuto Digital da Criança e do Adolescente — ECA Digital), em vigor desde **17 de março de 2026** (art. 41-A, incluído pela Lei nº 15.352/2026); Decreto nº 12.622/2025 (designa a ANPD); Decreto nº 12.880/2026 (regulamentação); ECA — Lei nº 8.069/1990; LGPD — Lei nº 13.709/2018, art. 14; CDC — Lei nº 8.078/1990; Marco Civil da Internet — Lei nº 12.965/2014.\n\n## 1. Identidade, vigência e âmbito de aplicação\n\n- **Lei:** nº 15.211/2025, de 17/09/2025, conhecida como ECA Digital (ou Estatuto Digital da Criança e do Adolescente). **Não** é alteração que revoga o ECA de 1990: é lei própria, que projeta a proteção integral para o ambiente digital e remete expressamente ao ECA e à LGPD.\n- **Vacatio/vigência:** o prazo original de 1 ano foi vetado; a vigência foi fixada em **17/03/2026** (seis meses após a publicação), pelo art. 41-A incluído pela **Lei nº 15.352/2026** (que também transformou a ANPD em agência reguladora — Agência Nacional de Proteção de Dados, vinculada ao MJSP). Pegadinha clássica: trocar 2025/2026, dizer que entrou em vigor na publicação ou em 1 ano.\n- **Âmbito (art. 1º):** aplica-se a **todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes no País OU de acesso provável por eles**, independentemente de localização, desenvolvimento, fabricação, oferta, comercialização e operação. Empresa estrangeira não escapa por estar fora; deve manter **representante legal no País** (art. 40) com poderes para citações/intimações e para responder perante Executivo, Judiciário e Ministério Público.\n- **Acesso provável (art. 1º, parágrafo único)** — três situações: (I) suficiente probabilidade de uso e atratividade; (II) considerável facilidade de acesso e utilização; (III) significativo grau de risco à privacidade, à segurança ou ao desenvolvimento biopsicossocial, especialmente em serviços de interação social e compartilhamento em larga escala. Não basta a empresa declarar \"meu serviço é para adultos\" se, na prática, há atratividade/facilidade/risco.\n- **Produto/serviço de TI (art. 2º, I):** fornecido a distância, por meio eletrônico, mediante requisição individual — aplicações de internet, programas, softwares, sistemas operacionais de terminais, lojas de aplicações e jogos eletrônicos conectados. **Exceção:** funcionalidades essenciais ao funcionamento da internet (protocolos e padrões técnicos abertos de interconexão) **não** são produtos/serviços de TI para a lei (art. 2º, § 2º).\n- **Conceitos emprestados:** criança e adolescente = art. 2º do ECA (**criança: até 12 anos incompletos; adolescente: entre 12 e 18 anos**); internet, aplicações e terminal = art. 5º do Marco Civil (art. 2º, § 1º).\n- **Definições que caem:** rede social; caixa de recompensa (*loot box*: aquisição mediante pagamento de itens/vantagens aleatórias sem conhecimento prévio do conteúdo); perfilamento (tratamento, automatizado ou não, para classificar em grupo/perfil e inferir comportamento, preferências, localização etc.); mecanismo de supervisão parental; serviço com controle editorial (conteúdo previamente selecionado, sem seleção automatizada); monetização e impulsionamento (ampliação artificial de alcance mediante pagamento).\n\n## 2. Direitos, fundamentos e princípios\n\n- **Proteção prioritária e melhor interesse (art. 3º):** produtos/serviços devem garantir proteção prioritária, ter o melhor interesse como parâmetro e assegurar nível elevado de privacidade, proteção de dados e segurança, nos termos do ECA e da LGPD.\n- **Direito à educação/acompanhamento:** a criança/adolescente tem direito de ser educado, orientado e acompanhado pelos pais/responsáveis quanto ao uso da internet; a estes incumbe o **cuidado ativo e contínuo**, com ferramentas de supervisão adequadas à idade e ao estágio de desenvolvimento (art. 3º, parágrafo único). Responsabilidade **compartilhada**: família, sociedade, Estado e plataformas — a lei não transfere tudo aos pais nem tudo às empresas.\n- **Fundamentos (art. 4º):** proteção integral; prevalência absoluta dos interesses; condição peculiar de pessoa em desenvolvimento biopsicossocial; segurança contra intimidação, exploração, abuso, ameaça e outras violências; respeito à autonomia e ao desenvolvimento progressivo; proteção contra exploração comercial; princípios do Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015); educação digital/cidadania e senso crítico; transparência e responsabilidade no tratamento de dados.\n- **Melhor interesse como expressão concreta (art. 5º, § 2º):** proteção da privacidade, segurança, saúde mental e física, acesso à informação, liberdade de participação na sociedade, acesso significativo às tecnologias digitais e bem-estar. Ou seja: proteção **não** significa exclusão digital pura e simples; acesso e participação também integram o melhor interesse.\n- **CF/88, art. 227** (base clássica): dever da família, da sociedade e do Estado de assegurar, com absoluta prioridade, direitos como vida, saúde, educação, dignidade, respeito, liberdade e convivência, e de colocá-los a salvo de negligência, discriminação, exploração, violência, crueldade e opressão. O ECA Digital concretiza esse mandamento no meio digital.\n- **ECA (Lei nº 8.069/1990), pontos clássicos:** proteção integral (art. 1º); criança/adolescente como sujeitos de direitos em condição peculiar de desenvolvimento (art. 6º — interpretação da lei); prioridade absoluta (art. 4º); direitos à liberdade, respeito e dignidade, incluídas imagem, identidade e autonomia (arts. 15–18); prevenção especial e classificação indicativa de diversões/espetáculos (arts. 74–80); crimes de exploração sexual infantil nos arts. 240–244-B (produzir, vender, divulgar, armazenar material pornográfico envolvendo criança/adolescente, aliciamento etc.) — a lei digital não substitui esses tipos penais.\n\n## 3. Deveres gerais das plataformas (fornecedores)\n\n- **Deveres de prevenção, proteção, informação e segurança (art. 5º)**, em conformidade com CDC e ECA, melhor interesse e proteção integral, especial e prioritária. Fornecedores devem adotar medidas técnicas adequadas, inclusive mecanismos de segurança amplamente reconhecidos, que possibilitem à família prevenir acesso e uso inadequados (§ 1º).\n- **Prevenção desde a concepção — *safety/privacy by design* (art. 6º):** medidas razoáveis desde a concepção e ao longo da operação para prevenir/mitigar riscos de acesso, exposição, recomendação ou facilitação de contato com: (I) exploração e abuso sexual; (II) violência física, intimidação sistemática virtual (*cyberbullying*) e assédio; (III) indução a danos à saúde física/mental (violência, assédio psicológico, substâncias que causem dependência, autodiagnóstico/automedicação, automutilação e suicídio); (IV) promoção/comercialização de jogos de azar, apostas de quota fixa, loterias, tabaco, álcool, narcóticos e produtos proibidos a menores; (V) práticas publicitárias predatórias, injustas ou enganosas e outras que acarretem danos financeiros; (VI) conteúdo pornográfico.\n- Art. 6º, § 1º: isso **não exime** pais/responsáveis, quem lucra com representação visual de criança/adolescente nem autoridades administrativas, judiciárias e policiais. § 2º: políticas claras contra intimidação sistemática virtual, apoio às vítimas e programas educativos de conscientização (crianças, adolescentes, pais, educadores, funcionários, suporte).\n- **Configuração mais protetiva por padrão — *privacy by default* (art. 7º):** desde a concepção, garantir por padrão o modelo mais protetivo de privacidade e proteção de dados, considerados autonomia e desenvolvimento progressivo. Informações claras para escolhas informadas sobre configurações menos protetivas (§ 1º). Vedado tratar dados de forma que cause/facilite viole privacidade ou outros direitos, observados os princípios do art. 6º da LGPD (§ 2º).\n- **Gestão de riscos e desenho seguro (art. 8º):** (I) gerenciamento de riscos de recursos/funcionalidades e impactos à segurança e saúde; (II) avaliação do conteúdo por faixa etária, compatível com a classificação indicativa; (III) sistemas/processos para impedir encontro com conteúdos ilegais, pornográficos e manifestamente inadequados à faixa etária; (IV) configurações por padrão que evitem **uso compulsivo**; (V) informar extensivamente a faixa etária indicada no momento do acesso.\n- **Modulação/proporcionalidade (art. 39):** obrigações dos arts. 6º, 17, 18, 19, 20, 27, 28, 29, 31, 32 e 40 aplicam-se conforme características/funcionalidades, grau de interferência do fornecedor sobre os conteúdos, número de usuários e porte. **Serviços com controle editorial** e conteúdos previamente licenciados de agente econômico responsável podem ser dispensados dessas obrigações se cumprirem condições cumulativas (classificação indicativa/sinalização, transparência etária, mediação parental facilitada com restrição por faixa etária/dados/interação/transações, canais de denúncia) — dispensa **condicionada**, não automática nem total.\n- **Responsabilidade solidária na cadeia digital (art. 15):** cumprir o capítulo de aferição de idade não exime os demais agentes; todos garantem solidariamente a proteção integral.\n\n### Supervisão parental e monitoramento infantil\n\n- **Informações e riscos (art. 16):** disponibilizar a pais, responsáveis, crianças e adolescentes, com acesso independente da aquisição do produto, informações sobre riscos e medidas de segurança (privacidade e proteção de dados), conforme o art. 14 da LGPD. Tratamento além do estritamente necessário: controlador deve mapear/mitigar riscos e elaborar **relatório de impacto, monitoramento e avaliação**, compartilhável sob requisição da autoridade (parágrafo único).\n- **Ferramentas (art. 17):** configurações acessíveis e fáceis; informações em local de fácil acesso; aviso claro quando a supervisão estiver em vigor e quais controles foram aplicados; limitar/monitorar tempo de uso. Autoridade define diretrizes/padrões mínimos por regulamento; fornecedor **pode** submeter mecanismos à autoridade, mas isso **não é pré-requisito** para usá-los ou ofertar o produto (§ 3º).\n- **Padrão mais protetivo da supervisão (art. 17, § 4º), no mínimo:** restrição de comunicação por usuários não autorizados; limitação de recursos que estendam artificialmente o uso (reprodução automática, recompensas por tempo, notificações); ferramentas de uso saudável; visualização/limitação imediata do tempo; controle de recomendação personalizada, inclusive desativação; restrição de geolocalização com aviso prévio; educação digital midiática; revisão regular de IA com especialistas, com possibilidade de desabilitar funcionalidades não essenciais; suporte emocional/bem-estar quando tecnicamente viável.\n- **O que os pais devem poder fazer (art. 18):** visualizar/configurar/gerenciar conta e privacidade; restringir compras e transações; identificar perfis de adultos que se comunicam com a criança/adolescente; métricas consolidadas de tempo de uso; ativar/desativar salvaguardas; informações e controles **em língua portuguesa**. Vedados **dark patterns**: projetar/manipular interfaces para comprometer autonomia/decisão ou enfraquecer supervisão/salvaguardas (§ 2º).\n- **Monitoramento infantil (art. 19):** produtos destinados ao acompanhamento pelos pais devem garantir inviolabilidade de imagens, sons e informações captadas/armazenadas/transmitidas e **informar a criança/adolescente, em linguagem apropriada, sobre o monitoramento**. Monitorar escondido, sem ciência do monitorado, contraria a lei.\n\n\n## 4. Verificação/aferição de idade\n\n- **Conteúdo impróprio/proibido a menores de 18 (art. 9º):** fornecedor que disponibiliza conteúdo, produto ou serviço impróprio, inadequado ou proibido para menores de 18 anos deve adotar medidas eficazes para impedir o acesso por crianças e adolescentes. **Mecanismos confiáveis de verificação de idade a cada acesso**, **vedada a autodeclaração** (§ 1º) — o famoso \"clique se você tem 18 anos\" não basta. Impróprio/inadequado inclui material pornográfico e demais vedados pela legislação (§ 2º). Provedores com conteúdo pornográfico devem **impedir criação de contas/perfis** por crianças e adolescentes (§ 3º).\n- **Experiências adequadas à idade (art. 10):** mecanismos de aferição respeitando autonomia progressiva e diversidade de contextos socioeconômicos brasileiros.\n- **Poder público (art. 11):** **pode** atuar como regulador, certificador ou promotor de soluções técnicas de verificação de idade, observados legalidade, privacidade e direitos fundamentais, com participação social (consulta pública). Não é imposição de uma solução estatal única.\n- **Lojas de aplicativos e sistemas operacionais (art. 12):** (I) medidas proporcionais, auditáveis e tecnicamente seguras para aferir idade/faixa etária, observados os princípios do art. 6º da LGPD; (II) permitir supervisão parental voluntária e ativa; (III) fornecer, via **API segura** e com privacidade desde o padrão, **sinal de idade** aos provedores de aplicações, exclusivamente para as finalidades da lei. Minimização: vedado compartilhamento contínuo, automatizado e irrestrito de dados (§ 1º). **Download por criança/adolescente depende de consentimento livre e informado dos pais/responsáveis**, vedada presunção de autorização pelo silêncio (§ 2º).\n- **Finalidade exclusiva (art. 13):** dados coletados para verificação de idade só podem ser usados para essa finalidade; vedado qualquer outro tratamento (ex.: publicidade, perfilamento). Reforço no art. 24, § 3º, e no art. 26.\n- **Dever próprio de cada fornecedor (art. 14):** adotar medidas para receber as informações de idade (art. 12) e, **independentemente** das lojas/sistemas operacionais, implementar mecanismos próprios para impedir acesso indevido a conteúdo inadequado. Não vale \"a loja já verificou, não é problema meu\".\n- **Aferição ≠ identificação civil plena:** a lógica é conhecer idade/faixa etária (atributo etário) com proporcionalidade e minimização, não coletar identidade completa para tudo. A regulamentação/guias da ANPD detalham métodos e níveis de rigor; a lei, em si, exige confiabilidade para o conteúdo vedado a menores de 18 e veda autodeclaração nesse contexto.\n\n## 5. Publicidade, jogos e monetização\n\n- **Publicidade direcionada (art. 22):** vedada a utilização de **técnicas de perfilamento** para direcionamento de publicidade comercial a crianças e adolescentes, bem como **análise emocional, realidade aumentada, estendida e virtual** para esse fim.\n- **Perfis comportamentais (art. 26):** vedada a criação de perfis comportamentais de crianças/adolescentes a partir de seus dados pessoais — **inclusive os obtidos na verificação de idade** — e de dados grupais/coletivos, para direcionamento de publicidade comercial. Fecha a porta para \"perfil do grupo\" como atalho.\n- **Monetização/impulsionamento erotizado (art. 23):** vedados aos provedores monetizar e impulsionar conteúdos que retratem crianças/adolescentes de forma erotizada ou sexualmente sugestiva ou em contexto próprio do universo sexual adulto.\n- **Jogos — loot boxes (art. 20):** vedadas caixas de recompensa em jogos direcionados a crianças/adolescentes ou de acesso provável por eles, nos termos da classificação indicativa. A vedação não é \"loot box só com consentimento dos pais\" nem \"só se o item for garantido\": o elemento é pagamento por item/vantagem aleatória sem conhecimento prévio.\n- **Jogos com interação (art. 21):** jogos com mensagens de texto/áudio/vídeo ou troca de conteúdos devem observar as salvaguardas do art. 16 da Lei nº 14.852/2024 (Marco Legal dos Jogos Eletrônicos) — moderação, proteção contra contatos prejudiciais, atuação parental — e, por padrão, limitar funcionalidades de interação assegurando consentimento dos pais/responsáveis.\n- **CDC, art. 37, § 2º (clássico):** é **abusiva** a publicidade que se aproveite da deficiência de julgamento e experiência da criança (além de discriminatória, incitadora de violência, exploradora de medo/superstição, indutora a comportamento prejudicial à saúde/segurança etc.). Art. 39, IV: vedado prevalecer-se da fraqueza/ignorância do consumidor, tendo em vista idade, saúde, conhecimento ou condição social. ECA Digital soma a vedação específica ao perfilamento — não revoga o CDC.\n- **Exploração comercial** é fundamento de proteção (art. 4º, VI) e práticas publicitárias predatórias/enganosas entram no dever de prevenção do art. 6º, V.\n\n## 6. Redes sociais\n\n- **Vinculação até 16 anos (art. 24):** contas de crianças e adolescentes **de até 16 anos** devem estar vinculadas ao usuário/conta de um responsável legal. Pegadinha: 16 (vinculação) × 18 (conteúdo proibido) × 12 (criança/adolescente) × 1 milhão (transparência).\n- **Serviço impróprio/inadequado (art. 24, § 1º):** informar clara, destacada e acessivelmente que não é apropriado; monitorar/restringir, no limite da capacidade técnica, conteúdos com objetivo evidente de atrair crianças/adolescentes; aprimorar continuamente a verificação de idade para identificar contas operadas por menores. Efetividade avaliada pela autoridade (§ 2º).\n- **Indícios fundados (art. 24, §§ 3º–4º):** provedor pode requerer confirmação de identificação, inclusive métodos complementares, com dados só para verificação de idade. Diante de fundados indícios de operação em desconformidade com idade mínima legal: **suspender o acesso** e assegurar procedimento célere e acessível de **apelação** pelo responsável legal para comprovar a idade. Suspensão sem apelação não cumpre a lei.\n- **Sem conta do responsável (§ 5º):** vedado alterar a supervisão parental para nível menor que o padrão dos arts. 3º e 7º.\n- **Dados nas redes sociais (art. 25):** regras específicas, concretas e documentadas, com base no melhor interesse.\n\n## 7. Conteúdos nocivos, violações graves, reporte e retirada\n\n- **Violações graves (art. 27):** fornecedores disponíveis no território nacional devem **remover e comunicar** conteúdos de aparente exploração, abuso sexual, sequestro e aliciamento detectados, direta ou indiretamente, às autoridades nacionais e internacionais competentes, na forma de regulamento. Relatórios nos requisitos/prazos regulamentares (§ 1º). **Retenção** dos dados associados ao relatório pelo prazo do art. 15 do Marco Civil (registros de acesso a aplicações: **6 meses**), podendo ser superior mediante requerimento na forma do § 2º daquele artigo (§§ 2º–3º).\n- **Mecanismos de notificação (art. 28):** disponibilizar mecanismos para usuários notificarem violações a direitos de crianças/adolescentes; notificado, o fornecedor deve, quando for o caso, oficiar às autoridades competentes para investigação.\n- **Retirada sem ordem judicial (art. 29):** dever de retirar conteúdo que viola direitos de crianças/adolescentes **assim que comunicado** do caráter ofensivo pela vítima, representantes, Ministério Público ou entidades representativas de defesa desses direitos, **independentemente de ordem judicial**. Violadores = conteúdos do art. 6º, conforme classificação indicativa (§ 1º). Notificação deve conter, **sob pena de nulidade**, identificação técnica específica do conteúdo e do autor da notificação — **vedada denúncia anônima** nesse procedimento (§ 2º). Mecanismo público e de fácil acesso (§ 3º). **Exceção:** conteúdos jornalísticos e submetidos a controle editorial não estão sujeitos a esse procedimento de retirada (§ 4º) — exceção ao procedimento, não imunidade geral.\n- **Contraditório na retirada (art. 30):** notificação ao usuário que publicou, motivo/fundamentação (informando se a identificação foi humana ou automatizada), possibilidade e fácil acesso a recurso, prazos para recorrer e para resposta.\n- **Uso abusivo de denúncias (arts. 32–33):** mecanismos eficazes contra uso para censura, perseguição ou práticas ilícitas; informações claras sobre hipóteses e sanções; medidas como suspensão temporária da conta, cancelamento em reincidência/abuso grave e comunicação às autoridades; procedimentos objetivos/transparentes, notificação, recurso e registros detalhados.\n- **Transparência (art. 31):** provedores com **mais de 1.000.000 de usuários** nessa faixa etária registrados, com conexão no Brasil, elaboram **relatórios semestrais em língua portuguesa**, publicados no site: canais de denúncia e apuração; quantidade de denúncias; moderação de conteúdo/contas por tipo; medidas de identificação de contas infantis e atos ilícitos; aprimoramentos de proteção de dados/privacidade; aprimoramentos para aferir consentimento parental (LGPD, art. 14, § 1º); métodos e resultados de avaliações de impacto/risco. Acesso gratuito a dados para pesquisa acadêmica, científica, tecnológica, de inovação ou jornalística, conforme regulamento, vedado uso comercial e assegurados finalidade, necessidade, segurança e confidencialidade (parágrafo único).\n\n## 8. Relação com LGPD (art. 14) e ECA\n\n| Tema | LGPD art. 14 | ECA Digital |\n|---|---|---|\n| Princípio regente | Tratamento no **melhor interesse** da criança/adolescente | Melhor interesse + proteção prioritária/integral |\n| Consentimento | **Crianças:** consentimento **específico e em destaque** de **pelo menos um** dos pais ou responsável legal (§ 1º) | Download de app: consentimento livre e informado dos pais, sem presunção pelo silêncio (art. 12, § 2º); conta até 16 vinculada ao responsável (art. 24) |\n| Adolescentes | § 1º fala só em crianças; demais regras e melhor interesse valem para ambos | Deveres valem para crianças **e** adolescentes |\n| Sem consentimento | Coleta de dados de criança sem consentimento só para contatar pais/responsável (uso único, sem armazenamento) ou para proteção; **nunca** repassar a terceiro sem consentimento (§ 3º) | Dados de verificação de idade: finalidade exclusiva (art. 13) |\n| Jogos/aplicações | Vedado condicionar participação em jogos, aplicações ou atividades ao fornecimento de dados além dos **estritamente necessários** (§ 4º) | Loot boxes vedadas; interação em jogos com salvaguardas e consentimento parental por padrão |\n| Verificação | Controlador deve realizar todos os esforços razoáveis para verificar que o consentimento foi dado pelo responsável, consideradas as tecnologias disponíveis (§ 5º) | Verificação de idade confiável, vedada autodeclaração p/ conteúdo 18+ |\n| Informação | Simples, clara e acessível, consideradas características do usuário, com recursos audiovisuais quando adequado (§ 6º); tipos de dados, uso e exercício de direitos públicos (§ 2º) | Informações sobre riscos/segurança independentes da compra; controles em português |\n| Bases legais | **Enunciado CD/ANPD nº 1/2023:** tratamento de crianças/adolescentes pode se basear nas hipóteses dos arts. 7º e 11 da LGPD, observado o melhor interesse — consentimento **não** é a única base | Não cria base legal nova; impõe deveres de desenho, prevenção e governança |\n\n- **Princípios da LGPD (art. 6º)** expressamente invocados: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização/prestação de contas. Minimização aparece no sinal de idade (art. 12, § 1º) e na finalidade exclusiva (art. 13).\n- **ECA clássico × digital:** classificação indicativa (ECA, arts. 74–80; hoje sistema do Ministério da Justiça) é referenciada para conteúdo por faixa etária; o ECA Digital não cria classificação própria do zero. Crimes dos arts. 240–244-B do ECA e dever de comunicação de suspeita de maus-tratos (art. 13 do ECA, ao Conselho Tutelar) seguem vigentes em paralelo.\n\n## 9. Governança, fiscalização e sanções\n\n- **Autoridade (arts. 2º, X, e 34):** autoridade administrativa autônoma de proteção dos direitos de crianças/adolescentes no ambiente digital, criada por lei, que zela pela aplicação, fiscaliza em todo o território nacional e edita regulamentos/procedimentos, observando o processo decisório da Lei nº 13.848/2019 (lei das agências reguladoras). **Designação:** Decreto nº 12.622/2025 designou a **ANPD**; Decreto nº 12.880/2026 regulamenta a lei e confirma regulamentação/fiscalização pela ANPD, sem prejuízo de outros órgãos. Lei nº 15.352/2026 transformou a ANPD em **agência reguladora** (Agência Nacional de Proteção de Dados), vinculada ao MJSP, com autonomia funcional, técnica, decisória, administrativa e financeira.\n- **Limites da regulamentação (arts. 34, § 1º, e 37, parágrafo único):** jamais pode autorizar/resultar em **vigilância massiva, genérica ou indiscriminada**, nem práticas contra liberdade de expressão, privacidade, proteção integral e tratamento diferenciado de dados. Poder Executivo regulamenta no que couber (art. 37).\n- **Assimetrias e responsividade (art. 34, § 2º):** observar assimetrias regulatórias, abordagem responsiva, tratamento diferenciado e proporcional conforme natureza, risco e modelo de negócio. Autoridade pode emitir recomendações/orientações (art. 5º, § 3º) e avaliar efetividade de verificação em redes sociais (art. 24, § 2º).\n- **Sanções (art. 35), sem prejuízo de sanções cíveis, criminais ou administrativas, com devido processo legal, ampla defesa e contraditório:**\n  1. **Advertência**, com prazo de **até 30 dias** para medidas corretivas;\n  2. **Multa simples de até 10% do faturamento do grupo econômico no Brasil no último exercício** ou, ausente faturamento, **R$ 10 a R$ 1.000 por usuário cadastrado**, limitada no total a **R$ 50 milhões por infração**;\n  3. **Suspensão temporária** das atividades;\n  4. **Proibição** de exercício das atividades.\n- **Quem aplica (§ 5º):** advertência e multa → **autoridade administrativa (ANPD)**; suspensão e proibição → **Poder Judiciário**. Se não implementadas pelo infrator, suspensão/proibição se cumprem por **ordem de bloqueio** a telecoms, pontos de troca de tráfego, resolução de DNS e demais agentes de conexão (§ 6º; Decreto nº 12.622/2025 distribui papéis de Anatel e CGI.br no cumprimento).\n- **Gradação (§ 1º):** proporcionalidade/razoabilidade, gravidade e extensão do dano individual/coletivo, reincidência, capacidade econômica (na multa), finalidade social e impacto sobre fluxo de informações no País.\n- **Empresa estrangeira (§ 2º):** filial, sucursal, escritório ou estabelecimento no País responde **solidariamente** pelo pagamento da multa.\n- **Processo (§ 3º):** apuração e aplicação regem-se pelas regras do **ECA** sobre infrações administrativas às normas de proteção da criança/adolescente. **Atualização (§ 4º):** valores da multa atualizados anualmente pelo **IPCA/IBGE** (ou substituto), publicados na imprensa oficial.\n- **Destino das multas (art. 36-A):** ao **Fundo Nacional para a Criança e o Adolescente** (Lei nº 8.242/1991), pelo prazo de **5 anos**, necessariamente para políticas/projetos de proteção de crianças e adolescentes.\n- **Embalagens (art. 38):** equipamentos eletrônicos de uso pessoal com acesso à internet, fabricados no Brasil ou importados, devem conter adesivo em português informando pais/responsáveis sobre proteger crianças/adolescentes de sítios com conteúdo impróprio/inadequado.\n- **Contraste com LGPD (art. 52):** multa LGPD é de até **2%** do faturamento no Brasil, limitada a **R$ 50 milhões por infração**; ECA Digital é até **10%**, mesmo teto de R$ 50 milhões por infração. Trocar 2% × 10% é pegadinha garantida. Sanções não se excluem automaticamente: a lei digital ressalva outras sanções cíveis, criminais e administrativas.\n\n| Número/prazo | Significado |\n|---|---|\n| Lei 15.211/2025 | ECA Digital (17/09/2025) |\n| 17/03/2026 | Entrada em vigor (art. 41-A; Lei 15.352/2026) |\n| 12 anos incompletos / 12–18 | Criança / adolescente (ECA, art. 2º) |\n| 16 anos | Conta vinculada ao responsável (art. 24) |\n| 18 anos | Conteúdo impróprio/proibido: verificação confiável, sem autodeclaração (art. 9º) |\n| > 1 milhão de usuários menores | Relatório semestral de transparência (art. 31) |\n| 6 meses | Retenção Marco Civil, art. 15 (registros de acesso a aplicações), referenciada no art. 27 |\n| Até 30 dias | Prazo corretivo na advertência (art. 35, I) |\n| Até 10% / R$ 10–R$ 1.000 / R$ 50 milhões | Multa: faturamento do grupo no Brasil / por usuário sem faturamento / teto por infração |\n| 5 anos | Destino das multas ao Fundo Nacional (art. 36-A) |\n\n## Pegadinhas Cebraspe\n\n1. **Vigência:** \"entrou em vigor na publicação\" (errado) × 17/03/2026; \"vacatio de 1 ano\" foi o texto vetado.\n2. **Âmbito:** só serviço \"direcionado\" (incompleto — também acesso provável); empresa estrangeira fora do alcance (errado).\n3. **Autodeclaração:** vedada para conteúdo impróprio/proibido a menores de 18, a cada acesso — não é vedação genérica a qualquer pergunta de idade em qualquer contexto, nem basta verificar uma única vez no cadastro para esse conteúdo.\n4. **Idades trocadas:** 12 (criança), 16 (vinculação de conta), 18 (conteúdo proibido). Vinculação até 16 não significa proibição de rede social para menores de 16.\n5. **Quem sanciona:** ANPD adverte e multa; suspensão/proibição são do Judiciário. \"ANPD pode bloquear sozinha\" = errado.\n6. **Percentuais:** 10% (ECA Digital) × 2% (LGPD); teto comum de R$ 50 milhões **por infração** (não por ano nem global).\n7. **Dados de verificação:** finalidade exclusiva; usar para publicidade/perfilamento é vedado, inclusive via dados grupais.\n8. **Consentimento LGPD:** crianças, específico e em destaque, de **pelo menos um** dos pais — não de ambos; e consentimento não é a única base legal (Enunciado CD/ANPD nº 1/2023).\n9. **Retirada de conteúdo:** sem ordem judicial, após comunicação qualificada; mas denúncia anônima nesse procedimento é vedada e jornalismo/controle editorial fica fora do procedimento do art. 29.\n10. **Loot box:** vedada em jogo direcionado/acesso provável; consentimento dos pais não \"cura\" a vedação.\n11. **Publicidade:** vedado perfilamento/análise emocional/RA/RV para direcionar a menores; não é vedação a toda publicidade em serviço usado por menores, sem direcionamento.\n12. **Supervisão parental:** padrão mais protetivo e sem dark patterns; submeter mecanismo à ANPD é facultativo, não pré-requisito. Monitoramento infantil deve ser informado à criança/adolescente.\n13. **Responsabilidade:** solidária na cadeia digital; loja/sistema operacional não exime o fornecedor do aplicativo, e vice-versa.\n14. **Vigilância massiva:** regulamentação não pode impô-la — proteção não autoriza monitoramento genérico indiscriminado.\n15. **Transparência:** relatório **semestral**, em português, só para quem tem **mais de 1 milhão** de usuários menores registrados com conexão no Brasil.\n\n## Revisão rápida\n\n- ECA Digital = Lei 15.211/2025, vigor 17/03/2026, ANPD (agência reguladora desde a Lei 15.352/2026) fiscaliza e regulamenta, sem vigilância massiva.\n- Alcança direcionado **ou** acesso provável, inclusive estrangeiro (representante legal no Brasil).\n- Melhor interesse + proteção integral/prioritária; responsabilidade compartilhada família–sociedade–Estado–plataformas.\n- By design/by default: prevenir riscos do art. 6º, configuração mais protetiva, anti uso compulsivo, classificação indicativa.\n- 18+: verificação confiável a cada acesso, sem autodeclaração; lojas/SO aferem e enviam sinal de idade minimizado; dado só para verificar idade.\n- Supervisão parental acessível, em português, padrão máximo, sem dark patterns; monitoramento informado ao menor.\n- Publicidade: sem perfilamento/análise emocional/RA/RV direcionados; sem perfil comportamental (nem grupal); sem monetizar/impulsionar erotização; loot box vedada.\n- Redes sociais: conta até 16 vinculada ao responsável; suspensão por indício com apelação.\n- Violação grave: remover + comunicar autoridades; retirada do art. 29 sem ordem judicial, com notificação identificada e contraditório do autor.\n- LGPD art. 14: melhor interesse; criança = consentimento específico e em destaque de ao menos um dos pais; exceções estreitas; esforços razoáveis de verificação; informação acessível.\n- Sanções: advertência (até 30 dias) e multa até 10% (ou R$ 10–1.000/usuário), teto R$ 50 milhões/infração — ANPD; suspensão/proibição — Judiciário, via bloqueio se necessário; multas ao Fundo Nacional por 5 anos.\n",
+  "secoes": [
+    {
+      "titulo": "Fundamentos, âmbito de aplicação e direitos",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "O ECA Digital é a Lei nº 15.211, de 17 de setembro de 2025, e entrou em vigor em 17 de março de 2026.",
+          "resposta": "C",
+          "comentario": "Lei nº 15.211/2025; vigência fixada em 17/03/2026 pelo art. 41-A, incluído pela Lei nº 15.352/2026."
+        },
+        {
+          "n": 2,
+          "texto": "O ECA Digital revogou o Estatuto da Criança e do Adolescente de 1990, substituindo-o integralmente no ordenamento.",
+          "resposta": "E",
+          "comentario": "É lei própria e complementar: remete ao ECA (Lei nº 8.069/1990) e à LGPD, sem revogá-los."
+        },
+        {
+          "n": 3,
+          "texto": "A lei aplica-se a produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes no País ou de acesso provável por eles, independentemente do local de desenvolvimento, oferta ou operação.",
+          "resposta": "C",
+          "comentario": "É o âmbito do art. 1º, inclusive para fornecedor estrangeiro."
+        },
+        {
+          "n": 4,
+          "texto": "Serviço estrangeiro sem sede no Brasil está fora do alcance do ECA Digital, ainda que amplamente usado por adolescentes brasileiros.",
+          "resposta": "E",
+          "comentario": "O art. 1º alcança independentemente da localização, e o art. 40 exige representante legal no País."
+        },
+        {
+          "n": 5,
+          "texto": "Considera-se acesso provável apenas a situação em que o produto foi expressamente projetado para crianças, excluído o risco à privacidade ou ao desenvolvimento.",
+          "resposta": "E",
+          "comentario": "O art. 1º, parágrafo único, inclui atratividade, facilidade de acesso e significativo risco biopsicossocial."
+        },
+        {
+          "n": 6,
+          "texto": "Para que haja acesso provável, é indispensável que o fornecedor declare expressamente que seu serviço se destina a crianças e adolescentes.",
+          "resposta": "E",
+          "comentario": "O critério é objetivo (atratividade, facilidade, risco); a autodeclaração do fornecedor não afasta a lei."
+        },
+        {
+          "n": 7,
+          "texto": "Protocolos e padrões técnicos abertos e comuns que permitem a interconexão das redes, por serem funcionalidades essenciais da internet, não são considerados produtos ou serviços de tecnologia da informação para fins da lei.",
+          "resposta": "C",
+          "comentario": "Exceção expressa do art. 2º, § 2º."
+        },
+        {
+          "n": 8,
+          "texto": "Os conceitos de criança e adolescente no ECA Digital são os do art. 2º do ECA: criança até 12 anos incompletos e adolescente entre 12 e 18 anos.",
+          "resposta": "C",
+          "comentario": "Remissão do art. 2º, § 1º, ao ECA; internet/aplicações/terminal remetem ao Marco Civil."
+        },
+        {
+          "n": 9,
+          "texto": "Adolescente, para o ECA e para o ECA Digital, é a pessoa entre 12 e 21 anos de idade.",
+          "resposta": "E",
+          "comentario": "Adolescente é a pessoa entre 12 e 18 anos (ECA, art. 2º)."
+        },
+        {
+          "n": 10,
+          "texto": "Os produtos e serviços alcançados devem garantir proteção prioritária, ter o melhor interesse da criança e do adolescente como parâmetro e assegurar nível elevado de privacidade, proteção de dados e segurança.",
+          "resposta": "C",
+          "comentario": "Art. 3º, nos termos do ECA e da LGPD."
+        },
+        {
+          "n": 11,
+          "texto": "A criança e o adolescente não têm direito a acompanhamento dos pais quanto ao uso da internet, pois a lei atribui essa função exclusivamente às plataformas.",
+          "resposta": "E",
+          "comentario": "Art. 3º, parágrafo único: direito a educação/orientação/acompanhamento e cuidado ativo e contínuo dos pais."
+        },
+        {
+          "n": 12,
+          "texto": "A proteção no ambiente digital é dever exclusivo das plataformas, afastada qualquer responsabilidade da família, da sociedade e do Estado.",
+          "resposta": "E",
+          "comentario": "A responsabilidade é compartilhada; a lei não exclui família, sociedade, Estado nem autoridades."
+        },
+        {
+          "n": 13,
+          "texto": "Entre os fundamentos do uso de produtos e serviços por crianças e adolescentes estão a proteção integral, a prevalência absoluta de seus interesses e a condição peculiar de pessoa em desenvolvimento biopsicossocial.",
+          "resposta": "C",
+          "comentario": "Art. 4º, I a III, ao lado de autonomia progressiva, educação digital e outros."
+        },
+        {
+          "n": 14,
+          "texto": "O respeito à autonomia e ao desenvolvimento progressivo do indivíduo é incompatível com o ECA Digital, que adota modelo de proibição total do acesso de menores à internet.",
+          "resposta": "E",
+          "comentario": "Autonomia e desenvolvimento progressivo são fundamentos expressos (art. 4º, V); não há proibição geral de acesso."
+        },
+        {
+          "n": 15,
+          "texto": "O melhor interesse, na lei, expressa-se também pela proteção da privacidade, da segurança, da saúde mental e física, do acesso à informação, da participação na sociedade e do acesso significativo às tecnologias digitais.",
+          "resposta": "C",
+          "comentario": "Art. 5º, § 2º: proteção não se reduz à exclusão digital."
+        }
+      ]
+    },
+    {
+      "titulo": "Deveres das plataformas, privacidade por padrão e supervisão parental",
+      "questoes": [
+        {
+          "n": 16,
+          "texto": "Os fornecedores devem observar deveres de prevenção, proteção, informação e segurança, em conformidade com o CDC e com o ECA e com a proteção integral, especial e prioritária.",
+          "resposta": "C",
+          "comentario": "Art. 5º, caput."
+        },
+        {
+          "n": 17,
+          "texto": "Desde a concepção, o fornecedor só deve prevenir riscos após a primeira denúncia de usuário, não havendo dever preventivo inicial.",
+          "resposta": "E",
+          "comentario": "Art. 6º impõe medidas razoáveis desde a concepção e ao longo da operação."
+        },
+        {
+          "n": 18,
+          "texto": "O dever de prevenção do art. 6º restringe-se a conteúdo pornográfico, não alcançando apostas, tabaco, álcool ou práticas publicitárias predatórias.",
+          "resposta": "E",
+          "comentario": "O art. 6º inclui jogos de azar/apostas, tabaco, álcool, narcóticos, publicidade predatória e danos à saúde."
+        },
+        {
+          "n": 19,
+          "texto": "Configurações de privacidade e proteção de dados devem vir, por padrão, no modelo mais protetivo disponível, desde a concepção do produto ou serviço.",
+          "resposta": "C",
+          "comentario": "Privacy by default do art. 7º, consideradas autonomia e desenvolvimento progressivo."
+        },
+        {
+          "n": 20,
+          "texto": "É lícito ao fornecedor entregar a conta de adolescente com privacidade mínima por padrão, desde que exista, em menu oculto, a opção de elevar a proteção.",
+          "resposta": "E",
+          "comentario": "O padrão deve ser o mais protetivo (art. 7º), com informações claras para eventual escolha menos protetiva."
+        },
+        {
+          "n": 21,
+          "texto": "Informar a faixa etária indicada no momento do acesso é dever apenas de lojas de aplicativos, nunca do fornecedor do serviço.",
+          "resposta": "E",
+          "comentario": "Art. 8º, V, impõe ao fornecedor informar extensivamente a faixa etária no acesso."
+        },
+        {
+          "n": 22,
+          "texto": "Informar a faixa etária indicada para o produto ou serviço no momento do acesso é facultativo ao fornecedor.",
+          "resposta": "E",
+          "comentario": "O art. 8º, V, impõe informar extensivamente todos os usuários no momento do acesso."
+        },
+        {
+          "n": 23,
+          "texto": "Informações sobre riscos e medidas de segurança devem ser disponibilizadas a pais, responsáveis, crianças e adolescentes com acesso independente da aquisição do produto.",
+          "resposta": "C",
+          "comentario": "Art. 16, em conformidade com o art. 14 da LGPD."
+        },
+        {
+          "n": 24,
+          "texto": "Ferramentas de supervisão parental podem ser ocultas e de difícil uso, desde que existam tecnicamente no produto.",
+          "resposta": "E",
+          "comentario": "Art. 17 exige ferramentas acessíveis e fáceis, informações acessíveis e aviso claro de vigência."
+        },
+        {
+          "n": 25,
+          "texto": "Ferramentas de supervisão parental devem ser acessíveis e fáceis de usar, com informações em local de fácil acesso, aviso claro quando estiverem em vigor e funcionalidades para limitar e monitorar o tempo de uso.",
+          "resposta": "C",
+          "comentario": "Art. 17, I a IV."
+        },
+        {
+          "n": 26,
+          "texto": "Submeter previamente o mecanismo de supervisão parental à autoridade é pré-requisito para o fornecedor poder utilizá-lo ou ofertar o produto ao público.",
+          "resposta": "E",
+          "comentario": "A submissão é facultativa e não é pré-requisito (art. 17, § 3º)."
+        },
+        {
+          "n": 27,
+          "texto": "As configurações-padrão da supervisão parental devem adotar o mais alto nível de proteção, assegurados, entre outros, restrição de comunicação por usuários não autorizados e controle sobre recomendação personalizada, inclusive com opção de desativação.",
+          "resposta": "C",
+          "comentario": "Art. 17, § 4º, I e V, entre outras salvaguardas mínimas."
+        },
+        {
+          "n": 28,
+          "texto": "Recursos que estendam artificialmente o uso, como reprodução automática, recompensas por tempo de uso e notificações, devem ser maximizados por padrão para adolescentes.",
+          "resposta": "E",
+          "comentario": "O padrão deve limitar tais recursos, que podem resultar em uso excessivo (art. 17, § 4º, II)."
+        },
+        {
+          "n": 29,
+          "texto": "As ferramentas de supervisão devem permitir aos pais restringir compras e transações financeiras, identificar perfis de adultos que se comunicam com a criança ou adolescente e acessar métricas consolidadas de tempo de uso.",
+          "resposta": "C",
+          "comentario": "Art. 18, II a IV; também gerenciar conta/privacidade e controles em português."
+        },
+        {
+          "n": 30,
+          "texto": "As ferramentas de supervisão não precisam permitir restringir compras nem identificar adultos que se comunicam com a criança.",
+          "resposta": "E",
+          "comentario": "Art. 18, II e III, exige exatamente essas possibilidades."
+        },
+        {
+          "n": 31,
+          "texto": "Produto de monitoramento infantil deve garantir inviolabilidade de imagens, sons e informações e informar a criança ou adolescente, em linguagem apropriada, sobre a realização do monitoramento.",
+          "resposta": "C",
+          "comentario": "Art. 19, caput e § 1º; monitoramento oculto contraria a lei."
+        },
+        {
+          "n": 32,
+          "texto": "O cumprimento das obrigações de aferição de idade por um agente da cadeia digital exime os demais agentes de suas responsabilidades legais.",
+          "resposta": "E",
+          "comentario": "Art. 15: todos garantem solidariamente a proteção integral."
+        },
+        {
+          "n": 33,
+          "texto": "Produto de monitoramento infantil deve operar de forma oculta, sendo vedado informar a criança ou adolescente sobre o monitoramento.",
+          "resposta": "E",
+          "comentario": "Art. 19, § 1º, exige informar o monitorado em linguagem apropriada."
+        },
+        {
+          "n": 34,
+          "texto": "Serviço com controle editorial está automaticamente dispensado de todas as obrigações do ECA Digital, sem qualquer condição.",
+          "resposta": "E",
+          "comentario": "A dispensa do art. 39, § 1º, é condicionada e restrita aos artigos ali referidos."
+        },
+        {
+          "n": 35,
+          "texto": "Embalagens de equipamentos eletrônicos de uso pessoal com acesso à internet, fabricados no Brasil ou importados, devem conter adesivo em português alertando pais e responsáveis sobre a proteção contra sítios com conteúdo impróprio ou inadequado.",
+          "resposta": "C",
+          "comentario": "Art. 38, nos termos de regulamentação."
+        }
+      ]
+    },
+    {
+      "titulo": "Verificação e aferição de idade",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "Fornecedor que disponibiliza conteúdo, produto ou serviço impróprio, inadequado ou proibido para menores de 18 anos deve adotar medidas eficazes para impedir o acesso por crianças e adolescentes.",
+          "resposta": "C",
+          "comentario": "Art. 9º, caput."
+        },
+        {
+          "n": 37,
+          "texto": "Para conteúdo proibido a menores de 18 anos, basta a autodeclaração do usuário de que já completou essa idade.",
+          "resposta": "E",
+          "comentario": "O art. 9º, § 1º, exige mecanismos confiáveis de verificação e veda a autodeclaração."
+        },
+        {
+          "n": 38,
+          "texto": "Lojas de aplicativos e sistemas operacionais estão dispensados de aferir idade ou faixa etária dos usuários.",
+          "resposta": "E",
+          "comentario": "Art. 12, I, impõe medidas proporcionais, auditáveis e tecnicamente seguras de aferição."
+        },
+        {
+          "n": 39,
+          "texto": "Provedor que disponibiliza conteúdo pornográfico deve impedir a criação de contas ou perfis por crianças e adolescentes em seus serviços.",
+          "resposta": "C",
+          "comentario": "Art. 9º, § 3º."
+        },
+        {
+          "n": 40,
+          "texto": "Os mecanismos de aferição de idade devem proporcionar experiências adequadas à idade, respeitadas a autonomia progressiva e a diversidade de contextos socioeconômicos brasileiros.",
+          "resposta": "C",
+          "comentario": "Art. 10."
+        },
+        {
+          "n": 41,
+          "texto": "O poder público pode atuar como regulador, certificador ou promotor de soluções técnicas de verificação de idade, observados legalidade, privacidade e direitos fundamentais, com participação social.",
+          "resposta": "C",
+          "comentario": "Art. 11 e parágrafo único; não é solução estatal única imposta."
+        },
+        {
+          "n": 42,
+          "texto": "Lojas de aplicações e sistemas operacionais devem tomar medidas proporcionais, auditáveis e tecnicamente seguras para aferir idade ou faixa etária, observados os princípios do art. 6º da LGPD.",
+          "resposta": "C",
+          "comentario": "Art. 12, I."
+        },
+        {
+          "n": 43,
+          "texto": "O sinal de idade fornecido por loja de aplicativos ou sistema operacional, via API segura, pode ser compartilhado de forma contínua, automatizada e irrestrita com qualquer provedor.",
+          "resposta": "E",
+          "comentario": "Vale a minimização: vedado compartilhamento contínuo, automatizado e irrestrito (art. 12, § 1º)."
+        },
+        {
+          "n": 44,
+          "texto": "A aferição de idade autoriza a coleta indiscriminada de identidade civil completa para qualquer finalidade comercial.",
+          "resposta": "E",
+          "comentario": "Valem proporcionalidade, minimização e finalidade exclusiva dos dados de verificação (arts. 12 e 13)."
+        },
+        {
+          "n": 45,
+          "texto": "Dados coletados para verificação de idade podem ser reutilizados para perfilamento publicitário, desde que anonimizados pelo fornecedor.",
+          "resposta": "E",
+          "comentario": "Art. 13: uso unicamente para verificação de idade, vedado outro propósito."
+        },
+        {
+          "n": 46,
+          "texto": "Se a loja de aplicativos já aferiu a idade, o fornecedor da aplicação fica dispensado de implementar mecanismos próprios para impedir acesso indevido a conteúdo inadequado.",
+          "resposta": "E",
+          "comentario": "Art. 14, parágrafo único: dever próprio independentemente de lojas e sistemas operacionais."
+        },
+        {
+          "n": 47,
+          "texto": "Análise emocional e realidade virtual são técnicas expressamente permitidas para direcionar publicidade a adolescentes.",
+          "resposta": "E",
+          "comentario": "Art. 22 veda perfilamento, análise emocional, RA, realidade estendida e virtual para esse fim."
+        },
+        {
+          "n": 48,
+          "texto": "Situação hipotética: plataforma verifica a idade de forma confiável e usa o documento coletado também para recomendar anúncios. O segundo uso é compatível com a lei.",
+          "resposta": "E",
+          "comentario": "Dados de verificação têm finalidade exclusiva (art. 13); publicidade por perfilamento é vedada."
+        },
+        {
+          "n": 49,
+          "texto": "A aferição de idade, na lógica da lei, deve ser proporcional e orientada à idade ou faixa etária, com minimização de dados, e não à coleta indiscriminada de identidade para qualquer finalidade.",
+          "resposta": "C",
+          "comentario": "Proporcionalidade, sinal de idade e minimização (arts. 12 e 13) e princípios da LGPD."
+        },
+        {
+          "n": 50,
+          "texto": "A regulamentação da verificação de idade pode impor vigilância massiva, genérica e indiscriminada de todos os usuários da internet.",
+          "resposta": "E",
+          "comentario": "Arts. 34, § 1º, e 37, parágrafo único, vedam vigilância massiva/genérica/indiscriminada."
+        }
+      ]
+    },
+    {
+      "titulo": "Publicidade, jogos e monetização",
+      "questoes": [
+        {
+          "n": 51,
+          "texto": "É vedada a utilização de técnicas de perfilamento para direcionamento de publicidade comercial a crianças e adolescentes.",
+          "resposta": "C",
+          "comentario": "Art. 22."
+        },
+        {
+          "n": 52,
+          "texto": "Análise emocional, realidade aumentada, realidade estendida e realidade virtual podem ser empregadas para direcionar publicidade comercial a adolescentes.",
+          "resposta": "E",
+          "comentario": "O art. 22 veda também essas técnicas para esse fim."
+        },
+        {
+          "n": 53,
+          "texto": "Monetizar conteúdo que retrate adolescente de forma sexualmente sugestiva é permitido se houver impulsionamento pago.",
+          "resposta": "E",
+          "comentario": "Art. 23 veda monetização e impulsionamento desse tipo de conteúdo."
+        },
+        {
+          "n": 54,
+          "texto": "Perfis formados apenas com dados grupais e coletivos podem ser usados para direcionar publicidade comercial a crianças e adolescentes.",
+          "resposta": "E",
+          "comentario": "O art. 26 veda inclusive o uso de dados grupais e coletivos para esse fim."
+        },
+        {
+          "n": 55,
+          "texto": "São vedados a monetização e o impulsionamento de conteúdos que retratem crianças e adolescentes de forma erotizada ou sexualmente sugestiva ou em contexto próprio do universo sexual adulto.",
+          "resposta": "C",
+          "comentario": "Art. 23."
+        },
+        {
+          "n": 56,
+          "texto": "Caixas de recompensa (loot boxes) são vedadas em jogos eletrônicos direcionados a crianças e adolescentes ou de acesso provável por eles, nos termos da classificação indicativa.",
+          "resposta": "C",
+          "comentario": "Art. 20."
+        },
+        {
+          "n": 57,
+          "texto": "Jogos com interação entre usuários estão dispensados de moderação e de proteção contra contatos prejudiciais.",
+          "resposta": "E",
+          "comentario": "Art. 21 exige salvaguardas de moderação, proteção contra contatos e atuação parental."
+        },
+        {
+          "n": 58,
+          "texto": "Caixa de recompensa é a funcionalidade que permite adquirir, mediante pagamento, itens virtuais consumíveis ou vantagens aleatórias sem conhecimento prévio do conteúdo ou garantia de utilidade.",
+          "resposta": "C",
+          "comentario": "Definição do art. 2º, IV."
+        },
+        {
+          "n": 59,
+          "texto": "Jogos com interação entre usuários por mensagens ou troca de conteúdos devem observar salvaguardas de moderação, proteção contra contatos prejudiciais e atuação parental, limitando por padrão as funcionalidades de interação.",
+          "resposta": "C",
+          "comentario": "Art. 21 e parágrafo único, com remissão à Lei nº 14.852/2024."
+        },
+        {
+          "n": 60,
+          "texto": "Pelo CDC, é abusiva a publicidade que se aproveite da deficiência de julgamento e experiência da criança.",
+          "resposta": "C",
+          "comentario": "CDC, art. 37, § 2º."
+        },
+        {
+          "n": 61,
+          "texto": "O ECA Digital revogou as regras do CDC sobre publicidade abusiva dirigida a crianças.",
+          "resposta": "E",
+          "comentario": "As leis coexistem; o art. 5º remete ao CDC e o art. 22 soma vedação específica."
+        },
+        {
+          "n": 62,
+          "texto": "Situação hipotética: aplicativo infantil exibe anúncio genérico, sem perfilamento nem direcionamento a partir de dados da criança. Só esse fato, isolado, configura a vedação do art. 22.",
+          "resposta": "E",
+          "comentario": "O art. 22 veda técnicas de perfilamento e afins para direcionar; não veda toda publicidade sem direcionamento."
+        },
+        {
+          "n": 63,
+          "texto": "Práticas publicitárias predatórias, injustas ou enganosas e outras que acarretem danos financeiros a crianças e adolescentes integram os riscos que o fornecedor deve prevenir desde a concepção.",
+          "resposta": "C",
+          "comentario": "Art. 6º, V."
+        },
+        {
+          "n": 64,
+          "texto": "Apostar é atividade cuja promoção a adolescentes o fornecedor pode facilitar, pois o art. 6º não menciona jogos de azar ou apostas.",
+          "resposta": "E",
+          "comentario": "Art. 6º, IV, inclui jogos de azar, apostas de quota fixa e loterias."
+        },
+        {
+          "n": 65,
+          "texto": "Impulsionamento é a ampliação artificial do alcance, da visibilidade ou da priorização de conteúdo mediante pagamento ou valor estimável em dinheiro.",
+          "resposta": "C",
+          "comentario": "Definição do art. 2º, XII; monetização é o inciso XI."
+        }
+      ]
+    },
+    {
+      "titulo": "Conteúdos nocivos, reporte, retirada e transparência",
+      "questoes": [
+        {
+          "n": 66,
+          "texto": "Fornecedores disponíveis no território nacional devem remover e comunicar conteúdos de aparente exploração, abuso sexual, sequestro e aliciamento detectados em seus produtos ou serviços às autoridades competentes.",
+          "resposta": "C",
+          "comentario": "Art. 27, na forma de regulamento, a autoridades nacionais e internacionais."
+        },
+        {
+          "n": 67,
+          "texto": "Diante de conteúdo de aparente abuso sexual infantil, o fornecedor deve aguardar ordem judicial antes de removê-lo e de comunicá-lo às autoridades.",
+          "resposta": "E",
+          "comentario": "O art. 27 impõe remover e comunicar; não condiciona a ordem judicial."
+        },
+        {
+          "n": 68,
+          "texto": "Os dados associados a relatório de conteúdo de exploração e abuso sexual devem ser retidos pelo prazo do art. 15 do Marco Civil da Internet, podendo o prazo ser superior mediante requerimento na forma legal.",
+          "resposta": "C",
+          "comentario": "Art. 27, §§ 2º e 3º; o prazo do Marco Civil para registros de acesso a aplicações é de 6 meses."
+        },
+        {
+          "n": 69,
+          "texto": "Fornecedores alcançados devem disponibilizar mecanismos de notificação de violações aos direitos de crianças e adolescentes e, quando for o caso, oficiar às autoridades competentes para investigação.",
+          "resposta": "C",
+          "comentario": "Art. 28 e parágrafo único."
+        },
+        {
+          "n": 70,
+          "texto": "Na retirada de conteúdo, o usuário que publicou não tem direito a notificação, fundamentação nem recurso.",
+          "resposta": "E",
+          "comentario": "Art. 30 assegura notificação, fundamentação, recurso acessível e prazos."
+        },
+        {
+          "n": 71,
+          "texto": "No procedimento de retirada do art. 29, a denúncia anônima é expressamente admitida e dispensa a identificação do conteúdo.",
+          "resposta": "E",
+          "comentario": "Exige identificação técnica específica do conteúdo e do autor, sob pena de nulidade; vedada denúncia anônima (§ 2º)."
+        },
+        {
+          "n": 72,
+          "texto": "Conteúdos jornalísticos e submetidos a controle editorial não estão sujeitos ao procedimento de retirada do art. 29.",
+          "resposta": "C",
+          "comentario": "Art. 29, § 4º: exceção ao procedimento, não imunidade geral."
+        },
+        {
+          "n": 73,
+          "texto": "Na retirada de conteúdo, o usuário que o publicou tem direito a notificação, motivo e fundamentação, informação sobre análise humana ou automatizada, recurso de fácil acesso e prazos procedimentais.",
+          "resposta": "C",
+          "comentario": "Contraditório do art. 30, I a V."
+        },
+        {
+          "n": 74,
+          "texto": "Provedores devem adotar mecanismos eficazes para identificar uso abusivo dos instrumentos de denúncia, coibindo sua utilização para censura, perseguição ou outras práticas ilícitas.",
+          "resposta": "C",
+          "comentario": "Art. 32; sanções e procedimentos no art. 33."
+        },
+        {
+          "n": 75,
+          "texto": "Suspensão temporária da conta, cancelamento em reincidência ou abuso grave e comunicação às autoridades são medidas possíveis contra uso abusivo de denúncias, observado o devido processo interno.",
+          "resposta": "C",
+          "comentario": "Art. 33, § 1º, I a III."
+        },
+        {
+          "n": 76,
+          "texto": "Provedor com mais de um milhão de usuários crianças e adolescentes registrados, com conexão no Brasil, deve elaborar relatórios semestrais de transparência em língua portuguesa e publicá-los em seu sítio eletrônico.",
+          "resposta": "C",
+          "comentario": "Art. 31: denúncias, moderação, contas infantis, riscos e outros itens."
+        },
+        {
+          "n": 77,
+          "texto": "O relatório de transparência do art. 31 é anual, em inglês, e exigido de qualquer provedor, independentemente do número de usuários menores.",
+          "resposta": "E",
+          "comentario": "É semestral, em português e só acima de 1 milhão de usuários nessa faixa etária."
+        },
+        {
+          "n": 78,
+          "texto": "Provedores devem viabilizar acesso gratuito a dados para pesquisas sobre impactos em direitos de crianças e adolescentes por instituições acadêmicas, científicas, tecnológicas, de inovação ou jornalísticas, conforme regulamento e vedado uso comercial.",
+          "resposta": "C",
+          "comentario": "Art. 31, parágrafo único, com finalidade, necessidade, segurança e confidencialidade."
+        },
+        {
+          "n": 79,
+          "texto": "Contas de adolescentes de até 16 anos em redes sociais não precisam estar vinculadas a responsável legal.",
+          "resposta": "E",
+          "comentario": "Art. 24 exige vinculação até 16 anos."
+        },
+        {
+          "n": 80,
+          "texto": "O ECA Digital proíbe que qualquer pessoa menor de 16 anos tenha conta em rede social, ainda que vinculada ao responsável legal.",
+          "resposta": "E",
+          "comentario": "A lei exige vinculação até 16 anos, não proibição geral de conta."
+        }
+      ]
+    },
+    {
+      "titulo": "Relação com o ECA e com a LGPD (art. 14)",
+      "questoes": [
+        {
+          "n": 81,
+          "texto": "Diante de fundados indícios de conta operada por criança ou adolescente em desconformidade com a idade mínima legal, a rede social deve suspender o acesso e assegurar procedimento célere e acessível de apelação pelo responsável legal.",
+          "resposta": "C",
+          "comentario": "Art. 24, § 4º."
+        },
+        {
+          "n": 82,
+          "texto": "Na ausência de conta do responsável legal, a rede social pode permitir a redução das configurações de supervisão parental para nível menor que o padrão legal.",
+          "resposta": "E",
+          "comentario": "O art. 24, § 5º, veda essa redução."
+        },
+        {
+          "n": 83,
+          "texto": "Pela LGPD, o tratamento de dados pessoais de crianças e adolescentes deve ser realizado em seu melhor interesse.",
+          "resposta": "C",
+          "comentario": "LGPD, art. 14, caput."
+        },
+        {
+          "n": 84,
+          "texto": "Pela LGPD, o tratamento de dados pessoais de crianças deve ocorrer com consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
+          "resposta": "C",
+          "comentario": "LGPD, art. 14, § 1º: basta um dos pais ou o responsável legal."
+        },
+        {
+          "n": 85,
+          "texto": "O consentimento específico e em destaque do art. 14, § 1º, da LGPD é exigido, nos mesmos termos, para crianças e para adolescentes, pois o parágrafo menciona ambos.",
+          "resposta": "E",
+          "comentario": "O § 1º menciona apenas crianças; o melhor interesse vale para ambos."
+        },
+        {
+          "n": 86,
+          "texto": "Dados de criança podem ser coletados sem o consentimento do § 1º quando necessários para contatar os pais ou responsável, utilizados uma única vez e sem armazenamento, ou para sua proteção, sem repasse a terceiro sem consentimento.",
+          "resposta": "C",
+          "comentario": "LGPD, art. 14, § 3º."
+        },
+        {
+          "n": 87,
+          "texto": "É permitido condicionar a participação de criança em jogo ou aplicação ao fornecimento de dados pessoais além dos estritamente necessários à atividade.",
+          "resposta": "E",
+          "comentario": "LGPD, art. 14, § 4º, veda esse condicionamento."
+        },
+        {
+          "n": 88,
+          "texto": "O controlador está dispensado de verificar se o consentimento foi dado pelo responsável pela criança.",
+          "resposta": "E",
+          "comentario": "LGPD, art. 14, § 5º, exige todos os esforços razoáveis de verificação."
+        },
+        {
+          "n": 89,
+          "texto": "Segundo o Enunciado CD/ANPD nº 1/2023, o tratamento de dados de crianças e adolescentes pode basear-se nas hipóteses dos arts. 7º e 11 da LGPD, observado o melhor interesse, não sendo o consentimento a única base legal.",
+          "resposta": "C",
+          "comentario": "Entendimento consolidado da ANPD sobre o art. 14 da LGPD."
+        },
+        {
+          "n": 90,
+          "texto": "Informações sobre tratamento de dados de crianças e adolescentes devem ser simples, claras e acessíveis, consideradas as características do usuário, com recursos audiovisuais quando adequado.",
+          "resposta": "C",
+          "comentario": "LGPD, art. 14, § 6º; tipos de dados e direitos devem ser públicos (§ 2º)."
+        }
+      ]
+    },
+    {
+      "titulo": "Governança, fiscalização e sanções",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "A autoridade administrativa autônoma de proteção dos direitos de crianças e adolescentes no ambiente digital fiscaliza o cumprimento da lei em todo o território nacional e pode editar normas complementares.",
+          "resposta": "C",
+          "comentario": "Arts. 2º, X, e 34."
+        },
+        {
+          "n": 92,
+          "texto": "A ANPD foi designada autoridade administrativa autônoma do ECA Digital pelo Decreto nº 12.622/2025 e foi transformada em agência reguladora pela Lei nº 15.352/2026.",
+          "resposta": "C",
+          "comentario": "Designação por decreto e natureza de agência reguladora vinculada ao MJSP."
+        },
+        {
+          "n": 93,
+          "texto": "Na fiscalização, a autoridade deve observar assimetrias regulatórias e adotar abordagem responsiva, com tratamento diferenciado e proporcional conforme natureza, risco e modelo de negócio.",
+          "resposta": "C",
+          "comentario": "Art. 34, § 2º."
+        },
+        {
+          "n": 94,
+          "texto": "As sanções do ECA Digital são advertência com prazo corretivo de até 30 dias, multa simples, suspensão temporária e proibição de exercício das atividades, sem prejuízo de outras sanções cíveis, criminais ou administrativas.",
+          "resposta": "C",
+          "comentario": "Art. 35, I a IV, com devido processo legal, ampla defesa e contraditório."
+        },
+        {
+          "n": 95,
+          "texto": "A multa simples pode chegar a até 10% do faturamento do grupo econômico no Brasil no último exercício ou, ausente faturamento, de R$ 10 a R$ 1.000 por usuário cadastrado, limitada a R$ 50 milhões por infração.",
+          "resposta": "C",
+          "comentario": "Art. 35, II."
+        },
+        {
+          "n": 96,
+          "texto": "A multa do ECA Digital é de até 2% do faturamento, como a da LGPD, limitada a R$ 10 milhões por infração.",
+          "resposta": "E",
+          "comentario": "ECA Digital: até 10% e teto de R$ 50 milhões por infração; 2% é o percentual da LGPD."
+        },
+        {
+          "n": 97,
+          "texto": "Advertência e multa são aplicadas pela autoridade administrativa, ao passo que suspensão temporária e proibição de atividades são aplicadas pelo Poder Judiciário.",
+          "resposta": "C",
+          "comentario": "Art. 35, § 5º."
+        },
+        {
+          "n": 98,
+          "texto": "A ANPD pode, por ato próprio e sem intervenção judicial, decretar a proibição definitiva das atividades de uma plataforma por violação ao ECA Digital.",
+          "resposta": "E",
+          "comentario": "Proibição e suspensão dependem do Poder Judiciário (art. 35, § 5º)."
+        },
+        {
+          "n": 99,
+          "texto": "No caso de empresa estrangeira, sua filial, sucursal, escritório ou estabelecimento no País responde solidariamente pelo pagamento da multa.",
+          "resposta": "C",
+          "comentario": "Art. 35, § 2º; representante legal no País é exigido pelo art. 40."
+        },
+        {
+          "n": 100,
+          "texto": "Os valores das multas são destinados, pelo prazo de cinco anos, ao Fundo Nacional para a Criança e o Adolescente, para políticas e projetos de proteção de crianças e adolescentes, e são atualizados anualmente pelo IPCA.",
+          "resposta": "C",
+          "comentario": "Art. 36-A e art. 35, § 4º."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Alterações feitas em 28/12/2026 (Javis/Muse, a pedido do Felipy)
+
+## 1. Correção de bug — campo Tempo do ciclo
+- `src/features/cycles/CyclesPage.tsx` (linha ~823): `step="0.5"` → `step="0.25"`, mantendo `min={0.25}`.
+- Causa: com `min={0.25}` + `step="0.5"`, a validação do navegador só aceitava 0,25/0,75/1,25/1,75/2,25…; valores redondos (2, 3, 4 — inclusive os padrões do formulário) eram rejeitados e nenhum ciclo podia ser salvo com 2h por matéria.
+- Outros campos de horas foram conferidos e estavam corretos.
+
+## 2. Integração do material ANPD (questões + resumos) ao Atlas
+Material de estudo para o concurso da ANPD (prova 18/04/2027): 18 matérias, resumo direcionado + 100 questões certo/errado estilo Cebraspe com gabarito comentado por matéria (1.800 no total), cronograma datado 28/12/2026–09/04/2027 (75 dias, 2 blocos de 2h/dia, 3 fases).
+
+### Arquivos novos
+- `public/anpd/` — 20 JSONs (~1,34 MB): 18 matérias (resumo markdown + questões com seção/texto/resposta/comentário), `indice.json`, `cronograma.json` (75 dias/150 blocos, faixa de questões por bloco). Carregados sob demanda via fetch com `import.meta.env.BASE_URL`; fora do bundle JS.
+- `src/features/anpd/anpdData.ts` — tipos, mapa explícito nome-da-matéria-no-Atlas → slug (18 matérias, sem depender de IDs internos), carregamento com cache, progresso em localStorage versionado (`atlas-anpd-progress-v1`), estatísticas/pontuação líquida Cebraspe (acertos − erros) e direcionamento (`blocoDaMateriaNoDia`, `proximaFaixaDaMateria`, `faixaAposSessao`).
+- `src/features/anpd/AnpdPage.tsx` — área "Questões ANPD" (rota `/anpd`): aba "Questões de hoje" (2 blocos do dia pelo cronograma, seletor de data), aba Matérias (progresso/líquida/próxima faixa), visão da matéria com abas Resumo/Questões, prática CERTO/ERRADO/Em branco com correção imediata + comentário, filtros (conteúdo do dia/todas/só erradas), limpar respostas, simulado misto de 40 itens nos blocos do Passo Estratégico.
+- `src/features/anpd/markdown.tsx` — renderizador de markdown enxuto próprio (nós React, sem HTML cru, sem dependência nova; o projeto não tinha lib de markdown).
+- `src/features/anpd/__tests__/anpdData.test.ts` — 6 testes da lógica de direcionamento/líquida.
+
+### Arquivos alterados (mínimo)
+- `src/app/App.tsx` — rota lazy `/anpd`.
+- `src/components/layout/AppShell.tsx` — item "Questões ANPD" no menu lateral (seção Estudos, ícone GraduationCap).
+- `src/features/timer/TimerPage.tsx` — ao finalizar sessão de matéria ANPD, banner "Questões do conteúdo de hoje" → `/anpd?materia=<slug>&aba=questoes`.
+- `src/features/studies/StudiesPage.tsx` — mesmo banner após registrar sessão manual + botão "Questões ANPD" na barra superior.
+- `vite.config.ts` — `json` no precache do PWA (material offline após atualizar o app).
+
+### Direcionamento por conteúdo do dia
+As questões já eram agrupadas por seção de conteúdo dentro de cada matéria. Cada ocorrência da matéria nas Fases 1–2 do cronograma avança nas seções/questões em ordem (peso Fase 1 : Fase 2 = 1 : 2, cortes alinhados a fim de seção quando possível); a união das faixas cobre 1–100 por matéria exatamente uma vez. Fase 3 = revisão priorizando erradas/em branco/não respondidas; Passo Estratégico = simulado misto. Ao finalizar uma sessão: faixa do dia se a matéria cai hoje; senão, próxima faixa não feita; esgotado o conteúdo novo, revisão.
+
+Exemplos: 28/12/2026 → LGPD itens 1–6 + Português 1–10; 22/02/2027 → LGPD 49–63 + Português 51–66; 22/03/2027 → revisão priorizando erradas.
+
+Ressalva: matérias frequentes têm faixas menores que ~20/bloco (LGPD/Segurança média 8,3; núcleo 11,1) e raras têm faixas grandes (25–50), consequência de cobrir as 100 sem repetir.
+
+### Decisões e limites
+- Dados estáticos no front + progresso local versionado; nenhuma tabela nova no Supabase, nenhuma migração, dados do usuário intactos.
+- Progresso de questões fica no navegador/aparelho (não sincroniza entre dispositivos como as sessões).
+
+### Validação feita
+- Dados conferidos: 18 × 100 = 1.800 questões (908 CERTO/892 ERRADO), gabarito/comentário em todas; 75 dias/150 blocos conferidos contra o cronograma; faixas sem sobreposição/lacuna.
+- Build completo numa cópia do projeto: `npm run build` passou (tsc + Vite + PWA), `npm test` 19/19 (13 pré-existentes + 6 novos).
+- Gravação na pasta APP TAREFAS conferida por listagem.
+
+## Publicação (pendente — fazer upload no GitHub)
+O site no ar é o GitHub Pages (`devfelipyaraujo/atlas-produtividade`, workflow `deploy-pages.yml` em push na `main`). Para publicar a correção + integração, na pasta APP TAREFAS:
+
+```bash
+git add -A
+git commit -m "Corrige campo Tempo do ciclo e integra questões/resumos ANPD com direcionamento por conteúdo do dia"
+git push origin main
+```
+
+Depois do deploy, recarregar o Atlas (PWA atualiza sozinho; fechar/reabrir a aba se preciso). Só então criar os 15 ciclos semanais na interface (um por semana do cronograma, 10 matérias × 2h, meta semanal 20h) — o formulário da Semana 1 ficou aberto e preenchido no Chrome do Felipy, mas pode ser refeito.

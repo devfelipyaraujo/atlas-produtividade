@@ -1,0 +1,644 @@
+{
+  "slug": "03-arquitetura-sistemas-operacionais",
+  "numero": 3,
+  "nomeMaterial": "Arquitetura e Sistemas Operacionais",
+  "nomeAtlas": "Arquitetura e Sistemas Operacionais",
+  "resumoMd": "# 03 — Arquitetura e Sistemas Operacionais — Resumo direcionado (Cebraspe)\n\n> Material original de estudo. Foco: conceitos que viram assertiva, comparações, inversões clássicas e ordens de grandeza. Leia procurando o **termo trocado**: em Cebraspe, o erro costuma estar em um adjetivo (“sempre”, “nunca”, “apenas”), numa função trocada ou numa relação invertida (maior/menor, mais rápido/mais lento).\n\n## 1. Fundamentos da computação\n\n### 1.1 Sistemas de numeração e representação\n\n| Sistema | Base | Dígitos | Uso típico |\n|---|---:|---|---|\n| Binário | 2 | 0, 1 | estado elétrico/lógico interno |\n| Octal | 8 | 0–7 | permissões Unix (ex.: 755) |\n| Decimal | 10 | 0–9 | uso humano |\n| Hexadecimal | 16 | 0–9, A–F (A=10 … F=15) | endereços, cores, dumps, MAC |\n\n- **Bit**: menor unidade (0/1). **Byte = 8 bits** → 2⁸ = **256 valores** (0–255 sem sinal).\n- Conversões que caem: `1010₂ = 10₁₀`; `1111₂ = 15₁₀ = F₁₆`; `255₁₀ = FF₁₆`; cada dígito hexadecimal = **4 bits** (nibble); cada dígito octal = **3 bits**.\n- Potências úteis: 2¹⁰ = 1.024 (≈1 K), 2²⁰ ≈ 1 M, 2³⁰ ≈ 1 G, 2⁴⁰ ≈ 1 T. Daí KiB/MiB/GiB (base 2) ≠ KB/MB/GB (base 10, usados por fabricantes de disco).\n- **Inteiros com sinal — complemento de dois** (padrão atual): faixa assimétrica. Em 8 bits: **−128 a +127**; em 32 bits: −2.147.483.648 a +2.147.483.647. O bit mais significativo indica sinal; somar/subtrair usa o mesmo circuito. Overflow ocorre ao ultrapassar a faixa (ex.: 127 + 1 em 8 bits “vira” −128).\n- **Ponto flutuante (IEEE 754)**: sinal + expoente + mantissa. `float` = 32 bits, `double` = 64 bits. Nem todo decimal é exato em binário (0,1 é dízima binária) → erros de arredondamento; por isso dinheiro costuma usar decimal fixo/inteiro em centavos. Valores especiais: ±infinito, NaN, zero com sinal.\n- **Caracteres**: ASCII original = **7 bits, 128 caracteres** (letras sem acento, dígitos, controles). Unicode atribui um *code point* a cada caractere; **UTF-8** codifica em **1 a 4 bytes**, é compatível com ASCII (os 128 primeiros são 1 byte idêntico) e domina a web. UTF-16 usa 2 ou 4 bytes. Pegadinha: Unicode ≠ UTF-8 (um é o repertório/mapa, o outro é a codificação).\n- **Endianness**: ordem dos bytes de uma palavra multibyte na memória. *Little-endian* (x86, ARM usual): byte menos significativo no menor endereço. *Big-endian*: o mais significativo primeiro (“ordem de rede” em protocolos). Só importa ao interpretar bytes crus/arquivos/rede.\n- **Lógica booleana**: AND, OR, NOT, XOR (ou exclusivo: 1 quando entradas diferem), NAND/NOR (universais: qualquer função pode ser feita só com NAND). Deslocamento à esquerda por 1 = multiplicar por 2 (sem overflow); à direita = dividir por 2 (inteiro).\n\n### 1.2 Compiladores, interpretadores e cadeia de tradução\n\n| Etapa/ferramenta | O que faz |\n|---|---|\n| Pré-processador | expande macros/includes (C/C++) |\n| Compilador | traduz código-fonte → código objeto/assembly, **antes** da execução; detecta muitos erros em tempo de compilação |\n| Montador (assembler) | assembly → código de máquina (objeto) |\n| Ligador (linker) | combina módulos objeto e bibliotecas, resolve referências externas → executável |\n| Carregador (loader) | carrega o executável na memória, ajusta endereços, inicia a execução |\n| Interpretador | lê e executa o programa **durante** a execução, instrução a instrução (ou via bytecode), sem gerar executável nativo persistente |\n| JIT (just-in-time) | compila trechos frequentes (“quentes”) para código nativo em tempo de execução (JVM, .NET, V8) |\n\n- **Bytecode** (Java/JVM, .NET IL): código intermediário portável executado por uma máquina virtual; a portabilidade é da VM, não do hardware. “Write once, run anywhere” depende de existir JVM na plataforma.\n- Compilado tende a executar mais rápido e detectar erros mais cedo; interpretado tende a facilitar portabilidade e depuração interativa. **Nenhum dos dois é “sempre” superior** — assertiva absoluta aqui costuma estar errada.\n- Linguagens de alto nível abstraem hardware, mas portabilidade total sem nenhum ajuste **não é garantida** (bibliotecas, SO, tamanhos de tipos, endianness).\n- Erro de **compilação** (sintaxe/tipo) ≠ erro de **execução** (divisão por zero, acesso inválido) ≠ erro de **lógica** (programa roda e entrega resultado errado).\n\n## 2. Arquitetura de computadores\n\n### 2.1 Processador (CPU)\n\n- Componentes: **ULA/ALU** (operações aritméticas/lógicas), **unidade de controle** (decodifica e coordena), **registradores** (armazenamento mais rápido, pouquíssimos), cache L1/L2(/L3), barramentos internos.\n- **Ciclo de instrução**: busca (fetch) → decodificação (decode) → execução (execute) → (acesso à memória) → escrita do resultado (write-back). O **PC** (program counter/CI) aponta a próxima instrução; o **IR** guarda a instrução atual; registradores de uso geral guardam operandos; flags registram zero, sinal, overflow, carry.\n- **Clock** (GHz) = ciclos por segundo; desempenho ≠ só clock: depende de IPC (instruções por ciclo), pipeline, cache, número de núcleos, memória. Comparar CPUs só por GHz é pegadinha clássica.\n- **Pipeline**: sobrepõe etapas de instruções diferentes → aumenta a **vazão** (throughput), **não** reduz proporcionalmente a **latência** de uma instrução isolada. Riscos (*hazards*): estrutural (disputa de recurso), de dados (dependência entre instruções), de controle (desvios/branches) → geram bolhas/stalls; previsão de desvio mitiga o de controle.\n- **Superscalar**: executa várias instruções por ciclo; **multicore**: vários núcleos físicos; **SMT/Hyper-Threading**: um núcleo apresenta contextos lógicos múltiplos compartilhando recursos — núcleo lógico ≠ núcleo físico.\n- **RISC × CISC**: RISC = instruções simples, formato regular, load/store (só load/store acessam memória), favorece pipeline (ARM, RISC-V). CISC = instruções complexas e de tamanho variável, mais modos de endereçamento (x86). Hoje a fronteira é borrada (x86 decodifica para micro-operações internas). Erro típico: “RISC não usa pipeline/cache” — falso.\n- **Von Neumann**: instruções e dados na **mesma** memória (gargalo de von Neumann: barramento compartilhado). **Harvard**: memórias/barramentos separados para instruções e dados (comum em microcontroladores e, na prática, caches L1 separadas I/D).\n- ISA (arquitetura do conjunto de instruções) é a interface visível ao software (x86-64, ARM64); microarquitetura é a implementação interna. Mesma ISA pode ter microarquiteturas muito diferentes.\n\n### 2.2 Hierarquia de memória e cache\n\nDa mais rápida/menor/cara para a mais lenta/maior/barata:\n\n**Registradores → Cache L1 → L2 → L3 → RAM (DRAM) → SSD → HDD → (rede/fita)**\n\n| Nível | Ordem de grandeza de latência | Capacidade típica | Volátil? |\n|---|---|---|---|\n| Registrador | ~1 ciclo (sub-ns) | dezenas de bytes | sim |\n| L1 | ~1–4 ciclos (~1 ns) | 32–64 KB por núcleo | sim (SRAM) |\n| L2 | ~10–20 ciclos | 256 KB–2 MB por núcleo | sim (SRAM) |\n| L3 | ~30–60 ciclos | vários MB, compartilhada | sim (SRAM) |\n| RAM | ~80–100 ns | GBs | sim (DRAM, precisa refresh) |\n| SSD NVMe | ~10–100 µs | centenas de GB–TB | não (flash) |\n| HDD | ~5–10 ms (busca + rotação) | TBs | não |\n\n- **Localidade temporal**: dado usado tende a ser reusado logo. **Localidade espacial**: endereços vizinhos tendem a ser usados (por isso a cache traz um **bloco/linha** inteiro, ex.: 64 bytes, não 1 byte).\n- **Hit** = achou na cache; **miss** = não achou e busca no nível inferior. Taxa de acerto alta é o que torna a hierarquia viável. Tempo médio = hit time + miss rate × miss penalty.\n- **Mapeamento**: direto (cada bloco só pode ir para **uma** linha → simples, mais conflitos), associativo por conjunto (n vias; meio-termo usual), totalmente associativo (qualquer linha → flexível, caro). Mais associatividade reduz miss de conflito, mas custa hardware/tempo.\n- **Políticas de escrita**: *write-through* = escreve na cache **e** na memória principal a cada escrita (simples, mais tráfego). *Write-back* = escreve só na cache e marca bloco como **sujo** (dirty); só grava na principal ao substituir/despejar o bloco (menos tráfego, principal pode estar desatualizada). *Write-allocate* × *no-write-allocate* tratam do miss de escrita.\n- Substituição na cache: LRU/aproximações, FIFO, aleatória. Em multicore, **coerência de cache** (protocolos tipo MESI) garante que núcleos não vejam valores velhos do mesmo endereço.\n- **RAM** é volátil (perde sem energia); **ROM/flash/SSD/HDD** são não voláteis. SRAM (cache) é mais rápida e cara que DRAM (RAM principal); DRAM precisa de refresh periódico.\n- **SSD**: sem partes móveis, acesso aleatório muito mais rápido que HDD, mas flash tem limite de ciclos de escrita (desgaste, mitigado por wear leveling/TRIM). **HDD**: pratos giratórios + cabeças; latência dominada por seek e rotação; ótimo custo/GB e leitura sequencial.\n\n### 2.3 Barramentos, E/S, interrupções e DMA\n\n- Barramento do sistema: **endereços** (para onde), **dados** (o quê), **controle** (leitura/escrita, clock, interrupção). Largura (bits) e frequência determinam a banda (ex.: 64 bits × frequência × transferências/ciclo).\n- E/S mapeada em memória × E/S por portas: no primeiro caso, registradores de dispositivo ocupam endereços do espaço de memória.\n- **Polling (consulta)**: CPU pergunta repetidamente se o dispositivo está pronto → simples, mas desperdiça ciclos. **Interrupção**: dispositivo avisa a CPU (IRQ); CPU salva contexto, executa a rotina de tratamento (ISR/driver) e retorna → libera a CPU para outro trabalho. Troca clássica de prova: inverter polling e interrupção.\n- **DMA (acesso direto à memória)**: controlador transfere blocos entre dispositivo e RAM **sem a CPU copiar byte a byte**; CPU só configura e é avisada no fim (interrupção). Essencial para disco/rede/vídeo.\n- Interfaces/ordens: USB, SATA, NVMe (sobre PCIe, muito mais rápido que SATA), PCIe (lanes seriais). Não decore taxas exatas; guarde a ordem: NVMe/PCIe > SATA SSD > HDD; USB 3.x > USB 2.0.\n- **Firmware/BIOS/UEFI**: inicializa hardware e carrega o bootloader; UEFI é o sucessor moderno do BIOS (GPT, Secure Boot). Boot: firmware → bootloader → kernel → init/systemd/serviços.\n\n## 3. Sistemas operacionais — estrutura, processos e threads\n\n### 3.1 O que o SO faz e como se organiza\n\n- SO é o software que gerencia hardware e oferece abstrações (processo, arquivo, socket) e proteção entre programas e usuários. Funções: gerência de CPU, memória, arquivos, E/S, proteção/segurança, interface (shell/GUI).\n- **Modo usuário × modo kernel (supervisor)**: código comum roda restrito; operações privilegiadas (E/S direta, mexer em tabelas de página, desabilitar interrupções) só no kernel. Aplicação pede serviço via **chamada de sistema (syscall)** — uma porta controlada, **não** acesso direto ao hardware. A troca usuário→kernel tem custo (por isso agrupar chamadas ajuda).\n- Estruturas:\n\n| Estrutura | Ideia | Exemplo/observação |\n|---|---|---|\n| Monolítico | serviços do SO no mesmo espaço do kernel; rápido, falha pode derrubar tudo | Linux (com módulos carregáveis) |\n| Microkernel | kernel mínimo (IPC, escalonamento básico, memória); drivers/serviços em espaço de usuário; mais isolamento, mais IPC | Minix, QNX, seL4 |\n| Híbrido | mistura pragmática | Windows NT, macOS (XNU) |\n| Em camadas | níveis hierárquicos, cada um usa o inferior | modelo didático |\n| Exokernel / unikernel | expõe hardware / SO compilado junto à aplicação | nichos, nuvem |\n\n- **Driver** traduz comandos genéricos do SO para o dispositivo específico; roda tipicamente em modo kernel (Linux/Windows) — driver defeituoso é causa clássica de tela azul/kernel panic.\n\n### 3.2 Processo × thread\n\n| Aspecto | Processo | Thread |\n|---|---|---|\n| Definição | programa em execução, com recursos próprios | fluxo de execução dentro do processo |\n| Espaço de endereçamento | próprio e isolado | **compartilhado** com as threads do processo (código, heap, arquivos abertos) |\n| Pilha/registradores/PC | próprios | **próprios por thread** |\n| Criação/troca de contexto | mais cara | mais barata |\n| Comunicação | IPC (pipe, socket, memória compartilhada) | variáveis compartilhadas (exige sincronização) |\n| Falha | tende a ficar contida | pode derrubar o processo inteiro |\n| Proteção | forte (MMU) | fraca entre threads do mesmo processo |\n\n- **PCB** (bloco de controle do processo): estado, PC/registradores salvos, informações de escalonamento, memória, arquivos abertos, PID/PPID, prioridade. É a “ficha” que permite pausar e retomar.\n- Estados clássicos: **novo → pronto → executando → (espera/bloqueado) → pronto → terminado**. Pronto = só falta CPU; bloqueado = espera evento/E/S (não adianta dar CPU). Confundir pronto com bloqueado é erro recorrente.\n- **Troca de contexto**: salvar estado do atual, carregar o do próximo; é overhead puro (não executa trabalho útil) — quantum pequeno demais = muito overhead; grande demais = resposta lenta.\n- Threads de **usuário** (biblioteca): troca rápida sem kernel, mas no modelo muitos-para-um um bloqueio de uma pode travar o processo todo e não há paralelismo real em vários núcleos. Threads de **kernel**: SO escalona cada uma (paralelismo real), troca mais cara. Modelos: muitos-para-um, um-para-um (Linux/Windows na prática), muitos-para-muitos.\n- Concorrência (várias tarefas progredindo, mesmo em 1 núcleo, por alternância) ≠ paralelismo (executando ao mesmo tempo em núcleos distintos). Programa concorrente pode não ser paralelo e vice-versa.\n\n### 3.3 Escalonamento de CPU\n\nCritérios: utilização da CPU, vazão, tempo de retorno (turnaround), tempo de espera, tempo de resposta. Não há algoritmo que otimize tudo ao mesmo tempo.\n\n| Algoritmo | Como escolhe | Preemptivo? | Ponto forte | Problema clássico |\n|---|---|---|---|---|\n| FCFS/FIFO | ordem de chegada | não | simples, justo na chegada | **efeito comboio**: processo longo segura curtos atrás |\n| SJF | menor tempo de CPU estimado | não (SRTF é a versão preemptiva) | minimiza espera média (se tempos conhecidos) | **starvation** dos longos; exige prever duração |\n| Round Robin | fila circular com **quantum** | sim | bom tempo de resposta, justo | quantum mal escolhido: overhead ou vira FCFS |\n| Prioridades | maior prioridade primeiro | pode ser | atende importância | starvation das baixas → **aging** (prioridade sobe com a espera) corrige |\n| Multinível / feedback | várias filas, processo muda de fila conforme comportamento | sim | adapta interativo × CPU-bound | complexidade, ajuste de parâmetros |\n| EDF (tempo real) | prazo (deadline) mais próximo | sim | bom para prazos dinâmicos | sobrecarga pode causar efeito dominó |\n| Rate Monotonic | período menor = maior prioridade fixa | sim | análise de escalonabilidade | nem sempre viável sob alta utilização |\n\n- **Preemptivo**: SO pode retirar a CPU à força (timer/interrupção). **Não preemptivo/cooperativo**: processo só sai ao terminar, bloquear ou ceder voluntariamente — um processo travado pode congelar o sistema.\n- Escalonadores por prazo: **longo prazo** (admissão: quais jobs entram), **médio prazo** (suspender/retomar, swap, controlar grau de multiprogramação), **curto prazo** (qual processo pronto ganha a CPU agora — o mais frequente). Trocar longo × curto é pegadinha pronta.\n- CPU-bound (usa muita CPU) × I/O-bound (espera muita E/S): escalonadores favorecem I/O-bound para manter dispositivos ocupados e dar resposta rápida.\n\n### 3.4 Sincronização, deadlock e problemas clássicos\n\n- **Condição de corrida (race condition)**: resultado depende da ordem/tempo de execução de fluxos concorrentes acessando dado compartilhado sem controle. **Região/seção crítica**: trecho que acessa o recurso compartilhado e exige exclusão mútua.\n- Requisitos de uma boa solução: exclusão mútua, progresso (quem não está na região não bloqueia quem quer entrar) e espera limitada (ninguém espera para sempre).\n- Ferramentas:\n\n| Mecanismo | Ideia | Detalhe que cai |\n|---|---|---|\n| Mutex | trava de exclusão mútua | em geral **só quem adquiriu libera** (propriedade) |\n| Semáforo contador | contador ≥ 0; wait/P decrementa (bloqueia se 0), signal/V incrementa | controla N recursos; semáforo **binário** só 0/1 |\n| Monitor | encapsula dados + procedimentos com exclusão automática + variáveis de condição (wait/signal) | sincronização estruturada, menos erro |\n| Spinlock | espera ocupada girando | útil em espera **curtíssima** em multicore; desperdiça CPU em espera longa |\n| Lock de leitura/escrita | vários leitores ou um escritor | políticas podem gerar starvation de escritor ou leitor |\n\n- **Deadlock (impasse)**: conjunto de processos bloqueados esperando recursos uns dos outros. Quatro condições de Coffman, **todas** necessárias: (1) exclusão mútua, (2) posse e espera (hold and wait), (3) não preempção do recurso, (4) espera circular. Quebrar qualquer uma previne. Estratégias: prevenção, evitação (algoritmo do banqueiro — exige conhecer demandas máximas), detecção e recuperação, ou ignorar (estratégia “avestruz”, comum em SOs de uso geral).\n- **Starvation (inanição)** ≠ deadlock: no starvation um processo espera indefinidamente enquanto outros progridem; no deadlock ninguém do conjunto progride. Assertiva que os trata como sinônimos está errada.\n- Problemas clássicos: **produtor–consumidor** (buffer limitado; semáforos de espaços vazios/cheios + mutex), **leitores–escritores** (múltiplos leitores simultâneos se nenhum escritor), **jantar dos filósofos** (deadlock/starvation por garfos), **barbeiro dorminhoco**. Em todos, a moral é: compartilhar sem sincronizar quebra; sincronizar mal trava.\n\n## 4. Gerência de memória e sistema de arquivos\n\n### 4.1 Memória virtual, paginação e segmentação\n\n- **Endereço lógico/virtual** (o que o processo enxerga) é traduzido para **endereço físico** (RAM) pela **MMU** com tabelas de páginas mantidas pelo SO. Cada processo tem seu espaço virtual isolado — é a base da proteção entre processos.\n- **Paginação**: espaço virtual dividido em **páginas de tamanho fixo** (ex.: 4 KB; páginas grandes de 2 MB/1 GB existem); RAM dividida em **quadros/frames** do mesmo tamanho. Sem fragmentação externa; há **fragmentação interna** (última página parcialmente usada). Tabela de páginas por processo; tabelas multinível economizam memória.\n- **Segmentação**: divisão em segmentos de **tamanho variável** com significado lógico (código, dados, pilha); endereço = segmento + deslocamento. Há **fragmentação externa**; facilita compartilhamento/proteção por segmento. Sistemas reais combinam ideias (paginação domina; x86-64 usa paginação com segmentação quase só formal).\n\n| Aspecto | Paginação | Segmentação |\n|---|---|---|\n| Tamanho do bloco | fixo (página/quadro) | variável (segmento) |\n| Fragmentação | interna | externa |\n| Visão do programador | invisível | visível (segmentos lógicos) |\n| Tradução | tabela de páginas | tabela de segmentos (base + limite) |\n\n- **TLB**: cache de traduções recentes página→quadro dentro da MMU; sem ela, cada acesso custaria acessos extras à tabela. TLB guarda **traduções**, não cópias das páginas de dados. Troca de processo pode exigir invalidar TLB (mitigado por ASID/PCID).\n- **Falta de página (page fault)**: página acessada não está residente (ou acesso inválido). Nem toda falta é erro: o SO pode carregar a página do disco (falta “válida”, base da memória virtual sob demanda) e retomar a instrução. Falta em endereço inválido/protegido → sinal/segfault.\n- **Memória virtual** permite espaço de endereçamento maior que a RAM, usando disco (swap/pagefile) como retaguarda; só as páginas em uso ficam residentes (**demand paging**). Copy-on-write: fork compartilha páginas até alguém escrever.\n- **Working set**: conjunto de páginas ativamente usadas num intervalo. Se a soma dos working sets excede a RAM → **thrashing**: o sistema passa o tempo paginando, utilização útil da CPU despenca. Remédio: reduzir multiprogramação, mais RAM, melhor localidade.\n- Substituição de páginas: **ótimo/Bélády** (remove a que será usada mais tarde; impossível na prática, serve de referência), **FIFO** (pode sofrer **anomalia de Bélády**: mais quadros → mais faltas), **LRU** (remove a menos recentemente usada; aproxima o ótimo, custo de implementação), relógio/segunda chance (aproximação barata do LRU), NRU, LFU. LRU e ótimo não sofrem anomalia de Bélády.\n- Alocação contígua de memória (partições fixas/variáveis) gera fragmentação externa; compactação resolve ao custo de mover processos. Swapping move processo inteiro; paginação move páginas — não confundir.\n\n### 4.2 Sistema de arquivos\n\n- Arquivo = coleção nomeada de dados + metadados (tamanho, datas, permissões, dono). Diretório é, ele mesmo, uma estrutura que mapeia nomes → arquivos (no Unix, nome fica no diretório; metadados e ponteiros ficam no **i-node**).\n- Alocação de blocos em disco:\n\n| Método | Como | Vantagem | Problema |\n|---|---|---|---|\n| Contígua | blocos consecutivos | acesso sequencial e aleatório rápidos | fragmentação externa; crescer é difícil |\n| Encadeada (lista ligada) | cada bloco aponta o próximo (FAT é variação com tabela) | sem fragmentação externa, cresce fácil | acesso aleatório lento; ponteiro ocupa espaço/risco |\n| Indexada | bloco de índice com ponteiros | acesso direto bom, cresce com índices multinível | bloco de índice é overhead (i-node usa diretos + indiretos) |\n\n- **Journaling** (ext4, NTFS): registra intenções num log antes de aplicar → após queda, recupera a consistência rapidamente, sem varrer o disco todo. Journaling protege a **estrutura/metadados** (e, conforme o modo, dados); **não é backup** e não recupera arquivo apagado pelo usuário.\n- Links: **hard link** = outro nome para o mesmo i-node (mesmo sistema de arquivos; apagar um nome não apaga os dados enquanto houver links); **soft/symbolic link** = arquivo que aponta para um caminho (pode “quebrar” se o alvo some; cruza sistemas de arquivos).\n- Permissões e ACLs controlam quem lê/escreve/executa; o SO verifica a cada abertura. Cache de arquivos na RAM (page cache) acelera leitura/escrita — “escrevi” nem sempre significa “já está no disco” (daí fsync e ejetar com segurança).\n\n## 5. Linux\n\n- **Linux é o kernel**; a distribuição (Debian, Ubuntu, Fedora, Arch…) junta kernel + ferramentas GNU + gerenciador de pacotes + ambiente. Dizer “o Linux” como SO completo é uso comum, mas tecnicamente a assertiva fina distingue kernel de distribuição.\n- Filosofia Unix: programas pequenos que fazem uma coisa bem, texto como interface, composição por pipes. “Tudo é arquivo” (dispositivos em `/dev`, informações do kernel em `/proc` e `/sys` — sistemas de arquivos virtuais).\n- Hierarquia (FHS): `/` raiz; `/etc` configurações do sistema; `/home` diretórios dos usuários; `/root` home do root; `/var` dados variáveis (logs em `/var/log`, spool); `/tmp` temporários; `/usr` programas/bibliotecas de usuário; `/bin` e `/sbin` executáveis essenciais (hoje muitas vezes links para `/usr/bin`); `/dev` dispositivos; `/proc` processos/kernel; `/boot` kernel/bootloader; `/mnt` e `/media` pontos de montagem.\n- **Permissões**: dono (u), grupo (g), outros (o) × ler (r=4), escrever (w=2), executar (x=1). `755 = rwxr-xr-x`; `644 = rw-r--r--`; `777` libera tudo para todos (risco). Em diretório: r = listar nomes, x = atravessar/acessar arquivos, w = criar/apagar entradas. Bits especiais: setuid/setgid (executa com privilégio do dono/grupo), sticky bit (em `/tmp`, só o dono apaga o próprio arquivo).\n- Comandos que viram assertiva: `chmod` altera permissões; `chown` altera dono/grupo; `ls -la` lista incluindo ocultos (nome começando com **ponto**); `cp/mv/rm/mkdir/rmdir/cat/less/grep/find/ps/top/kill/df/du/mount/tar/ssh/scp`; `sudo` executa como root (se autorizado); `man` abre o manual.\n- **Shell** (bash, zsh, sh) é o interpretador de comandos — não é o kernel nem sistema de arquivos. **Pipe** `|` liga a saída padrão de um comando à entrada do seguinte; `>` sobrescreve arquivo, `>>` anexa, `<` lê de arquivo, `2>` redireciona erros.\n- Processos: cada um tem **PID**; **PID 1** é o init (hoje geralmente **systemd**), ancestral dos demais e responsável por serviços. `fork()` cria processo filho (cópia com copy-on-write); `exec()` **substitui** a imagem do processo atual pelo novo programa (mesmo PID); `wait()` pai recolhe o filho; zumbi = filho terminou e pai ainda não recolheu; órfão é adotado pelo init.\n- Sinais: SIGTERM (terminar, pode ser tratado), SIGKILL (mata na hora, não pode ser ignorado/tratado), SIGINT (Ctrl+C), SIGHUP, SIGSTOP/SIGCONT.\n- **Root** = UID 0, privilégios administrativos plenos. Usuários comuns têm UID ≥ 1000 nas distros típicas. Arquivos de conta: `/etc/passwd` (usuários), `/etc/shadow` (hashes de senha, restrito), `/etc/group`.\n- Sistemas de arquivos: ext4 (padrão comum, journaling), XFS, Btrfs (snapshots, copy-on-write), tmpfs (em RAM). Gerenciadores de pacotes: apt/dpkg (Debian/Ubuntu), dnf/rpm (Fedora/RHEL), pacman (Arch). Serviços com systemd: `systemctl start/stop/enable/status`; logs com `journalctl`.\n- Rede/administração frequentes: `ip addr`, `ss`, `ping`, `curl`, `chmod`/`chown` trocados é o erro plantado favorito; outro é trocar `/etc` com `/home`.\n\n## 6. Windows\n\n- Família **Windows NT**: kernel híbrido (executivo + microkernel interno em sentido amplo), subsistemas de ambiente (Win32), HAL abstraindo hardware. Não é “sem kernel” nem microkernel puro com tudo em espaço de usuário.\n- **Registro (Registry)**: banco de dados hierárquico de configurações do sistema e de aplicações (chaves como HKEY_LOCAL_MACHINE, HKEY_CURRENT_USER). Não é uma pasta comum de arquivos de configuração soltos.\n- Sistemas de arquivos: **NTFS** (padrão: ACLs de permissão, journaling, compressão, criptografia EFS, arquivos e volumes grandes, links), **FAT32** (compatibilidade ampla, mas **arquivo máximo de 4 GB − 1 byte** e sem permissões NTFS), exFAT (mídias removíveis, sem o limite de 4 GB), ReFS (servidores, resiliência). Trocar o limite do FAT32 para o NTFS é pegadinha clássica.\n- **Serviços do Windows**: processos em segundo plano gerenciados pelo Service Control Manager (SCM); podem iniciar com o sistema, sem usuário logado. Não são atalhos da área de trabalho.\n- **DLL**: biblioteca de vínculo dinâmico compartilhada, carregada nos processos que a usam; economiza memória/disco e permite atualização central (e historicamente gerou o “DLL hell” de versões).\n- **UAC** (Controle de Conta de Usuário): pede confirmação/credencial para elevação a administrador; o usuário roda normalmente com token padrão e eleva só para a ação administrativa. Não concede admin permanente e silencioso a qualquer aplicativo.\n- Conceitos correlatos: processo/thread e handles; arquivo de paginação (pagefile.sys); Gerenciador de Tarefas; Prompt de Comando × **PowerShell** (shell orientado a objetos/.NET, cmdlets verbo-substantivo); Active Directory/GPO em ambientes corporativos; BitLocker (criptografia de volume); Windows Update; letras de unidade (C:) × pontos de montagem do Unix.\n- Executáveis e extensões: `.exe`, `.dll`, `.msi` (instalador), `.bat/.cmd`, `.ps1`. Segurança: permissões NTFS × permissões de compartilhamento (vale a mais restritiva na combinação, em regra).\n\n## 7. Virtualização e containers\n\n| Aspecto | Máquina virtual (VM) | Container |\n|---|---|---|\n| Isola o quê | hardware virtual completo | processos no mesmo kernel |\n| SO convidado | **sim, kernel próprio completo** | **não; compartilha o kernel do hospedeiro** |\n| Peso/tempo de subida | maior (GBs, segundos–minutos) | leve (MBs, milissegundos–segundos) |\n| Isolamento | forte (fronteira de hardware virtual) | mais fraco (kernel compartilhado) |\n| Portabilidade | imagem de VM | imagem em camadas, muito portável |\n| Exemplo | VMware, Hyper-V, KVM, VirtualBox | Docker, Podman, containerd |\n\n- **Hipervisor tipo 1** (bare-metal): roda direto sobre o hardware (ESXi, Hyper-V, KVM integrado ao Linux). **Tipo 2** (hospedado): roda como aplicação sobre um SO (VirtualBox, VMware Workstation). Trocar os tipos é o erro plantado.\n- Virtualização assistida por hardware (Intel VT-x/AMD-V, EPT/NPT para memória) reduz overhead; mesmo assim virtualizar **não elimina** todo overhead nem torna a VM “sempre mais rápida que o bare metal”.\n- No Linux, container = combinação de **namespaces** (isolam a *visão*: PID, rede, montagens, hostname, usuários, IPC) + **cgroups** (limitam/medem *recursos*: CPU, memória, E/S) + sistema de arquivos em camadas (overlay). Namespaces × cgroups trocados é pegadinha certa.\n- **Docker**: imagem = camadas somente leitura empilhadas; container = instância em execução com uma **camada gravável** por cima. Dockerfile descreve a construção; registro (registry) distribui imagens; volume persiste dados fora do ciclo de vida do container.\n- **Kubernetes**: orquestrador de containers — agenda **pods** (menor unidade, um ou mais containers) nos nós, mantém estado desejado, reinicia/escala réplicas, expõe serviços, faz rolling updates. Não é hipervisor nem substitui o runtime de container.\n- Nuvem: IaaS entrega VM/rede/armazenamento; PaaS entrega plataforma; SaaS entrega o software pronto. Serverless/FaaS abstrai até o servidor, cobrando por execução — ainda roda sobre servidores de alguém.\n\n## 8. Pegadinhas Cebraspe (inversões e absolutos)\n\n1. **“Sempre/nunca/apenas/todos”**: em arquitetura e SO quase nada é absoluto (compilado nem sempre mais rápido em todo cenário; virtualização nem sempre mais lenta a ponto de inviabilizar; cache nem sempre acerta).\n2. **Função trocada**: chmod × chown; fork × exec; linker × loader; namespaces × cgroups; escalonador de longo × curto prazo; barramento de dados × endereços; polling × interrupção.\n3. **Relação invertida**: registrador/cache/RAM/disco em velocidade e capacidade; L1 × L3; write-through × write-back; mapeamento direto × associativo; pipeline vazão × latência; VM × container quanto a kernel.\n4. **Sinônimos falsos**: starvation ≠ deadlock; concorrência ≠ paralelismo; Unicode ≠ UTF-8; Linux (kernel) ≠ distribuição; journaling ≠ backup; TLB (traduções) ≠ cache de dados; processo pronto ≠ bloqueado.\n5. **Número trocado**: byte = 8 bits/256 valores; ASCII = 128; FAT32 = 4 GB − 1; página típica = 4 KB; 755 = rwxr-xr-x; root = UID 0; PID 1 = init/systemd.\n6. **Causa e efeito invertidos**: mais quadros no FIFO pode aumentar faltas (Bélády); quantum menor pode piorar desempenho (overhead); mais multiprogramação pode causar thrashing.\n7. **Escopo exagerado**: “a cache elimina o acesso à RAM”, “DMA dispensa a CPU de tudo”, “UAC impede qualquer malware”, “container isola como VM” — o correto é “reduz”, “dispensa a cópia byte a byte”, “pede elevação”, “isola menos”.\n8. **Dois conceitos certos, ligação errada**: a assertiva junta duas verdades com “porque/logo/portanto” falso. Julgue a ligação, não só as metades.\n\n## 9. Revisão rápida (véspera)\n\n- Byte 8 bits/256; hex base 16 (A=10…F=15); complemento de dois 8 bits: −128 a 127; float pode não ser exato; UTF-8 variável 1–4 bytes e compatível com ASCII.\n- Compilador traduz antes; interpretador executa durante; linker combina objetos; loader carrega na memória; JIT compila o trecho quente em execução.\n- CPU: busca–decodifica–executa; pipeline ↑ vazão, não ↓ latência proporcional; hazards geram bolhas; RISC simples/load-store, CISC complexo/variável.\n- Hierarquia: registrador > L1 > L2 > L3 > RAM > SSD > HDD em velocidade; inverso em capacidade/custo por byte. Localidade temporal e espacial justificam a cache.\n- Write-through grava na principal sempre; write-back só ao despejar bloco sujo. Direto = uma linha possível; associativo total = qualquer linha.\n- DMA transfere sem a CPU copiar byte a byte; interrupção avisa; polling pergunta sem parar.\n- Syscall é a porta controlada ao kernel; monolítico = tudo no kernel; microkernel = mínimo no kernel, serviços em usuário.\n- Threads compartilham heap/código/arquivos e têm pilha/PC próprios; processos têm espaço isolado. Pronto ≠ bloqueado.\n- FCFS: comboio. SJF: ótima espera média, starvation. Round Robin: quantum e resposta. Prioridade sem aging: starvation. EDF: menor prazo. Preemptivo retira a CPU à força.\n- Deadlock: exclusão mútua + posse e espera + não preempção + espera circular. Starvation ≠ deadlock. Mutex tem dono; semáforo contador conta recursos; spinlock só para espera curtíssima.\n- Paginação: fixo, fragmentação interna. Segmentação: variável, fragmentação externa. TLB = traduções. Page fault nem sempre é erro. Thrashing = paginação demais, CPU útil de menos. FIFO tem anomalia de Bélády; LRU aproxima o ótimo.\n- Arquivos: contígua rápida e fragmenta; encadeada cresce fácil e acessa mal o aleatório; indexada dá acesso direto. i-node guarda metadados; nome fica no diretório. Journaling ≠ backup.\n- Linux: kernel ≠ distribuição; `/etc` config, `/home` usuários, `/var` logs/variáveis; 755 = rwxr-xr-x; chmod permissão, chown dono; fork cria, exec substitui; pipe liga saída→entrada; `>` sobrescreve, `>>` anexa; root UID 0; PID 1 init/systemd; oculto começa com ponto.\n- Windows: NT híbrido; Registro hierárquico; NTFS com ACL/journaling; FAT32 para em 4 GB − 1; serviço roda em segundo plano via SCM; DLL compartilhada; UAC pede elevação.\n- VM tem kernel convidado e isolamento forte; container compartilha o kernel, é leve e isola menos. Tipo 1 direto no hardware; tipo 2 sobre SO. Namespaces isolam visão; cgroups limitam recursos. Imagem Docker é somente leitura em camadas; container tem camada gravável. Kubernetes orquestra pods.\n",
+  "secoes": [
+    {
+      "titulo": "Fundamentos da computação",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "No sistema binário, de base 2, os únicos dígitos são 0 e 1, e cada posição representa uma potência de 2.",
+          "resposta": "C",
+          "comentario": "O binário é posicional de base 2, com dígitos 0 e 1 e pesos que são potências de 2."
+        },
+        {
+          "n": 2,
+          "texto": "O sistema hexadecimal tem base 8, e seus dígitos de A a F representam os valores de 10 a 15.",
+          "resposta": "E",
+          "comentario": "O erro é a base: o hexadecimal tem base 16 (base 8 é o octal); A–F valem de fato 10 a 15."
+        },
+        {
+          "n": 3,
+          "texto": "O número binário 1010 corresponde ao valor 10 no sistema decimal.",
+          "resposta": "C",
+          "comentario": "1010₂ = 8 + 0 + 2 + 0 = 10₁₀."
+        },
+        {
+          "n": 4,
+          "texto": "Um byte é formado por 16 bits e, por isso, pode representar 65.536 valores distintos.",
+          "resposta": "E",
+          "comentario": "Um byte tem 8 bits e representa 256 valores; 16 bits e 65.536 valores correspondem a 2 bytes."
+        },
+        {
+          "n": 5,
+          "texto": "Em complemento de dois com 8 bits, a faixa de inteiros representáveis vai de −128 a +127.",
+          "resposta": "C",
+          "comentario": "Em complemento de dois, a faixa é assimétrica: com 8 bits, de −128 a +127."
+        },
+        {
+          "n": 6,
+          "texto": "Todo número decimal com casas fracionárias, como 0,1, é representado de forma exata em ponto flutuante binário no padrão IEEE 754.",
+          "resposta": "E",
+          "comentario": "Nem todo decimal é exato em binário; 0,1 gera dízima binária e é armazenado com arredondamento no IEEE 754."
+        },
+        {
+          "n": 7,
+          "texto": "O código ASCII original utiliza 7 bits e define 128 caracteres.",
+          "resposta": "C",
+          "comentario": "O ASCII original usa 7 bits, totalizando 2⁷ = 128 caracteres."
+        },
+        {
+          "n": 8,
+          "texto": "Na codificação UTF-8, todos os caracteres ocupam obrigatoriamente 4 bytes.",
+          "resposta": "E",
+          "comentario": "O UTF-8 usa de 1 a 4 bytes por caractere, conforme o code point, e é compatível com o ASCII."
+        },
+        {
+          "n": 9,
+          "texto": "O compilador traduz o código-fonte para código objeto ou executável antes da execução do programa.",
+          "resposta": "C",
+          "comentario": "A compilação ocorre antes da execução e gera código objeto ou executável."
+        },
+        {
+          "n": 10,
+          "texto": "O interpretador sempre gera, antes de qualquer execução, um executável nativo persistente equivalente ao produzido por um compilador.",
+          "resposta": "E",
+          "comentario": "O interpretador executa o programa durante a interpretação, sem gerar necessariamente um executável nativo persistente prévio."
+        },
+        {
+          "n": 11,
+          "texto": "Na máquina virtual Java, o bytecode pode ser interpretado e trechos executados com frequência podem ser compilados para código nativo por um compilador JIT durante a execução.",
+          "resposta": "C",
+          "comentario": "A JVM interpreta o bytecode e o JIT compila os trechos frequentes para código nativo em tempo de execução."
+        },
+        {
+          "n": 12,
+          "texto": "O ligador (linker) é o componente responsável por executar o programa e escalonar seus processos na CPU.",
+          "resposta": "E",
+          "comentario": "O linker combina módulos objeto e bibliotecas resolvendo referências externas; executar e escalonar processos são funções do SO, não do ligador."
+        },
+        {
+          "n": 13,
+          "texto": "O carregador (loader) coloca o programa executável na memória e prepara o início de sua execução.",
+          "resposta": "C",
+          "comentario": "O loader carrega o executável na memória, ajusta o necessário e inicia sua execução."
+        },
+        {
+          "n": 14,
+          "texto": "Um programa escrito em linguagem de alto nível é sempre portável para qualquer plataforma, sem necessidade de qualquer ajuste ou recompilação.",
+          "resposta": "E",
+          "comentario": "Linguagem de alto nível facilita a portabilidade, mas diferenças de plataforma e bibliotecas podem exigir ajustes e recompilação."
+        },
+        {
+          "n": 15,
+          "texto": "A endianness define a ordem em que os bytes de uma palavra de vários bytes são armazenados na memória.",
+          "resposta": "C",
+          "comentario": "Endianness é exatamente a convenção de ordem dos bytes de valores multibyte na memória."
+        }
+      ]
+    },
+    {
+      "titulo": "Arquitetura de computadores",
+      "questoes": [
+        {
+          "n": 16,
+          "texto": "O ciclo básico de instrução da CPU envolve buscar a instrução, decodificá-la e executá-la.",
+          "resposta": "C",
+          "comentario": "Buscar, decodificar e executar formam o ciclo básico de instrução da CPU."
+        },
+        {
+          "n": 17,
+          "texto": "Os registradores da CPU têm capacidade muito maior e são mais lentos que a memória RAM.",
+          "resposta": "E",
+          "comentario": "É o inverso: registradores são os mais rápidos e têm capacidade mínima, muito menor que a da RAM."
+        },
+        {
+          "n": 18,
+          "texto": "A memória cache é eficaz porque os programas tendem a reutilizar dados recentes e a acessar endereços próximos aos já acessados, fenômenos conhecidos como localidade temporal e espacial.",
+          "resposta": "C",
+          "comentario": "Localidade temporal e espacial são os princípios que tornam a cache eficiente."
+        },
+        {
+          "n": 19,
+          "texto": "Em uma hierarquia típica, a cache L1 é maior e mais lenta que a cache L3.",
+          "resposta": "E",
+          "comentario": "A L1 é menor e mais rápida que a L3, que é maior e mais lenta, embora ainda bem mais rápida que a RAM."
+        },
+        {
+          "n": 20,
+          "texto": "Ocorre um acerto de cache (hit) quando o dado procurado é encontrado na cache, e uma falta (miss) quando é preciso buscá-lo em um nível inferior da hierarquia.",
+          "resposta": "C",
+          "comentario": "Hit é encontrar o dado na cache; miss é precisar buscá-lo no nível inferior."
+        },
+        {
+          "n": 21,
+          "texto": "Na política write-through, a memória principal só é atualizada quando um bloco modificado é substituído na cache.",
+          "resposta": "E",
+          "comentario": "Isso descreve o write-back; no write-through, a memória principal é atualizada a cada escrita na cache."
+        },
+        {
+          "n": 22,
+          "texto": "Na política write-back, escritas são feitas na cache e o bloco alterado, marcado como sujo, é gravado na memória principal ao ser despejado.",
+          "resposta": "C",
+          "comentario": "No write-back, só o bloco sujo é gravado na memória principal ao ser despejado da cache."
+        },
+        {
+          "n": 23,
+          "texto": "No mapeamento direto de cache, cada bloco da memória principal pode ser armazenado em qualquer linha da cache.",
+          "resposta": "E",
+          "comentario": "No mapeamento direto, cada bloco só pode ir para uma única linha determinada; ocupar qualquer linha é o mapeamento totalmente associativo."
+        },
+        {
+          "n": 24,
+          "texto": "No mapeamento totalmente associativo, um bloco da memória principal pode ocupar qualquer linha da cache.",
+          "resposta": "C",
+          "comentario": "No totalmente associativo, qualquer linha da cache pode receber o bloco."
+        },
+        {
+          "n": 25,
+          "texto": "O pipeline reduz proporcionalmente a latência de cada instrução isolada, sem produzir efeito sobre a vazão de instruções concluídas por unidade de tempo.",
+          "resposta": "E",
+          "comentario": "O pipeline aumenta a vazão de instruções concluídas; a latência de uma instrução isolada não cai proporcionalmente ao número de estágios."
+        },
+        {
+          "n": 26,
+          "texto": "Riscos estruturais, de dados e de controle podem obrigar o pipeline a inserir bolhas, reduzindo seu aproveitamento.",
+          "resposta": "C",
+          "comentario": "Hazards estruturais, de dados e de controle forçam bolhas e reduzem o ganho do pipeline."
+        },
+        {
+          "n": 27,
+          "texto": "Processadores RISC caracterizam-se por instruções complexas de tamanho variável e pela impossibilidade de uso de pipeline.",
+          "resposta": "E",
+          "comentario": "RISC usa instruções simples e de formato regular e é justamente favorável ao pipeline; instruções complexas variáveis são traço típico do CISC."
+        },
+        {
+          "n": 28,
+          "texto": "Na arquitetura de von Neumann, instruções e dados compartilham a mesma memória, enquanto na arquitetura Harvard eles ficam em memórias separadas.",
+          "resposta": "C",
+          "comentario": "Von Neumann compartilha a memória entre instruções e dados; Harvard usa memórias separadas."
+        },
+        {
+          "n": 29,
+          "texto": "Em um barramento de sistema, o barramento de dados transporta os endereços e o barramento de endereços transporta os dados.",
+          "resposta": "E",
+          "comentario": "Os papéis estão trocados: o barramento de endereços carrega endereços e o de dados carrega os dados."
+        },
+        {
+          "n": 30,
+          "texto": "Com DMA, um controlador transfere blocos de dados entre um dispositivo de entrada/saída e a memória sem que a CPU precise copiar cada byte.",
+          "resposta": "C",
+          "comentario": "O DMA transfere blocos entre dispositivo e memória sem a CPU copiar byte a byte, avisando-a ao final."
+        },
+        {
+          "n": 31,
+          "texto": "O mecanismo de interrupção exige que a CPU consulte continuamente o dispositivo para saber se ele terminou a operação.",
+          "resposta": "E",
+          "comentario": "Quem exige consulta contínua é o polling; na interrupção, o dispositivo avisa a CPU quando termina."
+        },
+        {
+          "n": 32,
+          "texto": "No polling, a CPU verifica repetidamente o estado do dispositivo, o que pode desperdiçar ciclos de processamento.",
+          "resposta": "C",
+          "comentario": "Polling é a verificação repetida do dispositivo pela CPU, com desperdício de ciclos."
+        },
+        {
+          "n": 33,
+          "texto": "Um SSD armazena dados em pratos giratórios lidos por cabeças móveis, como um disco rígido magnético.",
+          "resposta": "E",
+          "comentario": "Pratos giratórios e cabeças móveis são do HDD magnético; o SSD usa memória flash, sem partes móveis."
+        },
+        {
+          "n": 34,
+          "texto": "Na hierarquia de memória, registradores são mais rápidos e têm menor capacidade que a cache, que por sua vez é mais rápida e menor que a RAM, mais rápida que o armazenamento em disco.",
+          "resposta": "C",
+          "comentario": "A hierarquia vai dos registradores ao disco com velocidade decrescente e capacidade crescente."
+        },
+        {
+          "n": 35,
+          "texto": "A memória RAM é não volátil e mantém seu conteúdo sem energia, ao passo que a memória flash perde os dados ao ser desligada.",
+          "resposta": "E",
+          "comentario": "É o inverso: a RAM é volátil e perde o conteúdo sem energia; a flash é não volátil."
+        }
+      ]
+    },
+    {
+      "titulo": "Sistemas operacionais: estrutura, processos, threads, escalonamento e sincronização",
+      "questoes": [
+        {
+          "n": 36,
+          "texto": "Código em modo usuário não pode executar diretamente operações privilegiadas, reservadas ao modo kernel.",
+          "resposta": "C",
+          "comentario": "Operações privilegiadas só podem ser executadas em modo kernel; o modo usuário é restrito."
+        },
+        {
+          "n": 37,
+          "texto": "A chamada de sistema permite que uma aplicação acesse diretamente o hardware, dispensando qualquer intermediação do kernel.",
+          "resposta": "E",
+          "comentario": "A syscall é justamente a intermediação controlada do kernel; a aplicação não acessa o hardware diretamente."
+        },
+        {
+          "n": 38,
+          "texto": "Em um sistema operacional monolítico, os principais serviços do sistema executam no mesmo espaço de endereçamento do kernel.",
+          "resposta": "C",
+          "comentario": "No modelo monolítico, os serviços do SO compartilham o espaço de endereçamento do kernel."
+        },
+        {
+          "n": 39,
+          "texto": "Em um microkernel, todos os drivers e serviços do sistema operacional executam obrigatoriamente dentro do kernel, em modo privilegiado.",
+          "resposta": "E",
+          "comentario": "No microkernel, só o mínimo fica no kernel; drivers e serviços rodam em espaço de usuário."
+        },
+        {
+          "n": 40,
+          "texto": "Um processo é um programa em execução, dotado de recursos próprios, como espaço de endereçamento.",
+          "resposta": "C",
+          "comentario": "Processo é o programa em execução, com recursos e espaço de endereçamento próprios."
+        },
+        {
+          "n": 41,
+          "texto": "Threads de um mesmo processo possuem espaços de endereçamento totalmente isolados e não compartilham a área de heap.",
+          "resposta": "E",
+          "comentario": "Threads do mesmo processo compartilham código, heap e arquivos abertos; próprios são pilha, registradores e contador de programa."
+        },
+        {
+          "n": 42,
+          "texto": "A troca de contexto salva o estado do processo ou thread que sai da CPU e restaura o estado daquele que entra, gerando um custo de processamento.",
+          "resposta": "C",
+          "comentario": "Salvar e restaurar estado é o custo inevitável da troca de contexto."
+        },
+        {
+          "n": 43,
+          "texto": "O bloco de controle do processo (PCB) contém apenas o nome do processo, sem informações sobre estado, registradores ou escalonamento.",
+          "resposta": "E",
+          "comentario": "O PCB guarda estado, registradores, prioridade, informações de memória e de escalonamento, entre outros dados do processo."
+        },
+        {
+          "n": 44,
+          "texto": "No escalonamento FCFS, um processo longo à frente da fila pode atrasar vários processos curtos, no chamado efeito comboio.",
+          "resposta": "C",
+          "comentario": "Um processo longo no início da fila FCFS atrasa os curtos atrás dele: é o efeito comboio."
+        },
+        {
+          "n": 45,
+          "texto": "O escalonamento SJF, por escolher o menor tempo de CPU, impede qualquer possibilidade de starvation dos processos longos.",
+          "resposta": "E",
+          "comentario": "O SJF pode causar starvation dos processos longos, preteridos repetidamente pelos curtos."
+        },
+        {
+          "n": 46,
+          "texto": "O Round Robin distribui a CPU em fatias de tempo chamadas quantum, de forma preemptiva, favorecendo o tempo de resposta de sistemas interativos.",
+          "resposta": "C",
+          "comentario": "Round Robin é preemptivo por quantum e favorece o tempo de resposta interativo."
+        },
+        {
+          "n": 47,
+          "texto": "Em um escalonamento por prioridades sem envelhecimento (aging), processos de baixa prioridade têm garantia de nunca sofrer starvation.",
+          "resposta": "E",
+          "comentario": "Sem aging, processos de baixa prioridade podem esperar indefinidamente, ou seja, sofrer starvation."
+        },
+        {
+          "n": 48,
+          "texto": "No escalonamento EDF, típico de sistemas de tempo real, executa primeiro a tarefa cujo prazo de conclusão é o mais próximo.",
+          "resposta": "C",
+          "comentario": "No EDF, a tarefa com o prazo mais próximo é executada primeiro."
+        },
+        {
+          "n": 49,
+          "texto": "Em um sistema preemptivo, um processo só deixa a CPU quando termina, bloqueia ou cede voluntariamente o processador.",
+          "resposta": "E",
+          "comentario": "Isso descreve o sistema não preemptivo; no preemptivo, o SO pode retirar a CPU do processo à força."
+        },
+        {
+          "n": 50,
+          "texto": "As quatro condições necessárias ao deadlock são exclusão mútua, posse e espera, não preempção e espera circular.",
+          "resposta": "C",
+          "comentario": "Exclusão mútua, posse e espera, não preempção e espera circular são as quatro condições de Coffman para o deadlock."
+        },
+        {
+          "n": 51,
+          "texto": "Um semáforo contador só pode assumir os valores 0 e 1.",
+          "resposta": "E",
+          "comentario": "Quem só assume 0 e 1 é o semáforo binário; o semáforo contador assume valores inteiros não negativos, controlando vários recursos."
+        },
+        {
+          "n": 52,
+          "texto": "Um mutex garante exclusão mútua e, em geral, só pode ser liberado pela thread que o adquiriu, diferindo nesse aspecto de um semáforo.",
+          "resposta": "C",
+          "comentario": "O mutex tem propriedade: em geral, só a thread que o adquiriu pode liberá-lo, ao contrário do semáforo."
+        },
+        {
+          "n": 53,
+          "texto": "Um monitor expõe seus dados internos publicamente e dispensa qualquer mecanismo de sincronização entre as threads que o utilizam.",
+          "resposta": "E",
+          "comentario": "O monitor encapsula os dados e garante exclusão mútua automática, com variáveis de condição para sincronização."
+        },
+        {
+          "n": 54,
+          "texto": "Uma condição de corrida ocorre quando o resultado da execução depende da ordem em que fluxos concorrentes acessam um dado compartilhado sem controle adequado.",
+          "resposta": "C",
+          "comentario": "Condição de corrida é a dependência do resultado em relação à ordem de acesso concorrente sem controle."
+        },
+        {
+          "n": 55,
+          "texto": "No problema do produtor–consumidor com buffer limitado, a sincronização entre produtor e consumidor é desnecessária, pois o buffer impede por si só qualquer inconsistência.",
+          "resposta": "E",
+          "comentario": "O buffer limitado exige sincronização para não inserir em buffer cheio nem retirar de buffer vazio, tipicamente com semáforos e mutex."
+        },
+        {
+          "n": 56,
+          "texto": "No problema clássico dos leitores–escritores, vários leitores podem ler simultaneamente, desde que nenhum escritor esteja escrevendo.",
+          "resposta": "C",
+          "comentario": "Na solução clássica, múltiplos leitores coexistem se nenhum escritor estiver escrevendo."
+        },
+        {
+          "n": 57,
+          "texto": "O spinlock é sempre a melhor escolha para esperas longas, pois a thread que gira em espera ocupada não consome CPU.",
+          "resposta": "E",
+          "comentario": "A espera ocupada do spinlock consome CPU; ele só compensa em esperas curtíssimas, não em esperas longas."
+        },
+        {
+          "n": 58,
+          "texto": "Threads de nível de usuário são gerenciadas por uma biblioteca, e, no modelo muitos-para-um, o bloqueio de uma delas pode bloquear todo o processo.",
+          "resposta": "C",
+          "comentario": "Threads de usuário são geridas por biblioteca e, no muitos-para-um, um bloqueio pode travar todo o processo."
+        },
+        {
+          "n": 59,
+          "texto": "O escalonador de curto prazo decide quais jobs serão admitidos no sistema, enquanto o de longo prazo escolhe qual processo pronto receberá a CPU a seguir.",
+          "resposta": "E",
+          "comentario": "Os papéis estão trocados: o longo prazo trata da admissão de jobs e o curto prazo escolhe o processo pronto que ganhará a CPU."
+        },
+        {
+          "n": 60,
+          "texto": "Starvation e deadlock são sinônimos, pois em ambos todos os processos envolvidos estão bloqueados em espera circular.",
+          "resposta": "E",
+          "comentario": "Starvation é a espera indefinida de um processo enquanto outros progridem; deadlock é o bloqueio mútuo em espera circular. Não são sinônimos."
+        }
+      ]
+    },
+    {
+      "titulo": "Gerência de memória e sistema de arquivos",
+      "questoes": [
+        {
+          "n": 61,
+          "texto": "A MMU traduz endereços lógicos ou virtuais gerados pelo processo para endereços físicos da memória RAM.",
+          "resposta": "C",
+          "comentario": "A MMU faz a tradução de endereços virtuais para físicos usando as tabelas de páginas."
+        },
+        {
+          "n": 62,
+          "texto": "Na paginação, a memória é dividida em blocos de tamanhos variáveis chamados segmentos, o que gera predominantemente fragmentação externa.",
+          "resposta": "E",
+          "comentario": "Isso descreve a segmentação; na paginação os blocos são páginas de tamanho fixo, com fragmentação interna."
+        },
+        {
+          "n": 63,
+          "texto": "Na segmentação, os blocos têm tamanhos variáveis e pode ocorrer fragmentação externa da memória.",
+          "resposta": "C",
+          "comentario": "Segmentos têm tamanho variável e sua alocação pode gerar fragmentação externa."
+        },
+        {
+          "n": 64,
+          "texto": "A TLB armazena cópias completas das páginas de dados mais usadas, substituindo a função da memória RAM.",
+          "resposta": "E",
+          "comentario": "A TLB guarda traduções recentes de páginas para quadros, não cópias das páginas de dados."
+        },
+        {
+          "n": 65,
+          "texto": "Toda falta de página (page fault) indica acesso ilegal à memória e deve encerrar o processo.",
+          "resposta": "E",
+          "comentario": "Muitas faltas de página são legítimas: o SO carrega a página do disco e retoma a execução; só o acesso inválido encerra o processo."
+        },
+        {
+          "n": 66,
+          "texto": "A memória virtual permite que o espaço de endereçamento de um processo seja maior que a memória RAM física, usando armazenamento em disco como retaguarda.",
+          "resposta": "C",
+          "comentario": "A memória virtual usa o disco como retaguarda e permite endereçamento maior que a RAM física."
+        },
+        {
+          "n": 67,
+          "texto": "O working set de um processo é o conjunto de todos os arquivos armazenados em disco por esse processo.",
+          "resposta": "E",
+          "comentario": "Working set é o conjunto de páginas ativamente usadas pelo processo em um intervalo, não seus arquivos em disco."
+        },
+        {
+          "n": 68,
+          "texto": "O thrashing ocorre quando o sistema passa a maior parte do tempo tratando faltas de página, com queda acentuada do trabalho útil da CPU.",
+          "resposta": "C",
+          "comentario": "No thrashing, o sistema gasta o tempo paginando e o trabalho útil da CPU despenca."
+        },
+        {
+          "n": 69,
+          "texto": "No algoritmo FIFO de substituição de páginas, aumentar o número de quadros de memória sempre reduz o número de faltas de página.",
+          "resposta": "E",
+          "comentario": "O FIFO sofre a anomalia de Bélády: mais quadros podem gerar mais faltas de página."
+        },
+        {
+          "n": 70,
+          "texto": "O algoritmo LRU substitui a página que não é utilizada há mais tempo, aproximando-se do comportamento do algoritmo ótimo.",
+          "resposta": "C",
+          "comentario": "O LRU remove a página menos recentemente usada, aproximando o algoritmo ótimo."
+        },
+        {
+          "n": 71,
+          "texto": "A alocação contígua de arquivos elimina a fragmentação externa e facilita o crescimento dos arquivos.",
+          "resposta": "E",
+          "comentario": "A alocação contígua sofre fragmentação externa e dificulta o crescimento; sua vantagem é a rapidez de acesso."
+        },
+        {
+          "n": 72,
+          "texto": "Na alocação encadeada de arquivos, a fragmentação externa é mínima, mas o acesso aleatório a um bloco intermediário é lento.",
+          "resposta": "C",
+          "comentario": "A encadeada quase não fragmenta externamente, mas alcançar um bloco intermediário exige percorrer a cadeia."
+        },
+        {
+          "n": 73,
+          "texto": "Na alocação indexada, o acesso direto a um bloco do arquivo é impossível, sendo necessário percorrer todos os blocos anteriores.",
+          "resposta": "E",
+          "comentario": "É o contrário: o bloco de índice permite acesso direto ao bloco desejado, sem percorrer os anteriores."
+        },
+        {
+          "n": 74,
+          "texto": "Em sistemas Unix, o i-node guarda metadados e ponteiros para os blocos do arquivo, enquanto o nome do arquivo fica registrado no diretório.",
+          "resposta": "C",
+          "comentario": "Metadados e ponteiros ficam no i-node; o nome é uma entrada do diretório que aponta para ele."
+        },
+        {
+          "n": 75,
+          "texto": "O journaling de um sistema de arquivos substitui o backup, pois garante a recuperação de qualquer arquivo apagado pelo usuário.",
+          "resposta": "E",
+          "comentario": "Journaling recupera a consistência após falhas, mas não é backup nem restaura arquivo apagado pelo usuário."
+        }
+      ]
+    },
+    {
+      "titulo": "Linux",
+      "questoes": [
+        {
+          "n": 76,
+          "texto": "Linux é, tecnicamente, o kernel, e uma distribuição reúne esse kernel a ferramentas e programas que formam o sistema utilizável.",
+          "resposta": "C",
+          "comentario": "Linux é o kernel; a distribuição agrega ferramentas e programas ao redor dele."
+        },
+        {
+          "n": 77,
+          "texto": "Na hierarquia típica do Linux, /etc guarda os diretórios pessoais dos usuários, /home guarda as configurações do sistema e /var guarda os executáveis essenciais.",
+          "resposta": "E",
+          "comentario": "/etc guarda configurações, /home os diretórios dos usuários e /var dados variáveis como logs; os papéis foram trocados."
+        },
+        {
+          "n": 78,
+          "texto": "As permissões 755 correspondem a rwxr-xr-x, ou seja, leitura, escrita e execução para o dono, e leitura e execução para grupo e outros.",
+          "resposta": "C",
+          "comentario": "7 = rwx para o dono e 5 = r-x para grupo e outros, formando rwxr-xr-x."
+        },
+        {
+          "n": 79,
+          "texto": "O comando chmod altera o dono de um arquivo, enquanto o comando chown altera suas permissões de acesso.",
+          "resposta": "E",
+          "comentario": "Está trocado: chmod altera permissões e chown altera dono e grupo."
+        },
+        {
+          "n": 80,
+          "texto": "O processo de PID 1, geralmente o init ou o systemd, é o ancestral dos demais processos e coordena a inicialização dos serviços.",
+          "resposta": "C",
+          "comentario": "O PID 1, init ou systemd, é o ancestral dos demais processos e coordena os serviços."
+        },
+        {
+          "n": 81,
+          "texto": "A chamada fork substitui a imagem do processo atual por um novo programa, enquanto a chamada exec cria um processo filho.",
+          "resposta": "E",
+          "comentario": "Está trocado: fork cria o processo filho e exec substitui a imagem do processo atual."
+        },
+        {
+          "n": 82,
+          "texto": "No shell, o pipe liga a saída padrão de um comando à entrada padrão de outro, o símbolo > sobrescreve um arquivo e >> acrescenta ao seu final.",
+          "resposta": "C",
+          "comentario": "Pipe encadeia saída e entrada padrão; > sobrescreve e >> acrescenta ao arquivo."
+        },
+        {
+          "n": 83,
+          "texto": "O shell, como o bash, é o kernel do Linux e também o seu sistema de arquivos padrão.",
+          "resposta": "E",
+          "comentario": "O shell é o interpretador de comandos; não é o kernel nem um sistema de arquivos."
+        },
+        {
+          "n": 84,
+          "texto": "O usuário root, de UID 0, possui privilégios administrativos plenos no sistema.",
+          "resposta": "C",
+          "comentario": "Root tem UID 0 e privilégios administrativos plenos."
+        },
+        {
+          "n": 85,
+          "texto": "No Linux, arquivos ocultos são aqueles cujo nome termina com a extensão .tmp, e o comando ls os exibe sempre por padrão.",
+          "resposta": "E",
+          "comentario": "Arquivo oculto começa com ponto no nome e só aparece no ls com a opção -a; a extensão .tmp não define ocultação."
+        }
+      ]
+    },
+    {
+      "titulo": "Windows",
+      "questoes": [
+        {
+          "n": 86,
+          "texto": "O Windows moderno não possui kernel, de modo que as aplicações acessam diretamente o hardware sem qualquer camada do sistema operacional.",
+          "resposta": "E",
+          "comentario": "O Windows possui kernel (família NT) que intermedia o acesso das aplicações ao hardware."
+        },
+        {
+          "n": 87,
+          "texto": "O Registro do Windows é um banco de dados hierárquico que armazena configurações do sistema e de aplicações.",
+          "resposta": "C",
+          "comentario": "O Registro é o banco hierárquico de configurações do sistema e das aplicações."
+        },
+        {
+          "n": 88,
+          "texto": "O NTFS não oferece permissões por ACL nem journaling e limita cada arquivo a 4 GB, como o FAT32.",
+          "resposta": "E",
+          "comentario": "O NTFS oferece ACLs e journaling e não tem o limite de 4 GB por arquivo, que é do FAT32."
+        },
+        {
+          "n": 89,
+          "texto": "No sistema de arquivos FAT32, o tamanho máximo de um arquivo é de 4 GB menos 1 byte.",
+          "resposta": "C",
+          "comentario": "O FAT32 limita cada arquivo a 4 GB menos 1 byte."
+        },
+        {
+          "n": 90,
+          "texto": "Um serviço do Windows é apenas um atalho na área de trabalho, executado somente quando o usuário conectado clica nele.",
+          "resposta": "E",
+          "comentario": "Serviço do Windows é processo em segundo plano gerenciado pelo Service Control Manager, podendo rodar sem usuário logado."
+        },
+        {
+          "n": 91,
+          "texto": "Uma DLL é uma biblioteca de código compartilhada que pode ser carregada pelos processos que utilizam suas funções.",
+          "resposta": "C",
+          "comentario": "A DLL é biblioteca compartilhada carregada nos processos que usam suas funções."
+        },
+        {
+          "n": 92,
+          "texto": "O Controle de Conta de Usuário (UAC) concede privilégios de administrador permanentes e silenciosos a qualquer aplicativo que os solicite.",
+          "resposta": "E",
+          "comentario": "O UAC pede confirmação ou credencial para elevação pontual; não concede administrador permanente e silencioso."
+        }
+      ]
+    },
+    {
+      "titulo": "Virtualização e containers",
+      "questoes": [
+        {
+          "n": 93,
+          "texto": "O hipervisor de tipo 1 executa diretamente sobre o hardware, enquanto o de tipo 2 executa sobre um sistema operacional hospedeiro.",
+          "resposta": "C",
+          "comentario": "Tipo 1 roda direto no hardware (bare-metal) e tipo 2 roda sobre um SO hospedeiro."
+        },
+        {
+          "n": 94,
+          "texto": "Uma máquina virtual compartilha o kernel do hospedeiro e não possui sistema operacional convidado próprio.",
+          "resposta": "E",
+          "comentario": "Isso descreve o container; a máquina virtual tem sistema operacional convidado com kernel próprio."
+        },
+        {
+          "n": 95,
+          "texto": "Um container compartilha o kernel do sistema hospedeiro e usa mecanismos como namespaces e cgroups para isolamento e limitação de recursos.",
+          "resposta": "C",
+          "comentario": "Containers compartilham o kernel do hospedeiro e usam namespaces e cgroups para isolar e limitar."
+        },
+        {
+          "n": 96,
+          "texto": "Todo container inclui obrigatoriamente um kernel próprio completo, da mesma forma que uma máquina virtual.",
+          "resposta": "E",
+          "comentario": "Container não tem kernel próprio; ele compartilha o kernel do hospedeiro, ao contrário da VM."
+        },
+        {
+          "n": 97,
+          "texto": "No Linux, namespaces isolam a visão que o processo tem de recursos como processos, rede e montagens, enquanto cgroups limitam e medem o consumo de recursos.",
+          "resposta": "C",
+          "comentario": "Namespaces isolam a visão de processos, rede e montagens; cgroups limitam e medem recursos."
+        },
+        {
+          "n": 98,
+          "texto": "Em Docker, a imagem é uma camada gravável única e o container em execução é somente leitura e imutável.",
+          "resposta": "E",
+          "comentario": "É o inverso: a imagem é formada por camadas somente leitura e o container tem uma camada gravável por cima."
+        },
+        {
+          "n": 99,
+          "texto": "O Kubernetes orquestra containers agrupados em pods, mantendo o estado desejado, reiniciando e escalando réplicas conforme necessário.",
+          "resposta": "C",
+          "comentario": "O Kubernetes orquestra pods mantendo o estado desejado, com reinício e escala de réplicas."
+        },
+        {
+          "n": 100,
+          "texto": "A virtualização elimina qualquer sobrecarga de processamento, de modo que uma máquina virtual é sempre mais rápida que a execução direta no hardware.",
+          "resposta": "E",
+          "comentario": "A virtualização reduz, mas não elimina a sobrecarga; a VM não é sempre mais rápida que a execução direta no hardware."
+        }
+      ]
+    }
+  ]
+}

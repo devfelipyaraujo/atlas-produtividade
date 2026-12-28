@@ -31,6 +31,9 @@ const CyclesPage = lazy(() =>
 const TimerPage = lazy(() =>
   import('@/features/timer/TimerPage').then((m) => ({ default: m.TimerPage })),
 );
+const AnpdPage = lazy(() =>
+  import('@/features/anpd/AnpdPage').then((m) => ({ default: m.AnpdPage })),
+);
 const GoalsPage = lazy(() =>
   import('@/features/goals/GoalsPage').then((m) => ({ default: m.GoalsPage })),
 );
@@ -126,6 +129,7 @@ function AuthenticatedApp() {
           <Route path="/estudos" element={<StudiesPage />} />
           <Route path="/ciclos" element={<CyclesPage />} />
           <Route path="/cronometro" element={<TimerPage />} />
+          <Route path="/anpd" element={<AnpdPage />} />
           <Route path="/metas" element={<GoalsPage />} />
           <Route path="/relatorios" element={<ReportsPage />} />
           <Route path="/historico" element={<HistoryPage />} />

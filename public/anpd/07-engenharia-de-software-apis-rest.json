@@ -1,0 +1,644 @@
+{
+  "slug": "07-engenharia-de-software-apis-rest",
+  "numero": 7,
+  "nomeMaterial": "Engenharia de Software: APIs REST",
+  "nomeAtlas": "Engenharia de Software (APIs REST)",
+  "resumoMd": "# 07 — Engenharia de Software: APIs REST — Resumo\n\n> Material original de estudo, estilo Cebraspe (certo/errado). Capítulo único: **APIs REST**.\n> Foco: princípios/restrições, métodos HTTP, status codes, idempotência/segurança, recursos/URIs, formatos, content negotiation, autenticação/autorização, versionamento, cache, HATEOAS, paginação, erros e boas práticas.\n\n## 1. O que é REST (e o que não é)\n\n- **REST** (*Representational State Transfer*) é um **estilo arquitetural** descrito por Roy Fielding, não um protocolo, não uma biblioteca e não um padrão formal como SOAP/WSDL.\n- Na prática é quase sempre implementado sobre **HTTP(S)**, mas HTTP não é, em tese, requisito lógico do estilo; e **JSON não é obrigatório** — XML, HTML, CSV etc. podem ser representações.\n- Uma API que usa HTTP só como túnel para chamadas remotas (RPC sobre HTTP, ex.: `POST /executarAcao`) não é RESTful plena, ainda que use JSON e status 200.\n- **Recurso**: qualquer coisa identificável (usuário, pedido, coleção, relatório). **Representação**: o estado do recurso num formato/momento (ex.: JSON). **URI/URL** identifica o recurso; o método HTTP expressa a operação sobre ele.\n\n### Restrições (constraints) do REST\n\n| Restrição | Ideia central | Pegadinha típica |\n|---|---|---|\n| Cliente–servidor | Separação de responsabilidades; evoluem independentemente | Não significa que cliente nunca guarda estado (ele guarda o estado da aplicação/sessão de navegação) |\n| Stateless (sem estado no servidor) | Cada requisição contém toda a informação necessária; servidor não guarda contexto da sessão do cliente entre requisições | Não proíbe banco de dados nem autenticação: token/credencial vai **em cada requisição** |\n| Cacheável | Resposta deve indicar (explícita ou implicitamente) se pode ser reutilizada | Não obriga cachear tudo; respostas sensíveis podem ser `no-store` |\n| Interface uniforme | Identificação de recursos, manipulação por representações, mensagens autodescritivas, HATEOAS | É a restrição que mais distingue REST de outros estilos |\n| Sistema em camadas | Intermediários (proxy, gateway, CDN, balanceador) podem existir sem o cliente saber se fala com o servidor final | Camada não pode quebrar stateless/cache |\n| Código sob demanda | Servidor pode enviar código executável ao cliente (ex.: script) | **Única restrição opcional** |\n\nBenefícios buscados: escalabilidade (stateless facilita replicar servidores), simplicidade, visibilidade, confiabilidade (retry de operações idempotentes), evolução independente.\n\n### Modelo de maturidade de Richardson\n\n| Nível | Característica |\n|---|---|\n| 0 | HTTP como transporte; um endpoint, estilo RPC |\n| 1 | Recursos: várias URIs identificando recursos |\n| 2 | Verbos HTTP e status codes usados corretamente |\n| 3 | HATEOAS: hipermídia orienta as transições de estado |\n\nA maioria das APIs chamadas \"REST\" no mercado está no nível 2. Para a banca: nível 3 = RESTful pleno na visão de Fielding; ausência de HATEOAS não impede usar métodos/status corretamente.\n\n## 2. Recursos e URIs\n\nBoas práticas (convenção, não lei do protocolo):\n\n- Substantivos, geralmente no **plural** para coleções: `GET /usuarios`, `GET /usuarios/42`, `GET /usuarios/42/pedidos`.\n- **Verbo vai no método**, não na URI: evite `/obterUsuario`, `/usuarios/42/excluir`. Exceções pragmáticas: ações que não mapeiam bem em CRUD (`POST /pedidos/42/cancelamento` ou `POST /pedidos/42/cancelar` — sub-recurso de ação é a forma mais RESTful).\n- Hierarquia reflete contenção: `/usuarios/42/pedidos/7`. Evite aninhamento profundo demais; depois de criado, o recurso pode ser acessado direto: `/pedidos/7`.\n- **Query string** para filtro, ordenação, busca e paginação — não para identificar o recurso principal: `GET /produtos?categoria=livros&ordenar=-preco&limite=20`.\n- Minúsculas e hífen para separar palavras (`/ordens-de-servico`); caminho da URI é **sensível a maiúsculas/minúsculas**; evite barra final inconsistente, espaços e caracteres que exijam codificação.\n- Extensão de formato na URI (`.json`) é opcional e desnecessária quando há content negotiation; não é proibida, mas acopla formato ao identificador.\n- IDs sequenciais não violam REST por si só; o risco é de segurança (enumeração) e se mitiga com **autorização em cada acesso**, não com obscuridade. UUID não substitui controle de acesso.\n- URI estável é contrato: mudar URI quebra clientes — daí versionamento e depreciação planejada.\n\n## 3. Métodos HTTP, segurança e idempotência\n\n- **Seguro** (*safe*): não altera o estado do servidor (efeitos colaterais apenas incidentais, ex.: log/contador). Leitura.\n- **Idempotente**: repetir a mesma requisição produz o **mesmo efeito no estado** que uma única execução. **Não** garante resposta idêntica (ex.: 2º `DELETE` pode responder 404) nem ausência de logs.\n- Todo método seguro é idempotente; o inverso é falso (`PUT`/`DELETE` são idempotentes e não seguros).\n\n| Método | Uso típico | Seguro | Idempotente | Corpo na requisição | Resposta típica |\n|---|---|---|---|---|---|\n| GET | Ler recurso/coleção | Sim | Sim | Sem semântica definida; evitar | 200 |\n| HEAD | Como GET, só cabeçalhos (sem corpo) | Sim | Sim | Não | 200 sem corpo |\n| OPTIONS | Descobrir métodos/opções; preflight CORS | Sim | Sim | Opcional | 200/204 + `Allow` |\n| TRACE | Diagnóstico de eco | Sim | Sim | Não | 200 |\n| PUT | Substituir integralmente (ou criar, se URI conhecida) | Não | Sim | Representação completa | 200/201/204 |\n| DELETE | Remover recurso | Não | Sim | Evitar | 200/202/204 |\n| POST | Criar subordinado à coleção; processar/ação | Não | **Não** (em geral) | Dados de criação/ação | 201 + `Location` |\n| PATCH | Atualização parcial | Não | **Não garantido** (depende da operação) | Parte a alterar (ex.: JSON Merge Patch, JSON Patch) | 200/204 |\n\nPontos de prova:\n\n- `POST /usuarios` cria e o servidor atribui a URI (`201` + `Location: /usuarios/42`). `PUT /usuarios/42` com URI conhecida pelo cliente pode **criar ou substituir**.\n- `PUT` é substituição **completa**: campo omitido tende a ser apagado/zerado conforme o contrato. `PATCH` altera só o enviado. Trocar PUT por PATCH (ou vice-versa) é pegadinha clássica.\n- `PATCH` pode ser idempotente numa implementação concreta (ex.: \"definir status = ativo\"), mas o método **não garante**; operações relativas (\"incrementar saldo em 10\") não são.\n- Retry automático é seguro em métodos idempotentes. Para `POST` crítico (pagamento), usa-se **chave de idempotência** (`Idempotency-Key`): servidor deduplica repetições com a mesma chave — é convenção de API, não transforma POST em idempotente por natureza.\n- `GET` não deve produzir efeito de escrita nem ser usado para excluir (`GET /excluir/42` viola segurança e pode ser disparado por pré-busca/crawler/cache).\n- `CONNECT` (túnel, p.ex. para HTTPS via proxy) não é método de CRUD de API.\n\n## 4. Status codes\n\n| Classe | Significado | Exemplos que caem |\n|---|---|---|\n| 1xx | Informativo | 100 Continue |\n| 2xx | Sucesso | 200 OK, 201 Created, 202 Accepted (assíncrono), 204 No Content |\n| 3xx | Redirecionamento | 301 permanente, 302/307 temporário, 304 Not Modified |\n| 4xx | Erro do cliente (requisição) | 400, 401, 403, 404, 405, 409, 410, 412, 415, 422, 429 |\n| 5xx | Erro do servidor | 500, 502, 503, 504 |\n\nDetalhamento dos mais cobrados:\n\n- **200** OK (com corpo, em geral); **201** Created (+ `Location`); **202** Accepted (processamento assíncrono, ainda não concluído); **204** No Content (**sem corpo** — sucesso típico de DELETE/PUT sem retorno).\n- **301** mudança permanente (cliente atualiza a referência); **302/307** temporário (307 preserva método/corpo; 302 historicamente pode virar GET). **304** Not Modified: resposta a requisição condicional (`If-None-Match`/`If-Modified-Since`), sem corpo, cliente usa o cache. 3xx **não** é erro.\n- **400** Bad Request: sintaxe/formato inválido, JSON malformado. **401** Unauthorized: falta autenticação válida — apesar do nome, é \"não autenticado\"; deve vir com `WWW-Authenticate`. **403** Forbidden: servidor entendeu, mas recusa (autenticado sem permissão, ou recusa genérica). **404** Not Found: não existe **ou** se oculta a existência por segurança. **405** Method Not Allowed: método não suportado no recurso, com cabeçalho `Allow`. **409** Conflict: conflito com o estado atual (ex.: duplicidade, versão desatualizada). **410** Gone: existiu e foi removido permanentemente. **412** Precondition Failed (`If-Match` falhou). **415** Unsupported Media Type (`Content-Type` não aceito). **422** Unprocessable Content: sintaxe ok, semântica/validação de negócio inválida. **429** Too Many Requests: rate limit, pode vir com `Retry-After`.\n- **500** erro interno genérico; **502** Bad Gateway (resposta inválida do upstream); **503** Service Unavailable (indisponível temporariamente/manutenção, pode ter `Retry-After`); **504** Gateway Timeout (upstream não respondeu a tempo).\n- Erro **não** deve retornar 200 com `{\"erro\": ...}` no corpo: quebra cache, monitoramento, retry e semântica HTTP.\n\n## 5. Erros: Problem Details (RFC 9457)\n\nFormato padronizado `application/problem+json`:\n\n```json\n{\n  \"type\": \"https://api.exemplo.gov.br/problemas/saldo-insuficiente\",\n  \"title\": \"Saldo insuficiente\",\n  \"status\": 422,\n  \"detail\": \"O saldo atual não cobre o valor solicitado.\",\n  \"instance\": \"/transferencias/9f2c\"\n}\n```\n\n- `type`: URI que identifica o **tipo** do problema; `title`: resumo legível; `status`: código HTTP; `detail`: explicação da ocorrência; `instance`: URI da ocorrência específica. Membros de extensão são permitidos (ex.: lista de campos inválidos).\n- Boa prática: mensagem útil ao cliente **sem** vazar stack trace, SQL, caminhos internos ou segredos. Log detalhado fica no servidor, correlacionado por um ID.\n\n## 6. Formatos e content negotiation\n\n- **JSON** (`application/json`): leve, tipos nativos (objeto, lista, string, número, booleano, null), sem comentários nem vírgula final no padrão, sem atributos/namespaces. É o formato dominante em APIs REST.\n- **XML** (`application/xml`): verboso, suporta atributos, namespaces, schemas (XSD) e validação forte; comum em SOAP e integrações legadas/governamentais.\n- **Content negotiation**: cliente declara o que aceita e servidor escolhe a representação.\n  - `Accept: application/json` — formatos de **resposta** aceitos pelo cliente.\n  - `Content-Type: application/json` — formato do **corpo enviado** (na requisição ou na resposta).\n  - `Accept-Language`, `Accept-Encoding` (ex.: gzip) negociam idioma e compressão.\n  - Sem formato aceitável: **406 Not Acceptable**. `Content-Type` não suportado no envio: **415**.\n  - Resposta negociada deve trazer `Vary: Accept` (etc.) para caches não entregarem variante errada.\n- Trocar `Accept` × `Content-Type` é pegadinha recorrente: quem diz o que **quer receber** é o `Accept`; quem diz o que **está enviando** é o `Content-Type`.\n\n## 7. Cache HTTP\n\n- Cabeçalho central: `Cache-Control`. Diretivas: `max-age=3600` (fresco por 1h), `public` (cache compartilhado pode guardar), `private` (só cache do navegador/usuário), `no-cache` (**pode armazenar, mas deve revalidar** antes de usar), `no-store` (**não armazenar nada** — dado sensível), `must-revalidate`, `immutable`.\n- Pegadinha clássica: **`no-cache` ≠ não guardar; quem proíbe guardar é `no-store`.**\n- **ETag**: validador da versão da representação. Forte: `\"abc123\"`; fraco: `W/\"abc123\"` (equivalência semântica, não byte a byte).\n- Revalidação condicional: cliente envia `If-None-Match: \"abc123\"` (GET) → se nada mudou, **304** sem corpo. `If-Modified-Since` faz o mesmo com data (`Last-Modified`).\n- **Concorrência otimista**: `If-Match: \"abc123\"` em PUT/PATCH → se a versão mudou, **412 Precondition Failed** (evita sobrescrever alteração alheia — problema do \"lost update\").\n- Só métodos seguros (GET/HEAD) são cacheáveis na prática; POST em geral não. Resposta autenticada/personalizada pede `private` ou `no-store`, nunca `public` descuidado.\n\n## 8. HATEOAS, paginação, filtro e ordenação\n\n- **HATEOAS** (*Hypermedia as the Engine of Application State*): a resposta traz links (`_links`, HAL etc.) com as transições possíveis a partir do estado atual (ex.: pedido \"aguardando pagamento\" traz link `pagar`; depois de pago, traz `cancelar`/`rastrear`). Cliente navega pela hipermídia em vez de montar URIs na mão; servidor pode mudar URIs sem quebrar quem segue links. É o nível 3 de Richardson.\n- **Paginação** (coleções grandes nunca devem voltar inteiras):\n  - *Offset/limit* (`?limite=20&deslocamento=40`): simples, permite saltar páginas; fica lento em deslocamentos grandes e pode repetir/pular itens se houver inserções entre páginas.\n  - *Cursor/keyset* (`?cursor=eyJ...&limite=20`): estável sob inserções e eficiente em tabelas grandes; não salta para página arbitrária.\n  - Resposta costuma trazer metadados/links: total (quando viável), `next`, `prev`.\n- Filtro e ordenação via query string com convenção documentada (`?status=ativo&ordenar=-criadoEm`); parâmetros desconhecidos/inválidos devem gerar 400, não serem ignorados silenciosamente em API bem projetada.\n\n## 9. Autenticação, autorização e segurança\n\n- **Autenticação** = quem é; **autorização** = o que pode fazer. 401 ≈ não autenticado; 403 ≈ autenticado (ou identificado) sem permissão.\n- **HTTPS/TLS** protege confidencialidade/integridade em trânsito; não substitui autenticação nem autorização, e não corrige lógica de acesso quebrada (ex.: IDOR — trocar o ID na URI e acessar dado alheio por falta de checagem no servidor).\n- **Basic Auth**: usuário:senha em **Base64 — codificação, não criptografia**. Só sobre TLS. Credencial vai em toda requisição.\n- **API key**: identifica a **aplicação/cliente** (quota, faturamento, rate limit), não autentica usuário final com força; vazou, qualquer um usa. Enviar em cabeçalho, não na query string (fica em logs/histórico).\n- **Bearer token**: quem o possui, usa — tratar como senha: TLS, prazo curto, armazenamento seguro, nunca em URL/log.\n- **JWT** (*JSON Web Token*): `header.payload.signature` em Base64URL. É **assinado** (integridade/autenticidade), **não criptografado por padrão** — o payload é legível por qualquer um; não coloque segredo nele. Validação: assinatura, `exp` (expiração), `iss` (emissor), `aud` (audiência). Revogação antes do `exp` é difícil por desenho (stateless) — daí vida curta + refresh token.\n- **OAuth 2.0**: framework de **autorização delegada** (acesso a recursos em nome do usuário, com escopos e consentimento), não é, por si só, protocolo de autenticação. **OpenID Connect (OIDC)** é a camada de identidade/autenticação sobre o OAuth 2.0 (ID token). Fluxos: *authorization code* (com PKCE para apps públicos/mobile/SPA), *client credentials* (máquina-máquina, sem usuário), *device flow*; *implicit* e *password grant* são desencorajados/legados. **Escopos** aplicam privilégio mínimo.\n- **CORS**: política do **navegador** (origem cruzada), com preflight `OPTIONS`; não é autenticação nem protege API de clientes não-navegador. `Access-Control-Allow-Origin: *` com credenciais é combinação inválida/perigosa.\n- Defesas de API: validação de entrada **no servidor** (cliente nunca é fronteira de confiança), limite de tamanho de payload, rate limiting (429), timeouts, não expor detalhes internos em erro, logs sem tokens/senhas/dados pessoais desnecessários, princípio do menor privilégio — em contexto ANPD/LGPD, minimização de dados pessoais nas respostas também é requisito de projeto.\n\n## 10. Versionamento, evolução e depreciação\n\nEstratégias (nenhuma é \"a do REST\"; são convenções):\n\n| Estratégia | Exemplo | Observação |\n|---|---|---|\n| URI | `/v1/usuarios` | Explícita e simples; URI do recurso muda entre versões |\n| Cabeçalho | `Accept: application/vnd.exemplo.v2+json` | URI estável; menos visível/depurável |\n| Query string | `/usuarios?versao=2` | Simples; mistura versão com filtro |\n| Sem versão + evolução compatível | Adicionar campos opcionais | Exige disciplina rígida de compatibilidade |\n\n- **Mudança incompatível (*breaking*)**: remover/renomear campo, mudar tipo ou semântica, tornar opcional em obrigatório, mudar URI/status esperado. Adicionar campo novo na resposta costuma ser compatível (cliente deve ignorar campos desconhecidos).\n- Versionar não elimina compatibilidade: manter versão anterior por período de transição, comunicar depreciação (cabeçalhos `Deprecation`/`Sunset`), monitorar uso antes de desligar. Remover sem aviso quebra clientes em produção.\n\n## 11. Boas práticas e operação\n\n- Contrato documentado e testável: **OpenAPI** (antigo Swagger) descreve endpoints, schemas, erros e segurança; facilita geração de clientes e testes de contrato.\n- Consistência: nomenclatura, formato de datas (ISO 8601, ex.: `2026-12-28T10:00:00Z`), paginação e erros padronizados em toda a API.\n- Resiliência do cliente: timeout, retry só em operação idempotente (ou com chave de idempotência), **backoff exponencial com jitter**, circuit breaker; retry imediato e infinito agrava a falha (tempestade de retries).\n- Observabilidade: logs estruturados, ID de correlação por requisição, métricas por endpoint/status, sem registrar segredos.\n- Assíncrono quando demora: `202 Accepted` + URI de status do processamento, ou webhook — não segurar a conexão.\n- Rate limit e quotas por cliente, com `429` + `Retry-After`; limites de paginação e de payload protegem o servidor.\n\n## 12. REST × SOAP × GraphQL\n\n| Aspecto | REST | SOAP | GraphQL |\n|---|---|---|---|\n| Natureza | Estilo arquitetural | Protocolo com envelope XML e padrões WS-* | Linguagem de consulta sobre um esquema tipado |\n| Formato | JSON (usual), XML etc. | XML (envelope obrigatório) | JSON (usual) |\n| Contrato | OpenAPI (convenção) | WSDL formal | Schema GraphQL (SDL) |\n| Endpoints | Muitos, por recurso | Um serviço, operações definidas no contrato | Em geral **um** endpoint (`/graphql`) |\n| Operação | Métodos HTTP + URI | Operação no corpo; HTTP costuma ser só transporte | Query/mutation/subscription no corpo (POST em geral) |\n| Cache HTTP | Natural (GET, ETag, Cache-Control) | Difícil (POST) | Mais complexo (POST, cache por campo no cliente) |\n| Forças | Simplicidade, cache, escala web | Contratos rígidos, segurança/transações WS-*, legado corporativo | Cliente pede só os campos necessários (menos over/under-fetching) |\n| Riscos | Over/under-fetching, muitos endpoints | Verbosidade, complexidade | Consultas caras/abusivas, problema N+1 no servidor, autorização por campo |\n\nNenhum é \"sempre mais rápido/seguro\": desempenho e segurança dependem de implementação, rede, cache e modelo de ameaças.\n\n## Pegadinhas Cebraspe\n\n1. \"REST é um protocolo\" — **errado**: é estilo arquitetural. \"REST exige JSON\" — errado. \"REST exige HTTP\" — na prática sim, em tese o estilo é independente.\n2. Stateless ≠ sem banco e ≠ sem login: estado do **recurso** fica no servidor; contexto de **sessão do cliente**, não. Token em toda requisição é compatível.\n3. Código sob demanda é a única restrição **opcional**; cacheável não obriga guardar tudo.\n4. Seguro ≠ idempotente: PUT/DELETE são idempotentes e **não** seguros; PATCH não tem idempotência garantida; POST idempotente só com desenho extra (chave de idempotência).\n5. Idempotência é sobre **efeito no estado**, não resposta idêntica (2º DELETE → 404 continua idempotente).\n6. PUT substitui **tudo** e pode criar; PATCH altera **parte**. POST cria subordinado e devolve 201 + `Location`.\n7. 201 ≠ sem corpo; quem é sem corpo é **204**. 202 = aceito, não concluído. 304 = use o cache, não é erro nem redirecionamento para outra URI.\n8. 401 = não autenticado (apesar do nome \"Unauthorized\"); 403 = sem permissão. 400 = sintaxe; 422 = semântica/validação; 409 = conflito de estado; 405 pede `Allow`; 429 é erro do cliente (excesso), não do servidor.\n9. `Accept` = quero receber; `Content-Type` = estou enviando. 406 ≠ 415.\n10. `no-cache` permite guardar e exige revalidar; `no-store` proíbe guardar. ETag fraco começa com `W/`.\n11. JWT é assinado, não cifrado: payload legível. Base64 não é criptografia (Basic Auth exige TLS).\n12. OAuth 2.0 autoriza; quem autentica/identifica é o OpenID Connect. API key identifica aplicação, não prova identidade do usuário. CORS é do navegador, não é autenticação.\n13. HATEOAS é nível 3 de Richardson; API nível 2 usa métodos/status certos sem hipermídia.\n14. GraphQL: um endpoint, cliente escolhe campos; não elimina N+1 nem torna cache HTTP trivial. SOAP: XML + envelope + WSDL, não JSON nativo.\n15. Erro com status 200, stack trace na resposta, validação só no cliente e retry infinito de POST são **más** práticas — assertiva que as elogia está errada.\n16. Adicionar campo opcional tende a ser compatível; remover/renomear/mudar semântica é breaking change. Versionar não dispensa período de transição.\n\n## Revisão rápida\n\n- REST: estilo, 6 restrições (código sob demanda opcional), stateless + cache + interface uniforme.\n- URI = substantivo/recurso; método = verbo; query = filtro/paginação/ordenação.\n- GET/HEAD/OPTIONS/TRACE seguros e idempotentes; PUT/DELETE idempotentes não seguros; POST/PATCH sem garantia.\n- 201+Location, 204 sem corpo, 301 permanente, 304 cache, 400 sintaxe, 401 autenticação, 403 permissão, 404 (pode ocultar), 405+Allow, 409 conflito, 422 semântica, 429 rate limit, 503 indisponível temporário.\n- Accept × Content-Type; 406 × 415; JSON sem comentários/atributos; XML com namespaces/schema.\n- Cache-Control: max-age, public/private, no-cache revalida, no-store não guarda; ETag + If-None-Match → 304; If-Match → 412.\n- HATEOAS = links orientam transições (Richardson 3); paginação por cursor é estável sob inserções.\n- Problem Details (RFC 9457): type, title, status, detail, instance.\n- TLS ≠ autorização; JWT assinado e legível; OAuth 2.0 autoriza, OIDC identifica; escopo = menor privilégio; CORS ≠ segurança de API.\n- Versionamento: URI/header/query; breaking change exige nova versão e transição; OpenAPI documenta o contrato.\n- SOAP = XML/envelope/WSDL; GraphQL = um endpoint, campos sob demanda, cache/N+1 exigem cuidado.\n",
+  "secoes": [
+    {
+      "titulo": "Princípios e restrições do REST",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "REST é um estilo arquitetural, e não um protocolo de comunicação nem uma biblioteca de implementação.",
+          "resposta": "C",
+          "comentario": "REST é um estilo arquitetural descrito por Fielding; não é protocolo, formato nem biblioteca."
+        },
+        {
+          "n": 2,
+          "texto": "Para ser considerada REST, uma API deve obrigatoriamente utilizar o protocolo SOAP com mensagens XML padronizadas por WSDL.",
+          "resposta": "E",
+          "comentario": "SOAP/WSDL não fazem parte do REST. APIs REST usam em geral HTTP com JSON ou outro formato de representação."
+        },
+        {
+          "n": 3,
+          "texto": "Na restrição stateless, cada requisição deve conter todas as informações necessárias para ser compreendida e processada pelo servidor, sem depender de contexto de sessão armazenado nele.",
+          "resposta": "C",
+          "comentario": "É a definição de stateless: a requisição é autossuficiente, sem contexto de sessão guardado no servidor."
+        },
+        {
+          "n": 4,
+          "texto": "A restrição stateless é compatível com o envio de um token de autenticação em cada requisição, pois a credencial acompanha a própria requisição.",
+          "resposta": "C",
+          "comentario": "Token enviado em cada requisição é justamente o modo stateless de autenticar; o que se proíbe é o servidor guardar a sessão entre requisições."
+        },
+        {
+          "n": 5,
+          "texto": "A restrição cliente–servidor exige que cliente e servidor sejam implementados na mesma linguagem e evoluam sempre de forma conjunta, na mesma versão.",
+          "resposta": "E",
+          "comentario": "Cliente–servidor separa responsabilidades para permitir evolução independente, inclusive em linguagens e versões distintas."
+        },
+        {
+          "n": 6,
+          "texto": "A restrição de cache do REST obriga que toda resposta do servidor seja armazenada em cache compartilhado, inclusive respostas com dados pessoais sensíveis.",
+          "resposta": "E",
+          "comentario": "A restrição exige indicar a cacheabilidade da resposta, não armazenar tudo. Dados sensíveis podem usar `no-store` e cache privado."
+        },
+        {
+          "n": 7,
+          "texto": "No sistema em camadas, proxies, gateways e redes de distribuição de conteúdo podem intermediar a comunicação sem que o cliente precise saber se está falando diretamente com o servidor final.",
+          "resposta": "C",
+          "comentario": "É o sistema em camadas: intermediários podem existir de forma transparente ao cliente."
+        },
+        {
+          "n": 8,
+          "texto": "Código sob demanda é uma restrição obrigatória do REST, sem a qual nenhuma arquitetura pode ser considerada RESTful.",
+          "resposta": "E",
+          "comentario": "Código sob demanda é a única restrição opcional do REST."
+        },
+        {
+          "n": 9,
+          "texto": "A interface uniforme inclui a identificação de recursos, a manipulação de recursos por meio de representações e mensagens autodescritivas.",
+          "resposta": "C",
+          "comentario": "São elementos da interface uniforme, que inclui ainda o HATEOAS."
+        },
+        {
+          "n": 10,
+          "texto": "O REST não impõe o uso de JSON como formato de representação, embora esse seja o formato mais comum nas APIs atuais sobre HTTP.",
+          "resposta": "C",
+          "comentario": "JSON é convenção dominante, não exigência; XML e outros formatos podem representar recursos."
+        },
+        {
+          "n": 11,
+          "texto": "A ausência de estado de sessão no servidor dificulta a escalabilidade horizontal, pois impede que qualquer servidor do conjunto atenda a uma requisição.",
+          "resposta": "E",
+          "comentario": "É o contrário: sem sessão no servidor, qualquer instância atende qualquer requisição, o que facilita escalar horizontalmente."
+        },
+        {
+          "n": 12,
+          "texto": "Em uma arquitetura RESTful, o servidor deve manter em memória a sessão de navegação de cada cliente entre requisições sucessivas, a fim de interpretar requisições incompletas.",
+          "resposta": "E",
+          "comentario": "Manter sessão de navegação no servidor viola o stateless; o estado da aplicação fica no cliente e o do recurso, no servidor."
+        },
+        {
+          "n": 13,
+          "texto": "No modelo de maturidade de Richardson, o nível 3 corresponde ao uso de hipermídia para orientar as transições de estado da aplicação (HATEOAS).",
+          "resposta": "C",
+          "comentario": "Nível 3 de Richardson é o HATEOAS, com hipermídia orientando as transições."
+        },
+        {
+          "n": 14,
+          "texto": "Uma API que expõe um único endpoint e usa HTTP apenas como transporte para chamadas de procedimentos remotos já atinge, por isso, o nível mais alto de maturidade REST.",
+          "resposta": "E",
+          "comentario": "Isso é o nível 0 (HTTP como túnel RPC), o mais baixo, e não o mais alto."
+        },
+        {
+          "n": 15,
+          "texto": "As restrições do REST buscam, entre outros objetivos, escalabilidade, simplicidade e evolução independente entre cliente e servidor.",
+          "resposta": "C",
+          "comentario": "Escalabilidade, simplicidade, visibilidade e evolução independente são objetivos centrais das restrições."
+        }
+      ]
+    },
+    {
+      "titulo": "Recursos, URIs e representações",
+      "questoes": [
+        {
+          "n": 16,
+          "texto": "Em uma API REST, a URI identifica um recurso, e o método HTTP expressa a operação que se deseja realizar sobre esse recurso.",
+          "resposta": "C",
+          "comentario": "URI nomeia o recurso; método HTTP expressa a operação (ler, criar, substituir, remover)."
+        },
+        {
+          "n": 17,
+          "texto": "É boa prática nomear URIs com verbos que descrevem a ação, como `/obterUsuario` e `/excluirPedido`, dispensando o uso semântico dos métodos HTTP.",
+          "resposta": "E",
+          "comentario": "Boa prática é substantivo na URI e verbo no método: `GET /usuarios/42`, `DELETE /pedidos/7`."
+        },
+        {
+          "n": 18,
+          "texto": "A representação de um recurso é o próprio recurso, de modo que um mesmo recurso não pode possuir representações diferentes em formatos distintos.",
+          "resposta": "E",
+          "comentario": "Recurso é a entidade identificada; representação é seu estado num formato. O mesmo recurso pode ter representação em JSON e em XML."
+        },
+        {
+          "n": 19,
+          "texto": "A URI `/usuarios/42/excluir`, acessada por GET, é a forma recomendada de remoção de um usuário em uma API RESTful.",
+          "resposta": "E",
+          "comentario": "GET é seguro e não deve excluir; o correto é `DELETE /usuarios/42`."
+        },
+        {
+          "n": 20,
+          "texto": "Filtros, ordenação e paginação de uma coleção são adequadamente expressos na query string, como em `GET /produtos?categoria=livros&ordenar=-preco`.",
+          "resposta": "C",
+          "comentario": "Query string é o lugar de filtro, ordenação, busca e paginação sobre a coleção."
+        },
+        {
+          "n": 21,
+          "texto": "O caminho de uma URI é insensível a maiúsculas e minúsculas, de modo que `/Usuarios` e `/usuarios` identificam necessariamente o mesmo recurso.",
+          "resposta": "E",
+          "comentario": "O caminho da URI é sensível a maiúsculas/minúsculas; `/Usuarios` e `/usuarios` podem ser recursos distintos."
+        },
+        {
+          "n": 22,
+          "texto": "A URI `/usuarios/42/pedidos` pode identificar a coleção de pedidos subordinada ao usuário 42, enquanto `/pedidos/7` identifica um pedido específico.",
+          "resposta": "C",
+          "comentario": "Subcoleção subordinada e recurso individual são formas usuais e corretas de modelar URIs."
+        },
+        {
+          "n": 23,
+          "texto": "O uso de identificadores sequenciais em URIs não viola, por si só, o estilo REST, devendo o acesso indevido a recursos alheios ser impedido por autorização verificada no servidor.",
+          "resposta": "C",
+          "comentario": "ID sequencial não viola REST; o risco de enumeração se enfrenta com autorização no servidor a cada acesso, não com obscuridade."
+        },
+        {
+          "n": 24,
+          "texto": "O uso de sublinhado (underscore) como separador de palavras é obrigatório nas URIs de APIs REST, sendo o hífen proibido por especificação.",
+          "resposta": "E",
+          "comentario": "Não há obrigatoriedade de sublinhado; a convenção recomendada é minúsculas com hífen separando palavras."
+        },
+        {
+          "n": 25,
+          "texto": "Toda URI de uma API REST deve terminar com a extensão do formato retornado, como `.json`, pois sem ela o servidor não pode selecionar a representação.",
+          "resposta": "E",
+          "comentario": "Extensão é opcional; a seleção do formato se faz por content negotiation (Accept/Content-Type)."
+        }
+      ]
+    },
+    {
+      "titulo": "Métodos HTTP, segurança e idempotência",
+      "questoes": [
+        {
+          "n": 26,
+          "texto": "O método GET é seguro e idempotente, devendo ser utilizado para leitura de recursos sem alteração do estado do servidor.",
+          "resposta": "C",
+          "comentario": "GET é seguro (não altera estado) e idempotente, próprio para leitura."
+        },
+        {
+          "n": 27,
+          "texto": "O método POST é idempotente por definição, de modo que repetir a mesma requisição de criação nunca gera recursos duplicados.",
+          "resposta": "E",
+          "comentario": "POST não é idempotente em geral: repetir a criação pode gerar duplicados, salvo desenho com chave de idempotência."
+        },
+        {
+          "n": 28,
+          "texto": "O método PUT, ao substituir integralmente a representação de um recurso, é idempotente: repeti-lo com o mesmo conteúdo produz o mesmo estado final.",
+          "resposta": "C",
+          "comentario": "Substituir pela mesma representação repetidas vezes leva ao mesmo estado final: PUT é idempotente."
+        },
+        {
+          "n": 29,
+          "texto": "O método PATCH é sempre idempotente, independentemente do tipo de alteração parcial que a requisição descreva.",
+          "resposta": "E",
+          "comentario": "PATCH não tem idempotência garantida; depende da operação (ex.: \"incrementar em 10\" não é idempotente)."
+        },
+        {
+          "n": 30,
+          "texto": "O método DELETE é idempotente quanto ao efeito sobre o estado, ainda que uma segunda exclusão do mesmo recurso possa responder 404.",
+          "resposta": "C",
+          "comentario": "Idempotência trata do efeito no estado (recurso removido), não de respostas idênticas; o 2º DELETE pode dar 404."
+        },
+        {
+          "n": 31,
+          "texto": "O método HEAD é semelhante ao GET, mas a resposta não contém corpo, apenas cabeçalhos.",
+          "resposta": "C",
+          "comentario": "HEAD retorna os cabeçalhos de um GET equivalente, sem corpo."
+        },
+        {
+          "n": 32,
+          "texto": "O método OPTIONS é o método adequado para criar um novo recurso em uma coleção, retornando 201 e o cabeçalho Location.",
+          "resposta": "E",
+          "comentario": "OPTIONS descobre opções/métodos (e serve ao preflight CORS); quem cria em coleção é o POST."
+        },
+        {
+          "n": 33,
+          "texto": "É aceitável que uma requisição GET produza efeitos de escrita relevantes, como excluir um registro, desde que a resposta seja 200.",
+          "resposta": "E",
+          "comentario": "GET seguro não pode produzir escrita relevante; exclusão via GET pode ser disparada por cache, pré-busca ou crawler."
+        },
+        {
+          "n": 34,
+          "texto": "Um POST bem-sucedido sobre uma coleção, como `POST /usuarios`, pode criar um novo recurso subordinado e retornar 201 com o cabeçalho Location indicando a URI criada.",
+          "resposta": "C",
+          "comentario": "POST em coleção cria subordinado; 201 Created com Location é a resposta adequada."
+        },
+        {
+          "n": 35,
+          "texto": "O método PUT pode tanto substituir um recurso existente quanto criá-lo, quando o cliente já conhece a URI na qual o recurso deve existir.",
+          "resposta": "C",
+          "comentario": "Com URI conhecida do cliente, PUT cria se não existir e substitui se existir."
+        },
+        {
+          "n": 36,
+          "texto": "Métodos seguros, como GET, HEAD e OPTIONS, não devem alterar o estado do servidor, admitindo-se apenas efeitos incidentais como registro em log.",
+          "resposta": "C",
+          "comentario": "Segurança significa não alterar o estado do servidor, admitidos efeitos incidentais como logs."
+        },
+        {
+          "n": 37,
+          "texto": "Um método é idempotente quando todas as respostas às repetições da requisição são byte a byte idênticas entre si.",
+          "resposta": "E",
+          "comentario": "Idempotência é mesmo efeito no estado, não respostas idênticas; status e corpo podem variar entre repetições."
+        },
+        {
+          "n": 38,
+          "texto": "Segundo a semântica do HTTP, um método seguro pode não ser idempotente, pois segurança e idempotência são propriedades independentes sem relação entre si.",
+          "resposta": "E",
+          "comentario": "Todo método seguro é idempotente segundo a semântica do HTTP; a relação existe, só não vale o inverso."
+        },
+        {
+          "n": 39,
+          "texto": "O método DELETE é um método seguro, pois sua finalidade é apenas remover um recurso previamente identificado.",
+          "resposta": "E",
+          "comentario": "DELETE altera o estado (remove), logo não é seguro; é idempotente, mas não seguro."
+        },
+        {
+          "n": 40,
+          "texto": "O método PATCH destina-se a atualizações parciais de um recurso, alterando apenas os campos ou trechos indicados na requisição.",
+          "resposta": "C",
+          "comentario": "PATCH é o método de atualização parcial do recurso."
+        },
+        {
+          "n": 41,
+          "texto": "Um POST passa a ser um método seguro quando o corpo da requisição está em JSON e a comunicação ocorre sobre HTTPS.",
+          "resposta": "E",
+          "comentario": "Formato do corpo e TLS não mudam a semântica do método; POST continua não seguro e não idempotente por natureza."
+        },
+        {
+          "n": 42,
+          "texto": "Por definição, o PUT altera apenas os campos enviados no corpo, preservando automaticamente todos os demais campos do recurso.",
+          "resposta": "E",
+          "comentario": "PUT é substituição completa; alterar só campos enviados preservando o resto é comportamento de PATCH."
+        },
+        {
+          "n": 43,
+          "texto": "O uso de uma chave de idempotência enviada pelo cliente pode permitir ao servidor deduplicar repetições de um POST crítico, como a criação de um pagamento.",
+          "resposta": "C",
+          "comentario": "A chave de idempotência permite ao servidor reconhecer repetições do mesmo POST e não duplicar o efeito."
+        },
+        {
+          "n": 44,
+          "texto": "Repetir um PUT com a mesma representação, em caso de falha de rede, não cria múltiplos recursos nem altera o estado além do pretendido na primeira execução.",
+          "resposta": "C",
+          "comentario": "Por ser idempotente, o retry de PUT com a mesma representação é seguro quanto ao estado final."
+        },
+        {
+          "n": 45,
+          "texto": "O método CONNECT é o método usual de atualização de recursos em APIs REST, substituindo PUT e PATCH em implementações modernas.",
+          "resposta": "E",
+          "comentario": "CONNECT estabelece túnel (ex.: via proxy); atualização de recursos usa PUT/PATCH."
+        }
+      ]
+    },
+    {
+      "titulo": "Status codes e tratamento de erros",
+      "questoes": [
+        {
+          "n": 46,
+          "texto": "Os códigos de status da classe 2xx indicam sucesso no processamento da requisição.",
+          "resposta": "C",
+          "comentario": "2xx é a classe de sucesso (200, 201, 202, 204 etc.)."
+        },
+        {
+          "n": 47,
+          "texto": "O código 201 significa No Content e deve ser retornado sem corpo sempre que um recurso é excluído.",
+          "resposta": "E",
+          "comentario": "201 é Created; No Content é o 204. Exclusão sem retorno costuma responder 204 (ou 200 com corpo)."
+        },
+        {
+          "n": 48,
+          "texto": "O código 204 indica sucesso sem conteúdo no corpo da resposta, sendo adequado, por exemplo, a um DELETE bem-sucedido sem retorno.",
+          "resposta": "C",
+          "comentario": "204 é sucesso sem corpo, típico de DELETE e de atualizações sem retorno."
+        },
+        {
+          "n": 49,
+          "texto": "O código 301 indica redirecionamento permanente, enquanto códigos como 302 e 307 indicam redirecionamento temporário.",
+          "resposta": "C",
+          "comentario": "301 é permanente; 302/307 são temporários (307 preservando método e corpo)."
+        },
+        {
+          "n": 50,
+          "texto": "O código 304, em resposta a uma requisição condicional, retorna a representação completa e atualizada do recurso para substituir a cópia em cache.",
+          "resposta": "E",
+          "comentario": "304 Not Modified vai sem corpo e indica ao cliente reutilizar a cópia em cache."
+        },
+        {
+          "n": 51,
+          "texto": "O código 401 deve ser usado quando o corpo da requisição contém JSON sintaticamente inválido, e o 400, quando falta autenticação.",
+          "resposta": "E",
+          "comentario": "Invertido: JSON inválido é 400; falta de autenticação válida é 401."
+        },
+        {
+          "n": 52,
+          "texto": "Em regra, 401 indica ausência de autenticação válida, ao passo que 403 indica que o servidor entendeu a requisição, mas se recusa a atendê-la, como no caso de usuário autenticado sem permissão.",
+          "resposta": "C",
+          "comentario": "401 é \"não autenticado\" (apesar do nome Unauthorized); 403 é recusa, como falta de permissão."
+        },
+        {
+          "n": 53,
+          "texto": "O código 404 pode ser utilizado não apenas para recurso inexistente, mas também para ocultar a existência de um recurso ao qual o solicitante não deve ter acesso.",
+          "resposta": "C",
+          "comentario": "Retornar 404 para ocultar existência é prática aceita de segurança quando revelar o recurso seria indevido."
+        },
+        {
+          "n": 54,
+          "texto": "Ao responder 405 Method Not Allowed, o servidor está dispensado de informar quais métodos são permitidos no recurso.",
+          "resposta": "E",
+          "comentario": "A resposta 405 deve incluir o cabeçalho Allow com os métodos permitidos no recurso."
+        },
+        {
+          "n": 55,
+          "texto": "O código 409 é adequado a conflitos com o estado atual do recurso, enquanto o 422 é adequado a requisições sintaticamente válidas, mas semanticamente inválidas.",
+          "resposta": "C",
+          "comentario": "409 trata conflito com o estado atual; 422, conteúdo sintaticamente válido mas semanticamente inválido."
+        },
+        {
+          "n": 56,
+          "texto": "O código 429 é um erro da classe 5xx, pois indica falha interna do servidor ao processar a requisição.",
+          "resposta": "E",
+          "comentario": "429 Too Many Requests pertence à classe 4xx (excesso de requisições do cliente), não à 5xx."
+        },
+        {
+          "n": 57,
+          "texto": "Códigos da classe 5xx indicam erro do cliente, devendo ser corrigidos com a alteração dos dados enviados na requisição.",
+          "resposta": "E",
+          "comentario": "5xx é erro do servidor; erro do cliente é a classe 4xx."
+        },
+        {
+          "n": 58,
+          "texto": "O código 503 indica indisponibilidade temporária do serviço, podendo ser acompanhado do cabeçalho Retry-After.",
+          "resposta": "C",
+          "comentario": "503 é indisponibilidade temporária e pode indicar quando tentar de novo via Retry-After."
+        },
+        {
+          "n": 59,
+          "texto": "Códigos da classe 3xx representam erros do cliente e devem ser tratados como falha definitiva da requisição.",
+          "resposta": "E",
+          "comentario": "3xx é redirecionamento (incluindo 304 de cache), não erro do cliente."
+        },
+        {
+          "n": 60,
+          "texto": "Na criação de um recurso, a resposta 201 pode trazer o cabeçalho Location com a URI do recurso recém-criado.",
+          "resposta": "C",
+          "comentario": "Location com a URI do novo recurso acompanha adequadamente o 201 Created."
+        }
+      ]
+    },
+    {
+      "titulo": "Formatos, content negotiation, cache, HATEOAS e paginação",
+      "questoes": [
+        {
+          "n": 61,
+          "texto": "Por meio do cabeçalho Accept, o cliente declara quais formatos de representação aceita receber na resposta.",
+          "resposta": "C",
+          "comentario": "Accept declara os formatos de resposta aceitos pelo cliente na negociação de conteúdo."
+        },
+        {
+          "n": 62,
+          "texto": "O cabeçalho Accept indica o formato do corpo que o cliente está enviando na requisição, enquanto Content-Type indica o formato que ele deseja receber.",
+          "resposta": "E",
+          "comentario": "Está invertido: Accept é o que se quer receber; Content-Type é o formato do corpo enviado."
+        },
+        {
+          "n": 63,
+          "texto": "O formato JSON admite, por padrão, comentários e vírgula após o último elemento de objetos e listas.",
+          "resposta": "E",
+          "comentario": "JSON padrão não admite comentários nem vírgula final; isso é extensão de alguns parsers, não do formato."
+        },
+        {
+          "n": 64,
+          "texto": "O XML suporta atributos e namespaces e pode ser validado por esquemas como XSD, características ausentes no JSON padrão.",
+          "resposta": "C",
+          "comentario": "Atributos, namespaces e validação por XSD são recursos do XML ausentes no JSON padrão."
+        },
+        {
+          "n": 65,
+          "texto": "O ETag é um validador associado à versão de uma representação, podendo ser forte ou fraco, este último prefixado por `W/`.",
+          "resposta": "C",
+          "comentario": "ETag valida a versão da representação; o fraco é prefixado por `W/` e indica equivalência semântica."
+        },
+        {
+          "n": 66,
+          "texto": "A diretiva `no-cache` do Cache-Control proíbe qualquer armazenamento da resposta, ao passo que `no-store` apenas exige revalidação antes do reuso.",
+          "resposta": "E",
+          "comentario": "Invertido: `no-cache` permite guardar exigindo revalidação; `no-store` proíbe armazenar."
+        },
+        {
+          "n": 67,
+          "texto": "As diretivas `public` e `private` do Cache-Control distinguem respostas que podem ser guardadas em cache compartilhado daquelas restritas ao cache do usuário.",
+          "resposta": "C",
+          "comentario": "`public` admite cache compartilhado; `private` restringe ao cache do usuário/navegador."
+        },
+        {
+          "n": 68,
+          "texto": "Em uma requisição condicional com If-None-Match, se a representação não tiver mudado, o servidor pode responder 304 e o cliente reutiliza a cópia em cache.",
+          "resposta": "C",
+          "comentario": "If-None-Match com ETag atual resulta em 304 e reuso da cópia em cache."
+        },
+        {
+          "n": 69,
+          "texto": "No HATEOAS, o cliente deve conhecer previamente e montar manualmente todas as URIs de transição, pois as respostas não trazem links de navegação.",
+          "resposta": "E",
+          "comentario": "No HATEOAS a resposta traz links das transições possíveis; o cliente segue a hipermídia em vez de montar URIs."
+        },
+        {
+          "n": 70,
+          "texto": "A ausência de HATEOAS impede tecnicamente o uso correto de métodos HTTP e de códigos de status em uma API.",
+          "resposta": "E",
+          "comentario": "Sem HATEOAS a API fica no nível 2 de Richardson, mas métodos e status continuam utilizáveis corretamente."
+        },
+        {
+          "n": 71,
+          "texto": "A paginação por cursor tende a ser mais estável que a paginação por deslocamento (offset) quando novos itens são inseridos na coleção entre a leitura de páginas.",
+          "resposta": "C",
+          "comentario": "Cursor ancora a posição num item, evitando repetições/omissões causadas por inserções, problema típico do offset."
+        },
+        {
+          "n": 72,
+          "texto": "A paginação por offset é sempre mais eficiente que a por cursor, inclusive para deslocamentos muito grandes em coleções extensas.",
+          "resposta": "E",
+          "comentario": "Offset grande tende a ser custoso (varre/descarta muitos registros); cursor/keyset costuma ser mais eficiente nesses casos."
+        },
+        {
+          "n": 73,
+          "texto": "No formato Problem Details, os membros type, title, status, detail e instance descrevem, respectivamente, o tipo do problema, um resumo, o código HTTP, a explicação da ocorrência e a URI da ocorrência específica.",
+          "resposta": "C",
+          "comentario": "São os membros definidos pelo Problem Details (RFC 9457), com `application/problem+json`."
+        },
+        {
+          "n": 74,
+          "texto": "É boa prática retornar status 200 em caso de erro de validação, desde que o corpo da resposta contenha um campo indicando o erro ocorrido.",
+          "resposta": "E",
+          "comentario": "Erro deve usar status próprio (ex.: 400/422); 200 com erro no corpo quebra semântica, cache e monitoramento."
+        },
+        {
+          "n": 75,
+          "texto": "Quando a resposta varia conforme cabeçalhos de negociação, o cabeçalho Vary ajuda caches a não entregarem uma variante inadequada a outro cliente.",
+          "resposta": "C",
+          "comentario": "Vary informa ao cache quais cabeçalhos influenciam a variante da resposta."
+        }
+      ]
+    },
+    {
+      "titulo": "Autenticação, autorização e segurança",
+      "questoes": [
+        {
+          "n": 76,
+          "texto": "O uso de HTTPS protege a confidencialidade e a integridade dos dados em trânsito, mas não substitui a verificação de autorização de cada acesso no servidor.",
+          "resposta": "C",
+          "comentario": "TLS protege o trânsito; autorização (inclusive contra acesso a recurso alheio) continua sendo verificada no servidor."
+        },
+        {
+          "n": 77,
+          "texto": "Uma chave de API (API key), por si só, autentica com força o usuário final e comprova sua identidade para qualquer operação sensível.",
+          "resposta": "E",
+          "comentario": "API key identifica a aplicação/cliente para quota e controle; não comprova, sozinha, a identidade do usuário final."
+        },
+        {
+          "n": 78,
+          "texto": "O OAuth 2.0 é um framework de autorização delegada que permite acesso a recursos em nome do usuário, com escopos e consentimento, por meio de tokens de acesso.",
+          "resposta": "C",
+          "comentario": "OAuth 2.0 é autorização delegada com escopos, consentimento e tokens de acesso."
+        },
+        {
+          "n": 79,
+          "texto": "O OAuth 2.0 é, por si só, um protocolo de autenticação, e o OpenID Connect é apenas um formato de token de acesso sem função de identidade.",
+          "resposta": "E",
+          "comentario": "OAuth 2.0 autoriza; a camada de autenticação/identidade é o OpenID Connect, construído sobre ele."
+        },
+        {
+          "n": 80,
+          "texto": "Um token Bearer pode ser divulgado publicamente sem risco, pois somente o usuário que o obteve originalmente consegue utilizá-lo.",
+          "resposta": "E",
+          "comentario": "Bearer significa \"quem porta, usa\": divulgado o token, qualquer um o utiliza até expirar ou ser revogado."
+        },
+        {
+          "n": 81,
+          "texto": "Um JWT é criptografado por padrão, de modo que seu payload não pode ser lido por quem intercepta ou recebe o token.",
+          "resposta": "E",
+          "comentario": "JWT padrão é assinado, não criptografado; o payload em Base64URL é legível, logo não deve conter segredos."
+        },
+        {
+          "n": 82,
+          "texto": "Na validação de um JWT, devem ser verificados, entre outros, a assinatura, a expiração e a audiência esperada do token.",
+          "resposta": "C",
+          "comentario": "Assinatura, expiração, emissor e audiência são verificações essenciais de um JWT."
+        },
+        {
+          "n": 83,
+          "texto": "No Basic Auth, as credenciais são apenas codificadas em Base64, razão pela qual esse esquema só deve ser usado sobre conexões protegidas por TLS.",
+          "resposta": "C",
+          "comentario": "Base64 é codificação reversível, não criptografia; Basic Auth exige TLS."
+        },
+        {
+          "n": 84,
+          "texto": "Escopos amplos e irrestritos em tokens de acesso são recomendados, pois reduzem a necessidade de novas autorizações e aplicam o princípio do menor privilégio.",
+          "resposta": "E",
+          "comentario": "Menor privilégio pede escopos mínimos e específicos, não amplos e irrestritos."
+        },
+        {
+          "n": 85,
+          "texto": "O CORS é um mecanismo de autenticação do servidor que impede clientes não navegadores de acessarem a API sem credenciais.",
+          "resposta": "E",
+          "comentario": "CORS é política de origem aplicada pelo navegador; não autentica nem barra clientes fora do navegador."
+        }
+      ]
+    },
+    {
+      "titulo": "Versionamento, boas práticas e comparações",
+      "questoes": [
+        {
+          "n": 86,
+          "texto": "O versionamento de uma API pode ser feito na URI, em cabeçalho ou por tipo de mídia, havendo vantagens e desvantagens em cada estratégia.",
+          "resposta": "C",
+          "comentario": "URI, cabeçalho e tipo de mídia são estratégias válidas, com trade-offs de visibilidade e estabilidade da URI."
+        },
+        {
+          "n": 87,
+          "texto": "Ao versionar uma API, a equipe fica dispensada de manter compatibilidade ou período de transição, podendo remover a versão anterior imediatamente sem impacto aos clientes.",
+          "resposta": "E",
+          "comentario": "Versionar exige transição: manter a versão anterior, comunicar depreciação e monitorar uso antes de remover."
+        },
+        {
+          "n": 88,
+          "texto": "Remover um campo da resposta ou alterar sua semântica é uma mudança incompatível, enquanto adicionar um campo novo tende a ser compatível para clientes que ignoram campos desconhecidos.",
+          "resposta": "C",
+          "comentario": "Remover/renomear campo ou mudar semântica quebra clientes; adicionar campo tende a ser compatível."
+        },
+        {
+          "n": 89,
+          "texto": "O SOAP utiliza nativamente JSON sem envelope e dispensa contrato formal, sendo o WSDL um recurso exclusivo de APIs REST.",
+          "resposta": "E",
+          "comentario": "SOAP usa envelope XML e contrato WSDL; JSON sem envelope e OpenAPI pertencem ao mundo REST/HTTP."
+        },
+        {
+          "n": 90,
+          "texto": "No GraphQL, o cliente pode solicitar apenas os campos de que necessita, o que pode reduzir o excesso de dados retornados (over-fetching) em comparação com endpoints REST fixos.",
+          "resposta": "C",
+          "comentario": "Selecionar campos na consulta pode reduzir over-fetching em relação a respostas REST de formato fixo."
+        },
+        {
+          "n": 91,
+          "texto": "O GraphQL elimina o problema N+1 no servidor e torna o cache HTTP tão simples quanto o cache de requisições GET em REST.",
+          "resposta": "E",
+          "comentario": "GraphQL pode gerar N+1 se mal implementado e, por usar POST em geral, o cache HTTP é mais complexo que o de GET em REST."
+        },
+        {
+          "n": 92,
+          "texto": "APIs REST expõem tipicamente um único endpoint de consulta, enquanto o GraphQL expõe um endpoint distinto para cada recurso.",
+          "resposta": "E",
+          "comentario": "É o inverso: REST tem vários endpoints por recurso; GraphQL concentra em geral num único endpoint."
+        },
+        {
+          "n": 93,
+          "texto": "Uma API REST é sempre mais rápida e mais segura que uma solução SOAP ou GraphQL equivalente, independentemente de implementação e contexto.",
+          "resposta": "E",
+          "comentario": "Não há superioridade absoluta de desempenho ou segurança; depende de implementação, cache, rede e contexto."
+        },
+        {
+          "n": 94,
+          "texto": "A especificação OpenAPI permite documentar endpoints, esquemas, respostas de erro e mecanismos de segurança de uma API HTTP de forma legível por máquinas.",
+          "resposta": "C",
+          "comentario": "OpenAPI descreve o contrato da API HTTP de forma legível por máquinas, apoiando documentação e geração de clientes."
+        },
+        {
+          "n": 95,
+          "texto": "Em caso de falha transitória, novas tentativas devem empregar espera progressiva com variação aleatória (backoff com jitter) e respeitar a idempotência da operação.",
+          "resposta": "C",
+          "comentario": "Backoff exponencial com jitter evita tempestade de retries, e repetir só é seguro em operação idempotente ou deduplicada."
+        },
+        {
+          "n": 96,
+          "texto": "A validação dos dados de entrada pode ser feita apenas no cliente, pois requisições que chegam ao servidor já foram necessariamente validadas pela interface.",
+          "resposta": "E",
+          "comentario": "O servidor deve validar sempre; requisições podem vir de qualquer cliente, sem passar pela interface."
+        },
+        {
+          "n": 97,
+          "texto": "Expor stack trace, consultas SQL e caminhos internos nas respostas de erro é recomendável para facilitar a depuração por qualquer consumidor da API.",
+          "resposta": "E",
+          "comentario": "Detalhes internos vazados ajudam atacantes; ao cliente vai mensagem segura, e o detalhe fica no log do servidor."
+        },
+        {
+          "n": 98,
+          "texto": "Registrar um identificador de correlação por requisição e evitar gravar tokens e senhas nos logs são boas práticas de observabilidade e segurança.",
+          "resposta": "C",
+          "comentario": "ID de correlação apoia a rastreabilidade, e segredos nunca devem ser registrados em log."
+        },
+        {
+          "n": 99,
+          "texto": "Mesmo que o cliente valide os dados, o servidor deve validar entradas e autorizações de forma independente, pois o cliente não é uma fronteira de confiança.",
+          "resposta": "C",
+          "comentario": "Cliente não é fronteira de confiança: validação e autorização são responsabilidade do servidor."
+        },
+        {
+          "n": 100,
+          "texto": "Ao descontinuar uma versão de API, o correto é removê-la sem aviso prévio, para forçar a migração imediata de todos os clientes.",
+          "resposta": "E",
+          "comentario": "Descontinuação exige aviso, prazo e transição (ex.: cabeçalhos Deprecation/Sunset); remoção surpresa quebra clientes em produção."
+        }
+      ]
+    }
+  ]
+}

@@ -820,7 +820,7 @@ export function CyclesPage() {
                         </label>
                         <input
                           type="number"
-                          step="0.5"
+                          step="0.25"
                           min={0.25}
                           value={Number((item.target_minutes / 60).toFixed(2))}
                           onChange={(e) => {

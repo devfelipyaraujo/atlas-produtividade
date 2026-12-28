@@ -26,6 +26,7 @@ import {
   Edit3,
   CheckCircle2,
   Calendar,
+  ListChecks,
 } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import {
@@ -53,6 +54,7 @@ import {
   listDatesBetween,
 } from '@/lib/dates';
 import { EmptyState, Modal, PageLoader, StatCard, toast } from '@/components/ui/Primitives';
+import { anpdSlugForAtlasName } from '@/features/anpd/anpdData';
 import type {
   StudyActivityType,
   Subject,
@@ -127,6 +129,7 @@ export function StudiesPage() {
 
   // Modal Registro Manual de Sessão
   const [manualOpen, setManualOpen] = useState(false);
+  const [manualAnpd, setManualAnpd] = useState<{ slug: string; nome: string } | null>(null);
   const [mSubjectId, setMSubjectId] = useState('');
   const [mTopicId, setMTopicId] = useState('');
   const [mCycleId, setMCycleId] = useState('');
@@ -354,6 +357,12 @@ export function StudiesPage() {
     setManualOpen(false);
     setMNotes('');
     toast('Sessão manual registrada', 'success', 'Dashboard, Meu Tempo e Ciclos atualizados.');
+    // Material ANPD: oferece as questões do conteúdo do dia da matéria.
+    const manualSubject = subjects.find((sub) => sub.id === mSubjectId);
+    const anpdSlug = anpdSlugForAtlasName(manualSubject?.name);
+    setManualAnpd(
+      anpdSlug && manualSubject ? { slug: anpdSlug, nome: manualSubject.name } : null,
+    );
   }
 
   if (loadingSubjects || loadingSessions) {
@@ -420,6 +429,13 @@ export function StudiesPage() {
             Registrar sessão manual
           </button>
           <Link
+            to="/anpd"
+            className="atlas-btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+          >
+            <ListChecks className="h-3.5 w-3.5 text-[var(--accent)]" />
+            Questões ANPD
+          </Link>
+          <Link
             to="/cronometro"
             className="atlas-btn-primary px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
           >
@@ -428,6 +444,35 @@ export function StudiesPage() {
           </Link>
         </div>
       </div>
+
+      {manualAnpd && (
+        <div className="atlas-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 border-[var(--accent)]/40">
+          <div className="min-w-0">
+            <p className="font-display text-sm font-bold text-[var(--text-primary)]">
+              Sessão de {manualAnpd.nome} registrada
+            </p>
+            <p className="text-xs text-[var(--text-secondary)] mt-0.5">
+              As questões do conteúdo estudado hoje já estão separadas para você praticar.
+            </p>
+          </div>
+          <div className="flex items-center gap-2">
+            <Link
+              to={`/anpd?materia=${manualAnpd.slug}&aba=questoes`}
+              className="atlas-btn-primary px-4 py-2.5 text-xs inline-flex items-center gap-1.5"
+            >
+              <ListChecks className="h-4 w-4" />
+              Questões do conteúdo de hoje
+            </Link>
+            <button
+              type="button"
+              onClick={() => setManualAnpd(null)}
+              className="atlas-btn-secondary px-3 py-2.5 text-xs"
+            >
+              Agora não
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* ABA 1: DASHBOARD DE ESTUDOS + HEATMAP */}
       {tab === 'dashboard' && (

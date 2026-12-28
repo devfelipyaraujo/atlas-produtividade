@@ -1,0 +1,639 @@
+{
+  "slug": "18-passo-estrategico-ti",
+  "numero": 18,
+  "nomeMaterial": "Passo Estratégico de TI (revisão)",
+  "nomeAtlas": "Passo Estratégico de TI",
+  "resumoMd": "# 18 — Passo Estratégico de TI (revisão)\n\n> Material original de revisão para concurso, estilo Cebraspe (certo/errado). Não reproduz questões ou textos de cursinhos ou da banca. Objetivo: revisar, em pouco tempo, os pontos que mais geram confusão entre conceitos vizinhos.\n\n## Como usar esta revisão\n\n1. Leia um bloco, feche o resumo e tente explicar em voz alta as diferenças da tabela do bloco.\n2. Resolva as questões do bloco sem consultar o gabarito.\n3. Nos erros, volte só ao ponto confundido: a banca costuma trocar **quem faz o quê**, **ordem/camada**, **obrigatório × opcional** e **sempre/nunca × em geral**.\n\n---\n\n## Bloco 1 — Banco de dados, BI e dados (BD/BI)\n\n### 1.1 SGBD, modelagem e integridade\n\n- **SGBD** gerencia definição, armazenamento, consulta, concorrência, recuperação e segurança dos dados; não é só \"um arquivo com tabelas\".\n- **Modelagem conceitual** (ex.: DER): entidades, atributos e relacionamentos, independente de SGBD. **Lógica**: tabelas, chaves e restrições no modelo escolhido (relacional). **Física**: índices, arquivos, particionamento, parâmetros de armazenamento.\n- **Chave primária (PK):** identifica unicamente cada linha; não admite nulo nem repetição. **Chave estrangeira (FK):** referencia PK (ou chave única) de outra tabela e sustenta a **integridade referencial**. FK pode ser nula se a regra do negócio permitir, salvo restrição contrária.\n- **Chave candidata** pode virar PK; **superchave** identifica, mas pode ter atributos excedentes. Chave composta usa mais de uma coluna.\n- **Normalização** reduz redundância e anomalias de inserção/atualização/exclusão. **1FN:** valores atômicos e sem grupos repetidos. **2FN:** 1FN + sem dependência parcial de chave composta. **3FN:** 2FN + sem dependência transitiva de atributo não-chave. Normalizar demais pode custar desempenho em consultas; desnormalizar é decisão consciente, não \"erro\" automático.\n- **Índice** acelera buscas/joins ao custo de espaço e de escrita mais lenta (insert/update/delete precisam manter o índice). Índice em coluna pouco seletiva tende a ajudar pouco.\n\n### 1.2 SQL e transações\n\n| Tema | Ponto de prova |\n|---|---|\n| `WHERE` × `HAVING` | `WHERE` filtra linhas antes do agrupamento; `HAVING` filtra grupos após `GROUP BY` |\n| `INNER JOIN` × `LEFT JOIN` | Inner mantém só correspondências; left mantém todas as linhas da esquerda, com nulos à direita sem correspondência |\n| `DISTINCT` | Elimina duplicatas do resultado, não apaga dados da tabela |\n| `NULL` | Não é zero nem texto vazio; comparações com `= NULL` não funcionam — usa-se `IS NULL`; `COUNT(coluna)` ignora nulos, `COUNT(*)` conta linhas |\n| DDL × DML × DCL | DDL define estrutura (`CREATE`, `ALTER`); DML manipula dados (`SELECT`, `INSERT`, `UPDATE`, `DELETE`); DCL controla permissões (`GRANT`, `REVOKE`) |\n\n- **ACID:** **Atomicidade** (tudo ou nada), **Consistência** (regras/restrições preservadas), **Isolamento** (transações concorrentes não se interferem indevidamente), **Durabilidade** (após commit, efeito persiste mesmo com falha).\n- Níveis de isolamento (do mais fraco ao mais forte, em geral): *read uncommitted* → *read committed* → *repeatable read* → *serializable*. Fenômenos: leitura suja, leitura não repetível e *phantom* (linhas novas aparecem em nova consulta). Isolamento mais forte reduz anomalias, mas pode reduzir concorrência/desempenho.\n- **Lock/deadlock:** espera circular entre transações; SGBD pode detectar e abortar uma delas.\n\n### 1.3 Formatos: CSV, XML, JSON\n\n| Formato | Essência | Confusão clássica |\n|---|---|---|\n| CSV | Texto tabular, separador por vírgula (ou outro), sem esquema/tipos embutidos | Não guarda hierarquia nem tipos; vírgula dentro do campo exige aspas/escape |\n| XML | Marcações hierárquicas, extensível, pode ter esquema (XSD) e namespaces | Não é \"só para web\"; é mais verboso que JSON |\n| JSON | Objetos (pares chave-valor), arrays, strings, números, booleanos, null | Padrão não admite comentários nem vírgula final; chaves são strings |\n\n### 1.4 BI, DW, Big Data e NoSQL\n\n- **OLTP:** transações operacionais, muitas escritas pequenas, dados atuais e normalizados. **OLAP:** análise, consultas complexas/agregações, histórico.\n- **Data Warehouse (DW):** repositório analítico integrado, histórico, orientado a assunto; modelagem dimensional com **tabela fato** (medidas/métricas) e **dimensões** (contexto: tempo, produto, local). Esquema estrela: dimensões desnormalizadas ligadas ao fato; floco de neve: dimensões normalizadas.\n- **ETL:** extrai, transforma e carrega; **ELT:** carrega primeiro e transforma no destino (comum em nuvem/data lake). **Data lake:** dados brutos em vários formatos; sem governança vira \"pântano de dados\". **Data mart:** recorte departamental/temático.\n- **BI:** dashboards, relatórios, KPIs e análise descritiva/diagnóstica para decisão; BI não é sinônimo de ML preditivo.\n- **Big Data:** volume, velocidade e variedade (3 Vs; outros Vs são extensões). Processamento distribuído (ex.: ecossistema Hadoop/Spark) trata escala que um único servidor não sustenta bem.\n- **NoSQL:** documento (JSON-like), chave-valor, colunar, grafo. Flexibilidade de esquema e escala horizontal; em geral troca consistência forte imediata por disponibilidade/escala (**teorema CAP**: em partição de rede, escolhe-se entre consistência e disponibilidade). NoSQL não significa \"sem SQL nunca\" nem \"sem consistência alguma\" — depende do sistema e da configuração.\n\n### 1.5 ML, PLN, redes neurais e deep learning\n\n- **Aprendizado supervisionado:** dados rotulados; **classificação** (categoria) e **regressão** (valor contínuo). **Não supervisionado:** sem rótulos; agrupamento (*clustering*) e redução de dimensionalidade. **Por reforço:** agente aprende por recompensas/penalidades.\n- **Overfitting:** modelo decora o treino e generaliza mal (treino ótimo, teste ruim). **Underfitting:** simples demais, ruim até no treino. Separar treino/validação/teste e usar validação cruzada ajuda a detectar.\n- Métricas: acurácia pode enganar com classes desbalanceadas; precisão, revocação (*recall*) e F1 importam conforme o custo do erro.\n- **PLN (processamento de linguagem natural):** tokenização, normalização, *embeddings* (vetores que capturam semelhança semântica), classificação de texto, tradução, sumarização. *Embedding* não é dicionário de sinônimos escrito à mão.\n- **Rede neural:** neurônios com pesos, viés e função de ativação; treinamento ajusta pesos (ex.: retropropagação + gradiente). Perceptron de uma camada só resolve problemas linearmente separáveis (não resolve XOR sozinho).\n- **Deep learning:** redes com muitas camadas; **CNN** forte em imagens (convoluções detectam padrões locais); **RNN/LSTM** para sequências; **Transformer** usa atenção e domina PLN moderno/LLMs. Deep learning exige, em geral, muitos dados e computação; não é sempre melhor que modelo simples.\n\n---\n\n## Bloco 2 — Desenvolvimento de software\n\n### 2.1 Lógica e Python\n\n- **Implicação** `p → q` só é falsa quando p é verdadeira e q é falsa. Contrapositiva `¬q → ¬p` equivale à implicação; recíproca `q → p` não equivale.\n- **De Morgan:** `¬(p ∧ q) ≡ ¬p ∨ ¬q`; `¬(p ∨ q) ≡ ¬p ∧ ¬q`. Negar \"todo A é B\" dá \"existe A que não é B\"; negar \"existe\" dá \"nenhum/todo não\".\n- **Python:** tipagem **dinâmica** (tipo ligado ao valor, descoberto em execução) e **forte** (não converte silenciosamente `\"2\" + 2`). Indentação define blocos. **Lista** é mutável e ordenada; **tupla** é imutável; **dicionário** mapeia chaves a valores; **conjunto** não guarda duplicatas nem garante ordem como lista.\n- **GIL** (CPython) limita execução simultânea de bytecode por threads: threads ajudam em E/S, mas não dão paralelismo de CPU puro; processos/multiprocessing contornam para CPU.\n- Exceções com `try/except/finally`; `finally` executa mesmo com retorno/erro (salvo encerramento abrupto do processo).\n\n### 2.2 HTML, CSS e JavaScript\n\n- **HTML:** estrutura e semântica (`header`, `main`, `nav`, `article`); não é linguagem de programação de lógica de negócio. **CSS:** apresentação/layout. **JavaScript:** comportamento no navegador (e no servidor com Node).\n- **Especificidade CSS:** estilo inline > ID > classe/atributo/pseudo-classe > elemento. `!important` quebra a cascata normal e deve ser exceção.\n- **JS:** `===` compara valor e tipo sem coerção; `==` faz coerções. `let`/`const` têm escopo de bloco; `var` tem escopo de função e *hoisting* diferente. `const` impede reatribuir a variável, mas objeto referenciado pode ser mutado.\n- Assincronia: *event loop*, *callbacks*, **Promises** e `async/await`. Assíncrono não é sinônimo de paralelo em múltiplas threads no navegador.\n\n### 2.3 Java e orientação a objetos\n\n- **Java:** compila para **bytecode** executado pela **JVM** (\"escreva uma vez, execute em qualquer lugar\" com JVM compatível). Coletor de lixo gerencia memória, mas não elimina vazamentos lógicos (referências retidas).\n- Java **não** permite herança múltipla de classes; permite implementar várias **interfaces**. Classe abstrata pode ter métodos concretos; interface define contrato (e, nas versões modernas, pode ter métodos *default*).\n- **Exceções checked** precisam ser tratadas/declaradas; **unchecked** (runtime) não têm essa obrigação em compilação.\n- **Pilares OO:** abstração, encapsulamento (esconder estado, expor interface), herança (reuso/especialização) e polimorfismo (mesma chamada, comportamento conforme o objeto). **Composição** (\"tem-um\") costuma ser preferida a herança (\"é-um\") quando não há relação de subtipo verdadeira.\n- **Sobrecarga** (*overload*): mesmo nome, parâmetros diferentes, mesma classe. **Sobrescrita** (*override*): subclasse redefine método herdado.\n- **UML:** diagramas estruturais (classes, componentes, implantação) × comportamentais (casos de uso, sequência, atividades, estados). Diagrama de sequência mostra mensagens ao longo do tempo, não a estrutura estática.\n\n### 2.4 Web services e APIs\n\n| REST | SOAP |\n|---|---|\n| Estilo arquitetural sobre HTTP, recursos identificados por URI | Protocolo com envelope XML e contrato WSDL |\n| Stateless: cada requisição carrega o necessário | Pode ter estado/extensões WS-* formais |\n| Formatos variados (JSON é o mais comum) | XML obrigatório no envelope |\n| Verbos HTTP: GET (ler), POST (criar/processar), PUT (substituir), PATCH (parcial), DELETE | Operações definidas no contrato |\n\n- Códigos HTTP: 2xx sucesso (200 OK, 201 criado, 204 sem conteúdo); 3xx redirecionamento; 4xx erro do cliente (400, 401 não autenticado, 403 proibido, 404 não encontrado); 5xx erro do servidor.\n- **401 × 403:** 401 = falta/falha de autenticação; 403 = autenticado (ou não) sem permissão para aquele recurso.\n- API bem desenhada: versionamento, paginação, mensagens de erro consistentes, autenticação/autorização, limites de taxa (*rate limit*).\n\n---\n\n## Bloco 3 — Redes de computadores\n\n### 3.1 Topologias e equipamentos\n\n| Topologia | Traço | Falha típica |\n|---|---|---|\n| Estrela | Nós ligados a equipamento central (switch) | Falha do central derruba o segmento |\n| Barramento | Meio compartilhado | Colisões/queda do barramento afeta todos (legado) |\n| Anel | Cada nó ligado ao vizinho | Ruptura pode interromper, salvo anel duplo/redundância |\n| Malha | Múltiplos caminhos | Mais cabos/custo, maior tolerância a falhas |\n\n- **Hub** repete para todas as portas (domínio de colisão único, legado). **Switch** encaminha por endereço **MAC** (camada 2). **Roteador** encaminha por **IP** entre redes (camada 3). **Access point** dá acesso sem fio; **modem** modula/demodula o sinal do enlace de acesso.\n- **VLAN** segmenta logicamente um switch em domínios de broadcast separados, sem exigir um switch físico por rede.\n\n### 3.2 OSI, TCP/IP e protocolos\n\n| Camada OSI | Função | Exemplos |\n|---|---|---|\n| 7 Aplicação | Serviços ao usuário | HTTP, DNS, SMTP, FTP, SSH |\n| 6 Apresentação | Formato, compressão, criptografia (na teoria) | TLS é frequentemente associado aqui, sem encaixe perfeito |\n| 5 Sessão | Diálogo/sessões | — |\n| 4 Transporte | Entrega fim a fim | TCP, UDP |\n| 3 Rede | Endereçamento lógico e roteamento | IP, ICMP |\n| 2 Enlace | Quadro, MAC, acesso ao meio | Ethernet, Wi-Fi |\n| 1 Física | Bits, sinal, meio | Cabos, rádio, fibra |\n\n- **TCP:** orientado à conexão, confiável, ordenado, controle de fluxo/congestionamento. **UDP:** sem conexão, sem garantia de entrega/ordem, menor sobrecarga (streaming, DNS clássico, jogos).\n- **DNS** resolve nomes em endereços (porta 53); **DHCP** atribui IP/máscara/gateway/DNS dinamicamente. **SMTP** envia e-mail; **POP3/IMAP** acessam caixa (IMAP sincroniza no servidor). **SSH** (22) acesso remoto seguro; **FTP** transfere arquivos e, sem extensões seguras, expõe credenciais em claro.\n- **IPv4:** 32 bits; **IPv6:** 128 bits, sem broadcast tradicional (usa multicast/anycast). **NAT** traduz endereços privados/públicos e não é, por si só, firewall. Máscara/prefixo define a porção de rede; gateway padrão é a saída para outras redes.\n- **OSPF** é roteamento interno (IGP) por estado de enlace; **BGP** é entre sistemas autônomos na Internet (EGP). Rota estática é manual; dinâmica adapta-se a mudanças.\n- **Largura de banda** (capacidade), **latência** (atraso), **jitter** (variação do atraso) e **perda** são medidas distintas: link \"rápido\" pode ter latência alta.\n\n### 3.3 Análise de tráfego\n\n- Captura de pacotes (ex.: Wireshark/tcpdump) exige ponto de observação válido: porta espelhada (*mirror/SPAN*), TAP ou captura no próprio host. Em rede comutada, sem espelhamento, um host não vê o tráfego unicast alheio normalmente.\n- **HTTPS** cifra o conteúdo HTTP (e grande parte dos cabeçalhos da aplicação), mas não oculta o IP de destino nem elimina metadados de fluxo (tamanhos, tempos, destino). DNS sobre HTTPS/TLS protege a consulta, conforme configuração.\n- Fluxos (NetFlow/IPFIX) resumem metadados; captura completa guarda pacotes. Para diagnóstico, correlacionar horário, IP/porta e logs é essencial.\n\n---\n\n## Bloco 4 — Segurança da informação\n\n### 4.1 Fundamentos e criptografia\n\n- Tríade **CID**: **Confidencialidade** (só autorizados acessam), **Integridade** (sem alteração indevida), **Disponibilidade** (acesso quando necessário). Autenticidade, não repúdio e privacidade complementam.\n- **Criptografia simétrica:** mesma chave cifra/decifra (rápida, problema é distribuir a chave). **Assimétrica:** par pública/privada; cifra-se para o dono com a pública dele, assina-se com a própria privada. Uso real é **híbrido**: assimétrica negocia/protege chave de sessão simétrica.\n- **Hash** é função de mão única para integridade/verificação; não \"descriptografa\". Para senhas: hash lento e com **salt** único por usuário (ex.: bcrypt/Argon2), nunca texto claro nem hash rápido sem salt.\n- **Assinatura digital:** assina com chave privada, verifica com a pública; dá integridade, autenticidade e não repúdio (dependendo da custódia da chave). **Certificado digital** liga identidade a chave pública, emitido por autoridade certificadora (AC); revogação/expiração precisam ser verificadas.\n\n### 4.2 Ameaças, controles e redes seguras\n\n- **Phishing** e engenharia social exploram pessoas; **ransomware** cifra/ameaça vazar dados por resgate; malware é o gênero (vírus, worm, trojan, spyware são espécies/comportamentos).\n- **Firewall** filtra tráfego por regras; **IDS** detecta e alerta; **IPS** detecta e pode bloquear inline; **antivírus/EDR** atua no endpoint. Um não substitui automaticamente os outros.\n- **MFA:** combina fatores de categorias distintas (algo que sabe, tem, é). Dois fatores da mesma categoria (senha + pergunta secreta) não são MFA forte.\n- **VPN** cria túnel cifrado sobre rede não confiável (IPsec, TLS/OpenVPN, WireGuard). VPN protege o caminho, não torna endpoint comprometido seguro.\n- **Backup 3-2-1:** 3 cópias, 2 mídias/tipos, 1 fora do local (ou imutável/offline). **RPO** = quanto dado pode perder (tempo); **RTO** = em quanto tempo restaurar o serviço. Backup não testado é esperança, não controle.\n- **SQL injection:** prevenir com consultas parametrizadas/prepared statements e menor privilégio; validar entrada ajuda, mas não substitui parametrização. **XSS:** script injetado executa no navegador da vítima; **CSRF:** navegador da vítima é induzido a fazer requisição autenticada a outro site. São ataques diferentes, defesas diferentes (escape/codificação de saída e CSP × tokens anti-CSRF/SameSite).\n\n### 4.3 ISO 27001, ISO 27002, OWASP, Zero Trust e desenvolvimento seguro\n\n- **ISO/IEC 27001:** requisitos do **SGSI** (sistema de gestão de segurança da informação); é a norma **certificável**. Gestão de riscos, contexto, liderança, melhoria contínua e Anexo A com controles de referência.\n- **ISO/IEC 27002:** **guia** de boas práticas/controles; **não** é certificável isoladamente. Confundir 27001 (requisitos/SGSI) com 27002 (orientação de controles) é pegadinha clássica.\n- **OWASP Top 10:** riscos críticos em aplicações web (ex.: controle de acesso quebrado, falhas criptográficas, injeção, desenho inseguro, má configuração). É lista de riscos/conscientização, não norma de certificação.\n- **Zero Trust:** \"nunca confiar, sempre verificar\"; identidade e contexto a cada acesso, menor privilégio, microsegmentação, presumir violação. Estar \"dentro da rede corporativa\" não concede confiança automática.\n- **Desenvolvimento seguro:** *shift left* (segurança desde requisitos/desenho), revisão de código, **SAST** (análise estática do código), **DAST** (teste dinâmico da aplicação em execução), **SCA** (dependências vulneráveis), gestão de segredos fora do código, testes e correção contínua.\n\n### 4.4 Marco Civil da Internet (Lei nº 12.965/2014)\n\n- Princípios: liberdade de expressão, privacidade, proteção de dados, **neutralidade de rede** (tratamento isonômico de pacotes, com exceções técnicas/regulamentadas).\n- Guarda de registros: provedores de conexão e de aplicação têm prazos e condições legais distintos para registros de acesso; acesso a conteúdo/registros exige, em regra, ordem judicial, com exceções legais.\n- Responsabilidade por conteúdo de terceiros: provedor de aplicação, em regra, só responde civilmente se descumprir ordem judicial específica de remoção (com regimes especiais, ex.: conteúdo íntimo sem consentimento após notificação). Não há dever geral de monitoramento prévio de tudo que usuários publicam.\n\n---\n\n## Bloco 5 — Sistemas operacionais, infraestrutura e ITIL 4\n\n### 5.1 Processos, memória, E/S e arquivos\n\n- **Processo:** programa em execução, com espaço de endereçamento próprio. **Thread:** fluxo de execução dentro do processo, compartilhando memória do processo; troca entre threads do mesmo processo é mais barata, mas exige sincronização.\n- **Escalonamento:** decide quem usa a CPU; **preemptivo** pode interromper processo em execução (quantum/prioridade); não preemptivo espera término/bloqueio voluntário.\n- **Deadlock:** espera circular por recursos; condições clássicas: exclusão mútua, posse e espera, não preempção e espera circular. Quebrar uma condição previne.\n- **Memória virtual/paginação:** páginas entre RAM e disco/swap; falta de página (*page fault*) traz página necessária. **TLB** acelera tradução de endereços. *Thrashing*: paginação excessiva derruba desempenho.\n- Hierarquia de memória: registradores > cache > RAM > SSD/HDD em velocidade; inverso em capacidade/custo por byte. Cache guarda cópias de dados prováveis de reuso (localidade).\n- **E/S:** *polling* (CPU pergunta repetidamente) × **interrupções** (dispositivo avisa) × **DMA** (controlador transfere dados sem ocupar a CPU a cada byte).\n- **Sistema de arquivos:** diretórios, permissões, metadados. Em Unix/Linux, **inode** guarda metadados do arquivo (dono, permissões, tamanho, ponteiros), mas não o nome — nome fica na entrada de diretório. Link simbólico aponta para caminho; link físico aponta para o mesmo inode.\n\n### 5.2 Linux\n\n- Permissões `rwx` para dono, grupo e outros; em diretório, `x` é atravessar/acessar, `r` é listar, `w` é criar/remover entradas. `chmod 750 arquivo` = dono rwx, grupo r-x, outros nenhum.\n- `root` é superusuário; `sudo` executa com privilégio elevado de forma controlada/auditável. Trabalhar sempre como root amplia o estrago de erro/ataque.\n- Shell: **pipe** `|` liga saída de um comando à entrada do próximo; `>` sobrescreve arquivo, `>>` acrescenta; `grep` busca padrões; `find`, `ps`, `top`, `df`, `du`, `systemctl`, `journalctl` são utilitários clássicos. Cuidado: redirecionamento pode apagar arquivo antes de o comando rodar.\n\n### 5.3 Virtualização e containers\n\n- **Hipervisor tipo 1** roda direto no hardware (*bare metal*); **tipo 2** roda sobre um SO hospedeiro. VM tem SO convidado próprio e isolamento forte, com mais sobrecarga.\n- **Container** compartilha o **kernel** do hospedeiro e isola processos (namespaces/cgroups no Linux); inicia rápido e é leve, mas não é VM: kernel incompatível/ausente limita, e isolamento é diferente.\n- **Orquestração** (ex.: Kubernetes) agenda, escala e recupera containers; imagem é modelo imutável, container é instância em execução.\n\n### 5.4 ITIL 4\n\n- **Sistema de Valor de Serviço (SVS)** e cadeia de valor de serviço orientam criação de valor; princípios: foco em valor, começar de onde está, progredir iterativamente com feedback, colaborar, pensar holisticamente, manter simples/prático, otimizar e automatizar.\n- **Incidente:** interrupção/degradação não planejada — restaurar o serviço rápido. **Problema:** causa raiz (ou potencial) de um ou mais incidentes — investigar e prevenir recorrência. **Mudança:** adição/modificação/remoção que pode afetar serviços, com avaliação de risco e autorização conforme tipo (padrão, normal, emergencial).\n- Práticas ITIL 4 incluem gestão de incidentes, problemas, mudanças (habilitação de mudança), mesa de serviço (*service desk*), gestão de ativos/configuração, monitoramento e eventos, segurança da informação. ITIL é biblioteca de boas práticas, não norma certificável de organização como a ISO 27001.\n\n---\n\n## Bloco 6 — Temas atuais\n\n### 6.1 Nuvem\n\n| Modelo | Provedor cuida de | Cliente cuida de (em essência) |\n|---|---|---|\n| IaaS | Infraestrutura virtualizada (computação, rede, armazenamento) | SO, aplicações, dados, configurações |\n| PaaS | Plataforma/runtime, middleware | Aplicação e dados |\n| SaaS | Aplicação pronta | Usuários, dados inseridos, configurações de acesso |\n\n- **Responsabilidade compartilhada:** provedor protege \"a nuvem\"; cliente protege o que põe \"na nuvem\" (dados, acessos, configuração). Erro de configuração do cliente não vira culpa automática do provedor.\n- Nuvem **pública** (compartilhada, sob demanda), **privada** (dedicada), **híbrida** (combina ambientes com integração), comunitária. **Serverless** abstrai servidores para o desenvolvedor, mas há servidores físicos do provedor executando tudo; cobrança/escala por uso/evento.\n- Elasticidade (escalar conforme demanda) ≠ alta disponibilidade ≠ backup. Região/zona de disponibilidade tratam de localização e tolerância a falhas.\n\n### 6.2 Blockchain, bitcoin e criptomoedas\n\n- **Blockchain:** registro distribuído de blocos encadeados por hashes; alterar bloco antigo quebra a cadeia e exige refazer consenso — daí a resistência à adulteração. Não é sinônimo de anonimato absoluto nem de banco de dados rápido para tudo.\n- **Consenso:** prova de trabalho (*proof of work*, mineração), prova de participação (*proof of stake*) e variantes. Rede pública/permissionless × privada/permissionada.\n- **Bitcoin:** criptomoeda descentralizada; transações assinadas com chave privada; quem perde a chave privada/seed perde o acesso — não há \"esqueci minha senha\" central. Carteira guarda chaves, não \"moedas dentro do aparelho\".\n- **Criptomoeda** é gênero; **stablecoin** busca paridade com ativo (ex.: dólar) e carrega risco do emissor/reserva; **CBDC** é moeda digital de banco central (ex.: Drex em desenvolvimento no Brasil), distinta de criptomoeda descentralizada. Volatilidade, custódia, golpes e regulação são riscos práticos.\n\n### 6.3 IA generativa\n\n- **LLM:** modelo de linguagem treinado em grande corpus, gera texto token a token de forma probabilística. Pode **alucinar**: produzir afirmação fluente e falsa. Fluência não é veracidade.\n- **Prompt**, janela de contexto, temperatura (aleatoriedade) e **RAG** (recuperar documentos e fornecê-los ao modelo para embasar resposta) são conceitos de uso. RAG reduz, mas não elimina, alucinação; fontes precisam ser conferidas.\n- Riscos: viés, vazamento de dados sensíveis no prompt, direitos autorais, injeção de prompt, dependência sem validação humana em decisão crítica. IA generativa cria conteúdo novo a partir de padrões; não \"consulta uma tabela de respostas prontas\" nem tem compreensão garantida do mundo.\n\n### 6.4 Deep web e dark web\n\n- **Surface web:** indexada por buscadores. **Deep web:** conteúdo não indexado (caixas de e-mail, intranets, bancos de dados atrás de login, páginas dinâmicas) — em sua maioria legítimo. **Dark web:** parte acessível com software/redes específicas (ex.: Tor), com anonimato reforçado; pode ter usos legítimos e ilícitos. Deep web ≠ dark web ≠ crime.\n\n---\n\n## Pegadinhas Cebraspe\n\n- **Troca de papéis:** switch × roteador, IDS × IPS, SAST × DAST, incidente × problema, RPO × RTO, 401 × 403, XSS × CSRF. Se a frase define um conceito com a função do vizinho, é erro.\n- **Sempre/nunca/todos/nenhum:** desconfie. \"NoSQL nunca tem consistência\", \"container é uma VM leve com SO próprio\", \"deep web é ilegal\", \"HTTPS oculta o destino\" — absolutos costumam esconder o erro.\n- **Ordem e camada:** OSI (física é 1, aplicação é 7), normalização (1FN → 2FN → 3FN), isolamento de transação (serializable é o mais forte), especificidade CSS (ID vence classe).\n- **Nome parecido, natureza diferente:** ISO 27001 certifica SGSI, 27002 orienta; hash não é criptografia; NAT não é firewall; elasticidade não é backup; BI não é ML; deep web não é dark web.\n- **Detalhe que muda tudo:** PK não aceita nulo, FK pode aceitar; `const` não congela o objeto; assinatura usa chave privada de quem assina; certificado liga identidade à chave **pública**.\n- **Correto, mas incompleto × errado:** assertiva não precisa esgotar o tema para ser certa; só é errada se afirmar algo falso. Não marque errado só porque \"faltou falar de X\".\n- **Negação dupla e quantificadores:** negar \"todo\" gera \"existe ... não\"; em lógica, confira De Morgan e a contrapositiva antes de julgar.\n\n## Revisão rápida (véspera)\n\n- **BD:** conceitual/lógico/físico; PK única e não nula; FK referencia PK/única; 1FN atômico, 2FN sem dependência parcial, 3FN sem transitiva; `WHERE` antes, `HAVING` depois de agrupar; ACID; serializable mais forte.\n- **Dados:** CSV sem tipos/esquema; JSON sem comentários; XML hierárquico com esquema possível; DW fato + dimensões; OLTP opera, OLAP analisa; CAP: partição força escolha consistência × disponibilidade.\n- **IA:** supervisionado tem rótulo; overfitting = treino bom, teste ruim; CNN imagem, Transformer atenção/PLN; LLM alucina; RAG embasa, não garante.\n- **Dev:** Python dinâmico e forte, lista mutável/tupla imutável; implicação só falha V→F; `===` sem coerção; Java bytecode/JVM, sem herança múltipla de classes; REST é estilo stateless, SOAP é protocolo XML; 401 autenticação, 403 permissão.\n- **Redes:** switch MAC/L2, roteador IP/L3; TCP confiável/ordenado, UDP leve/sem garantia; DNS nome, DHCP endereço; IPv6 128 bits; HTTPS cifra conteúdo, não o IP de destino.\n- **Segurança:** CID; simétrica mesma chave, assimétrica par; hash mão única + salt lento p/ senha; assina com privada, verifica com pública; 27001 SGSI certificável, 27002 guia; OWASP riscos web; Zero Trust verifica sempre; Marco Civil: neutralidade e ordem judicial como regra p/ conteúdo de terceiros.\n- **SO/infra:** processo isola, thread compartilha; paginação/TLB/thrashing; DMA libera CPU; inode sem nome; Linux `rwx` dono/grupo/outros; hipervisor tipo 1 no hardware; container compartilha kernel; ITIL: incidente restaura, problema ataca causa.\n- **Atualidades:** IaaS/PaaS/SaaS e responsabilidade compartilhada; serverless ainda usa servidor do provedor; blockchain encadeia hashes e usa consenso; bitcoin: perdeu a chave, perdeu o acesso; stablecoin ≠ CBDC; deep web é não indexado e majoritariamente legítimo.\n",
+  "secoes": [
+    {
+      "titulo": "Banco de dados, BI e dados",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Um SGBD oferece, além do armazenamento, serviços de consulta, controle de concorrência, recuperação após falhas e controle de acesso aos dados.",
+          "resposta": "C",
+          "comentario": "O SGBD gerencia armazenamento, consultas, concorrência, recuperação e segurança, indo além de simples arquivos de tabelas."
+        },
+        {
+          "n": 2,
+          "texto": "Na modelagem de dados, o modelo físico define entidades e relacionamentos independentemente de tecnologia, enquanto o modelo conceitual define índices e organização de arquivos em disco.",
+          "resposta": "E",
+          "comentario": "Os papéis estão invertidos: o conceitual é independente de tecnologia; o físico trata de índices, arquivos e armazenamento."
+        },
+        {
+          "n": 3,
+          "texto": "Uma chave primária identifica unicamente cada linha de uma tabela e não admite valores nulos nem repetidos.",
+          "resposta": "C",
+          "comentario": "PK é única e não nula, identificando cada linha da tabela."
+        },
+        {
+          "n": 4,
+          "texto": "Uma chave estrangeira deve obrigatoriamente referenciar uma coluna comum qualquer da tabela pai, ainda que essa coluna admita valores repetidos e nulos, pois a integridade referencial dispensa unicidade no destino.",
+          "resposta": "E",
+          "comentario": "A FK referencia PK ou chave única da tabela pai; sem unicidade no destino, não há referência íntegra a uma linha determinada."
+        },
+        {
+          "n": 5,
+          "texto": "Uma tabela está na terceira forma normal quando todos os atributos contêm valores atômicos, ainda que existam dependências parciais em relação a uma chave primária composta e dependências transitivas entre atributos não chave.",
+          "resposta": "E",
+          "comentario": "Valores atômicos correspondem à 1FN. A 3FN exige também ausência de dependência parcial (2FN) e de dependência transitiva."
+        },
+        {
+          "n": 6,
+          "texto": "A normalização até a segunda forma normal elimina dependências parciais de atributos não chave em relação a parte de uma chave primária composta, pressupondo a primeira forma normal.",
+          "resposta": "C",
+          "comentario": "A 2FN, sobre a 1FN, elimina dependências parciais em relação a chaves compostas."
+        },
+        {
+          "n": 7,
+          "texto": "Em SQL, a cláusula WHERE filtra linhas antes do agrupamento, enquanto a cláusula HAVING filtra grupos formados pelo GROUP BY.",
+          "resposta": "C",
+          "comentario": "WHERE filtra linhas antes de agrupar; HAVING filtra os grupos resultantes."
+        },
+        {
+          "n": 8,
+          "texto": "Em uma consulta com LEFT JOIN, somente as linhas da tabela da esquerda que possuem correspondência na tabela da direita são mantidas no resultado.",
+          "resposta": "E",
+          "comentario": "O LEFT JOIN mantém todas as linhas da esquerda, preenchendo com nulos as colunas da direita sem correspondência. Quem mantém só correspondências é o INNER JOIN."
+        },
+        {
+          "n": 9,
+          "texto": "Pela propriedade da atomicidade das transações, ou todas as operações da transação produzem efeito, ou nenhuma delas produz.",
+          "resposta": "C",
+          "comentario": "Atomicidade é o \"tudo ou nada\" da transação."
+        },
+        {
+          "n": 10,
+          "texto": "O nível de isolamento read committed elimina, por definição, a ocorrência de leituras fantasmas (phantoms) em qualquer SGBD que o implemente.",
+          "resposta": "E",
+          "comentario": "Read committed evita leitura suja, mas não elimina, por definição, phantoms; esse é o domínio de níveis mais fortes, como serializable (e implementações específicas)."
+        },
+        {
+          "n": 11,
+          "texto": "Um arquivo CSV carrega, em seu próprio formato, o esquema com os tipos de cada coluna e a hierarquia entre registros relacionados.",
+          "resposta": "E",
+          "comentario": "CSV é texto tabular sem esquema nem tipos embutidos e sem hierarquia; tipos e estrutura precisam ser inferidos ou definidos externamente."
+        },
+        {
+          "n": 12,
+          "texto": "No padrão JSON, os nomes das propriedades de um objeto são strings, e valores podem ser objetos, arrays, strings, números, booleanos ou null.",
+          "resposta": "C",
+          "comentario": "Objetos JSON têm chaves string e valores dos tipos citados; comentários não fazem parte do padrão."
+        },
+        {
+          "n": 13,
+          "texto": "Em um data warehouse com modelagem dimensional, a tabela fato guarda medidas do negócio e se liga a tabelas de dimensão que fornecem contexto, como tempo, produto e local.",
+          "resposta": "C",
+          "comentario": "Fato guarda medidas; dimensões dão o contexto analítico no modelo dimensional."
+        },
+        {
+          "n": 14,
+          "texto": "Sistemas OLAP são voltados a transações operacionais curtas e frequentes de escrita, enquanto sistemas OLTP são voltados a consultas analíticas históricas com grandes agregações.",
+          "resposta": "E",
+          "comentario": "Está invertido: OLTP é transacional/operacional; OLAP é analítico/histórico."
+        },
+        {
+          "n": 15,
+          "texto": "Ferramentas de BI apoiam a decisão com relatórios, dashboards e indicadores, tipicamente em análises descritivas e diagnósticas sobre dados consolidados.",
+          "resposta": "C",
+          "comentario": "BI entrega relatórios, dashboards e KPIs para decisão, em geral de forma descritiva/diagnóstica."
+        },
+        {
+          "n": 16,
+          "texto": "Em Big Data, a característica da velocidade refere-se exclusivamente ao grande volume de dados armazenados, sem relação com a rapidez de geração ou de processamento.",
+          "resposta": "E",
+          "comentario": "Velocidade diz respeito à rapidez de geração/chegada e de processamento; volume é outra característica."
+        },
+        {
+          "n": 17,
+          "texto": "Bancos NoSQL de documentos, por armazenarem documentos flexíveis, garantem automaticamente consistência forte e transações ACID completas entre quaisquer documentos, em qualquer configuração de cluster distribuído.",
+          "resposta": "E",
+          "comentario": "Flexibilidade de esquema não implica ACID forte entre quaisquer documentos em qualquer configuração; garantias variam por sistema e ajuste, com trade-offs do CAP."
+        },
+        {
+          "n": 18,
+          "texto": "Pelo teorema CAP, diante de uma partição de rede, um sistema distribuído precisa optar entre manter consistência forte ou disponibilidade para as requisições afetadas.",
+          "resposta": "C",
+          "comentario": "Sob partição, consistência forte e disponibilidade plena conflitam; é a essência do CAP."
+        },
+        {
+          "n": 19,
+          "texto": "No aprendizado supervisionado, classificação prevê uma categoria e regressão prevê um valor contínuo, ambos a partir de exemplos rotulados.",
+          "resposta": "C",
+          "comentario": "Supervisionado usa rótulos: classificação para categorias, regressão para valores contínuos."
+        },
+        {
+          "n": 20,
+          "texto": "Um modelo com overfitting apresenta, tipicamente, desempenho ruim nos dados de treino e excelente nos dados de teste nunca vistos.",
+          "resposta": "E",
+          "comentario": "Overfitting é o inverso: desempenho ótimo no treino e ruim em dados novos."
+        },
+        {
+          "n": 21,
+          "texto": "Em PLN, embeddings representam palavras ou trechos como vetores numéricos de modo que itens semanticamente próximos tendam a ficar próximos no espaço vetorial.",
+          "resposta": "C",
+          "comentario": "Embeddings posicionam itens semanticamente próximos em regiões próximas do espaço vetorial."
+        },
+        {
+          "n": 22,
+          "texto": "Um perceptron de uma única camada, por traçar uma fronteira de decisão linear, não resolve sozinho problemas não linearmente separáveis, como o XOR clássico.",
+          "resposta": "C",
+          "comentario": "Perceptron simples traça fronteira linear e não resolve o XOR sem camadas/transformações adicionais."
+        },
+        {
+          "n": 23,
+          "texto": "Redes neurais convolucionais são a arquitetura clássica para séries temporais por recorrência, enquanto redes recorrentes são especializadas em detectar padrões locais em imagens por convolução.",
+          "resposta": "E",
+          "comentario": "Está invertido: CNNs detectam padrões locais em imagens; RNNs tratam sequências por recorrência."
+        },
+        {
+          "n": 24,
+          "texto": "No aprendizado não supervisionado, o algoritmo recebe exemplos rotulados e aprende a prever o rótulo de novos exemplos.",
+          "resposta": "E",
+          "comentario": "Sem rótulos é o não supervisionado (agrupamento, redução de dimensionalidade). Prever rótulo a partir de exemplos rotulados é supervisionado."
+        },
+        {
+          "n": 25,
+          "texto": "A criação de índices em uma tabela tende a acelerar determinadas consultas, ao custo de espaço adicional e de maior custo nas operações de escrita que precisam manter os índices.",
+          "resposta": "C",
+          "comentario": "Índices trocam espaço e custo de escrita por consultas mais rápidas quando bem escolhidos."
+        }
+      ]
+    },
+    {
+      "titulo": "Desenvolvimento de software",
+      "questoes": [
+        {
+          "n": 26,
+          "texto": "Em Python, tuplas são mutáveis e listas são imutáveis após a criação, razão pela qual se recomenda tupla quando os elementos precisarão ser alterados.",
+          "resposta": "E",
+          "comentario": "Está invertido: listas são mutáveis; tuplas são imutáveis."
+        },
+        {
+          "n": 27,
+          "texto": "Python possui tipagem dinâmica e forte: o tipo está associado ao valor em tempo de execução e operações entre tipos incompatíveis não são convertidas silenciosamente em geral.",
+          "resposta": "C",
+          "comentario": "Python é dinâmico quanto ao tipo do valor e forte quanto a operações entre tipos incompatíveis."
+        },
+        {
+          "n": 28,
+          "texto": "A implicação lógica p → q é falsa sempre que p é falsa, independentemente do valor de q.",
+          "resposta": "E",
+          "comentario": "A implicação só é falsa com antecedente verdadeiro e consequente falso; com p falsa, ela é verdadeira."
+        },
+        {
+          "n": 29,
+          "texto": "Pela lei de De Morgan, a negação de (p ∧ q) equivale a (¬p ∧ ¬q).",
+          "resposta": "E",
+          "comentario": "De Morgan: ¬(p ∧ q) equivale a (¬p ∨ ¬q), com troca do conectivo."
+        },
+        {
+          "n": 30,
+          "texto": "Elementos semânticos do HTML, como header, main e nav, descrevem o papel do conteúdo na página e auxiliam acessibilidade e interpretação por máquinas.",
+          "resposta": "C",
+          "comentario": "Elementos semânticos expressam o papel do conteúdo, auxiliando acessibilidade e máquinas."
+        },
+        {
+          "n": 31,
+          "texto": "Em CSS, um seletor de classe possui maior especificidade que um seletor de ID, de modo que a regra da classe prevalece sobre a do ID em caso de conflito.",
+          "resposta": "E",
+          "comentario": "ID tem maior especificidade que classe; em conflito, prevalece a regra do ID (salvo !important e cascata)."
+        },
+        {
+          "n": 32,
+          "texto": "Em JavaScript, o operador === compara valor e tipo sem coerção, enquanto o operador == pode converter os operandos antes de comparar.",
+          "resposta": "C",
+          "comentario": "=== não faz coerção; == pode converter tipos antes de comparar."
+        },
+        {
+          "n": 33,
+          "texto": "Em JavaScript, declarar uma constante com const torna imutável qualquer objeto por ela referenciado, impedindo a alteração de suas propriedades.",
+          "resposta": "E",
+          "comentario": "const impede reatribuir a variável, mas não congela o objeto referenciado, cujas propriedades podem mudar."
+        },
+        {
+          "n": 34,
+          "texto": "Programas Java são compilados para bytecode executado pela máquina virtual Java (JVM), o que sustenta a portabilidade entre plataformas que possuam JVM compatível.",
+          "resposta": "C",
+          "comentario": "O bytecode roda na JVM, sustentando a portabilidade entre plataformas com JVM compatível."
+        },
+        {
+          "n": 35,
+          "texto": "A linguagem Java não permite herança múltipla de classes, mas permite que uma classe implemente várias interfaces.",
+          "resposta": "C",
+          "comentario": "Java veda herança múltipla de classes e permite implementar múltiplas interfaces."
+        },
+        {
+          "n": 36,
+          "texto": "Polimorfismo, em orientação a objetos, é o mecanismo pelo qual o estado interno de um objeto é ocultado e só pode ser acessado por métodos públicos controlados.",
+          "resposta": "E",
+          "comentario": "A definição dada é a de encapsulamento. Polimorfismo é a mesma chamada produzir comportamento conforme o objeto concreto."
+        },
+        {
+          "n": 37,
+          "texto": "Sobrecarga e sobrescrita são o mesmo fenômeno: em ambas, uma subclasse redefine um método herdado com a mesma assinatura da superclasse.",
+          "resposta": "E",
+          "comentario": "Sobrecarga é mesmo nome com parâmetros diferentes; sobrescrita é redefinição de método herdado na subclasse."
+        },
+        {
+          "n": 38,
+          "texto": "Serviços REST são, por estilo arquitetural, stateless: cada requisição deve conter as informações necessárias para ser compreendida pelo servidor, sem depender de sessão mantida nele.",
+          "resposta": "C",
+          "comentario": "Stateless é traço central do REST: a requisição carrega o necessário, sem sessão no servidor."
+        },
+        {
+          "n": 39,
+          "texto": "REST é um protocolo que obriga o uso de envelope XML e de contrato WSDL, ao passo que SOAP é apenas um estilo arquitetural livre sobre HTTP.",
+          "resposta": "E",
+          "comentario": "Está invertido: REST é estilo arquitetural sobre HTTP; SOAP é protocolo com envelope XML e contrato WSDL."
+        },
+        {
+          "n": 40,
+          "texto": "Em APIs HTTP, o código 201 indica recurso criado, 401 indica falha ou ausência de autenticação e 403 indica acesso proibido ao recurso.",
+          "resposta": "C",
+          "comentario": "201 criado; 401 autenticação; 403 proibido/permissão."
+        },
+        {
+          "n": 41,
+          "texto": "No CPython, o GIL limita a execução simultânea de bytecode por múltiplas threads, de modo que threads não proporcionam, em geral, paralelismo puro de CPU para código Python.",
+          "resposta": "C",
+          "comentario": "O GIL do CPython limita paralelismo de CPU com threads para bytecode Python; threads ajudam sobretudo em E/S."
+        },
+        {
+          "n": 42,
+          "texto": "A negação da proposição \"todo auditor é servidor\" é \"nenhum auditor é servidor\".",
+          "resposta": "E",
+          "comentario": "Negar \"todo auditor é servidor\" gera \"existe auditor que não é servidor\", e não \"nenhum\"."
+        },
+        {
+          "n": 43,
+          "texto": "O CSS é a camada responsável pela lógica de negócio executada no servidor, enquanto o HTML executa consultas ao banco de dados da aplicação web.",
+          "resposta": "E",
+          "comentario": "CSS cuida da apresentação; HTML estrutura o conteúdo. Lógica de negócio e acesso a banco ficam na aplicação/servidor, não nessas camadas."
+        },
+        {
+          "n": 44,
+          "texto": "Em Java, exceções checked precisam ser tratadas ou declaradas pelo método, ao passo que exceções unchecked não impõem essa obrigação em tempo de compilação.",
+          "resposta": "C",
+          "comentario": "Checked exige tratamento ou declaração; unchecked não impõe essa obrigação em compilação."
+        },
+        {
+          "n": 45,
+          "texto": "No diagrama de sequência da UML, representa-se a estrutura estática de classes, atributos e associações do sistema, sem ordenação temporal de mensagens.",
+          "resposta": "E",
+          "comentario": "Sequência é diagrama comportamental: mensagens entre objetos ao longo do tempo. Estrutura estática é, por exemplo, o diagrama de classes."
+        }
+      ]
+    },
+    {
+      "titulo": "Redes de computadores",
+      "questoes": [
+        {
+          "n": 46,
+          "texto": "Em uma topologia em estrela, a falha do equipamento central pode interromper a comunicação entre os nós a ele conectados.",
+          "resposta": "C",
+          "comentario": "Na estrela, o equipamento central é ponto crítico para os nós conectados."
+        },
+        {
+          "n": 47,
+          "texto": "Em uma rede em malha, cada nó possui um único caminho até os demais, razão pela qual a malha é a topologia menos tolerante a falhas de enlace.",
+          "resposta": "E",
+          "comentario": "A malha oferece múltiplos caminhos e maior tolerância a falhas, ao custo de mais enlaces."
+        },
+        {
+          "n": 48,
+          "texto": "No modelo OSI, a camada de rede trata do endereçamento lógico e do roteamento, enquanto a camada de transporte trata da entrega fim a fim entre processos.",
+          "resposta": "C",
+          "comentario": "Rede: endereçamento lógico/roteamento. Transporte: entrega fim a fim entre processos."
+        },
+        {
+          "n": 49,
+          "texto": "Um switch encaminha quadros com base em endereços MAC, e um roteador encaminha pacotes entre redes com base em endereços IP.",
+          "resposta": "C",
+          "comentario": "Switch decide por MAC (camada 2); roteador, por IP entre redes (camada 3)."
+        },
+        {
+          "n": 50,
+          "texto": "O UDP estabelece conexão prévia, garante entrega ordenada e retransmite automaticamente segmentos perdidos, enquanto o TCP dispensa conexão e não garante ordem.",
+          "resposta": "E",
+          "comentario": "Está invertido: TCP é orientado à conexão, confiável e ordenado; UDP não garante entrega nem ordem."
+        },
+        {
+          "n": 51,
+          "texto": "O protocolo DHCP resolve nomes de domínio em endereços IP, e o DNS atribui dinamicamente endereço IP, máscara e gateway aos hosts.",
+          "resposta": "E",
+          "comentario": "Está invertido: DNS resolve nomes; DHCP atribui configuração de rede dinamicamente."
+        },
+        {
+          "n": 52,
+          "texto": "Endereços IPv6 possuem 128 bits, e o IPv6 não utiliza broadcast da forma tradicional do IPv4, empregando multicast e anycast.",
+          "resposta": "C",
+          "comentario": "IPv6 tem 128 bits e substitui o broadcast tradicional por multicast/anycast."
+        },
+        {
+          "n": 53,
+          "texto": "O NAT traduz endereços entre redes, tipicamente entre endereços privados e públicos, mas não substitui, por si só, as funções de um firewall.",
+          "resposta": "C",
+          "comentario": "NAT traduz endereços; não é, por si só, um firewall."
+        },
+        {
+          "n": 54,
+          "texto": "Em uma rede comutada, qualquer host captura normalmente todo o tráfego unicast trocado entre outros dois hosts, sem necessidade de porta espelhada, TAP ou captura nos próprios envolvidos.",
+          "resposta": "E",
+          "comentario": "Em rede comutada, o tráfego unicast alheio não é entregue ao host; é preciso espelhamento, TAP ou captura nos envolvidos."
+        },
+        {
+          "n": 55,
+          "texto": "O HTTPS cifra o conteúdo da comunicação HTTP, mas não oculta o endereço IP de destino nem todos os metadados de fluxo observáveis na rede.",
+          "resposta": "C",
+          "comentario": "HTTPS cifra o conteúdo HTTP, mas IP de destino e metadados de fluxo continuam observáveis."
+        },
+        {
+          "n": 56,
+          "texto": "SMTP é o protocolo usado para sincronizar e ler mensagens na caixa postal mantida no servidor, enquanto IMAP é o protocolo de envio de e-mail entre servidores.",
+          "resposta": "E",
+          "comentario": "Está invertido: SMTP envia; IMAP acessa/sincroniza a caixa no servidor."
+        },
+        {
+          "n": 57,
+          "texto": "O endereço MAC é um endereço lógico hierárquico roteável entre redes, e o endereço IP é um endereço físico gravado na placa de rede.",
+          "resposta": "E",
+          "comentario": "MAC é endereço físico da interface (enlace); IP é endereço lógico hierárquico roteável."
+        },
+        {
+          "n": 58,
+          "texto": "Uma VLAN permite segmentar logicamente um switch em domínios de broadcast separados, sem exigir um switch físico distinto para cada segmento.",
+          "resposta": "C",
+          "comentario": "VLAN segmenta logicamente domínios de broadcast no mesmo equipamento físico."
+        },
+        {
+          "n": 59,
+          "texto": "Largura de banda, latência e jitter medem a mesma grandeza, de modo que um link de maior largura de banda possui necessariamente menor latência.",
+          "resposta": "E",
+          "comentario": "Banda é capacidade, latência é atraso e jitter é variação do atraso; maior banda não garante menor latência."
+        },
+        {
+          "n": 60,
+          "texto": "O BGP é o protocolo de roteamento entre sistemas autônomos na Internet, enquanto o OSPF é um protocolo de roteamento interno baseado em estado de enlace.",
+          "resposta": "C",
+          "comentario": "BGP roteia entre sistemas autônomos; OSPF é IGP por estado de enlace."
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança da informação",
+      "questoes": [
+        {
+          "n": 61,
+          "texto": "Confidencialidade, integridade e disponibilidade formam a tríade clássica da segurança da informação, associada, respectivamente, a acesso só por autorizados, ausência de alteração indevida e acesso quando necessário.",
+          "resposta": "C",
+          "comentario": "É a tríade CID: confidencialidade, integridade e disponibilidade."
+        },
+        {
+          "n": 62,
+          "texto": "Uma função de hash criptográfico permite recuperar o dado original aplicando-se a chave pública correspondente, como ocorre na descriptografia assimétrica.",
+          "resposta": "E",
+          "comentario": "Hash é função de mão única, sem chave de reversão; não se recupera o original a partir do resumo."
+        },
+        {
+          "n": 63,
+          "texto": "Na assinatura digital, o signatário assina com sua chave pública e qualquer pessoa verifica a assinatura com a chave privada dele.",
+          "resposta": "E",
+          "comentario": "Assina-se com a chave privada do signatário e verifica-se com a chave pública dele."
+        },
+        {
+          "n": 64,
+          "texto": "Um certificado digital vincula uma identidade a uma chave pública e é emitido por uma autoridade certificadora, devendo validade e revogação ser verificadas.",
+          "resposta": "C",
+          "comentario": "O certificado liga identidade e chave pública sob emissão de uma AC, com verificação de validade e revogação."
+        },
+        {
+          "n": 65,
+          "texto": "A ISO/IEC 27001 estabelece requisitos para um sistema de gestão de segurança da informação (SGSI) e é a norma da família passível de certificação da organização.",
+          "resposta": "C",
+          "comentario": "A 27001 traz requisitos do SGSI e é certificável."
+        },
+        {
+          "n": 66,
+          "texto": "A ISO/IEC 27002 estabelece os requisitos certificáveis do SGSI, enquanto a ISO/IEC 27001 é apenas um guia de boas práticas sem fins de certificação.",
+          "resposta": "E",
+          "comentario": "Está invertido: 27002 é guia de controles, sem certificação isolada; 27001 é a norma de requisitos do SGSI."
+        },
+        {
+          "n": 67,
+          "texto": "O OWASP Top 10 reúne riscos críticos de segurança em aplicações web, como controle de acesso quebrado e injeção, servindo como referência de conscientização e priorização.",
+          "resposta": "C",
+          "comentario": "O Top 10 da OWASP lista riscos críticos de aplicações web para conscientização e priorização."
+        },
+        {
+          "n": 68,
+          "texto": "Em um ataque XSS, o navegador da vítima é induzido a enviar uma requisição autenticada a um site no qual ela está logada, sem que nenhum script seja executado em seu navegador.",
+          "resposta": "E",
+          "comentario": "A descrição é de CSRF. No XSS, script injetado é executado no navegador da vítima."
+        },
+        {
+          "n": 69,
+          "texto": "No modelo Zero Trust, uma vez dentro da rede corporativa, o usuário ou dispositivo passa a ser confiável e dispensa verificações adicionais de identidade e contexto.",
+          "resposta": "E",
+          "comentario": "Zero Trust nega confiança automática pela localização na rede: verifica identidade e contexto a cada acesso."
+        },
+        {
+          "n": 70,
+          "texto": "No desenvolvimento seguro, SAST analisa estaticamente o código-fonte, DAST testa dinamicamente a aplicação em execução e SCA examina vulnerabilidades em dependências.",
+          "resposta": "C",
+          "comentario": "SAST é estático, DAST é dinâmico e SCA analisa dependências."
+        },
+        {
+          "n": 71,
+          "texto": "Ransomware é um tipo de firewall de nova geração que cifra o tráfego de saída para impedir vazamentos de dados.",
+          "resposta": "E",
+          "comentario": "Ransomware é malware que cifra dados e/ou ameaça vazá-los em troca de resgate; não é firewall."
+        },
+        {
+          "n": 72,
+          "texto": "Um IDS detecta atividades suspeitas e gera alertas, enquanto um IPS, posicionado no caminho do tráfego, pode também bloquear o tráfego malicioso detectado.",
+          "resposta": "C",
+          "comentario": "IDS detecta e alerta; IPS, inline, pode também bloquear."
+        },
+        {
+          "n": 73,
+          "texto": "Autenticação multifator forte pode ser obtida combinando dois fatores da mesma categoria, como senha e pergunta secreta, ambos baseados em algo que o usuário sabe.",
+          "resposta": "E",
+          "comentario": "MFA exige fatores de categorias distintas; senha e pergunta secreta são ambos \"algo que sabe\"."
+        },
+        {
+          "n": 74,
+          "texto": "Senhas devem ser armazenadas com função de hash lenta e salt único por usuário, como bcrypt ou Argon2, e não em texto claro.",
+          "resposta": "C",
+          "comentario": "Hash lento com salt único (bcrypt/Argon2) é a prática adequada; texto claro é inaceitável."
+        },
+        {
+          "n": 75,
+          "texto": "Uma VPN cria um túnel cifrado sobre uma rede não confiável, protegendo o tráfego em trânsito, mas não torna seguro um endpoint já comprometido.",
+          "resposta": "C",
+          "comentario": "A VPN protege o tráfego em trânsito; endpoint comprometido continua comprometido."
+        },
+        {
+          "n": 76,
+          "texto": "RPO define o tempo máximo para restaurar o serviço após um desastre, e RTO define a quantidade máxima de dados, em tempo, que pode ser perdida.",
+          "resposta": "E",
+          "comentario": "Está invertido: RPO é a perda máxima de dados em tempo; RTO é o tempo máximo de restauração."
+        },
+        {
+          "n": 77,
+          "texto": "Pelo Marco Civil da Internet, o provedor de aplicações responde civilmente, de forma automática e independentemente de ordem judicial, por todo conteúdo ilícito publicado por terceiros em sua plataforma.",
+          "resposta": "E",
+          "comentario": "Em regra, o provedor de aplicações só responde por conteúdo de terceiros se descumprir ordem judicial específica de remoção, com exceções legais pontuais."
+        },
+        {
+          "n": 78,
+          "texto": "A neutralidade de rede prevista no Marco Civil da Internet impõe tratamento isonômico aos pacotes de dados, ressalvadas exceções técnicas e hipóteses regulamentadas.",
+          "resposta": "C",
+          "comentario": "Neutralidade de rede é o tratamento isonômico de pacotes, com exceções técnicas/regulamentadas."
+        },
+        {
+          "n": 79,
+          "texto": "Em comunicações seguras, é comum o esquema híbrido: criptografia assimétrica protege a negociação ou o transporte de uma chave de sessão simétrica usada para cifrar os dados.",
+          "resposta": "C",
+          "comentario": "O esquema híbrido combina assimétrica para a chave de sessão e simétrica para os dados."
+        },
+        {
+          "n": 80,
+          "texto": "A defesa principal contra SQL injection é ocultar mensagens de erro do banco de dados, dispensando consultas parametrizadas quando a entrada do usuário é filtrada por palavras proibidas.",
+          "resposta": "E",
+          "comentario": "A defesa principal é consulta parametrizada/prepared statement com menor privilégio; esconder erro e filtrar palavras não bastam."
+        }
+      ]
+    },
+    {
+      "titulo": "Sistemas operacionais, infraestrutura e ITIL 4",
+      "questoes": [
+        {
+          "n": 81,
+          "texto": "Threads de um mesmo processo compartilham o espaço de endereçamento desse processo, enquanto processos distintos possuem espaços de endereçamento isolados entre si.",
+          "resposta": "C",
+          "comentario": "Threads compartilham o espaço do processo; processos são isolados entre si."
+        },
+        {
+          "n": 82,
+          "texto": "Um deadlock envolve espera circular por recursos, e quebrar ao menos uma de suas condições clássicas é uma estratégia de prevenção.",
+          "resposta": "C",
+          "comentario": "Deadlock pressupõe espera circular; quebrar uma condição clássica previne o impasse."
+        },
+        {
+          "n": 83,
+          "texto": "A TLB é a área de disco usada como extensão da memória RAM no mecanismo de swap, armazenando páginas despejadas da memória principal.",
+          "resposta": "E",
+          "comentario": "TLB é cache de traduções de endereços. A área de disco do swap guarda páginas despejadas, mas não é a TLB."
+        },
+        {
+          "n": 84,
+          "texto": "Na hierarquia de memória, registradores e cache são mais lentos e possuem maior capacidade que SSDs e discos rígidos.",
+          "resposta": "E",
+          "comentario": "Registradores e cache são os mais rápidos e de menor capacidade; SSD/HDD são mais lentos e maiores."
+        },
+        {
+          "n": 85,
+          "texto": "O DMA permite que um controlador transfira dados entre dispositivo e memória sem exigir que a CPU copie cada unidade transferida.",
+          "resposta": "C",
+          "comentario": "Com DMA, o controlador move os dados sem ocupar a CPU a cada unidade transferida."
+        },
+        {
+          "n": 86,
+          "texto": "Em sistemas Unix/Linux, o inode armazena o nome do arquivo e o caminho completo, mas não metadados como dono, permissões e tamanho.",
+          "resposta": "E",
+          "comentario": "O inode guarda metadados (dono, permissões, tamanho, ponteiros); o nome fica na entrada de diretório."
+        },
+        {
+          "n": 87,
+          "texto": "No Linux, a permissão 750 concede leitura, escrita e execução ao dono, leitura e execução ao grupo e nenhuma permissão aos demais.",
+          "resposta": "C",
+          "comentario": "7 = rwx para o dono, 5 = r-x para o grupo e 0 = nenhum acesso aos demais."
+        },
+        {
+          "n": 88,
+          "texto": "No shell do Linux, o operador >> sobrescreve o arquivo de destino, e o operador > apenas acrescenta conteúdo ao final do arquivo.",
+          "resposta": "E",
+          "comentario": "Está invertido: > sobrescreve o destino; >> acrescenta ao final."
+        },
+        {
+          "n": 89,
+          "texto": "No ITIL 4, um problema é a interrupção não planejada de um serviço que exige restauração imediata, e um incidente é a causa raiz subjacente a ser investigada.",
+          "resposta": "E",
+          "comentario": "Está invertido: incidente é a interrupção a restaurar; problema é a causa (potencial) a investigar."
+        },
+        {
+          "n": 90,
+          "texto": "No ITIL 4, a gestão de incidentes busca restaurar o serviço o quanto antes, enquanto a gestão de problemas busca identificar causas e prevenir recorrências.",
+          "resposta": "C",
+          "comentario": "Incidentes: restaurar rápido. Problemas: causa raiz e prevenção de recorrência."
+        },
+        {
+          "n": 91,
+          "texto": "Um hipervisor do tipo 1 executa sobre um sistema operacional hospedeiro convencional, e o do tipo 2 executa diretamente sobre o hardware.",
+          "resposta": "E",
+          "comentario": "Tipo 1 roda direto no hardware; tipo 2 roda sobre um SO hospedeiro."
+        },
+        {
+          "n": 92,
+          "texto": "Containers compartilham o kernel do sistema hospedeiro e isolam processos, diferindo de máquinas virtuais, que executam um sistema operacional convidado próprio.",
+          "resposta": "C",
+          "comentario": "Container compartilha o kernel e isola processos; VM roda SO convidado próprio."
+        }
+      ]
+    },
+    {
+      "titulo": "Temas atuais: nuvem, blockchain, IA generativa e deep web",
+      "questoes": [
+        {
+          "n": 93,
+          "texto": "No modelo SaaS, o cliente é responsável por instalar, corrigir e operar o sistema operacional e o runtime sobre os quais a aplicação pronta do provedor executa.",
+          "resposta": "E",
+          "comentario": "No SaaS, aplicação, runtime e sistema operacional são operados pelo provedor; o cliente cuida de usuários, dados e configurações de acesso."
+        },
+        {
+          "n": 94,
+          "texto": "No modelo de responsabilidade compartilhada em nuvem, o provedor protege a infraestrutura da nuvem, e o cliente responde, entre outros, por dados, acessos e configurações do que coloca na nuvem.",
+          "resposta": "C",
+          "comentario": "É o modelo de responsabilidade compartilhada: provedor protege a nuvem, cliente protege o que põe nela."
+        },
+        {
+          "n": 95,
+          "texto": "Em uma blockchain, blocos são encadeados por hashes, de modo que alterar um bloco antigo rompe o encadeamento e exigiria refazer o consenso da rede para a alteração ser aceita.",
+          "resposta": "C",
+          "comentario": "O encadeamento por hashes torna a adulteração de blocos antigos evidente e dependente de refazer o consenso."
+        },
+        {
+          "n": 96,
+          "texto": "Toda blockchain é pública, anônima e dispensa qualquer mecanismo de consenso entre os participantes da rede.",
+          "resposta": "E",
+          "comentario": "Há blockchains privadas/permissionadas, e consenso entre participantes é elemento central do registro distribuído."
+        },
+        {
+          "n": 97,
+          "texto": "Em criptomoedas como o bitcoin, a carteira armazena fisicamente as moedas dentro do aparelho, e a perda da chave privada pode ser revertida pelo banco central emissor mediante identificação do titular.",
+          "resposta": "E",
+          "comentario": "A carteira guarda chaves, não moedas físicas; perdida a chave privada/seed, não há emissor central que restaure o acesso ao bitcoin."
+        },
+        {
+          "n": 98,
+          "texto": "Uma stablecoin busca manter paridade com um ativo de referência, enquanto uma CBDC é uma moeda digital emitida por banco central, distinta de uma criptomoeda descentralizada.",
+          "resposta": "C",
+          "comentario": "Stablecoin busca paridade com um ativo; CBDC é emissão digital de banco central, distinta de criptomoeda descentralizada."
+        },
+        {
+          "n": 99,
+          "texto": "Modelos de linguagem de IA generativa podem produzir afirmações fluentes e falsas, fenômeno conhecido como alucinação, e técnicas como RAG podem embasar respostas em documentos recuperados sem eliminar esse risco.",
+          "resposta": "C",
+          "comentario": "LLMs podem alucinar com fluência; RAG embasa em documentos, mas não elimina o risco."
+        },
+        {
+          "n": 100,
+          "texto": "A deep web é, por definição, a parte ilegal da Internet acessível apenas por redes de anonimato, não abrangendo conteúdos legítimos atrás de login ou não indexados por buscadores.",
+          "resposta": "E",
+          "comentario": "Deep web é o conteúdo não indexado, em grande parte legítimo (login, intranet, bancos de dados). A parte com redes de anonimato é a dark web."
+        }
+      ]
+    }
+  ]
+}

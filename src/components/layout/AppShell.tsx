@@ -8,6 +8,7 @@ import {
   Clock,
   BookOpen,
   Repeat,
+  GraduationCap,
   Timer,
   Target,
   BarChart3,
@@ -89,6 +90,13 @@ export const NAV_ITEMS: NavItem[] = [
     label: 'Ciclos de Estudos',
     shortLabel: 'Ciclos',
     icon: <Repeat className="h-4 w-4" />,
+    section: 'studies',
+  },
+  {
+    to: '/anpd',
+    label: 'Questões ANPD',
+    shortLabel: 'ANPD',
+    icon: <GraduationCap className="h-4 w-4" />,
     section: 'studies',
   },
   {

@@ -1,0 +1,669 @@
+{
+  "slug": "06-desenvolvimento-de-software",
+  "numero": 6,
+  "nomeMaterial": "Desenvolvimento de Software",
+  "nomeAtlas": "Desenvolvimento de Software",
+  "resumoMd": "# 06 — Desenvolvimento de Software — Resumo direcionado (estilo Cebraspe)\n\n> Material original de estudo. Foco: conceitos que a banca transforma em assertiva certo/errado, comparações e armadilhas de troca de termos.\n\n## 1. Lógica de programação e algoritmos\n\n- **Algoritmo**: sequência finita, ordenada e não ambígua de passos que, a partir de entradas, produz saída e termina. Programa é a implementação em linguagem; algoritmo independe de linguagem.\n- **Variável x constante**: variável guarda valor que pode mudar na execução; constante não deve ser reatribuída. Tipo define domínio e operações válidas.\n- **Estruturas de controle**: sequência; seleção (`se/senão`, `switch/match`); repetição com teste no início (`while` — pode executar zero vez), teste no fim (`do-while` — executa ao menos uma vez) e contada (`for`).\n- **Operadores lógicos**: E (`&&`/`and`) exige ambos verdadeiros; OU (`||`/`or`) exige ao menos um; NÃO inverte. **Curto-circuito**: em `A && B`, se `A` é falso, `B` não é avaliado; em `A || B`, se `A` é verdadeiro, `B` não é avaliado. Útil para evitar erro (ex.: testar nulo antes de acessar).\n- **Precedência**: parênteses > negação > multiplicação/divisão > soma/subtração > comparação > E > OU (ordem exata varia por linguagem; na dúvida, parênteses).\n- **Recursão**: função chama a si mesma; exige **caso base** (parada) e progresso em direção a ele. Sem caso base → recursão infinita / estouro de pilha (*stack overflow*). Cada chamada consome quadro na pilha de chamadas.\n- **Complexidade (Big-O)**: descreve crescimento assintótico do custo no pior caso (salvo indicação), ignorando constantes e termos menores: O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!). O(2n+5) = O(n). Complexidade de tempo ≠ de espaço.\n- **Busca linear**: O(n), funciona sem ordenação. **Busca binária**: O(log n), **exige** coleção ordenada e acesso eficiente ao meio (vetor); descarta metade a cada passo.\n- **Ordenação**: bubble/insertion/selection — O(n²) no pior caso (insertion é O(n) se já ordenado); merge sort O(n log n) sempre, usa O(n) extra, estável; quicksort O(n log n) médio, O(n²) pior caso, em geral não estável; heapsort O(n log n), não estável. **Estável** = mantém ordem relativa de chaves iguais.\n- **Dividir para conquistar**: dividir, resolver subproblemas, combinar (merge/quick). **Programação dinâmica**: subproblemas sobrepostos + memoização/tabela. **Guloso**: escolha local ótima sem reconsiderar — nem sempre gera ótimo global.\n- **Passagem de parâmetros**: por valor copia; por referência compartilha o objeto/variável (efeitos colaterais visíveis fora). Em Java, primitivos por valor e referências a objetos também são passadas por valor (cópia da referência). Em Python, atribuição liga nomes a objetos; mutáveis podem ser alterados pela função.\n\n## 2. Estruturas de dados\n\n| Estrutura | Ideia central | Busca | Inserção/remoção típica | Uso / observação |\n|---|---|---|---|---|\n| Vetor/array | Contígua, índice | O(1) por índice; O(n) por valor | Fim amortizado O(1) em lista dinâmica; meio O(n) por deslocamento | Acesso aleatório rápido |\n| Lista encadeada | Nós com ponteiro(s) | O(n) | O(1) se já tem o nó/posição; achar posição O(n) | Sem acesso aleatório eficiente |\n| Pilha (stack) | LIFO: último a entrar, primeiro a sair | O(n) | push/pop no topo O(1) | Chamadas, desfazer, avaliação de expressões |\n| Fila (queue) | FIFO: primeiro a entrar, primeiro a sair | O(n) | enqueue/dequeue O(1) (bem implementada) | Atendimento, BFS |\n| Fila de prioridade / heap | Maior/menor prioridade sai primeiro | O(n) por valor; topo O(1) | Inserir/remover topo O(log n) | Dijkstra, escalonamento |\n| Tabela hash | Função hash → balde | Média O(1); pior O(n) com colisões | Média O(1) | Não mantém ordem (salvo variantes); colisão é possível |\n| Árvore binária de busca (ABB) | Esquerda < nó < direita | Média O(log n) se balanceada; pior O(n) degenerada | Idem busca | Percurso em-ordem gera ordenado |\n| Árvore balanceada (AVL, rubro-negra) | Rebalanceia por rotações | O(log n) garantido | O(log n) | Mapas/sets ordenados |\n| Grafo | Vértices + arestas (dirigido ou não, ponderado ou não) | BFS/DFS O(V+E) | Depende da representação | Matriz de adjacência O(V²) espaço; lista de adjacência O(V+E) |\n\n- **BFS** (largura) usa **fila**, visita por níveis, acha menor caminho em grafo não ponderado. **DFS** (profundidade) usa **pilha/recursão**, aprofunda antes de voltar.\n- **Hash**: boa função distribui uniformemente; colisão ≠ erro de programa, deve ser tratada (encadeamento, endereçamento aberto). Igualdade de chaves deve ser consistente com hash (objetos iguais → mesmo hash).\n- **Conjunto (set)**: sem duplicatas. **Mapa/dicionário**: pares chave→valor, chave única. **Multiconjunto** admite repetição.\n- Árvore: raiz, folha (sem filhos), altura, grau. Árvore binária **completa/cheia/perfeita** são conceitos distintos — não confundir.\n\n## 3. Programação orientada a objetos (POO)\n\n- **Classe** é o molde/tipo; **objeto/instância** é a ocorrência com estado próprio. **Atributos** = estado; **métodos** = comportamento; **construtor** inicializa o objeto.\n- **Encapsulamento**: esconder detalhes internos, expor interface controlada (getters/setters quando fizer sentido, validação). Não é só “deixar tudo privado” sem propósito.\n- **Herança**: relação **“é um”** (subclasse especializa superclasse), reutiliza e pode sobrescrever. **Composição/agregação**: relação **“tem um”**. Prefira composição quando herança força acoplamento — herança cria dependência forte da superclasse.\n- **Polimorfismo**: mesma interface, comportamentos diferentes conforme o tipo real do objeto em tempo de execução (sobrescrita/*override*). **Sobrecarga** (*overload*): mesmo nome, parâmetros diferentes, resolvida em compilação — não é polimorfismo dinâmico.\n- **Classe abstrata**: pode ter estado e métodos concretos e abstratos; não é instanciada diretamente. **Interface**: contrato de métodos (em Java moderno pode ter métodos `default`/`static`); uma classe pode implementar várias interfaces, mas herdar de uma só classe (Java/Python diferem: Python admite herança múltipla).\n- **Abstração**: modelar só o essencial ao contexto. **Acoplamento** baixo e **coesão** alta são desejáveis.\n- **SOLID**: **S** responsabilidade única; **O** aberto para extensão, fechado para modificação; **L** substituição de Liskov (subtipo deve poder substituir o tipo base sem quebrar contrato); **I** segregação de interfaces (interfaces enxutas); **D** inversão de dependência (depender de abstrações, não de concretizações).\n- **Associação, agregação, composição**: na composição, parte não existe sem o todo (ciclo de vida ligado); na agregação, parte pode existir independentemente.\n- Métodos/atributos **estáticos** pertencem à classe, não à instância. `this`/`self` referencia o objeto atual. Igualdade: identidade (mesmo objeto) ≠ igualdade de valor (`equals`/`__eq__`).\n\n## 4. Linguagens: Java e Python\n\n| Aspecto | Java | Python |\n|---|---|---|\n| Tipagem | Estática e forte; tipos declarados/inferidos (`var` local) | Dinâmica e forte; tipo é do objeto, nome pode religar |\n| Execução | Compila para *bytecode*, roda na JVM (JIT) | Interpretada (bytecode interno CPython); tipicamente mais lenta em laços puros |\n| Paradigmas | OO predominante + funcional (lambdas, streams) | Multiparadigma: OO, funcional, procedural |\n| Nulo/ausência | `null` (risco de `NullPointerException`) | `None` |\n| Coleções típicas | `List/ArrayList`, `Set/HashSet`, `Map/HashMap` | `list`, `tuple` (imutável), `set`, `dict` |\n| Blocos | Chaves `{}` e ponto e vírgula | Indentação significativa |\n| Herança | Simples de classe; múltiplas interfaces | Múltipla (MRO — ordem de resolução) |\n\n- **Java**: `String` é imutável; comparar conteúdo com `equals`, não `==` (que compara referência em objetos). Exceções **verificadas** (*checked*) exigem tratamento/declaração; não verificadas (`RuntimeException`) não. Coletor de lixo gerencia memória, mas não fecha arquivos/conexões sozinho (use *try-with-resources*). `final` em variável impede reatribuição; em classe impede herança; em método impede sobrescrita.\n- **Python**: listas são mutáveis e heterogêneas; tuplas imutáveis; *list comprehension* gera lista; fatiamento `lista[1:3]` exclui o fim. Argumento padrão mutável (`def f(x=[])`) é armadilha clássica — o padrão é criado uma vez. `is` testa identidade; `==` testa igualdade. Escopo LEGB (local, envolvente, global, built-in). *Duck typing*: importa o comportamento, não o tipo declarado.\n- Compilado x interpretado não é dicotomia absoluta: Java compila e a JVM interpreta/compila JIT; Python compila para bytecode e interpreta.\n\n## 5. Web: HTML, CSS e JavaScript\n\n- **HTML**: linguagem de **marcação** (estrutura/semântica), não de programação. Tags semânticas (`header`, `nav`, `main`, `article`, `footer`) ajudam acessibilidade e SEO. Atributos `alt` (imagem), `label for` (formulário) são de acessibilidade. HTML5 trouxe `canvas`, `video/audio`, armazenamento local.\n- **CSS**: apresentação. Seletores (elemento, `.classe`, `#id`, descendente), **cascata** e **especificidade** (inline > id > classe > elemento, em regra), herança de algumas propriedades. **Box model**: conteúdo + padding + borda + margem; `box-sizing: border-box` inclui padding/borda na largura. **Flexbox** = layout em uma dimensão; **Grid** = duas dimensões. Media queries = responsividade. CSS não altera a estrutura do documento, só a apresentação.\n- **JavaScript**: linguagem de programação da web, roda no navegador e fora dele (Node.js). Tipagem dinâmica; `let/const` têm escopo de bloco, `var` tem escopo de função e sofre *hoisting*. `===` compara sem coerção; `==` coage tipos (`\"5\" == 5` é verdadeiro; `\"5\" === 5` é falso). Funções são valores de primeira classe; *closures* capturam o ambiente. **DOM** é a representação em árvore do documento que o JS manipula.\n- **Assincronismo**: JS é *single-threaded* no modelo principal, com *event loop*, callbacks, **Promises** e `async/await` (açúcar sobre promises). `await` não bloqueia a thread inteira. AJAX/`fetch` faz requisições sem recarregar a página.\n- **Armazenamento no cliente**: cookies (enviados ao servidor, podem ter `HttpOnly`, `Secure`, `SameSite`), `localStorage` (persiste, sem envio automático), `sessionStorage` (por aba/sessão). Não guardar segredo sensível em `localStorage` (acessível a XSS).\n\n## 6. Frameworks e bibliotecas\n\n- **Biblioteca**: você chama o código dela. **Framework**: ele chama o seu código (**inversão de controle** — princípio de Hollywood). A fronteira nem sempre é rígida (ex.: React se apresenta como biblioteca de UI, mas ecossistema age como framework).\n- **Front-end**: React (componentes, estado, DOM virtual), Angular (framework completo, TypeScript, injeção de dependência), Vue (progressivo). SPA = aplicação de página única, roteamento no cliente.\n- **Back-end**: Spring Boot (Java, convenção sobre configuração, injeção de dependência), Django (Python, “baterias incluídas”, ORM, admin), Flask/FastAPI (Python, enxutos; FastAPI com tipagem e OpenAPI automático), Express/NestJS (Node).\n- **ORM** (Hibernate/JPA, Django ORM, SQLAlchemy): mapeia objetos ↔ tabelas; reduz SQL manual, mas pode gerar consultas ineficientes (problema **N+1**) e não elimina a necessidade de entender SQL.\n- **Injeção de dependência**: dependências são fornecidas de fora (construtor, por exemplo), facilitando teste e troca de implementação; é aplicação da inversão de dependência.\n- Framework não garante qualidade/segurança por si: versão desatualizada, configuração errada e uso indevido continuam vulneráveis. Atualizar dependências é parte da manutenção.\n\n\n## 7. APIs e serviços web\n\n- **API**: contrato de interface para comunicação entre sistemas. **REST**: estilo arquitetural sobre HTTP — recursos identificados por URI, representações (JSON/XML), métodos com semântica, **stateless** (servidor não guarda estado de sessão da requisição; cada requisição traz o necessário), cacheável, interface uniforme.\n- **Métodos HTTP**: `GET` lê (seguro e idempotente), `POST` cria/processa (em geral não idempotente), `PUT` substitui (idempotente), `PATCH` atualiza parcialmente (não necessariamente idempotente), `DELETE` remove (idempotente no efeito). **Idempotente**: repetir produz o mesmo efeito no servidor. **Seguro**: não altera estado.\n- **Códigos de status**: 2xx sucesso (200 OK, 201 Created, 204 No Content); 3xx redirecionamento; 4xx erro do cliente (400, 401 não autenticado, 403 sem permissão, 404 não encontrado, 409 conflito, 422 validação); 5xx erro do servidor (500, 502, 503 indisponível).\n- **401 x 403**: 401 = falta/falha de autenticação; 403 = autenticado (ou não) sem autorização para aquilo. Autenticação (quem é) ≠ autorização (o que pode).\n- **JSON**: pares chave-valor, arrays, strings, números, booleanos, null; leve e legível. **XML**: tags, mais verboso, esquemas/validação fortes. **SOAP**: protocolo com envelope XML, contrato WSDL, mais rígido/formal que REST. **GraphQL**: cliente pede exatamente os campos; um endpoint, consultas tipadas — pode gerar consultas caras se sem limites.\n- **Versionamento de API**: na URI (`/v1/`), cabeçalho ou mídia; mudanças incompatíveis exigem nova versão. **OpenAPI/Swagger**: descreve contrato REST de forma legível por máquina e humana.\n- **Autenticação em API**: token Bearer, OAuth 2.0 (autorização delegada; fluxos como *authorization code*), JWT (token assinado com claims; assinatura prova integridade/origem, **não** criptografa o conteúdo por padrão — payload é apenas codificado em Base64URL). HTTPS/TLS protege em trânsito.\n- **CORS**: mecanismo do navegador que restringe leitura de respostas de outra origem sem cabeçalhos de permissão do servidor; não é autenticação nem protege API de clientes não-navegador.\n- Boas práticas: paginação, filtros, limites de taxa (*rate limit*), mensagens de erro sem vazar detalhes internos, validação de entrada, idempotência em operações críticas (chave de idempotência).\n\n## 8. Banco de dados aplicado ao desenvolvimento\n\n- **Relacional/SQL**: tabelas, linhas, colunas; chave primária identifica unicamente; chave estrangeira referencia outra tabela (integridade referencial). `SELECT` consulta, `INSERT/UPDATE/DELETE` alteram (DML); `CREATE/ALTER/DROP` definem estrutura (DDL).\n- **JOIN**: combina tabelas. `INNER` só correspondências; `LEFT` mantém todas as linhas da esquerda (nulos onde não há correspondência); `FULL` mantém ambos os lados. `WHERE` filtra antes do agrupamento; `HAVING` filtra depois do `GROUP BY`.\n- **Transação ACID**: Atomicidade (tudo ou nada), Consistência, Isolamento, Durabilidade. `COMMIT` confirma; `ROLLBACK` desfaz. Níveis de isolamento trocam concorrência por anomalias (leitura suja, não repetível, fantasma).\n- **Índice**: acelera buscas/ordenação (tipicamente árvore B), ao custo de espaço e escrita mais lenta. Índice não acelera toda consulta; coluna com baixa seletividade ou função sobre a coluna pode anulá-lo.\n- **Normalização**: reduz redundância e anomalias de atualização (1FN atomicidade, 2FN dependência total da chave, 3FN sem dependência transitiva). Desnormalizar pode ser decisão consciente de desempenho.\n- **NoSQL**: documento (MongoDB), chave-valor (Redis), coluna larga, grafo. Escala e flexibilidade de esquema em troca, muitas vezes, de consistência forte e junções. **Teorema CAP**: em partição de rede, escolhe-se entre consistência e disponibilidade.\n- **SQL injection**: entrada concatenada na consulta; defesa é **consulta parametrizada/preparada**, não “limpar aspas” na mão. ORM ajuda, mas consulta bruta concatenada continua vulnerável.\n- *Pool* de conexões reutiliza conexões caras. Migrações versionam o esquema junto ao código. Backup sem teste de restauração não é garantia.\n\n## 9. Testes de software\n\n| Tipo | Alvo | Exemplo / observação |\n|---|---|---|\n| Unitário | Menor unidade isolada (função/classe), com mocks/stubs | Rápido, muitos; base da pirâmide |\n| Integração | Módulos/serviços juntos (ex.: app + BD) | Acha falhas de interface |\n| Sistema / ponta a ponta (E2E) | Fluxo completo como usuário | Lento e frágil; poucos, nos fluxos críticos |\n| Aceitação | Critérios do negócio/cliente | Valida se é o produto certo |\n| Regressão | Garantir que mudança não quebrou o que funcionava | Reexecução, idealmente automatizada |\n| Desempenho/carga/estresse | Tempo, throughput, limite | Carga = uso esperado; estresse = além do limite |\n| Segurança | Vulnerabilidades (SAST, DAST, pentest) | Complementa, não substitui código seguro |\n| Usabilidade / acessibilidade | Experiência e inclusão | Não mede correção funcional |\n\n- **Verificação** (“construímos certo?”) x **validação** (“construímos a coisa certa?”). Teste mostra presença de defeitos, não prova ausência deles.\n- **Caixa-preta**: sem ver o código, a partir de requisitos (partição de equivalência, valor-limite). **Caixa-branca**: a partir da estrutura interna (cobertura de linhas/ramos). **Caixa-cinza**: mistura.\n- **Cobertura de código** mede o que foi executado, não a qualidade das asserções: 100% de linhas pode coexistir com testes fracos.\n- **TDD**: escrever teste que falha → código mínimo que passa → refatorar (vermelho-verde-refatora). **BDD**: comportamento em linguagem de negócio (dado-quando-então).\n- **Mock** simula comportamento e pode verificar interações; **stub** fornece respostas prontas; **fake** é implementação simplificada funcional. Excesso de mocks acopla o teste à implementação.\n- Teste bom é determinístico, isolado, rápido e repetível; teste intermitente (*flaky*) corrói a confiança na suíte. Pirâmide de testes: muitos unitários, menos integração, poucos E2E (cone de sorvete é o antipadrão inverso).\n\n## 10. Git e controle de versão\n\n- **Distribuído**: cada clone tem histórico completo; commit é local, `push` publica, `pull` busca e integra. **SVN/CVS** são centralizados.\n- Áreas: diretório de trabalho → área de preparação (*staging/index*, `git add`) → repositório local (`git commit`) → remoto (`git push`). `git status`/`git diff` mostram diferenças; `diff --staged` mostra o que está preparado.\n- **Branch**: ponteiro móvel para commit; criar é barato. **HEAD** aponta para a posição atual. *Detached HEAD* = HEAD direto num commit, sem branch.\n- **Merge x rebase**:\n\n|  | Merge | Rebase |\n|---|---|---|\n| Histórico | Preserva ramificações; pode criar commit de merge | Reescreve commits sobre nova base; histórico linear |\n| Hashes | Commits originais intactos | Novos hashes (commits recriados) |\n| Uso típico | Integrar branch compartilhada/concluída | Atualizar branch local antes de integrar |\n| Risco | Histórico mais ramificado | Reescrever histórico já publicado atrapalha outros |\n\n- Regra prática: não faça rebase de commits já publicados/compartilhados sem acordo da equipe.\n- **Conflito** ocorre quando alterações incompatíveis atingem o mesmo trecho; resolve-se manualmente e conclui-se o merge/rebase. Nem todo merge gera conflito.\n- `git revert` cria commit novo que desfaz outro (seguro para histórico público). `git reset` move o ponteiro (soft/mixed/hard; `--hard` descarta alterações do trabalho). `git stash` guarda alterações temporariamente. `git cherry-pick` aplica commit específico em outra branch. **Tag** marca ponto (ex.: versão), anotada ou leve.\n- `.gitignore` ignora arquivos **não rastreados**; não remove do histórico arquivo já commitado (segredo commitado continua no histórico — deve ser revogado/rotacionado, não só apagado).\n- Fluxos: Git Flow (branches de release/hotfix), GitHub Flow (branch curta + pull request), trunk-based (integrações frequentes na principal). **Pull/merge request** é recurso da plataforma (GitHub/GitLab), não comando do Git em si.\n\n## 11. DevOps, CI/CD e entrega\n\n- **DevOps**: cultura/práticas que aproximam desenvolvimento e operações: automação, feedback rápido, responsabilidade compartilhada, infraestrutura como código.\n- **CI (integração contínua)**: integrar código frequentemente; a cada mudança, build + testes automatizados (e análise estática) num servidor de CI. Objetivo: detectar quebra cedo. CI não é só “usar Git”.\n- **Entrega contínua** (*continuous delivery*): código sempre pronto para implantar, implantação pode ser manual/aprovada. **Implantação contínua** (*continuous deployment*): toda mudança aprovada nos testes vai automaticamente à produção. Não confundir os dois.\n- **Pipeline**: etapas encadeadas (build → teste → análise → artefato → deploy). Falha numa etapa bloqueia as seguintes (*fail fast*).\n- **Contêineres** (Docker): empacotam aplicação e dependências; imagem é o modelo imutável, contêiner é a instância em execução. Contêiner compartilha o kernel do hospedeiro — não é máquina virtual completa. **Kubernetes** orquestra contêineres (escala, recuperação, descoberta de serviços).\n- **Infraestrutura como código** (Terraform, Ansible): infraestrutura versionada, revisável e reproduzível. Ambientes (dev, homologação/staging, produção) devem ser tão parecidos quanto possível; segredos ficam em cofre/variáveis protegidas, nunca no repositório.\n- **Estratégias de deploy**: *blue-green* (dois ambientes, troca de tráfego), *canary* (fração dos usuários primeiro), *rolling* (substituição gradual). *Rollback* rápido exige artefato anterior íntegro e compatibilidade de dados.\n- **Observabilidade**: logs, métricas e rastreamento distribuído (*tracing*). Monitorar só “servidor no ar” é insuficiente; alertar sobre sintomas que afetam o usuário.\n\n## 12. Desenvolvimento seguro e qualidade de software\n\n- **Segurança desde o desenho** (*shift-left*): requisitos, modelagem de ameaças, código seguro, testes de segurança e revisão ao longo do ciclo — corrigir cedo custa menos.\n- **OWASP Top 10** (temas recorrentes): controle de acesso quebrado, falhas criptográficas, injeção, desenho inseguro, configuração incorreta, componentes vulneráveis, falhas de autenticação, integridade de dados/software, registro/monitoramento insuficientes, SSRF.\n- **Injeção** (SQL, comando): parametrizar e validar. **XSS**: escapar/sanitizar saída conforme o contexto e usar CSP; dado do usuário exibido sem tratamento executa script na vítima. **CSRF**: requisição forjada usando a sessão da vítima; defesa com token anti-CSRF e `SameSite`.\n- **Autenticação/sessão**: senhas com hash forte e salt (bcrypt/Argon2), nunca texto puro nem hash rápido sem salt; MFA; limitar tentativas. Autorização deve ser verificada **no servidor** a cada requisição — esconder botão na tela não é controle de acesso.\n- **Criptografia**: em trânsito TLS; em repouso, criptografia com gestão de chaves. Não inventar algoritmo próprio. Hash ≠ criptografia (hash é unidirecional; criptografia é reversível com chave).\n- **Validação de entrada** no servidor (tipo, tamanho, formato, faixa), princípio do **menor privilégio**, mensagens de erro genéricas ao usuário e detalhadas só em log protegido.\n- **Qualidade**: legibilidade, simplicidade (KISS), não repetir conhecimento (DRY — sem abstrair à força), **refatoração** melhora estrutura sem mudar comportamento observável (com testes como rede de segurança). **Dívida técnica** é custo futuro assumido, consciente ou não.\n- **Revisão de código** (*code review*): acha defeitos, espalha conhecimento, mantém padrão; não substitui testes automatizados. **Análise estática** (linters, SAST) examina sem executar; **DAST** testa a aplicação em execução.\n- Métricas de qualidade (complexidade ciclomática, duplicação, cobertura) são sinais, não metas absolutas; otimizar a métrica pode piorar o código. Documentação útil é a que acompanha o código e explica o porquê, não só o quê.\n- **LGPD aplicada ao desenvolvimento**: minimização de dados, finalidade, segurança, registro de tratamento e privacidade desde a concepção (*privacy by design*) — coletar só o necessário e proteger o que se coleta.\n\n## Pegadinhas Cebraspe\n\n- Trocar **LIFO/FIFO** (pilha/fila), **BFS/DFS** (fila/pilha) e **merge/rebase** (preserva/reescreve histórico).\n- Dizer que busca binária dispensa ordenação, que hash garante O(1) sempre, ou que ABB sem balanceamento garante O(log n).\n- Confundir **sobrecarga** com **sobrescrita**; herança (“é um”) com composição (“tem um”); classe abstrata com interface.\n- Afirmar que `==` compara conteúdo de objetos em Java, ou que `is` compara valor em Python; que `==` e `===` são iguais em JS.\n- Dizer que HTML é linguagem de programação, que CSS altera estrutura, ou que `await` bloqueia toda a aplicação.\n- Tratar React/framework como garantia de segurança; ORM como dispensa de SQL; biblioteca e framework como sinônimos perfeitos.\n- Chamar REST de protocolo (é estilo), dizer que REST guarda sessão no servidor, que `POST` é idempotente, ou trocar 401 com 403.\n- Afirmar que JWT é criptografado por padrão (payload é legível; a assinatura garante integridade).\n- Dizer que índice sempre acelera, que `WHERE` filtra após `GROUP BY`, ou que apagar segredo do último commit o remove do histórico do Git.\n- Confundir entrega contínua com implantação contínua; contêiner com máquina virtual; CI com simples uso de Git.\n- Dizer que 100% de cobertura prova ausência de defeitos, ou que teste unitário dispensa integração/E2E.\n- Trocar XSS com CSRF; hash com criptografia; autenticação com autorização; esconder elemento na tela com controle de acesso.\n\n## Revisão rápida\n\n- Pilha LIFO, fila FIFO; BFS fila, DFS pilha; binária exige ordenado; hash média O(1), pior O(n).\n- POO: encapsular, herdar (“é um”), compor (“tem um”), sobrescrever = polimorfismo dinâmico; SOLID resume o desenho.\n- Java: `equals` para conteúdo, bytecode/JVM, tipagem estática. Python: indentação, tipagem dinâmica, `is` identidade, cuidado com padrão mutável.\n- Web: HTML estrutura, CSS apresentação, JS comportamento; `===` sem coerção; promises/`async-await`; DOM é a árvore da página.\n- API REST: recurso + URI + método + status; stateless; GET seguro/idempotente; 401 autenticação, 403 autorização.\n- BD: ACID, JOIN, `WHERE` antes e `HAVING` depois do agrupamento, índice custa escrita, parametrizar contra injeção.\n- Testes: pirâmide (unitário > integração > E2E), cobertura não prova correção, regressão protege o que já funcionava.\n- Git: add → commit → push; merge preserva, rebase reescreve; revert é seguro no histórico público; `.gitignore` não apaga histórico.\n- DevOps: CI integra e testa cedo; entrega contínua deixa pronto, implantação contínua publica sozinha; contêiner ≠ VM.\n- Seguro: validar no servidor, escapar saída (XSS), token anti-CSRF, hash de senha com salt, menor privilégio, privacidade desde a concepção.\n",
+  "secoes": [
+    {
+      "titulo": "Lógica de programação e algoritmos",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Um algoritmo é uma sequência finita e não ambígua de passos que, a partir de entradas, produz uma saída e termina, sendo independente da linguagem em que venha a ser implementado.",
+          "resposta": "C",
+          "comentario": "Algoritmo é sequência finita, ordenada e não ambígua de passos com entrada, saída e término. Ele independe da linguagem de implementação."
+        },
+        {
+          "n": 2,
+          "texto": "Em uma estrutura de repetição com teste no início, como o `while` típico, o bloco é executado ao menos uma vez, ainda que a condição inicial seja falsa.",
+          "resposta": "E",
+          "comentario": "O `while` testa antes e pode executar zero vez. Quem executa ao menos uma vez é a repetição com teste no fim (`do-while`)."
+        },
+        {
+          "n": 3,
+          "texto": "No trecho `if (usuario != null && usuario.ativo) { liberar(); }`, se `usuario` for nulo, a segunda parte da condição não é avaliada, em razão do curto-circuito do operador E.",
+          "resposta": "C",
+          "comentario": "Com `&&`, se o primeiro operando é falso, o segundo não é avaliado (curto-circuito). Isso evita acessar objeto nulo."
+        },
+        {
+          "n": 4,
+          "texto": "A busca binária pode ser aplicada com a mesma eficiência a qualquer coleção, ordenada ou não, pois ela descarta metade dos elementos a cada passo.",
+          "resposta": "E",
+          "comentario": "A busca binária exige coleção ordenada. Sem ordenação, descartar metade pode eliminar justamente o elemento procurado."
+        },
+        {
+          "n": 5,
+          "texto": "Uma função recursiva necessita de um caso base que interrompa as chamadas; sem ele, as chamadas se acumulam na pilha até ocorrer estouro de pilha.",
+          "resposta": "C",
+          "comentario": "Sem caso base e progresso até ele, as chamadas recursivas se acumulam na pilha. O resultado é estouro de pilha."
+        },
+        {
+          "n": 6,
+          "texto": "A complexidade de tempo O(2n + 5) equivale, na notação Big-O, a O(n), pois constantes multiplicativas e termos de menor ordem são desconsiderados.",
+          "resposta": "C",
+          "comentario": "No Big-O ignoram-se constantes e termos menores. Logo, O(2n + 5) simplifica para O(n)."
+        },
+        {
+          "n": 7,
+          "texto": "O quicksort apresenta complexidade O(n log n) também no pior caso, qualquer que seja a escolha do pivô.",
+          "resposta": "E",
+          "comentario": "O quicksort é O(n log n) no caso médio, mas O(n²) no pior caso. A escolha do pivô influencia esse risco."
+        },
+        {
+          "n": 8,
+          "texto": "O insertion sort, aplicado a um vetor já ordenado, executa em tempo linear, embora seu pior caso seja quadrático.",
+          "resposta": "C",
+          "comentario": "Com o vetor já ordenado, o insertion sort apenas percorre os elementos, em O(n). Seu pior caso continua O(n²)."
+        },
+        {
+          "n": 9,
+          "texto": "Para que uma expressão com o operador OU lógico resulte verdadeira, é necessário que ambos os operandos sejam verdadeiros.",
+          "resposta": "E",
+          "comentario": "O OU lógico é verdadeiro quando ao menos um operando é verdadeiro. Exigir ambos é a regra do E lógico."
+        },
+        {
+          "n": 10,
+          "texto": "Algoritmo e programa são sinônimos: todo algoritmo já nasce vinculado a uma linguagem de programação específica e às suas regras de sintaxe.",
+          "resposta": "E",
+          "comentario": "Algoritmo é a solução abstrata; programa é sua implementação numa linguagem. Portanto, não são sinônimos."
+        }
+      ]
+    },
+    {
+      "titulo": "Estruturas de dados",
+      "questoes": [
+        {
+          "n": 11,
+          "texto": "A pilha segue a disciplina LIFO, de modo que o elemento removido é sempre o último que foi inserido.",
+          "resposta": "C",
+          "comentario": "Pilha é LIFO: o último a entrar é o primeiro a sair. Inserção e remoção ocorrem no topo."
+        },
+        {
+          "n": 12,
+          "texto": "A fila segue a disciplina LIFO, pois o primeiro elemento a sair é o último que nela entrou.",
+          "resposta": "E",
+          "comentario": "Fila é FIFO: o primeiro a entrar é o primeiro a sair. LIFO é a disciplina da pilha."
+        },
+        {
+          "n": 13,
+          "texto": "Em uma tabela hash, a busca é garantidamente O(1) inclusive no pior caso, ainda que ocorram muitas colisões.",
+          "resposta": "E",
+          "comentario": "Hash tem busca média O(1), mas colisões podem degradar o pior caso para O(n). Não há garantia absoluta de O(1)."
+        },
+        {
+          "n": 14,
+          "texto": "A busca em largura (BFS) utiliza uma fila, visita os vértices por níveis e encontra o menor caminho, em número de arestas, em grafos não ponderados.",
+          "resposta": "C",
+          "comentario": "BFS usa fila e avança por níveis. Em grafo não ponderado, isso encontra o caminho com menos arestas."
+        },
+        {
+          "n": 15,
+          "texto": "Em uma lista encadeada simples, localizar o elemento de uma posição arbitrária exige, em geral, percorrer os nós desde o início, com custo O(n).",
+          "resposta": "C",
+          "comentario": "A lista encadeada não tem acesso aleatório eficiente. Chegar a uma posição arbitrária exige percorrer nós, em O(n)."
+        },
+        {
+          "n": 16,
+          "texto": "Uma árvore binária de busca, mesmo degenerada em uma cadeia, garante busca em O(log n).",
+          "resposta": "E",
+          "comentario": "ABB degenerada vira uma cadeia e a busca cai para O(n). O(log n) garantido exige balanceamento."
+        },
+        {
+          "n": 17,
+          "texto": "O percurso em-ordem de uma árvore binária de busca visita as chaves em ordem crescente, quando a propriedade da árvore é respeitada.",
+          "resposta": "C",
+          "comentario": "Na ABB, esquerda < nó < direita. O percurso em-ordem, por isso, produz as chaves ordenadas."
+        },
+        {
+          "n": 18,
+          "texto": "Inserir um elemento no meio de um vetor contíguo é operação O(1), pois basta escrever na posição desejada, sem deslocar os demais elementos.",
+          "resposta": "E",
+          "comentario": "Inserir no meio de vetor exige deslocar os elementos seguintes. O custo típico é O(n), não O(1)."
+        },
+        {
+          "n": 19,
+          "texto": "Um conjunto (set) não admite elementos duplicados, e, em um mapa, cada chave está associada a um único valor.",
+          "resposta": "C",
+          "comentario": "Conjuntos eliminam duplicatas e mapas associam cada chave única a um valor. São as definições dessas estruturas."
+        },
+        {
+          "n": 20,
+          "texto": "Em um heap binário, a busca por um valor arbitrário qualquer é realizada em O(log n), assim como a remoção do elemento do topo.",
+          "resposta": "E",
+          "comentario": "No heap, remover o topo custa O(log n), mas buscar valor arbitrário custa O(n). O heap não é estrutura de busca geral."
+        },
+        {
+          "n": 21,
+          "texto": "A matriz de adjacência de um grafo sempre consome menos espaço que a lista de adjacência, inclusive em grafos esparsos.",
+          "resposta": "E",
+          "comentario": "A matriz de adjacência consome O(V²), mesmo com poucas arestas. Em grafo esparso, a lista de adjacência tende a economizar espaço."
+        },
+        {
+          "n": 22,
+          "texto": "Colisões em tabelas hash são possíveis mesmo com uma boa função de dispersão e devem ser tratadas pela implementação, por exemplo, com encadeamento.",
+          "resposta": "C",
+          "comentario": "Chaves distintas podem cair no mesmo balde mesmo com boa função hash. A implementação deve tratar colisões, por exemplo com encadeamento."
+        }
+      ]
+    },
+    {
+      "titulo": "Programação orientada a objetos",
+      "questoes": [
+        {
+          "n": 23,
+          "texto": "A herança expressa uma relação do tipo “tem um”, ao passo que a composição expressa uma relação do tipo “é um”.",
+          "resposta": "E",
+          "comentario": "Herança é relação “é um” e composição é relação “tem um”. A assertiva inverte os dois conceitos."
+        },
+        {
+          "n": 24,
+          "texto": "O encapsulamento consiste em ocultar detalhes internos do objeto e expor uma interface controlada de acesso ao seu estado e comportamento.",
+          "resposta": "C",
+          "comentario": "Encapsular é esconder detalhes internos e controlar o acesso por uma interface. Isso protege invariantes do objeto."
+        },
+        {
+          "n": 25,
+          "texto": "No polimorfismo dinâmico, a chamada a um método sobrescrito é resolvida conforme o tipo real do objeto em tempo de execução.",
+          "resposta": "C",
+          "comentario": "Na sobrescrita, o método executado depende do tipo real do objeto em execução. Esse é o polimorfismo dinâmico."
+        },
+        {
+          "n": 26,
+          "texto": "A sobrecarga de métodos, caracterizada por mesmo nome e parâmetros diferentes, é resolvida em tempo de execução conforme o tipo real do objeto.",
+          "resposta": "E",
+          "comentario": "Sobrecarga difere por parâmetros e é resolvida em tempo de compilação. Resolução pelo tipo real em execução é a sobrescrita."
+        },
+        {
+          "n": 27,
+          "texto": "Uma classe abstrata não pode ser instanciada diretamente, embora possa conter atributos e métodos concretos além de métodos abstratos.",
+          "resposta": "C",
+          "comentario": "Classe abstrata não é instanciada diretamente, mas pode ter estado e métodos concretos. Ela serve de base para subclasses."
+        },
+        {
+          "n": 28,
+          "texto": "Em Java, uma classe pode herdar diretamente de várias classes ao mesmo tempo, desde que declare essa intenção em sua definição.",
+          "resposta": "E",
+          "comentario": "Java permite herança simples de classe. O que uma classe pode fazer é implementar várias interfaces."
+        },
+        {
+          "n": 29,
+          "texto": "Pelo princípio da substituição de Liskov, um subtipo pode quebrar o contrato do tipo base, desde que compile sem erros.",
+          "resposta": "E",
+          "comentario": "Liskov exige que o subtipo possa substituir o tipo base sem quebrar o contrato. Compilar não basta para respeitar o princípio."
+        },
+        {
+          "n": 30,
+          "texto": "Na composição, o ciclo de vida da parte está ligado ao do todo, diferentemente da agregação, em que a parte pode existir independentemente.",
+          "resposta": "C",
+          "comentario": "Na composição, a parte depende do todo para existir. Na agregação, a parte pode sobreviver ao todo."
+        },
+        {
+          "n": 31,
+          "texto": "Atributos e métodos estáticos pertencem à classe, e não a uma instância específica dela.",
+          "resposta": "C",
+          "comentario": "Membros estáticos pertencem à classe e são compartilhados. Não dependem de uma instância específica."
+        },
+        {
+          "n": 32,
+          "texto": "Em Java moderno, uma interface jamais pode conter método com implementação, nem mesmo métodos `default` ou `static`.",
+          "resposta": "E",
+          "comentario": "Interfaces em Java moderno podem ter métodos `default` e `static` com implementação. A proibição absoluta não existe."
+        },
+        {
+          "n": 33,
+          "texto": "Um bom desenho orientado a objetos busca alta coesão dentro dos módulos e baixo acoplamento entre eles.",
+          "resposta": "C",
+          "comentario": "Alta coesão e baixo acoplamento facilitam manutenção e teste. São objetivos clássicos de desenho modular."
+        },
+        {
+          "n": 34,
+          "texto": "A classe é uma instância concreta criada em memória, enquanto o objeto é o molde abstrato que define atributos e métodos.",
+          "resposta": "E",
+          "comentario": "A classe é o molde e o objeto é a instância concreta. A assertiva troca os papéis."
+        }
+      ]
+    },
+    {
+      "titulo": "Linguagens de programação: Java e Python",
+      "questoes": [
+        {
+          "n": 35,
+          "texto": "Em Java, objetos `String` são imutáveis e a comparação de seu conteúdo deve ser feita com `equals`, e não com o operador `==`.",
+          "resposta": "C",
+          "comentario": "`String` em Java é imutável e `equals` compara conteúdo. O `==` compara referências em objetos."
+        },
+        {
+          "n": 36,
+          "texto": "Python possui tipagem estática, razão pela qual o tipo de cada variável precisa ser declarado antes do uso e não pode mudar durante a execução.",
+          "resposta": "E",
+          "comentario": "Python tem tipagem dinâmica, sem declaração obrigatória de tipo. Um nome pode passar a referenciar objeto de outro tipo."
+        },
+        {
+          "n": 37,
+          "texto": "Em Python, `is` verifica identidade entre objetos, enquanto `==` verifica igualdade de valor.",
+          "resposta": "C",
+          "comentario": "`is` testa se é o mesmo objeto e `==` testa igualdade de valor. Confundir os dois é erro clássico."
+        },
+        {
+          "n": 38,
+          "texto": "Em Java, o operador `==` aplicado a objetos compara o conteúdo interno deles, sendo a forma recomendada para comparar textos.",
+          "resposta": "E",
+          "comentario": "Em objetos Java, `==` compara referências, não conteúdo. Para textos, usa-se `equals`."
+        },
+        {
+          "n": 39,
+          "texto": "Em Python, um argumento padrão mutável, como `def f(itens=[])`, é recriado a cada chamada da função, sem risco de compartilhar estado entre chamadas.",
+          "resposta": "E",
+          "comentario": "O padrão mutável é criado uma única vez e compartilhado entre chamadas. Daí a armadilha de `def f(itens=[])`."
+        },
+        {
+          "n": 40,
+          "texto": "Programas Java são compilados para bytecode executado pela JVM, que pode compilar trechos frequentes para código nativo por meio de JIT.",
+          "resposta": "C",
+          "comentario": "Java compila para bytecode executado pela JVM. A compilação JIT converte trechos frequentes em código nativo."
+        },
+        {
+          "n": 41,
+          "texto": "Em Python, tuplas são mutáveis como listas, permitindo alterar seus elementos após a criação.",
+          "resposta": "E",
+          "comentario": "Tuplas em Python são imutáveis após a criação. Quem permite alterar elementos é a lista."
+        },
+        {
+          "n": 42,
+          "texto": "Em Python, o fatiamento `valores[1:3]` inclui os elementos dos índices 1 e 2, mas exclui o elemento do índice 3.",
+          "resposta": "C",
+          "comentario": "O fatiamento inclui o início e exclui o fim. Assim, `[1:3]` traz os índices 1 e 2."
+        },
+        {
+          "n": 43,
+          "texto": "Em Java, exceções verificadas (checked) devem ser tratadas pelo código ou declaradas na assinatura do método que pode lançá-las.",
+          "resposta": "C",
+          "comentario": "Exceções verificadas exigem tratamento ou declaração com `throws`. Exceções não verificadas não impõem essa obrigação."
+        },
+        {
+          "n": 44,
+          "texto": "Em Java, declarar uma variável de referência como `final` torna automaticamente imutável o objeto para o qual ela aponta.",
+          "resposta": "E",
+          "comentario": "`final` impede reatribuir a referência, mas não congela o objeto apontado. Seus atributos ainda podem mudar, se forem mutáveis."
+        }
+      ]
+    },
+    {
+      "titulo": "Desenvolvimento web: HTML, CSS e JavaScript",
+      "questoes": [
+        {
+          "n": 45,
+          "texto": "O HTML é uma linguagem de programação completa, com variáveis, laços e funções, usada para definir a lógica das páginas web.",
+          "resposta": "E",
+          "comentario": "HTML é linguagem de marcação que estrutura o conteúdo. Lógica com variáveis e funções é papel de linguagens como JavaScript."
+        },
+        {
+          "n": 46,
+          "texto": "O uso de tags semânticas, do atributo `alt` em imagens e de `label` associado aos campos favorece a acessibilidade e a compreensão da estrutura da página.",
+          "resposta": "C",
+          "comentario": "Tags semânticas, `alt` e `label` tornam a página mais compreensível para pessoas e tecnologias assistivas. São práticas de acessibilidade."
+        },
+        {
+          "n": 47,
+          "texto": "Em CSS, em regra, um seletor de `id` tem especificidade maior que um seletor de classe, que por sua vez supera o seletor de elemento.",
+          "resposta": "C",
+          "comentario": "A especificidade cresce de elemento para classe e de classe para `id`. Por isso o seletor de `id` prevalece em regra."
+        },
+        {
+          "n": 48,
+          "texto": "O Flexbox foi concebido para layouts bidimensionais, enquanto o Grid se limita a organizar itens em uma única dimensão.",
+          "resposta": "E",
+          "comentario": "Flexbox organiza em uma dimensão e Grid em duas dimensões. A assertiva inverte as duas ferramentas."
+        },
+        {
+          "n": 49,
+          "texto": "Em JavaScript, `\"5\" === 5` resulta falso, pois o operador `===` compara valor e tipo sem coerção, ao contrário do operador `==`.",
+          "resposta": "C",
+          "comentario": "`===` não coage tipos, logo `\"5\" === 5` é falso. Já `\"5\" == 5` seria verdadeiro por coerção."
+        },
+        {
+          "n": 50,
+          "texto": "Em JavaScript, `var`, `let` e `const` possuem exatamente o mesmo escopo de bloco e o mesmo comportamento quanto a reatribuição.",
+          "resposta": "E",
+          "comentario": "`var` tem escopo de função, enquanto `let` e `const` têm escopo de bloco. Além disso, `const` não admite reatribuição."
+        },
+        {
+          "n": 51,
+          "texto": "Em JavaScript, `async/await` é construído sobre promises e o `await` não bloqueia a thread principal enquanto aguarda a operação assíncrona.",
+          "resposta": "C",
+          "comentario": "`async/await` é sintaxe sobre promises e a espera não trava a thread principal. Outras tarefas podem prosseguir no event loop."
+        },
+        {
+          "n": 52,
+          "texto": "Os dados guardados em `localStorage` são enviados automaticamente ao servidor em cada requisição, da mesma forma que os cookies.",
+          "resposta": "E",
+          "comentario": "`localStorage` fica no cliente e não é enviado automaticamente. Quem acompanha requisições, nas condições configuradas, é o cookie."
+        },
+        {
+          "n": 53,
+          "texto": "O CSS altera a estrutura do documento HTML, inserindo e removendo elementos da árvore da página conforme as regras de estilo.",
+          "resposta": "E",
+          "comentario": "CSS cuida da apresentação, sem inserir ou remover elementos da estrutura. Quem manipula a árvore é, por exemplo, o JavaScript via DOM."
+        },
+        {
+          "n": 54,
+          "texto": "O DOM representa o documento como uma árvore de objetos que o JavaScript pode consultar e manipular, e requisições com `fetch` podem ocorrer sem recarregar a página.",
+          "resposta": "C",
+          "comentario": "O DOM expõe o documento como árvore manipulável por script. O `fetch` permite requisitar dados sem recarregar a página."
+        }
+      ]
+    },
+    {
+      "titulo": "Frameworks e bibliotecas",
+      "questoes": [
+        {
+          "n": 55,
+          "texto": "Ao usar uma biblioteca, o código da aplicação chama o código da biblioteca; em um framework, ocorre inversão de controle, pois o framework chama o código da aplicação.",
+          "resposta": "C",
+          "comentario": "Na biblioteca, a aplicação chama; no framework, há inversão de controle e ele chama a aplicação. É a distinção clássica entre ambos."
+        },
+        {
+          "n": 56,
+          "texto": "Adotar um framework conhecido garante a segurança da aplicação e dispensa a atualização de suas dependências.",
+          "resposta": "E",
+          "comentario": "Framework conhecido não garante segurança nem dispensa atualização. Dependência desatualizada é vetor frequente de vulnerabilidade."
+        },
+        {
+          "n": 57,
+          "texto": "O uso de um ORM elimina a necessidade de compreender SQL e impede, por si só, problemas de desempenho como consultas N+1.",
+          "resposta": "E",
+          "comentario": "ORM pode gerar consultas ineficientes, inclusive o problema N+1. Entender SQL continua necessário para diagnosticar e otimizar."
+        },
+        {
+          "n": 58,
+          "texto": "A injeção de dependência fornece as dependências de um componente a partir do exterior, facilitando a substituição de implementações e a realização de testes.",
+          "resposta": "C",
+          "comentario": "Receber dependências de fora desacopla o componente de implementações concretas. Isso facilita testes e substituições."
+        },
+        {
+          "n": 59,
+          "texto": "Em uma aplicação de página única (SPA), cada troca de rota exige, necessariamente, o recarregamento completo da página a partir do servidor.",
+          "resposta": "E",
+          "comentario": "Na SPA, a troca de rota ocorre no cliente, sem recarregar a página inteira. Podem ocorrer apenas requisições de dados."
+        },
+        {
+          "n": 60,
+          "texto": "O Django adota a filosofia de “baterias incluídas”, oferecendo recursos como ORM e interface administrativa, enquanto frameworks como o Flask são mais enxutos e extensíveis.",
+          "resposta": "C",
+          "comentario": "Django traz ORM, admin e outros recursos integrados. Flask é núcleo enxuto, ampliado por extensões conforme a necessidade."
+        }
+      ]
+    },
+    {
+      "titulo": "APIs e serviços web",
+      "questoes": [
+        {
+          "n": 61,
+          "texto": "Em uma API REST, os recursos são identificados por URIs e o servidor não mantém estado de sessão entre requisições, devendo cada requisição conter as informações necessárias.",
+          "resposta": "C",
+          "comentario": "REST identifica recursos por URI e é stateless. Cada requisição deve trazer o necessário para ser compreendida."
+        },
+        {
+          "n": 62,
+          "texto": "O método HTTP `POST` é seguro e idempotente, assim como o `GET`, podendo ser repetido sem qualquer efeito adicional no servidor.",
+          "resposta": "E",
+          "comentario": "`POST` em geral não é seguro nem idempotente, pois pode criar recursos a cada repetição. Seguro e idempotente é o `GET`."
+        },
+        {
+          "n": 63,
+          "texto": "O método `PUT`, usado para substituir um recurso, é idempotente, e repetir um `DELETE` já executado não altera adicionalmente o estado do servidor.",
+          "resposta": "C",
+          "comentario": "Repetir o mesmo `PUT` mantém o mesmo estado final e repetir `DELETE` não remove nada além do já removido. Ambos são idempotentes no efeito."
+        },
+        {
+          "n": 64,
+          "texto": "Os códigos 201 e 204 indicam, respectivamente, recurso criado com sucesso e sucesso sem conteúdo no corpo da resposta.",
+          "resposta": "C",
+          "comentario": "201 sinaliza criação bem-sucedida e 204 sucesso sem corpo de resposta. São códigos da faixa 2xx."
+        },
+        {
+          "n": 65,
+          "texto": "O código 401 indica usuário autenticado sem permissão para a operação, enquanto o 403 indica ausência ou falha de autenticação.",
+          "resposta": "E",
+          "comentario": "401 refere-se a autenticação ausente ou falha e 403 a falta de autorização. A assertiva troca os significados."
+        },
+        {
+          "n": 66,
+          "texto": "Em um JWT típico, o payload é criptografado por padrão, de modo que seu conteúdo não pode ser lido por quem recebe o token.",
+          "resposta": "E",
+          "comentario": "O payload do JWT é apenas codificado em Base64URL e pode ser lido. A assinatura garante integridade, não sigilo."
+        },
+        {
+          "n": 67,
+          "texto": "O SOAP é um protocolo baseado em mensagens XML com contrato descrito em WSDL, ao passo que o REST é um estilo arquitetural, e não um protocolo.",
+          "resposta": "C",
+          "comentario": "SOAP é protocolo com envelope XML e contrato WSDL. REST é estilo arquitetural aplicado, tipicamente, sobre HTTP."
+        },
+        {
+          "n": 68,
+          "texto": "O CORS autentica usuários e protege a API contra requisições de qualquer cliente, inclusive programas que não sejam navegadores.",
+          "resposta": "E",
+          "comentario": "CORS é mecanismo de navegador sobre leitura de respostas entre origens. Ele não autentica usuários nem barra clientes não-navegador."
+        }
+      ]
+    },
+    {
+      "titulo": "Banco de dados aplicado ao desenvolvimento",
+      "questoes": [
+        {
+          "n": 69,
+          "texto": "Em SQL, a cláusula `WHERE` filtra os grupos depois do `GROUP BY`, enquanto a cláusula `HAVING` filtra as linhas antes do agrupamento.",
+          "resposta": "E",
+          "comentario": "`WHERE` filtra linhas antes do agrupamento e `HAVING` filtra grupos depois do `GROUP BY`. A ordem está invertida na assertiva."
+        },
+        {
+          "n": 70,
+          "texto": "Um `LEFT JOIN` mantém todas as linhas da tabela da esquerda, preenchendo com nulos as colunas da direita quando não há correspondência.",
+          "resposta": "C",
+          "comentario": "O `LEFT JOIN` preserva todas as linhas da esquerda. Onde não há par à direita, as colunas vêm nulas."
+        },
+        {
+          "n": 71,
+          "texto": "Criar um índice acelera tanto as leituras quanto as escritas da tabela, sem consumir espaço adicional de armazenamento.",
+          "resposta": "E",
+          "comentario": "Índice ocupa espaço e torna escritas mais custosas, pois também precisa ser atualizado. Ele acelera certas leituras, não tudo."
+        },
+        {
+          "n": 72,
+          "texto": "Uma transação deve respeitar as propriedades ACID, sendo confirmada por `COMMIT` e desfeita por `ROLLBACK`.",
+          "resposta": "C",
+          "comentario": "Transações seguem ACID: atomicidade, consistência, isolamento e durabilidade. `COMMIT` confirma e `ROLLBACK` desfaz."
+        },
+        {
+          "n": 73,
+          "texto": "Consultas parametrizadas, com os valores enviados separadamente do comando SQL, são a defesa adequada contra injeção de SQL.",
+          "resposta": "C",
+          "comentario": "Parametrizar separa comando de dados e impede que a entrada vire parte do SQL. É a defesa padrão contra injeção."
+        },
+        {
+          "n": 74,
+          "texto": "A normalização de um banco de dados relacional tem por objetivo aumentar deliberadamente a redundância, a fim de evitar anomalias de atualização.",
+          "resposta": "E",
+          "comentario": "Normalizar reduz redundância e anomalias de atualização. Aumentar redundância deliberadamente é desnormalização, decisão distinta."
+        },
+        {
+          "n": 75,
+          "texto": "Segundo o teorema CAP, diante de uma partição de rede, um sistema distribuído precisa escolher entre consistência e disponibilidade.",
+          "resposta": "C",
+          "comentario": "Sob partição de rede, o CAP impõe escolher entre consistência e disponibilidade. Não é possível garantir ambas nesse cenário."
+        },
+        {
+          "n": 76,
+          "texto": "Uma chave estrangeira pode referenciar livremente valores inexistentes na tabela referenciada, pois ela não impõe integridade referencial.",
+          "resposta": "E",
+          "comentario": "A chave estrangeira impõe integridade referencial. Ela impede referenciar valores inexistentes na tabela referenciada, salvo nulos quando permitidos."
+        }
+      ]
+    },
+    {
+      "titulo": "Testes de software",
+      "questoes": [
+        {
+          "n": 77,
+          "texto": "Testes unitários exercitam a menor unidade do código de forma isolada, podendo usar mocks e stubs para substituir dependências.",
+          "resposta": "C",
+          "comentario": "Teste unitário isola a menor unidade e substitui dependências com mocks e stubs. Assim, a falha aponta para a unidade testada."
+        },
+        {
+          "n": 78,
+          "texto": "Testes de regressão verificam se uma alteração recente não quebrou comportamentos que já funcionavam anteriormente.",
+          "resposta": "C",
+          "comentario": "Regressão é justamente conferir que o que funcionava continua funcionando após uma mudança. Idealmente, é automatizada."
+        },
+        {
+          "n": 79,
+          "texto": "Atingir 100% de cobertura de linhas prova que o software está livre de defeitos.",
+          "resposta": "E",
+          "comentario": "Cobertura mede execução, não qualidade das verificações. Mesmo com 100% de linhas, podem restar defeitos não detectados."
+        },
+        {
+          "n": 80,
+          "texto": "Nos testes de caixa-preta, o testador precisa conhecer o código-fonte interno para derivar os casos de teste a partir de sua estrutura.",
+          "resposta": "E",
+          "comentario": "Caixa-preta deriva testes de requisitos e comportamento externo, sem conhecer o código. Conhecer a estrutura interna é caixa-branca."
+        },
+        {
+          "n": 81,
+          "texto": "No TDD, escreve-se primeiro um teste que falha, depois o código mínimo para fazê-lo passar e, em seguida, refatora-se o código.",
+          "resposta": "C",
+          "comentario": "O ciclo do TDD é vermelho, verde e refatora: teste que falha, código mínimo e melhoria da estrutura. A ordem importa."
+        },
+        {
+          "n": 82,
+          "texto": "Na pirâmide de testes, os testes de ponta a ponta devem ser os mais numerosos, pois são os mais rápidos e estáveis.",
+          "resposta": "E",
+          "comentario": "Na pirâmide, E2E são poucos, pois são lentos e mais frágeis. A base numerosa é de testes unitários."
+        },
+        {
+          "n": 83,
+          "texto": "Verificação pergunta se o produto foi construído corretamente, enquanto validação pergunta se foi construído o produto certo para a necessidade.",
+          "resposta": "C",
+          "comentario": "Verificação trata de construir corretamente e validação de construir o produto certo. São perguntas diferentes e complementares."
+        },
+        {
+          "n": 84,
+          "texto": "Teste de carga submete o sistema a condições muito além do limite esperado, enquanto teste de estresse simula apenas o uso normal previsto.",
+          "resposta": "E",
+          "comentario": "Carga simula o uso esperado e estresse vai além do limite para observar a quebra. A assertiva inverte os conceitos."
+        }
+      ]
+    },
+    {
+      "titulo": "Git e controle de versão",
+      "questoes": [
+        {
+          "n": 85,
+          "texto": "Ao executar `git commit`, as alterações são publicadas imediatamente no repositório remoto, dispensando o `git push`.",
+          "resposta": "E",
+          "comentario": "`git commit` registra apenas no repositório local. Publicar no remoto exige `git push`."
+        },
+        {
+          "n": 86,
+          "texto": "O fluxo básico do Git envolve preparar alterações com `git add`, registrá-las localmente com `git commit` e publicá-las com `git push`.",
+          "resposta": "C",
+          "comentario": "`add` prepara, `commit` registra localmente e `push` publica. Esse é o fluxo básico do Git."
+        },
+        {
+          "n": 87,
+          "texto": "O merge preserva os commits originais e pode criar um commit de merge, enquanto o rebase reescreve os commits sobre uma nova base, gerando novos hashes.",
+          "resposta": "C",
+          "comentario": "Merge preserva a história e pode gerar commit de merge. Rebase reescreve commits sobre nova base, com novos hashes."
+        },
+        {
+          "n": 88,
+          "texto": "É prática recomendada fazer rebase, sem acordo da equipe, de commits já publicados e compartilhados com outros desenvolvedores.",
+          "resposta": "E",
+          "comentario": "Reescrever histórico já compartilhado obriga os demais a reconciliar divergências. Por isso exige acordo da equipe."
+        },
+        {
+          "n": 89,
+          "texto": "O `git revert` desfaz uma alteração criando um novo commit, sendo seguro para históricos já publicados.",
+          "resposta": "C",
+          "comentario": "`git revert` cria um commit novo que desfaz o anterior, sem reescrever o passado. É a opção segura em histórico público."
+        },
+        {
+          "n": 90,
+          "texto": "Adicionar um arquivo ao `.gitignore` remove automaticamente, de todo o histórico, um segredo que já tenha sido commitado.",
+          "resposta": "E",
+          "comentario": "`.gitignore` só afeta arquivos não rastreados e não apaga o histórico. Segredo commitado deve ser revogado e rotacionado."
+        }
+      ]
+    },
+    {
+      "titulo": "DevOps e CI/CD",
+      "questoes": [
+        {
+          "n": 91,
+          "texto": "Na integração contínua, o código é integrado frequentemente e submetido a build e testes automatizados, a fim de detectar quebras cedo.",
+          "resposta": "C",
+          "comentario": "CI integra com frequência e roda build e testes automatizados a cada mudança. O objetivo é detectar quebras cedo."
+        },
+        {
+          "n": 92,
+          "texto": "Entrega contínua e implantação contínua são sinônimos: em ambas, toda alteração aprovada nos testes é publicada automaticamente em produção.",
+          "resposta": "E",
+          "comentario": "Na entrega contínua, o código fica pronto para implantar, podendo haver aprovação manual. Publicação automática é implantação contínua."
+        },
+        {
+          "n": 93,
+          "texto": "Um contêiner compartilha o kernel do sistema hospedeiro e não equivale a uma máquina virtual completa com seu próprio sistema operacional.",
+          "resposta": "C",
+          "comentario": "Contêineres compartilham o kernel do hospedeiro e isolam processos e dependências. Não carregam um sistema operacional completo como uma VM."
+        },
+        {
+          "n": 94,
+          "texto": "No Docker, a imagem é a instância em execução, enquanto o contêiner é o modelo imutável a partir do qual as instâncias são criadas.",
+          "resposta": "E",
+          "comentario": "A imagem é o modelo imutável e o contêiner é a instância em execução. A assertiva troca os termos."
+        },
+        {
+          "n": 95,
+          "texto": "Segredos de produção, como senhas e chaves privadas, devem ser versionados junto ao código-fonte para facilitar a implantação.",
+          "resposta": "E",
+          "comentario": "Segredos não devem ir para o repositório, pois o histórico os expõe. Devem ficar em cofre ou variáveis protegidas."
+        }
+      ]
+    },
+    {
+      "titulo": "Desenvolvimento seguro e qualidade de software",
+      "questoes": [
+        {
+          "n": 96,
+          "texto": "Contra XSS, deve-se tratar a saída conforme o contexto de exibição; contra CSRF, empregam-se defesas como token anti-CSRF e cookies com `SameSite`.",
+          "resposta": "C",
+          "comentario": "XSS se combate tratando a saída conforme o contexto e CSRF com token anti-CSRF e `SameSite`. Cada defesa mira um ataque distinto."
+        },
+        {
+          "n": 97,
+          "texto": "Ocultar um botão na interface é controle de acesso suficiente, dispensando a verificação de autorização no servidor.",
+          "resposta": "E",
+          "comentario": "Esconder botão é apenas apresentação e pode ser contornado chamando a API diretamente. Autorização deve ser verificada no servidor."
+        },
+        {
+          "n": 98,
+          "texto": "Senhas devem ser armazenadas com função de hash forte e salt, como bcrypt ou Argon2, e nunca em texto puro.",
+          "resposta": "C",
+          "comentario": "Senha se guarda com hash forte e salt, como bcrypt ou Argon2. Texto puro e hash rápido sem salt são inadequados."
+        },
+        {
+          "n": 99,
+          "texto": "Hash e criptografia são a mesma operação: ambos são reversíveis mediante o uso da chave adequada.",
+          "resposta": "E",
+          "comentario": "Hash é unidirecional e não se reverte com chave. Reversível com chave é a criptografia."
+        },
+        {
+          "n": 100,
+          "texto": "Validar entradas no servidor, aplicar o princípio do menor privilégio e exibir mensagens de erro genéricas ao usuário são práticas de desenvolvimento seguro.",
+          "resposta": "C",
+          "comentario": "Validação no servidor, menor privilégio e erros genéricos reduzem superfície de ataque e vazamento de detalhes. São práticas básicas de código seguro."
+        }
+      ]
+    }
+  ]
+}

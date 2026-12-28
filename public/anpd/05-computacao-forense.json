@@ -1,0 +1,639 @@
+{
+  "slug": "05-computacao-forense",
+  "numero": 5,
+  "nomeMaterial": "Computação Forense",
+  "nomeAtlas": "Computação Forense",
+  "resumoMd": "# 05 — Computação Forense — Resumo direcionado (ANPD / estilo Cebraspe)\n\n> Material original de estudo. Foco: fundamentos e cadeia de custódia; aquisição e preservação; análise de arquivos, artefatos, redes, móveis, memória e laudos.\n\n## 1. Fundamentos\n\n### 1.1 Conceitos que a banca troca\n\n| Conceito | Sentido correto | Confusão típica |\n|---|---|---|\n| **Vestígio** | Todo objeto, marca, dado ou sinal relacionado ao fato, ainda sem interpretação conclusiva | Tratar vestígio já como prova definitiva |\n| **Evidência / elemento de prova** | Vestígio coletado, preservado e analisado com método, apto a ser valorado | Achar que qualquer arquivo encontrado “prova” autoria |\n| **Evidência digital** | Informação armazenada ou transmitida em meio digital com valor probatório | Limitar a arquivos visíveis no disco |\n| **Fonte de evidência** | Dispositivo, sistema, conta, log, rede, nuvem de onde se extrai | Confundir fonte com o dado extraído |\n| **Artefato** | Registro gerado pelo sistema/aplicativo como efeito de uso (prefetch, LNK, histórico, registro) | Tratar artefato como declaração intencional do usuário |\n| **Perícia** | Exame técnico-científico por perito, com método e laudo | Confundir com mera coleta ou com investigação policial |\n| **Aquisição** | Obtenção controlada de cópia/extrato da fonte | Sinônimo perfeito de “copiar e colar” |\n| **Preservação** | Manutenção da integridade, autenticidade e rastreabilidade | Apenas guardar o aparelho numa gaveta |\n\n**Propriedades da evidência digital**\n\n- **Volátil e frágil:** pode mudar com uso normal, desligamento, sincronização, atualização, limpeza automática, TRIM, rotação de logs.\n- **Facilmente copiável:** cópia bit a bit pode ser idêntica ao original; por isso hash e documentação importam mais que “posse do original” em muitos exames.\n- **Dependente de contexto:** timestamp, fuso, relógio do sistema, conta logada, permissões e versão do software alteram a interpretação.\n- **Latente:** dados apagados, slack space, caches, backups e logs podem conter o relevante.\n- **Distribuída:** parte no aparelho, parte na nuvem, parte no provedor, parte em outro dispositivo sincronizado.\n\n**Princípios orientadores**\n\n1. **Não alterar** a fonte além do inevitável e documentado.\n2. **Trabalhar sobre cópia** verificada, preservando o original.\n3. **Documentar tudo:** quem, quando, onde, como, ferramenta, versão, hash, lacre, intercorrências.\n4. **Reprodutibilidade:** outro perito, com os mesmos dados e método, deve poder conferir o resultado.\n5. **Proporcionalidade e legalidade:** coletar o necessário, com autorização adequada, minimizando exposição de dados de terceiros — ponto especialmente sensível em contexto de proteção de dados.\n6. **Separar fato técnico de conclusão jurídica:** o perito descreve e interpreta tecnicamente; culpa, dolo e tipificação são juízos do processo.\n\n### 1.2 Ordem de volatilidade\n\nColeta-se primeiro o que desaparece mais rápido. Ordem clássica (lógica da RFC 3227 e guias forenses), adaptada:\n\n| Prioridade | Fonte | Por quê |\n|---|---|---|\n| 1 | Registradores, cache de CPU | Somem em frações de segundo |\n| 2 | Memória RAM, processos, conexões ativas, tabelas ARP/roteamento, usuários logados | Perdem-se ao desligar; mudam continuamente |\n| 3 | Sistemas de arquivos temporários, pagefile/swap em uso, dados em trânsito | Alta rotatividade |\n| 4 | Disco / armazenamento persistente | Mais estável, mas muda se o sistema segue ligado |\n| 5 | Logs remotos, dados em nuvem/provedor | Dependem de retenção e cooperação; podem expirar |\n| 6 | Mídias de arquivo/backup, configuração física, topologia | Mais duradouros |\n\nPegadinhas centrais:\n\n- **RAM antes do disco** em sistema ligado (quando a coleta ao vivo é autorizada e segura).\n- Desligar “para preservar” pode **destruir** RAM, chaves de criptografia em memória, conexões e dados não salvos — e, em disco cifrado, pode **trancar** o acesso.\n- Nem sempre se coleta ao vivo: risco de malware, destruição remota, segurança, ordem judicial e estado do equipamento podem impor outra estratégia. A regra é **avaliar e documentar**, não um automatismo.\n- Em móvel ligado: isolar da rede (modo avião, gaiola de Faraday) reduz alteração remota, mas cada ação na tela altera artefatos; documentar.\n\n### 1.3 Cadeia de custódia\n\n**Definição legal estável:** o Código de Processo Penal brasileiro, nos arts. 158-A a 158-F (inseridos pela Lei nº 13.964/2019), trata a cadeia de custódia como o conjunto de procedimentos para **manter e documentar a história cronológica do vestígio**, do reconhecimento ao descarte, rastreando posse e manuseio.\n\n**Etapas (art. 158-B do CPP) — decorar a sequência:**\n\n| # | Etapa | O que acontece |\n|---|---|---|\n| 1 | **Reconhecimento** | Identificar o vestígio potencial e sua relevância |\n| 2 | **Isolamento** | Preservar o local/fonte, evitar contaminação e alteração |\n| 3 | **Fixação** | Descrever detalhadamente, fotografar/filmar, registrar posição e estado |\n| 4 | **Coleta** | Recolher o vestígio com técnica adequada |\n| 5 | **Acondicionamento** | Embalar individualmente, lacrar, identificar |\n| 6 | **Transporte** | Deslocar com registro de responsáveis e condições |\n| 7 | **Recebimento** | Conferir lacre, identificação, integridade; registrar entrada |\n| 8 | **Processamento** | Exame pericial propriamente dito |\n| 9 | **Armazenamento** | Guardar em local controlado, acesso restrito e registrado |\n| 10 | **Descarte** | Destinação final conforme norma e autorização, documentada |\n\nPontos de prova:\n\n- A cadeia **começa no reconhecimento**, não na chegada ao laboratório.\n- Cada transferência registra **quem entregou, quem recebeu, quando, em que condições** e o estado do lacre.\n- Lacre rompido, divergência de hash ou lacuna documental **não** significam automaticamente, em abstrato, que todo o material deva ser descartado sem análise: afetam **confiabilidade e valoração**, podendo comprometer o uso probatório conforme o caso concreto e a decisão judicial. A assertiva absoluta (“sempre anula tudo” / “nunca importa”) tende a estar errada.\n- Em evidência digital, a cadeia inclui também **hashes, nomes de arquivos de imagem, mídias de destino, ferramentas e logs de aquisição**.\n\n## 2. Aquisição e preservação de evidências digitais\n\n### 2.1 Hash e integridade\n\n- **Função hash criptográfica:** transforma dados de qualquer tamanho em resumo de tamanho fixo; é **unidirecional** (não se “desfaz” para recuperar o original), determinística e com efeito avalanche (pequena mudança → resumo muito diferente).\n- **Uso forense:** calcular hash da fonte/imagem na aquisição e conferir depois; igualdade indica que os dados comparados **não mudaram** entre os cálculos (integridade), dentro da força do algoritmo.\n- Hash **não** prova autoria, veracidade do conteúdo, data de criação nem legalidade da coleta. Arquivo adulterado antes do primeiro hash terá hash “íntegro” do conteúdo adulterado.\n- **MD5 e SHA-1:** possuem fraquezas/colisões demonstradas; não são a escolha atual isolada para integridade forense forte. Preferência prática: **SHA-256** (ou superior, conforme norma do órgão).\n- Hash **não é criptografia**: não há chave nem decifração. Também não é assinatura digital (que envolve chave privada e verificação com chave pública).\n- Colisão teórica ≠ inutilidade automática de todo uso histórico, mas assertiva que recomende MD5 como padrão atual robusto está errada.\n\n### 2.2 Write blocker, imagem forense e cópia comum\n\n| Recurso | O que é | O que não é |\n|---|---|---|\n| **Write blocker** (bloqueador de escrita) | Hardware ou software que impede comandos de escrita na mídia-fonte durante a aquisição | Garantia absoluta contra qualquer alteração (não impede, p. ex., o que já ocorreu antes, nem dispensa hash/documentação) |\n| **Imagem forense (bit a bit / física)** | Cópia setor a setor, incluindo arquivos, espaço não alocado, slack e áreas apagadas ainda presentes | Arrastar arquivos visíveis no explorador |\n| **Cópia comum/lógica** | Copia arquivos/pastas selecionados pelo sistema de arquivos | Não captura, em regra, deletados, unallocated, slack, metadados completos do volume |\n| **Clone/duplicação** | Réplica da mídia em outra mídia | Não confundir com imagem em arquivo (E01, dd, AFF) |\n| **Extração lógica (móvel)** | Dados acessíveis via sistema/APIs/backup | Não equivale à extração física/file system completa |\n\n- Formatos: **raw/dd** (simples, sem metadados embutidos ricos), **E01/EWF** (metadados, compressão, hashes internos por segmentos), **AFF/AFF4** (metadados e compressão). Formato não dispensa verificação.\n- Aquisição bem feita: identificar fonte, usar write blocker quando aplicável, destino previamente limpo/verificado, calcular e conferir hashes, registrar erros de leitura, ferramenta e versão.\n- Setores defeituosos, criptografia, SSD e interfaces proprietárias podem limitar a aquisição; a limitação vai para o laudo.\n\n### 2.3 Aquisição ao vivo (live) × desligado (dead)\n\n| Aspecto | Live (sistema ligado) | Dead (mídia desligada/removida) |\n|---|---|---|\n| RAM, processos, conexões, chaves | Capturáveis | Perdidos |\n| Disco cifrado desbloqueado | Acessível | Pode ficar inacessível |\n| Alteração da fonte | Inevitável em alguma medida (ferramenta roda no sistema) | Menor, com write blocker |\n| Risco | Malware ativo, comandos remotos, erro do operador | Perda do volátil |\n| Uso típico | Servidor em produção, móvel ligado, cifrado, incidente em curso | Estação apreendida desligada, mídia removível |\n\n- Rodar ferramenta no sistema examinado **altera** memória e pode alterar disco: usar mídia externa confiável, comandos mínimos, documentar.\n- “Desligar sempre primeiro” e “nunca desligar” são ambos absolutos errados.\n\n### 2.4 Preservação, metadados e timestamps\n\n- **Original preservado, exame na cópia.** Reexaminar o original só com justificativa e registro.\n- **Metadados:** dados sobre os dados — nome, tamanho, datas, dono, permissões, EXIF (câmera, GPS), cabeçalhos de e-mail, propriedades de documento.\n- **MAC times:** Modified, Accessed, Created (e, conforme o sistema, MFT modified). Variam por sistema de arquivos; acesso pode não ser atualizado; cópia pode preservar ou resetar datas conforme o método.\n- Timestamp depende do **relógio do sistema e do fuso**; pode ser alterado por usuário, software ou sincronização. Sozinho, não prova autoria nem horário absoluto.\n- Metadado pode ser **editado, removido ou forjado**; ausência de EXIF não prova que a foto é falsa, presença não prova que é verdadeira.\n- Preservação em nuvem: suspender exclusão automática, preservar conta/logs junto ao provedor pelos meios legais, registrar identificadores (conta, ID do arquivo, versões).\n\n### 2.5 SSD, formatação e apagamento\n\n- Excluir arquivo, em regra, **remove a referência** e marca o espaço como livre; o conteúdo pode permanecer até ser sobrescrito.\n- **Formatação rápida** recria estruturas do sistema de arquivos, sem necessariamente sobrescrever todo o conteúdo.\n- **SSD/NVMe:** comando **TRIM** e coleta de lixo do controlador podem apagar blocos liberados rapidamente, reduzindo muito a recuperação de deletados. Wear leveling também dispersa dados.\n- Sobrescrita efetiva dos mesmos setores em HDD moderno torna recuperação rotineira **inviável**; promessas de “recuperar sempre” estão erradas.\n- Apagar no aparelho **não** apaga, por si, backup em nuvem, cópia sincronizada nem o aparelho do destinatário.\n\n## 3. Análise forense de arquivos e artefatos\n\n### 3.1 Sistema de arquivos e recuperação\n\n- **Espaço não alocado (unallocated):** áreas sem arquivo ativo; pode conter restos de arquivos apagados.\n- **Slack space:** sobra entre o fim lógico do arquivo e o fim do cluster/setor alocado; pode guardar fragmentos antigos.\n- **Carving:** recuperação por assinaturas (cabeçalho/rodapé, estruturas internas) sem depender do índice do sistema de arquivos; gera falsos positivos e arquivos fragmentados/incompletos.\n- **Assinatura/magic bytes:** primeiros bytes identificam o tipo real; **extensão é só nome** e pode ser trocada sem mudar o conteúdo.\n- Recuperação depende de não sobrescrita, fragmentação, TRIM, criptografia e tempo de uso posterior.\n- **Esteganografia** oculta a existência da mensagem em outro arquivo; **criptografia** oculta o conteúdo, mas sua existência é evidente. São conceitos distintos (podem coexistir).\n\n### 3.2 Artefatos de sistema operacional e aplicativos\n\n| Artefato | Pode indicar | Cuidado |\n|---|---|---|\n| Prefetch (Windows) | Execução de programa, contagem/datas | Limites por versão; pode ser desativado |\n| Registro do Windows | Programas, dispositivos USB, usuários, configurações | Chaves têm semânticas distintas; nem tudo prova uso humano |\n| LNK / atalhos, Jump Lists | Acesso a arquivo/programa, caminho, volume | LNK, isolado, não equivale automaticamente à execução do alvo |\n| Thumbcache, miniaturas | Imagem já esteve presente/foi exibida | Não prova autoria nem data exata isoladamente |\n| Histórico/cache/cookies/downloads do navegador | URLs, arquivos baixados, sessões | Modo privado reduz, não elimina todos os vestígios; sincronização mistura dispositivos |\n| Bases de mensagens (ex.: SQLite + WAL) | Mensagens, anexos, registros apagados em páginas livres | WAL/journal podem conter o mais recente; apagar na interface ≠ apagar fisicamente |\n| Pagefile/swap, hiberfil.sys | Fragmentos de RAM, processos, textos, chaves | Interpretação parcial e datada |\n\n- Artefato mostra **evento no sistema**, não automaticamente **intenção ou identidade da pessoa** no teclado.\n- Correlação em **linha do tempo (timeline)** exige normalizar fusos, relógios e fontes; um único timestamp fora de contexto engana.\n- Bases de hashes conhecidos (ex.: conjuntos de arquivos conhecidos de sistema) ajudam **triagem** — excluir o conhecido benigno ou sinalizar o conhecido ilícito — mas coincidência de hash, sozinha, não encerra a análise nem prova conduta.\n\n### 3.3 E-mail, documentos e malware\n\n- **Cabeçalhos de e-mail:** cadeia `Received`, `Message-ID`, data, remetente declarado; **SPF, DKIM e DMARC** ajudam a avaliar autenticidade do domínio/assinatura, não identificam sozinhos a pessoa física autora.\n- IP em cabeçalho/log indica **conexão**, não identidade civil: NAT, VPN, proxy, rede compartilhada e comprometimento do equipamento são hipóteses a afastar.\n- Documentos: metadados de autor, revisões, comentários, versões e trilhas de edição podem ser alterados; conferir com outras fontes.\n- **Análise de malware:** estática (código, strings, hashes, importações, sem executar) × dinâmica (execução controlada em sandbox, comportamento, rede). Antivírus sem detecção **não prova** ausência de malware.\n- Sandbox pode ser detectada pelo malware e não reproduzir todo o ambiente; resultado negativo tem limite.\n\n## 4. Análise forense de redes e logs\n\n### 4.1 Logs e sincronização\n\n- Log útil registra **o quê, quando, onde, quem/conta, origem, resultado**. Sem relógio confiável e fuso registrado, correlar fontes vira adivinhação.\n- **NTP/sincronização** e registro do desvio do relógio são itens de qualidade; log dessincronizado não é automaticamente inútil, mas exige ajuste e cautela.\n- **Integridade de logs:** acesso restrito, envio a coletor/SIEM, retenção definida, proteção contra alteração (ex.: armazenamento imutável/WORM, hashes encadeados). Apagar o log local não apaga a cópia já enviada ao coletor.\n- Rotação e retenção curta são causa clássica de perda: preservar cedo.\n- Log prova evento registrado pelo sistema; **não prova, por si, intenção** de uma pessoa determinada.\n\n### 4.2 Fluxos, pacotes e identificação de conexão\n\n| Fonte | Entrega | Limite |\n|---|---|---|\n| **Captura de pacotes (pcap)** | Cabeçalhos e, se não cifrado, conteúdo | Volume, privacidade, HTTPS limita payload |\n| **NetFlow/IPFIX** | Metadados de fluxo: IPs, portas, bytes, duração | Sem payload |\n| **Firewall/proxy/DNS** | Permitido/bloqueado, domínios consultados, URLs conforme o caso | DoH/DoT e VPN reduzem visibilidade na rede local |\n| **IDS/IPS** | Alertas por assinatura/comportamento | Falso positivo/negativo; alerta ≠ fato provado |\n\n- **CGNAT:** vários assinantes compartilham IP público; identificar exige **IP + porta de origem + data/hora (com fuso)** junto ao provedor. IP sozinho pode ser insuficiente.\n- **MAC address** é identificador de enlace local (camada 2); não atravessa a internet como identificador do dispositivo remoto de origem.\n- **HTTPS/TLS** cifra o conteúdo em trânsito, mas restam metadados (destino, volume, horário, às vezes SNI conforme a configuração) e os **extremos** (navegador, servidor, logs de aplicação) podem ser examinados.\n- Sinais de investigação: beaconing (contatos periódicos), exfiltração (volume anômalo de saída), horários incomuns, destinos raros, uso de ferramentas de anonimização — **indícios a corroborar**, não conclusões automáticas.\n- Voláteis de rede: conexões ativas, tabela ARP, rotas, cache DNS, sessões — coletar antes do desligamento, se for o caso.\n\n## 5. Memória RAM e dispositivos móveis\n\n### 5.1 Memória volátil\n\n- RAM pode conter: processos e DLLs, conexões, textos digitados, documentos abertos não salvos, chaves de criptografia, credenciais em uso, código injetado/malware fileless.\n- Dump de RAM deve ser feito **com o sistema ligado**, com ferramenta confiável e registro do impacto; desligar e religar **não** recupera a RAM anterior.\n- Pagefile/swap e hiberfil.sys são **rastros persistentes parciais** da memória, não substitutos perfeitos do dump ao vivo.\n- Análise de memória pode revelar processo oculto e conexões que o disco não mostra; também é fonte de falsos achados se mal interpretada (fragmentos antigos, dados de outro contexto).\n\n### 5.2 Dispositivos móveis\n\n| Nível de extração | Alcance típico | Observação |\n|---|---|---|\n| **Lógica** | Arquivos/dados via sistema, APIs ou backup | Mais rápida e menos invasiva; pode não alcançar apagados nem áreas protegidas |\n| **File system** | Estrutura de arquivos mais ampla, bases de aplicativos | Depende de modelo, versão, bloqueio e método |\n| **Física** | Imagem mais completa da memória, quando tecnicamente possível | Cada vez mais limitada por criptografia e hardware |\n| **Invasiva (JTAG/chip-off)** | Acesso direto ao hardware/memória | Último recurso; risco de dano; exige justificativa |\n\n- Aparelho **ligado e desbloqueado** é janela de oportunidade; bloqueio, reinicialização e atualizações mudam o estado criptográfico (antes/depois do primeiro desbloqueio).\n- Isolar da rede evita comando remoto de apagamento e sincronização, mas modo avião/Faraday **não** congela tudo: relógio, bateria, tarefas locais e a própria manipulação alteram artefatos.\n- **Root/jailbreak** para extração altera o sistema e pode afetar integridade e discussão probatória: só com método validado, necessidade e documentação.\n- Identificadores: **IMEI** identifica o equipamento; **IMSI** identifica o assinante no SIM; número da linha é outra coisa. Trocar esses papéis é pegadinha clássica.\n- Mensagens com **criptografia de ponta a ponta**: o provedor, em regra, não detém o conteúdo legível; os extremos (aparelhos/backups) concentram a evidência. Backup em nuvem pode ou não ser cifrado com chave do usuário, conforme o serviço e a configuração.\n- Dados de localização, saúde, fotos e aplicativos sincronizados podem estar **fora** do aparelho: nuvem e contas vinculadas entram no plano de coleta, pelos meios legais.\n- Print de tela é **registro ilustrativo**, não substitui aquisição forense com hash, metadados e cadeia de custódia.\n\n## 6. Laudos, normas, boas práticas e aspectos legais básicos\n\n### 6.1 Laudo pericial\n\nUm bom laudo contém, conforme o caso:\n\n1. Identificação do material, lacres, hashes e estado de recebimento.\n2. Quesitos e objetivo do exame.\n3. **Metodologia**, ferramentas e versões, parâmetros relevantes.\n4. Achados descritos com rastreabilidade (arquivo, caminho, offset, registro, log).\n5. Interpretação técnica fundamentada e **limitações** (criptografia, dano, ausência de dados, incerteza de relógio).\n6. Conclusão que responde aos quesitos sem extrapolar para juízo jurídico de culpa.\n7. Anexos/relatórios de ferramenta quando pertinentes, sem despejar saída bruta sem análise.\n\n- Ferramenta comercial conhecida **não dispensa** documentar método nem validar o resultado; saída automática não é laudo.\n- **Assistente técnico** das partes e contraditório fazem parte do processo; quesitos complementares podem exigir esclarecimentos.\n- Resultado negativo (“não foi encontrado X”) deve indicar **onde e como se procurou** e os limites da busca; ausência de achado não é prova absoluta de inexistência.\n\n### 6.2 Normas e guias (conhecimento público)\n\n| Referência | Tema |\n|---|---|\n| **ISO/IEC 27037** | Identificação, coleta, aquisição e preservação de evidência digital |\n| **ISO/IEC 27041** | Garantia de adequação de métodos de investigação |\n| **ISO/IEC 27042** | Análise e interpretação de evidência digital |\n| **ISO/IEC 27043** | Princípios e processos de investigação de incidentes |\n| **ISO/IEC 27050** | Descoberta eletrônica (e-discovery) |\n| **NIST SP 800-86** | Integração de técnicas forenses à resposta a incidentes |\n| **RFC 3227** | Diretrizes de coleta e arquivamento de evidências (ordem de volatilidade) |\n\nTrocar os números/temas entre si é pegadinha provável: **27037 = coletar/preservar; 27042 = analisar/interpretar**.\n\n### 6.3 Aspectos legais básicos (sem decorar prazo)\n\n- Constituição Federal: intimidade e vida privada (art. 5º, X), sigilo das comunicações (art. 5º, XII) e **inadmissibilidade das provas obtidas por meios ilícitos** (art. 5º, LVI).\n- Interceptação de comunicações e acesso a dados protegidos por sigilo dependem, em regra, de **autorização judicial** e de previsão legal; apreender o aparelho **não** autoriza automaticamente invadir qualquer conta em nuvem com senha encontrada.\n- Marco Civil da Internet e LGPD incidem sobre guarda e fornecimento de registros e sobre tratamento de dados pessoais na investigação: necessidade, finalidade, minimização e segurança também valem para quem investiga.\n- Em contexto ANPD, o raciocínio esperado: evidência técnica forte **e** coleta lícita, proporcional e documentada; dado pessoal de terceiro não vira “terra de ninguém” porque está no mesmo disco.\n\n## Pegadinhas Cebraspe\n\n1. **Absolutos:** “sempre”, “nunca”, “garante”, “prova definitivamente”, “impossível” — em forense, quase sempre errados.\n2. **Hash prova autoria/data/veracidade** — prova integridade entre dois momentos de cálculo, nada além.\n3. **Cópia comum = imagem forense** — não captura unallocated/slack/deletados.\n4. **Desligar preserva tudo** — destrói RAM e pode trancar disco cifrado.\n5. **Excluir = apagar fisicamente** — marca espaço livre; SSD com TRIM é a exceção que reduz recuperação.\n6. **Extensão = tipo real** — quem manda é a assinatura/conteúdo.\n7. **IP = pessoa** — NAT, CGNAT, VPN, proxy e equipamento comprometido quebram a equação.\n8. **MAC identifica o atacante na internet** — MAC é local, camada 2.\n9. **Modo privado não deixa vestígio algum** — reduz artefatos do navegador, não apaga sistema, rede e provedor.\n10. **Cadeia de custódia começa no laboratório** — começa no reconhecimento.\n11. **Quebra de cadeia = nulidade automática de tudo / ou = irrelevante** — afeta confiabilidade e valoração no caso concreto.\n12. **MD5 é o padrão atual recomendado** — colisões; prefira SHA-256.\n13. **Write blocker dispensa hash e documentação** — são controles complementares.\n14. **Extração lógica de celular = física** — alcances diferentes.\n15. **IMEI é do assinante e IMSI é do aparelho** — invertido.\n16. **Antivírus limpo = sem malware** — ausência de detecção não é prova de ausência.\n17. **Timestamp é verdade absoluta** — relógio, fuso e adulteração importam.\n18. **Ferramenta famosa dispensa método no laudo** — não dispensa.\n19. **Print substitui aquisição** — não substitui.\n20. **Apreendeu o aparelho, pode acessar qualquer nuvem** — não pode, sem base legal/autorização adequada.\n\n## Revisão rápida\n\n- Volatilidade: registradores/cache → RAM/processos/conexões → temporários → disco → logs remotos/nuvem → arquivo/backup.\n- Cadeia de custódia (CPP 158-B): reconhecimento → isolamento → fixação → coleta → acondicionamento → transporte → recebimento → processamento → armazenamento → descarte.\n- Integridade: write blocker + imagem bit a bit + SHA-256 conferido + documentação; original preservado, exame na cópia.\n- Imagem física inclui unallocated e slack; cópia lógica, não. Carving usa assinaturas; extensão não prova tipo.\n- Deletado pode restar até sobrescrita; TRIM em SSD reduz recuperação; formatação rápida não sobrescreve tudo.\n- Artefato indica evento no sistema, não automaticamente pessoa/intenção. Timeline exige fuso e relógio confiáveis.\n- Rede: NetFlow é metadado; pcap pode ter conteúdo se não cifrado; CGNAT exige IP+porta+hora+fuso; MAC é local; HTTPS ainda deixa metadados e extremos.\n- RAM: processos, conexões, chaves, não salvos; coletar ligado; pagefile/hiberfil são rastros parciais.\n- Móvel: lógica < file system < física < invasiva em alcance típico; isolar da rede; IMEI = aparelho, IMSI = assinante.\n- Laudo: método, ferramenta/versão, hashes, achados rastreáveis, limitações, conclusão sem juízo de culpa.\n- Normas: 27037 coleta/preservação; 27041 adequação de método; 27042 análise/interpretação; 27043 investigação; NIST SP 800-86 forense + resposta a incidentes.\n- Legal: prova ilícita é inadmissível (CF, art. 5º, LVI); sigilo e nuvem exigem base legal/autorização; minimização de dados pessoais também na investigação.\n",
+  "secoes": [
+    {
+      "titulo": "1. Fundamentos e cadeia de custódia",
+      "questoes": [
+        {
+          "n": 1,
+          "texto": "Vestígio é todo sinal, objeto ou dado relacionado ao fato ainda sujeito a coleta e interpretação, ao passo que a evidência resulta do vestígio preservado e analisado com método apto a sustentar valoração probatória.",
+          "resposta": "C",
+          "comentario": "Vestígio é o sinal ainda a coletar/interpretar; evidência é o vestígio preservado e analisado com método, apto à valoração."
+        },
+        {
+          "n": 2,
+          "texto": "A cadeia de custódia da evidência digital começa no reconhecimento do vestígio, e não apenas quando o material chega ao laboratório pericial.",
+          "resposta": "C",
+          "comentario": "A cadeia de custódia começa no reconhecimento do vestígio, primeira etapa legal, e não na chegada ao laboratório."
+        },
+        {
+          "n": 3,
+          "texto": "Na sequência legal da cadeia de custódia, o processamento pericial antecede o acondicionamento e o transporte do vestígio, pois o exame deve ocorrer antes de qualquer embalagem.",
+          "resposta": "E",
+          "comentario": "A ordem é reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento e só então processamento; exame antes de embalar e transportar inverte a sequência."
+        },
+        {
+          "n": 4,
+          "texto": "A fixação do vestígio compreende descrição detalhada e registro de seu estado e posição, podendo incluir fotografias e filmagens antes da coleta.",
+          "resposta": "C",
+          "comentario": "Fixar é descrever e registrar estado e posição do vestígio, inclusive com foto e vídeo, antes de removê-lo."
+        },
+        {
+          "n": 5,
+          "texto": "O isolamento do local ou da fonte é dispensável em evidência digital, porque arquivos eletrônicos não sofrem contaminação nem alteração por manuseio de terceiros.",
+          "resposta": "E",
+          "comentario": "Evidência digital é frágil e alterável por uso, sincronização e manuseio; o isolamento é justamente para evitar contaminação e alteração."
+        },
+        {
+          "n": 6,
+          "texto": "No acondicionamento, cada vestígio deve ser embalado e identificado de forma a preservar suas características, com lacre e registro que permitam conferir sua integridade nas etapas seguintes.",
+          "resposta": "C",
+          "comentario": "Acondicionamento individual, identificado e lacrado permite conferir integridade e rastrear o vestígio nas etapas seguintes."
+        },
+        {
+          "n": 7,
+          "texto": "O recebimento do material exige conferência de identificação, lacre e condições de chegada, com registro de quem entregou e de quem recebeu.",
+          "resposta": "C",
+          "comentario": "No recebimento conferem-se identificação, lacre e condições, registrando quem entregou e quem recebeu."
+        },
+        {
+          "n": 8,
+          "texto": "Se o transporte for curto e realizado pelo próprio perito, o registro de responsáveis e condições pode ser omitido sem prejuízo à rastreabilidade da cadeia de custódia.",
+          "resposta": "E",
+          "comentario": "Distância curta não dispensa registro; sem responsáveis e condições documentados, perde-se rastreabilidade."
+        },
+        {
+          "n": 9,
+          "texto": "O descarte do vestígio, após a elaboração do laudo, pode ser feito livremente pelo laboratório, sem necessidade de autorização nem de registro documental.",
+          "resposta": "E",
+          "comentario": "O descarte é etapa final regulada da cadeia de custódia e exige destinação conforme norma/autorização, com registro."
+        },
+        {
+          "n": 10,
+          "texto": "A história cronológica do vestígio, com rastreio de posse e manuseio do reconhecimento ao descarte, é o núcleo do conceito legal de cadeia de custódia previsto no Código de Processo Penal.",
+          "resposta": "C",
+          "comentario": "O CPP define a cadeia de custódia pela documentação da história cronológica do vestígio, do reconhecimento ao descarte."
+        },
+        {
+          "n": 11,
+          "texto": "Por ser copiável sem perda, a evidência digital é naturalmente imutável e independe de controles de integridade durante a custódia.",
+          "resposta": "E",
+          "comentario": "Ser copiável sem perda não torna a evidência imutável; ela é volátil e frágil, exigindo hash e controles de integridade."
+        },
+        {
+          "n": 12,
+          "texto": "A documentação contemporânea de quem fez o quê, quando e com qual ferramenta é parte da prova da confiabilidade do exame, e não mera burocracia acessória.",
+          "resposta": "C",
+          "comentario": "Documentação contemporânea de atos, responsáveis e ferramentas sustenta a confiabilidade e a reprodutibilidade do exame."
+        },
+        {
+          "n": 13,
+          "texto": "Pela ordem de volatilidade, registradores e cache são mais efêmeros que a memória RAM, e esta é mais efêmera que os dados persistentes em disco.",
+          "resposta": "C",
+          "comentario": "Registradores/cache são os mais efêmeros, seguidos da RAM e, depois, do armazenamento persistente."
+        },
+        {
+          "n": 14,
+          "texto": "Em sistema ligado e com coleta ao vivo autorizada, a aquisição do disco deve preceder a da memória RAM, porque o disco contém maior volume de dados.",
+          "resposta": "E",
+          "comentario": "Pela volatilidade, a RAM deve ser coletada antes do disco em sistema ligado, sob pena de se perder com o desligamento."
+        },
+        {
+          "n": 15,
+          "texto": "Desligar imediatamente qualquer equipamento ligado é sempre a conduta mais preservadora, pois elimina risco de alteração e não acarreta perda de evidência relevante.",
+          "resposta": "E",
+          "comentario": "Desligar destrói RAM, conexões e chaves em memória e pode trancar disco cifrado; nem sempre é a conduta preservadora."
+        },
+        {
+          "n": 16,
+          "texto": "A decisão entre coletar ao vivo ou desligar o equipamento deve considerar volatilidade, criptografia, risco de destruição remota e segurança, sendo a escolha e seus motivos documentados.",
+          "resposta": "C",
+          "comentario": "A escolha live/dead pondera volatilidade, criptografia, risco remoto e segurança, com motivos documentados."
+        },
+        {
+          "n": 17,
+          "texto": "Uma lacuna documental na cadeia de custódia torna automaticamente nula e inadmissível, em qualquer hipótese, toda a prova dela derivada, sem exame do caso concreto.",
+          "resposta": "E",
+          "comentario": "O absoluto é falso: a consequência da falha de custódia depende do caso concreto e da valoração judicial, não de nulidade automática em qualquer hipótese."
+        },
+        {
+          "n": 18,
+          "texto": "Falhas de custódia, como lacre divergente ou transferência sem registro, podem comprometer a confiabilidade e a valoração da evidência, ainda que sua consequência processual dependa da análise do caso concreto.",
+          "resposta": "C",
+          "comentario": "Lacre divergente e transferência sem registro afetam confiabilidade e peso probatório, conforme as circunstâncias."
+        },
+        {
+          "n": 19,
+          "texto": "O perito, ao concluir tecnicamente que determinado arquivo foi acessado por uma conta, deve declarar no laudo a culpa penal do titular da conta, pois essa é a finalidade do exame.",
+          "resposta": "E",
+          "comentario": "O perito conclui tecnicamente sobre o acesso; culpa penal é juízo jurídico do processo, não do laudo."
+        },
+        {
+          "n": 20,
+          "texto": "Artefatos gerados automaticamente pelo sistema indicam eventos ocorridos no equipamento, mas não demonstram, por si sós, a identidade ou a intenção da pessoa que estava ao teclado.",
+          "resposta": "C",
+          "comentario": "Artefato indica evento no sistema, não prova sozinho quem estava ao teclado nem sua intenção."
+        }
+      ]
+    },
+    {
+      "titulo": "2. Aquisição e preservação de evidências digitais",
+      "questoes": [
+        {
+          "n": 21,
+          "texto": "O uso de bloqueador de escrita dispensa o cálculo de hash da imagem adquirida, porque o dispositivo já garante, sozinho, a integridade e a rastreabilidade do material.",
+          "resposta": "E",
+          "comentario": "Bloqueador de escrita e hash são controles complementares; o bloqueador não dispensa verificação de integridade nem documentação."
+        },
+        {
+          "n": 22,
+          "texto": "O bloqueador de escrita, de hardware ou de software, destina-se a impedir comandos de escrita na mídia-fonte durante a aquisição.",
+          "resposta": "C",
+          "comentario": "O write blocker, de hardware ou software, impede comandos de escrita na mídia-fonte durante a aquisição."
+        },
+        {
+          "n": 23,
+          "texto": "A imagem forense bit a bit pode abranger, além dos arquivos ativos, espaço não alocado e slack space presentes na mídia.",
+          "resposta": "C",
+          "comentario": "A imagem bit a bit abrange arquivos ativos, espaço não alocado e slack space."
+        },
+        {
+          "n": 24,
+          "texto": "Copiar pastas visíveis pelo explorador de arquivos equivale a uma imagem forense física, inclusive quanto a arquivos apagados e áreas não alocadas.",
+          "resposta": "E",
+          "comentario": "Cópia comum pelo explorador só leva arquivos visíveis selecionados; não captura apagados, unallocated e slack como a imagem física."
+        },
+        {
+          "n": 25,
+          "texto": "A igualdade entre o hash calculado na aquisição e o hash conferido posteriormente indica que os dados comparados não se alteraram entre esses dois momentos.",
+          "resposta": "C",
+          "comentario": "Hash igual nos dois momentos indica ausência de alteração dos dados comparados entre os cálculos."
+        },
+        {
+          "n": 26,
+          "texto": "Se o hash confere, fica provado que o conteúdo do arquivo é verdadeiro, que sua data de criação é autêntica e que seu autor é o dono do equipamento.",
+          "resposta": "E",
+          "comentario": "Hash prova integridade entre cálculos, não veracidade do conteúdo, autenticidade da data nem autoria."
+        },
+        {
+          "n": 27,
+          "texto": "Por apresentar colisões demonstradas, o MD5 é atualmente o algoritmo isolado mais recomendado para assegurar integridade forense forte, acima do SHA-256.",
+          "resposta": "E",
+          "comentario": "MD5 tem colisões demonstradas e não é o padrão atual de integridade forte; prefere-se SHA-256 ou superior."
+        },
+        {
+          "n": 28,
+          "texto": "A função hash criptográfica é unidirecional e não se confunde com criptografia reversível por chave, nem com assinatura digital.",
+          "resposta": "C",
+          "comentario": "Hash é função unidirecional, sem chave de decifração; não é criptografia reversível nem assinatura digital."
+        },
+        {
+          "n": 29,
+          "texto": "Formatos de imagem como o E01, por incorporarem metadados e hashes internos, dispensam qualquer verificação de integridade após a aquisição.",
+          "resposta": "E",
+          "comentario": "Metadados e hashes internos do E01 auxiliam, mas a verificação de integridade após a aquisição continua necessária."
+        },
+        {
+          "n": 30,
+          "texto": "A aquisição lógica de arquivos selecionados pode ser adequada a objetivos delimitados, mas não captura, em regra, o espaço não alocado nem o slack do volume.",
+          "resposta": "C",
+          "comentario": "Aquisição lógica é delimitada aos arquivos acessíveis e, em regra, não alcança unallocated nem slack."
+        },
+        {
+          "n": 31,
+          "texto": "Em disco com criptografia ativa e sistema ligado e desbloqueado, a coleta ao vivo pode ser necessária para acessar dados que ficariam inacessíveis após o desligamento.",
+          "resposta": "C",
+          "comentario": "Com disco cifrado desbloqueado, a coleta ao vivo pode ser a única via de acesso antes que o desligamento tranque os dados."
+        },
+        {
+          "n": 32,
+          "texto": "A aquisição com o equipamento desligado (dead) permite recuperar integralmente a memória RAM da sessão anterior ao desligamento.",
+          "resposta": "E",
+          "comentario": "RAM se perde ao desligar; aquisição dead não recupera a memória da sessão anterior."
+        },
+        {
+          "n": 33,
+          "texto": "Executar a ferramenta de coleta ao vivo no sistema examinado não produz qualquer alteração na memória nem no disco, razão pela qual seu uso não precisa ser documentado.",
+          "resposta": "E",
+          "comentario": "Rodar ferramenta no sistema examinado altera memória e pode alterar disco; o impacto deve ser minimizado e documentado."
+        },
+        {
+          "n": 34,
+          "texto": "A prática forense recomenda preservar a fonte original e realizar a análise sobre cópia verificada, recorrendo ao original apenas com justificativa e registro.",
+          "resposta": "C",
+          "comentario": "Preserva-se o original e analisa-se a cópia verificada; retorno ao original exige justificativa e registro."
+        },
+        {
+          "n": 35,
+          "texto": "Analisar diretamente a mídia original é preferível à análise da cópia, porque a cópia, mesmo com hash conferido, perde valor técnico para o exame.",
+          "resposta": "E",
+          "comentario": "A cópia com hash conferido é a base normal do exame; analisar o original direto expõe a fonte a alteração desnecessária."
+        },
+        {
+          "n": 36,
+          "texto": "Metadados como datas de criação, modificação e acesso dependem do sistema de arquivos e do relógio do equipamento, podendo ser alterados por cópias, sincronizações ou ação do usuário.",
+          "resposta": "C",
+          "comentario": "Datas dependem de sistema de arquivos e relógio do equipamento e podem mudar com cópia, sincronização ou ação do usuário."
+        },
+        {
+          "n": 37,
+          "texto": "A presença de coordenadas GPS em metadados EXIF de uma fotografia é elemento a ser corroborado, pois metadados podem ser editados, removidos ou forjados.",
+          "resposta": "C",
+          "comentario": "EXIF pode ser editado ou forjado; coordenadas GPS são elemento a corroborar com outras fontes."
+        },
+        {
+          "n": 38,
+          "texto": "A ausência de metadados EXIF comprova, por si só, que a imagem é falsa ou foi gerada artificialmente.",
+          "resposta": "E",
+          "comentario": "Ausência de EXIF é comum por remoção em aplicativos e plataformas e não prova falsidade da imagem."
+        },
+        {
+          "n": 39,
+          "texto": "Em disco rígido magnético, a exclusão comum de um arquivo tende a remover sua referência e liberar o espaço, podendo o conteúdo permanecer até ser sobrescrito.",
+          "resposta": "C",
+          "comentario": "Excluir tende a remover a referência e liberar o espaço; o conteúdo pode restar até a sobrescrita."
+        },
+        {
+          "n": 40,
+          "texto": "A formatação rápida de um volume sobrescreve necessariamente todos os setores da mídia, tornando impossível qualquer recuperação posterior de dados.",
+          "resposta": "E",
+          "comentario": "Formatação rápida recria estruturas do sistema de arquivos sem sobrescrever necessariamente toda a mídia; recuperação pode ser possível."
+        },
+        {
+          "n": 41,
+          "texto": "Em SSDs, o comando TRIM e a coleta de lixo do controlador tendem a aumentar a chance de recuperação de arquivos apagados, por preservarem os blocos liberados.",
+          "resposta": "E",
+          "comentario": "TRIM e coleta de lixo apagam blocos liberados do SSD, reduzindo — e não aumentando — a chance de recuperar apagados."
+        },
+        {
+          "n": 42,
+          "texto": "A recuperação de arquivos apagados depende, entre outros fatores, de não sobrescrita, fragmentação, criptografia e uso posterior do dispositivo.",
+          "resposta": "C",
+          "comentario": "Recuperação depende de não sobrescrita, fragmentação, criptografia, TRIM e uso posterior."
+        },
+        {
+          "n": 43,
+          "texto": "Uma captura de tela (print) substitui a aquisição forense do conteúdo exibido, dispensando hash, metadados e registro de custódia.",
+          "resposta": "E",
+          "comentario": "Print é registro ilustrativo e não substitui aquisição forense com hash, metadados e custódia."
+        },
+        {
+          "n": 44,
+          "texto": "Isolar um telefone celular da rede, por modo avião ou gaiola de Faraday, pode reduzir o risco de apagamento remoto e de sincronização, sem eliminar toda alteração interna do aparelho.",
+          "resposta": "C",
+          "comentario": "Modo avião/Faraday reduz apagamento remoto e sincronização, mas tarefas locais e a manipulação ainda alteram o aparelho."
+        },
+        {
+          "n": 45,
+          "texto": "Na preservação de dados em nuvem, devem ser considerados identificadores da conta e dos arquivos, versões e registros do provedor, bem como meios legais para evitar expiração ou exclusão automática.",
+          "resposta": "C",
+          "comentario": "Preservação em nuvem considera conta, IDs, versões, logs do provedor e meios legais contra expiração/exclusão."
+        }
+      ]
+    },
+    {
+      "titulo": "3. Análise forense de arquivos e artefatos",
+      "questoes": [
+        {
+          "n": 46,
+          "texto": "O slack space corresponde ao espaço não alocado entre partições do disco, não guardando relação com o cluster ocupado por um arquivo.",
+          "resposta": "E",
+          "comentario": "Slack space é a sobra entre o fim lógico do arquivo e o fim do cluster alocado; espaço entre partições é outra coisa."
+        },
+        {
+          "n": 47,
+          "texto": "O carving recupera arquivos ou fragmentos por assinaturas e estruturas internas, sem depender exclusivamente do índice do sistema de arquivos.",
+          "resposta": "C",
+          "comentario": "Carving usa assinaturas e estruturas internas, sem depender exclusivamente do índice do sistema de arquivos."
+        },
+        {
+          "n": 48,
+          "texto": "A extensão de um arquivo comprova seu tipo real, de modo que um arquivo renomeado de executável para imagem passa a ser, tecnicamente, uma imagem.",
+          "resposta": "E",
+          "comentario": "Extensão é apenas nome; renomear executável para imagem não muda seu conteúdo nem seu tipo real."
+        },
+        {
+          "n": 49,
+          "texto": "Os primeiros bytes de um arquivo (assinatura ou magic bytes) podem indicar seu formato real, ainda que a extensão tenha sido alterada.",
+          "resposta": "C",
+          "comentario": "Magic bytes iniciais podem revelar o formato real apesar de extensão alterada."
+        },
+        {
+          "n": 50,
+          "texto": "Esteganografia e criptografia são técnicas distintas: a primeira busca ocultar a existência da mensagem em outro suporte, e a segunda, tornar o conteúdo ilegível sem a chave.",
+          "resposta": "C",
+          "comentario": "Esteganografia oculta a existência da mensagem; criptografia oculta o conteúdo sem a chave."
+        },
+        {
+          "n": 51,
+          "texto": "Arquivos de prefetch, registros do sistema, atalhos e miniaturas são exemplos de artefatos que podem indicar uso de programas e acesso a arquivos.",
+          "resposta": "C",
+          "comentario": "Prefetch, registro, atalhos e miniaturas são artefatos que podem indicar execução de programas e acesso a arquivos."
+        },
+        {
+          "n": 52,
+          "texto": "Um arquivo de atalho (LNK), isoladamente, comprova de forma definitiva que o programa-alvo foi executado pelo usuário investigado.",
+          "resposta": "E",
+          "comentario": "LNK isolado indica atalho/acesso relacionado ao alvo, mas não comprova definitivamente execução pelo investigado."
+        },
+        {
+          "n": 53,
+          "texto": "O modo de navegação privada do navegador reduz artefatos locais de histórico, mas não garante ausência de vestígios no sistema, na rede ou no provedor.",
+          "resposta": "C",
+          "comentario": "Navegação privada reduz artefatos locais, sem garantir ausência de vestígios no sistema, na rede ou no provedor."
+        },
+        {
+          "n": 54,
+          "texto": "Apagar o histórico do navegador elimina, necessariamente, todos os vestígios da navegação existentes no equipamento e em serviços sincronizados.",
+          "resposta": "E",
+          "comentario": "Apagar histórico não elimina necessariamente caches, artefatos do sistema, logs de rede nem cópias sincronizadas."
+        },
+        {
+          "n": 55,
+          "texto": "Cabeçalhos de e-mail e mecanismos como SPF, DKIM e DMARC podem auxiliar na avaliação da origem e da autenticidade do domínio, sem identificar sozinhos a pessoa física autora da mensagem.",
+          "resposta": "C",
+          "comentario": "Cabeçalhos e SPF/DKIM/DMARC ajudam quanto a origem/domínio, sem identificar sozinhos a pessoa autora."
+        },
+        {
+          "n": 56,
+          "texto": "O endereço IP registrado em cabeçalho de e-mail identifica, por si só, a pessoa física que redigiu e enviou a mensagem.",
+          "resposta": "E",
+          "comentario": "IP indica conexão, não pessoa física; NAT, VPN, proxy e equipamento comprometido quebram essa identificação direta."
+        },
+        {
+          "n": 57,
+          "texto": "A análise estática de malware examina o código e suas características sem executá-lo, enquanto a análise dinâmica observa seu comportamento em ambiente controlado.",
+          "resposta": "C",
+          "comentario": "Análise estática não executa o código; a dinâmica observa comportamento em ambiente controlado."
+        },
+        {
+          "n": 58,
+          "texto": "Se um antivírus não detecta ameaça em um arquivo, fica tecnicamente provado que o arquivo não contém código malicioso.",
+          "resposta": "E",
+          "comentario": "Ausência de detecção por antivírus não prova ausência de malware, que pode ser novo, ofuscado ou dormente."
+        },
+        {
+          "n": 59,
+          "texto": "A construção de linha do tempo forense exige normalizar fusos horários e considerar possíveis desvios dos relógios das fontes correlacionadas.",
+          "resposta": "C",
+          "comentario": "Timeline confiável normaliza fusos e considera desvios de relógio das fontes."
+        },
+        {
+          "n": 60,
+          "texto": "A coincidência do hash de um arquivo com base de hashes conhecidos é instrumento de triagem e contextualização, não encerrando, sozinha, a análise sobre conduta de uma pessoa.",
+          "resposta": "C",
+          "comentario": "Hash conhecido serve à triagem e contextualização; sozinho, não prova conduta de uma pessoa."
+        },
+        {
+          "n": 61,
+          "texto": "Fragmentos recuperados por carving são sempre arquivos íntegros e completos, pois a assinatura localizada garante a recuperação de todo o conteúdo original.",
+          "resposta": "E",
+          "comentario": "Carving pode recuperar fragmentos incompletos e falsos positivos; assinatura localizada não garante arquivo íntegro."
+        },
+        {
+          "n": 62,
+          "texto": "Bases de dados de aplicativos de mensagens podem conter registros apagados em páginas livres e arquivos de journal ou WAL com dados recentes ainda não consolidados.",
+          "resposta": "C",
+          "comentario": "Bancos de mensagens podem guardar apagados em páginas livres e dados recentes em journal/WAL."
+        },
+        {
+          "n": 63,
+          "texto": "Documentos eletrônicos podem guardar metadados de autoria, revisões e comentários úteis ao exame, os quais, contudo, podem ser alterados e exigem corroboração.",
+          "resposta": "C",
+          "comentario": "Metadados de documento são úteis, mas alteráveis; exigem corroboração."
+        },
+        {
+          "n": 64,
+          "texto": "A sobrescrita efetiva dos mesmos setores de um disco rígido moderno torna a recuperação rotineira e confiável do conteúdo anterior inviável na prática forense comum.",
+          "resposta": "C",
+          "comentario": "Sobrescrita efetiva dos mesmos setores inviabiliza recuperação rotineira confiável em HDD moderno."
+        },
+        {
+          "n": 65,
+          "texto": "Arquivo com hash íntegro e metadados completos dispensa correlação com outras fontes, porque sua interpretação é sempre unívoca.",
+          "resposta": "E",
+          "comentario": "Hash e metadados não tornam a interpretação unívoca; contexto e correlação com outras fontes continuam necessários."
+        }
+      ]
+    },
+    {
+      "titulo": "4. Análise forense de redes e logs",
+      "questoes": [
+        {
+          "n": 66,
+          "texto": "Logs de sistemas distintos só podem ser correlacionados com segurança quando se consideram sincronização de relógio e fuso horário de cada fonte.",
+          "resposta": "C",
+          "comentario": "Correlação de logs exige considerar sincronização de relógio e fuso de cada fonte."
+        },
+        {
+          "n": 67,
+          "texto": "Um log com relógio dessincronizado deve ser sempre descartado, pois nenhum ajuste ou cautela interpretativa pode aproveitar seu conteúdo.",
+          "resposta": "E",
+          "comentario": "Log dessincronizado pode ser aproveitado com ajuste do desvio conhecido e cautela interpretativa; descarte automático é incorreto."
+        },
+        {
+          "n": 68,
+          "texto": "Registros de fluxo, como NetFlow ou IPFIX, fornecem metadados de comunicação, como endereços, portas, volume e duração, sem o conteúdo das mensagens.",
+          "resposta": "C",
+          "comentario": "NetFlow/IPFIX entregam metadados de fluxo, sem payload das mensagens."
+        },
+        {
+          "n": 69,
+          "texto": "Uma captura de pacotes pode conter cabeçalhos e, quando o tráfego não está cifrado, também o conteúdo transmitido.",
+          "resposta": "C",
+          "comentario": "Pcap contém cabeçalhos e, sem cifragem, também o conteúdo transmitido."
+        },
+        {
+          "n": 70,
+          "texto": "Alertas de IDS ou IPS constituem prova definitiva de que o ataque sinalizado ocorreu e de quem foi seu autor.",
+          "resposta": "E",
+          "comentario": "Alerta de IDS/IPS é indício sujeito a falso positivo e não prova definitiva do ataque nem de sua autoria."
+        },
+        {
+          "n": 71,
+          "texto": "Em redes com CGNAT, o endereço IP público, isoladamente, é suficiente para identificar o assinante responsável por uma conexão.",
+          "resposta": "E",
+          "comentario": "Em CGNAT vários assinantes compartilham o IP público; IP isolado não individualiza a conexão."
+        },
+        {
+          "n": 72,
+          "texto": "Para individualizar uma conexão atrás de CGNAT, são relevantes, junto ao provedor, o IP público, a porta de origem e a data e hora com o respectivo fuso.",
+          "resposta": "C",
+          "comentario": "A individualização atrás de CGNAT requer IP público, porta de origem e data/hora com fuso junto ao provedor."
+        },
+        {
+          "n": 73,
+          "texto": "O endereço MAC do dispositivo de um atacante remoto é transmitido pela internet e permite identificá-lo diretamente a partir do servidor acessado.",
+          "resposta": "E",
+          "comentario": "MAC é identificador de enlace local (camada 2) e não atravessa a internet identificando o dispositivo remoto."
+        },
+        {
+          "n": 74,
+          "texto": "Consultas DNS registradas em logs podem indicar domínios acessados, ao passo que o uso de DNS cifrado, como DoH, pode reduzir a visibilidade dessas consultas na rede local.",
+          "resposta": "C",
+          "comentario": "Logs DNS indicam domínios consultados; DoH pode reduzir a visibilidade dessas consultas na rede local."
+        },
+        {
+          "n": 75,
+          "texto": "O uso de HTTPS impede qualquer análise forense de rede, pois elimina também metadados de destino, volume, horário e registros nos extremos da comunicação.",
+          "resposta": "E",
+          "comentario": "HTTPS cifra o conteúdo, mas restam metadados de destino, volume e horário, além de registros nos extremos."
+        },
+        {
+          "n": 76,
+          "texto": "Conexões ativas, tabela ARP, rotas e cache DNS são dados voláteis de rede que podem se perder com o desligamento do equipamento.",
+          "resposta": "C",
+          "comentario": "Conexões ativas, ARP, rotas e cache DNS são voláteis e podem se perder ao desligar."
+        },
+        {
+          "n": 77,
+          "texto": "Apagar logs armazenados localmente não elimina cópias já enviadas a um coletor central ou sistema SIEM.",
+          "resposta": "C",
+          "comentario": "Cópia já enviada a coletor/SIEM sobrevive à exclusão do log local."
+        },
+        {
+          "n": 78,
+          "texto": "A proteção de logs por acesso restrito, retenção definida e armazenamento imutável é desnecessária, porque logs gerados automaticamente não podem ser adulterados.",
+          "resposta": "E",
+          "comentario": "Logs podem ser adulterados ou apagados; acesso restrito, retenção e armazenamento imutável são controles de integridade."
+        },
+        {
+          "n": 79,
+          "texto": "O registro de um evento em log de aplicação prova, automaticamente, a intenção da pessoa titular da conta utilizada.",
+          "resposta": "E",
+          "comentario": "Log registra evento de conta/sistema e não prova automaticamente intenção da pessoa titular."
+        },
+        {
+          "n": 80,
+          "texto": "Contatos periódicos regulares com um destino externo, volume anômalo de saída e horários incomuns são indícios a investigar e corroborar, e não conclusões automáticas de exfiltração.",
+          "resposta": "C",
+          "comentario": "Beaconing, volume anômalo e horários incomuns são indícios a corroborar, não conclusão automática de exfiltração."
+        }
+      ]
+    },
+    {
+      "titulo": "5. Análise forense de dispositivos móveis e memória",
+      "questoes": [
+        {
+          "n": 81,
+          "texto": "A memória RAM de um sistema ligado pode conter processos em execução, conexões ativas, documentos abertos não salvos e dados que não estão gravados em disco.",
+          "resposta": "C",
+          "comentario": "RAM pode conter processos, conexões, documentos não salvos e dados ausentes do disco."
+        },
+        {
+          "n": 82,
+          "texto": "Chaves de criptografia em uso nunca residem na memória RAM, razão pela qual o desligamento do equipamento é indiferente ao acesso a discos cifrados.",
+          "resposta": "E",
+          "comentario": "Chaves em uso podem residir na RAM; desligar pode eliminar a chave e trancar o disco cifrado."
+        },
+        {
+          "n": 83,
+          "texto": "Desligar e religar o computador permite recuperar, no novo dump de memória, o conteúdo integral da RAM da sessão anterior.",
+          "resposta": "E",
+          "comentario": "A RAM anterior se perde no desligamento e não é recuperada por dump após religar."
+        },
+        {
+          "n": 84,
+          "texto": "A coleta de memória RAM com ferramenta executada no próprio sistema não altera estado algum do equipamento e, por isso, dispensa registro metodológico.",
+          "resposta": "E",
+          "comentario": "A ferramenta de coleta altera o estado do sistema; impacto e método devem ser registrados."
+        },
+        {
+          "n": 85,
+          "texto": "Pagefile, swap e arquivo de hibernação podem conter fragmentos persistentes de memória, sem equivaler a um dump completo e atual da RAM.",
+          "resposta": "C",
+          "comentario": "Pagefile, swap e hiberfil guardam fragmentos de memória, sem equivaler a dump completo e atual."
+        },
+        {
+          "n": 86,
+          "texto": "A extração lógica de um telefone celular alcança, em regra, os mesmos dados apagados e áreas protegidas que uma extração física completa.",
+          "resposta": "E",
+          "comentario": "Extração lógica alcança dados via sistema/backup e, em regra, não iguala a física quanto a apagados e áreas protegidas."
+        },
+        {
+          "n": 87,
+          "texto": "Métodos invasivos de extração móvel, como JTAG e chip-off, são recursos extremos, a serem ponderados diante do risco de dano ao aparelho e da necessidade do exame.",
+          "resposta": "C",
+          "comentario": "JTAG e chip-off são métodos invasivos extremos, ponderados pelo risco de dano e pela necessidade."
+        },
+        {
+          "n": 88,
+          "texto": "Obter acesso root ou jailbreak para extrair dados de um celular não produz qualquer alteração no sistema nem repercussão sobre a discussão de integridade da evidência.",
+          "resposta": "E",
+          "comentario": "Root/jailbreak altera o sistema e pode repercutir na discussão de integridade; exige necessidade, método e documentação."
+        },
+        {
+          "n": 89,
+          "texto": "O IMEI identifica o equipamento móvel, enquanto o IMSI identifica o assinante associado ao SIM, não se confundindo esses identificadores com o número da linha.",
+          "resposta": "C",
+          "comentario": "IMEI é do equipamento, IMSI é do assinante no SIM, e nenhum dos dois é o número da linha."
+        },
+        {
+          "n": 90,
+          "texto": "Em aplicativos com criptografia de ponta a ponta, o provedor do serviço detém, em regra, o conteúdo legível de todas as mensagens, bastando requisitá-lo para obter as conversas.",
+          "resposta": "E",
+          "comentario": "Na criptografia de ponta a ponta, o provedor em regra não detém o conteúdo legível; a evidência concentra-se nos extremos e backups."
+        },
+        {
+          "n": 91,
+          "texto": "Apagar uma conversa no aplicativo do aparelho apaga automaticamente, também, cópias em backup em nuvem e no dispositivo do destinatário.",
+          "resposta": "E",
+          "comentario": "Apagar no aparelho não apaga automaticamente backup em nuvem nem a cópia no dispositivo do destinatário."
+        },
+        {
+          "n": 92,
+          "texto": "Dados sincronizados em nuvem podem conter informações não mais presentes no aparelho, devendo seu acesso ocorrer pelos meios legais adequados e com registro de custódia.",
+          "resposta": "C",
+          "comentario": "Nuvem pode guardar dados não mais presentes no aparelho, acessíveis pelos meios legais e com custódia registrada."
+        }
+      ]
+    },
+    {
+      "titulo": "6. Laudos, normas, boas práticas e aspectos legais",
+      "questoes": [
+        {
+          "n": 93,
+          "texto": "O emprego de ferramenta forense comercial amplamente conhecida dispensa a descrição da metodologia no laudo, pois a saída automática do programa constitui, por si, a conclusão pericial.",
+          "resposta": "E",
+          "comentario": "Ferramenta conhecida não dispensa metodologia no laudo; saída automática não é, por si, conclusão pericial."
+        },
+        {
+          "n": 94,
+          "texto": "O laudo pericial deve indicar, conforme o caso, material examinado, hashes, metodologia, ferramentas e versões, achados rastreáveis e limitações do exame.",
+          "resposta": "C",
+          "comentario": "Laudo indica material, hashes, método, ferramentas/versões, achados rastreáveis e limitações."
+        },
+        {
+          "n": 95,
+          "texto": "Quando o perito não encontra determinado dado, fica provada de forma absoluta a sua inexistência no equipamento, independentemente de onde e como a busca foi realizada.",
+          "resposta": "E",
+          "comentario": "Não encontrar não prova inexistência absoluta; o laudo deve dizer onde e como procurou e quais os limites da busca."
+        },
+        {
+          "n": 96,
+          "texto": "A norma ISO/IEC 27037 trata de análise e interpretação de evidência digital, enquanto a ISO/IEC 27042 trata de identificação, coleta, aquisição e preservação.",
+          "resposta": "E",
+          "comentario": "Está invertido: ISO/IEC 27037 trata de identificação, coleta, aquisição e preservação; a 27042, de análise e interpretação."
+        },
+        {
+          "n": 97,
+          "texto": "O guia NIST SP 800-86 trata da integração de técnicas de computação forense ao processo de resposta a incidentes.",
+          "resposta": "C",
+          "comentario": "O NIST SP 800-86 integra técnicas forenses à resposta a incidentes."
+        },
+        {
+          "n": 98,
+          "texto": "Cabe ao laudo pericial declarar a culpa penal do investigado sempre que os achados técnicos forem desfavoráveis a ele.",
+          "resposta": "E",
+          "comentario": "Culpa penal é juízo jurídico; o laudo se limita a achados e conclusões técnicas fundamentadas."
+        },
+        {
+          "n": 99,
+          "texto": "A Constituição Federal prevê a inadmissibilidade, no processo, das provas obtidas por meios ilícitos.",
+          "resposta": "C",
+          "comentario": "A CF, art. 5º, LVI, prevê a inadmissibilidade das provas obtidas por meios ilícitos."
+        },
+        {
+          "n": 100,
+          "texto": "A apreensão física de um aparelho autoriza, por si só, o acesso irrestrito a qualquer conta em nuvem cuja senha seja encontrada no dispositivo, sem necessidade de base legal específica.",
+          "resposta": "E",
+          "comentario": "Apreender o aparelho não autoriza acesso irrestrito a contas em nuvem; é necessária base legal específica e, conforme o caso, autorização judicial."
+        }
+      ]
+    }
+  ]
+}
