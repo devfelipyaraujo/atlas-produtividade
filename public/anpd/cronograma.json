@@ -1,18 +1,18 @@
 {
   "prova": "2027-04-18",
-  "inicio": "2026-12-28",
-  "fim": "2027-04-09",
+  "inicio": "2026-12-29",
+  "fim": "2027-04-10",
   "dias": [
     {
-      "data": "2026-12-28",
-      "diaSemana": "Segunda",
+      "data": "2026-12-29",
+      "diaSemana": "Terça",
       "semana": 1,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Fundamentos, âmbito, definições e princípios"
@@ -40,8 +40,8 @@
       ]
     },
     {
-      "data": "2026-12-29",
-      "diaSemana": "Terça",
+      "data": "2026-12-30",
+      "diaSemana": "Quarta",
       "semana": 1,
       "fase": 1,
       "blocos": [
@@ -62,7 +62,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Organização administrativa"
@@ -76,8 +76,8 @@
       ]
     },
     {
-      "data": "2026-12-30",
-      "diaSemana": "Quarta",
+      "data": "2026-12-31",
+      "diaSemana": "Quinta",
       "semana": 1,
       "fase": 1,
       "blocos": [
@@ -98,7 +98,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Fundamentos, princípios, objetivos e definições do Marco Civil"
@@ -112,8 +112,8 @@
       ]
     },
     {
-      "data": "2026-12-31",
-      "diaSemana": "Quinta",
+      "data": "2027-01-01",
+      "diaSemana": "Sexta",
       "semana": 1,
       "fase": 1,
       "blocos": [
@@ -146,11 +146,12 @@
           },
           "observacao": "Incluir treino de redação (esqueleto) além das questões da faixa."
         }
-      ]
+      ],
+      "observacao": "feriado (Ano-Novo) — bloco opcional/reposição"
     },
     {
-      "data": "2027-01-01",
-      "diaSemana": "Sexta",
+      "data": "2027-01-04",
+      "diaSemana": "Segunda",
       "semana": 1,
       "fase": 1,
       "blocos": [
@@ -183,12 +184,11 @@
           },
           "observacao": "Simulado misto/revisão dos pontos fracos da semana; faixa indicada é a do material do Passo Estratégico."
         }
-      ],
-      "observacao": "feriado (Ano-Novo) — bloco opcional/reposição"
+      ]
     },
     {
-      "data": "2027-01-04",
-      "diaSemana": "Segunda",
+      "data": "2027-01-05",
+      "diaSemana": "Terça",
       "semana": 2,
       "fase": 1,
       "blocos": [
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "data": "2027-01-05",
-      "diaSemana": "Terça",
+      "data": "2027-01-06",
+      "diaSemana": "Quarta",
       "semana": 2,
       "fase": 1,
       "blocos": [
@@ -259,15 +259,15 @@
       ]
     },
     {
-      "data": "2027-01-06",
-      "diaSemana": "Quarta",
+      "data": "2027-01-07",
+      "diaSemana": "Quinta",
       "semana": 2,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Fundamentos, âmbito, definições e princípios"
@@ -281,7 +281,7 @@
         {
           "periodo": 2,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços"
@@ -295,8 +295,8 @@
       ]
     },
     {
-      "data": "2027-01-07",
-      "diaSemana": "Quinta",
+      "data": "2027-01-08",
+      "diaSemana": "Sexta",
       "semana": 2,
       "fase": 1,
       "blocos": [
@@ -317,7 +317,7 @@
         {
           "periodo": 2,
           "slug": "08-etica-publica",
-          "nomeAtlas": "Ética Pública",
+          "nomeAtlas": "Ética Pública e Responsabilidade Profissional",
           "tipo": "conteudo",
           "secoes": [
             "Princípios, regras deontológicas e âmbito do Código",
@@ -332,8 +332,8 @@
       ]
     },
     {
-      "data": "2027-01-08",
-      "diaSemana": "Sexta",
+      "data": "2027-01-11",
+      "diaSemana": "Segunda",
       "semana": 2,
       "fase": 1,
       "blocos": [
@@ -354,7 +354,7 @@
         {
           "periodo": 2,
           "slug": "11-criancas-adolescentes-digital",
-          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "nomeAtlas": "Proteção de Crianças e Adolescentes no Ambiente Digital",
           "tipo": "conteudo",
           "secoes": [
             "Fundamentos, âmbito de aplicação e direitos",
@@ -369,8 +369,8 @@
       ]
     },
     {
-      "data": "2027-01-11",
-      "diaSemana": "Segunda",
+      "data": "2027-01-12",
+      "diaSemana": "Terça",
       "semana": 3,
       "fase": 1,
       "blocos": [
@@ -391,7 +391,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Atos administrativos"
@@ -405,8 +405,8 @@
       ]
     },
     {
-      "data": "2027-01-12",
-      "diaSemana": "Terça",
+      "data": "2027-01-13",
+      "diaSemana": "Quarta",
       "semana": 3,
       "fase": 1,
       "blocos": [
@@ -427,7 +427,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Direitos dos usuários, privacidade e dados pessoais"
@@ -441,8 +441,8 @@
       ]
     },
     {
-      "data": "2027-01-13",
-      "diaSemana": "Quarta",
+      "data": "2027-01-14",
+      "diaSemana": "Quinta",
       "semana": 3,
       "fase": 1,
       "blocos": [
@@ -477,15 +477,15 @@
       ]
     },
     {
-      "data": "2027-01-14",
-      "diaSemana": "Quinta",
+      "data": "2027-01-15",
+      "diaSemana": "Sexta",
       "semana": 3,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Bases legais, consentimento e legítimo interesse"
@@ -513,8 +513,8 @@
       ]
     },
     {
-      "data": "2027-01-15",
-      "diaSemana": "Sexta",
+      "data": "2027-01-18",
+      "diaSemana": "Segunda",
       "semana": 3,
       "fase": 1,
       "blocos": [
@@ -551,8 +551,8 @@
       ]
     },
     {
-      "data": "2027-01-18",
-      "diaSemana": "Segunda",
+      "data": "2027-01-19",
+      "diaSemana": "Terça",
       "semana": 4,
       "fase": 1,
       "blocos": [
@@ -587,15 +587,15 @@
       ]
     },
     {
-      "data": "2027-01-19",
-      "diaSemana": "Terça",
+      "data": "2027-01-20",
+      "diaSemana": "Quarta",
       "semana": 4,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
@@ -624,8 +624,8 @@
       ]
     },
     {
-      "data": "2027-01-20",
-      "diaSemana": "Quarta",
+      "data": "2027-01-21",
+      "diaSemana": "Quinta",
       "semana": 4,
       "fase": 1,
       "blocos": [
@@ -646,7 +646,7 @@
         {
           "periodo": 2,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Bases legais, consentimento e legítimo interesse"
@@ -660,8 +660,8 @@
       ]
     },
     {
-      "data": "2027-01-21",
-      "diaSemana": "Quinta",
+      "data": "2027-01-22",
+      "diaSemana": "Sexta",
       "semana": 4,
       "fase": 1,
       "blocos": [
@@ -697,8 +697,8 @@
       ]
     },
     {
-      "data": "2027-01-22",
-      "diaSemana": "Sexta",
+      "data": "2027-01-25",
+      "diaSemana": "Segunda",
       "semana": 4,
       "fase": 1,
       "blocos": [
@@ -719,7 +719,7 @@
         {
           "periodo": 2,
           "slug": "07-engenharia-de-software-apis-rest",
-          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "nomeAtlas": "Engenharia de Software",
           "tipo": "conteudo",
           "secoes": [
             "Princípios e restrições do REST",
@@ -734,15 +734,15 @@
       ]
     },
     {
-      "data": "2027-01-25",
-      "diaSemana": "Segunda",
+      "data": "2027-01-26",
+      "diaSemana": "Terça",
       "semana": 5,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Dados sensíveis, crianças e adolescentes"
@@ -770,8 +770,8 @@
       ]
     },
     {
-      "data": "2027-01-26",
-      "diaSemana": "Terça",
+      "data": "2027-01-27",
+      "diaSemana": "Quarta",
       "semana": 5,
       "fase": 1,
       "blocos": [
@@ -792,7 +792,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Poderes administrativos"
@@ -806,8 +806,8 @@
       ]
     },
     {
-      "data": "2027-01-27",
-      "diaSemana": "Quarta",
+      "data": "2027-01-28",
+      "diaSemana": "Quinta",
       "semana": 5,
       "fase": 1,
       "blocos": [
@@ -828,7 +828,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Neutralidade de rede"
@@ -842,8 +842,8 @@
       ]
     },
     {
-      "data": "2027-01-28",
-      "diaSemana": "Quinta",
+      "data": "2027-01-29",
+      "diaSemana": "Sexta",
       "semana": 5,
       "fase": 1,
       "blocos": [
@@ -879,8 +879,8 @@
       ]
     },
     {
-      "data": "2027-01-29",
-      "diaSemana": "Sexta",
+      "data": "2027-02-01",
+      "diaSemana": "Segunda",
       "semana": 5,
       "fase": 1,
       "blocos": [
@@ -917,8 +917,8 @@
       ]
     },
     {
-      "data": "2027-02-01",
-      "diaSemana": "Segunda",
+      "data": "2027-02-02",
+      "diaSemana": "Terça",
       "semana": 6,
       "fase": 1,
       "blocos": [
@@ -953,8 +953,8 @@
       ]
     },
     {
-      "data": "2027-02-02",
-      "diaSemana": "Terça",
+      "data": "2027-02-03",
+      "diaSemana": "Quarta",
       "semana": 6,
       "fase": 1,
       "blocos": [
@@ -989,15 +989,15 @@
       ]
     },
     {
-      "data": "2027-02-03",
-      "diaSemana": "Quarta",
+      "data": "2027-02-04",
+      "diaSemana": "Quinta",
       "semana": 6,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Dados sensíveis, crianças e adolescentes"
@@ -1011,7 +1011,7 @@
         {
           "periodo": 2,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "Marco Civil da Internet"
@@ -1025,8 +1025,8 @@
       ]
     },
     {
-      "data": "2027-02-04",
-      "diaSemana": "Quinta",
+      "data": "2027-02-05",
+      "diaSemana": "Sexta",
       "semana": 6,
       "fase": 1,
       "blocos": [
@@ -1047,7 +1047,7 @@
         {
           "periodo": 2,
           "slug": "08-etica-publica",
-          "nomeAtlas": "Ética Pública",
+          "nomeAtlas": "Ética Pública e Responsabilidade Profissional",
           "tipo": "conteudo",
           "secoes": [
             "Deveres fundamentais do servidor público",
@@ -1062,8 +1062,8 @@
       ]
     },
     {
-      "data": "2027-02-05",
-      "diaSemana": "Sexta",
+      "data": "2027-02-08",
+      "diaSemana": "Segunda",
       "semana": 6,
       "fase": 1,
       "blocos": [
@@ -1084,7 +1084,7 @@
         {
           "periodo": 2,
           "slug": "11-criancas-adolescentes-digital",
-          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "nomeAtlas": "Proteção de Crianças e Adolescentes no Ambiente Digital",
           "tipo": "conteudo",
           "secoes": [
             "Deveres das plataformas, privacidade por padrão e supervisão parental",
@@ -1096,11 +1096,12 @@
             "quantidade": 25
           }
         }
-      ]
+      ],
+      "observacao": "feriado (Carnaval) — bloco opcional/reposição"
     },
     {
-      "data": "2027-02-08",
-      "diaSemana": "Segunda",
+      "data": "2027-02-09",
+      "diaSemana": "Terça",
       "semana": 7,
       "fase": 1,
       "blocos": [
@@ -1121,7 +1122,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Processo administrativo (Lei nº 9.784/1999)",
@@ -1137,8 +1138,8 @@
       "observacao": "feriado (Carnaval) — bloco opcional/reposição"
     },
     {
-      "data": "2027-02-09",
-      "diaSemana": "Terça",
+      "data": "2027-02-10",
+      "diaSemana": "Quarta",
       "semana": 7,
       "fase": 1,
       "blocos": [
@@ -1159,7 +1160,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Registros de conexão e de acesso, dados cadastrais e guarda"
@@ -1170,12 +1171,11 @@
             "quantidade": 12
           }
         }
-      ],
-      "observacao": "feriado (Carnaval) — bloco opcional/reposição"
+      ]
     },
     {
-      "data": "2027-02-10",
-      "diaSemana": "Quarta",
+      "data": "2027-02-11",
+      "diaSemana": "Quinta",
       "semana": 7,
       "fase": 1,
       "blocos": [
@@ -1210,15 +1210,15 @@
       ]
     },
     {
-      "data": "2027-02-11",
-      "diaSemana": "Quinta",
+      "data": "2027-02-12",
+      "diaSemana": "Sexta",
       "semana": 7,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Direitos do titular"
@@ -1246,8 +1246,8 @@
       ]
     },
     {
-      "data": "2027-02-12",
-      "diaSemana": "Sexta",
+      "data": "2027-02-15",
+      "diaSemana": "Segunda",
       "semana": 7,
       "fase": 1,
       "blocos": [
@@ -1283,8 +1283,8 @@
       ]
     },
     {
-      "data": "2027-02-15",
-      "diaSemana": "Segunda",
+      "data": "2027-02-16",
+      "diaSemana": "Terça",
       "semana": 8,
       "fase": 1,
       "blocos": [
@@ -1319,15 +1319,15 @@
       ]
     },
     {
-      "data": "2027-02-16",
-      "diaSemana": "Terça",
+      "data": "2027-02-17",
+      "diaSemana": "Quarta",
       "semana": 8,
       "fase": 1,
       "blocos": [
         {
           "periodo": 1,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "COBIT 2019"
@@ -1355,8 +1355,8 @@
       ]
     },
     {
-      "data": "2027-02-17",
-      "diaSemana": "Quarta",
+      "data": "2027-02-18",
+      "diaSemana": "Quinta",
       "semana": 8,
       "fase": 1,
       "blocos": [
@@ -1377,7 +1377,7 @@
         {
           "periodo": 2,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Direitos do titular"
@@ -1391,8 +1391,8 @@
       ]
     },
     {
-      "data": "2027-02-18",
-      "diaSemana": "Quinta",
+      "data": "2027-02-19",
+      "diaSemana": "Sexta",
       "semana": 8,
       "fase": 1,
       "blocos": [
@@ -1428,8 +1428,8 @@
       ]
     },
     {
-      "data": "2027-02-19",
-      "diaSemana": "Sexta",
+      "data": "2027-02-22",
+      "diaSemana": "Segunda",
       "semana": 8,
       "fase": 1,
       "blocos": [
@@ -1450,7 +1450,7 @@
         {
           "periodo": 2,
           "slug": "07-engenharia-de-software-apis-rest",
-          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "nomeAtlas": "Engenharia de Software",
           "tipo": "conteudo",
           "secoes": [
             "Métodos HTTP, segurança e idempotência",
@@ -1465,15 +1465,15 @@
       ]
     },
     {
-      "data": "2027-02-22",
-      "diaSemana": "Segunda",
+      "data": "2027-02-23",
+      "diaSemana": "Terça",
       "semana": 9,
       "fase": 2,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Agentes de tratamento, encarregado e responsabilidade",
@@ -1503,8 +1503,8 @@
       ]
     },
     {
-      "data": "2027-02-23",
-      "diaSemana": "Terça",
+      "data": "2027-02-24",
+      "diaSemana": "Quarta",
       "semana": 9,
       "fase": 2,
       "blocos": [
@@ -1526,7 +1526,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Agentes públicos (Lei nº 8.112/1990)",
@@ -1542,8 +1542,8 @@
       ]
     },
     {
-      "data": "2027-02-24",
-      "diaSemana": "Quarta",
+      "data": "2027-02-25",
+      "diaSemana": "Quinta",
       "semana": 9,
       "fase": 2,
       "blocos": [
@@ -1565,7 +1565,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Registros de conexão e de acesso, dados cadastrais e guarda",
@@ -1581,8 +1581,8 @@
       ]
     },
     {
-      "data": "2027-02-25",
-      "diaSemana": "Quinta",
+      "data": "2027-02-26",
+      "diaSemana": "Sexta",
       "semana": 9,
       "fase": 2,
       "blocos": [
@@ -1619,8 +1619,8 @@
       ]
     },
     {
-      "data": "2027-02-26",
-      "diaSemana": "Sexta",
+      "data": "2027-03-01",
+      "diaSemana": "Segunda",
       "semana": 9,
       "fase": 2,
       "blocos": [
@@ -1660,8 +1660,8 @@
       ]
     },
     {
-      "data": "2027-03-01",
-      "diaSemana": "Segunda",
+      "data": "2027-03-02",
+      "diaSemana": "Terça",
       "semana": 10,
       "fase": 2,
       "blocos": [
@@ -1699,8 +1699,8 @@
       ]
     },
     {
-      "data": "2027-03-02",
-      "diaSemana": "Terça",
+      "data": "2027-03-03",
+      "diaSemana": "Quarta",
       "semana": 10,
       "fase": 2,
       "blocos": [
@@ -1738,15 +1738,15 @@
       ]
     },
     {
-      "data": "2027-03-03",
-      "diaSemana": "Quarta",
+      "data": "2027-03-04",
+      "diaSemana": "Quinta",
       "semana": 10,
       "fase": 2,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Segurança, governança e comunicação de incidentes",
@@ -1761,7 +1761,7 @@
         {
           "periodo": 2,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "COBIT 2019",
@@ -1776,8 +1776,8 @@
       ]
     },
     {
-      "data": "2027-03-04",
-      "diaSemana": "Quinta",
+      "data": "2027-03-05",
+      "diaSemana": "Sexta",
       "semana": 10,
       "fase": 2,
       "blocos": [
@@ -1798,7 +1798,7 @@
         {
           "periodo": 2,
           "slug": "08-etica-publica",
-          "nomeAtlas": "Ética Pública",
+          "nomeAtlas": "Ética Pública e Responsabilidade Profissional",
           "tipo": "conteudo",
           "secoes": [
             "Vedações ao servidor público",
@@ -1814,8 +1814,8 @@
       ]
     },
     {
-      "data": "2027-03-05",
-      "diaSemana": "Sexta",
+      "data": "2027-03-08",
+      "diaSemana": "Segunda",
       "semana": 10,
       "fase": 2,
       "blocos": [
@@ -1836,7 +1836,7 @@
         {
           "periodo": 2,
           "slug": "11-criancas-adolescentes-digital",
-          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "nomeAtlas": "Proteção de Crianças e Adolescentes no Ambiente Digital",
           "tipo": "conteudo",
           "secoes": [
             "Publicidade, jogos e monetização",
@@ -1853,8 +1853,8 @@
       ]
     },
     {
-      "data": "2027-03-08",
-      "diaSemana": "Segunda",
+      "data": "2027-03-09",
+      "diaSemana": "Terça",
       "semana": 11,
       "fase": 2,
       "blocos": [
@@ -1876,7 +1876,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "conteudo",
           "secoes": [
             "Contratos administrativos",
@@ -1892,8 +1892,8 @@
       ]
     },
     {
-      "data": "2027-03-09",
-      "diaSemana": "Terça",
+      "data": "2027-03-10",
+      "diaSemana": "Quarta",
       "semana": 11,
       "fase": 2,
       "blocos": [
@@ -1915,7 +1915,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "conteudo",
           "secoes": [
             "Regulamento de Comunicação de Incidente de Segurança (ANPD)"
@@ -1929,8 +1929,8 @@
       ]
     },
     {
-      "data": "2027-03-10",
-      "diaSemana": "Quarta",
+      "data": "2027-03-11",
+      "diaSemana": "Quinta",
       "semana": 11,
       "fase": 2,
       "blocos": [
@@ -1968,15 +1968,15 @@
       ]
     },
     {
-      "data": "2027-03-11",
-      "diaSemana": "Quinta",
+      "data": "2027-03-12",
+      "diaSemana": "Sexta",
       "semana": 11,
       "fase": 2,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "ANPD e sanções administrativas"
@@ -2005,8 +2005,8 @@
       ]
     },
     {
-      "data": "2027-03-12",
-      "diaSemana": "Sexta",
+      "data": "2027-03-15",
+      "diaSemana": "Segunda",
       "semana": 11,
       "fase": 2,
       "blocos": [
@@ -2043,8 +2043,8 @@
       ]
     },
     {
-      "data": "2027-03-15",
-      "diaSemana": "Segunda",
+      "data": "2027-03-16",
+      "diaSemana": "Terça",
       "semana": 12,
       "fase": 2,
       "blocos": [
@@ -2082,15 +2082,15 @@
       ]
     },
     {
-      "data": "2027-03-16",
-      "diaSemana": "Terça",
+      "data": "2027-03-17",
+      "diaSemana": "Quarta",
       "semana": 12,
       "fase": 2,
       "blocos": [
         {
           "periodo": 1,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "conteudo",
           "secoes": [
             "Gestão de projetos e PMBOK",
@@ -2121,8 +2121,8 @@
       ]
     },
     {
-      "data": "2027-03-17",
-      "diaSemana": "Quarta",
+      "data": "2027-03-18",
+      "diaSemana": "Quinta",
       "semana": 12,
       "fase": 2,
       "blocos": [
@@ -2144,7 +2144,7 @@
         {
           "periodo": 2,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "conteudo",
           "secoes": [
             "Marco Civil da Internet e obrigações das plataformas digitais"
@@ -2158,8 +2158,8 @@
       ]
     },
     {
-      "data": "2027-03-18",
-      "diaSemana": "Quinta",
+      "data": "2027-03-19",
+      "diaSemana": "Sexta",
       "semana": 12,
       "fase": 2,
       "blocos": [
@@ -2202,8 +2202,8 @@
       ]
     },
     {
-      "data": "2027-03-19",
-      "diaSemana": "Sexta",
+      "data": "2027-03-22",
+      "diaSemana": "Segunda",
       "semana": 12,
       "fase": 2,
       "blocos": [
@@ -2225,7 +2225,7 @@
         {
           "periodo": 2,
           "slug": "07-engenharia-de-software-apis-rest",
-          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "nomeAtlas": "Engenharia de Software",
           "tipo": "conteudo",
           "secoes": [
             "Status codes e tratamento de erros",
@@ -2242,15 +2242,15 @@
       ]
     },
     {
-      "data": "2027-03-22",
-      "diaSemana": "Segunda",
+      "data": "2027-03-23",
+      "diaSemana": "Terça",
       "semana": 13,
       "fase": 3,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "revisao",
           "secoes": [
             "Fundamentos, âmbito, definições e princípios",
@@ -2302,8 +2302,8 @@
       ]
     },
     {
-      "data": "2027-03-23",
-      "diaSemana": "Terça",
+      "data": "2027-03-24",
+      "diaSemana": "Quarta",
       "semana": 13,
       "fase": 3,
       "blocos": [
@@ -2335,7 +2335,7 @@
         {
           "periodo": 2,
           "slug": "02-direito-administrativo",
-          "nomeAtlas": "Direito Administrativo",
+          "nomeAtlas": "Noções de Direito Administrativo",
           "tipo": "revisao",
           "secoes": [
             "Organização administrativa",
@@ -2359,8 +2359,8 @@
       ]
     },
     {
-      "data": "2027-03-24",
-      "diaSemana": "Quarta",
+      "data": "2027-03-25",
+      "diaSemana": "Quinta",
       "semana": 13,
       "fase": 3,
       "blocos": [
@@ -2391,7 +2391,7 @@
         {
           "periodo": 2,
           "slug": "10-marco-civil-incidentes",
-          "nomeAtlas": "Marco Civil + Incidentes",
+          "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
           "tipo": "revisao",
           "secoes": [
             "Fundamentos, princípios, objetivos e definições do Marco Civil",
@@ -2413,8 +2413,8 @@
       ]
     },
     {
-      "data": "2027-03-25",
-      "diaSemana": "Quinta",
+      "data": "2027-03-26",
+      "diaSemana": "Sexta",
       "semana": 13,
       "fase": 3,
       "blocos": [
@@ -2465,11 +2465,12 @@
           },
           "observacao": "Treino completo de redação + revisão das questões erradas da matéria (faixa já vista: 1–100)."
         }
-      ]
+      ],
+      "observacao": "feriado (Sexta-feira Santa) — bloco opcional/reposição"
     },
     {
-      "data": "2027-03-26",
-      "diaSemana": "Sexta",
+      "data": "2027-03-29",
+      "diaSemana": "Segunda",
       "semana": 13,
       "fase": 3,
       "blocos": [
@@ -2497,7 +2498,7 @@
         {
           "periodo": 2,
           "slug": "16-governanca-de-ti",
-          "nomeAtlas": "Governança de TI",
+          "nomeAtlas": "Governança de TI e Legislação Aplicada",
           "tipo": "revisao",
           "secoes": [
             "Governança e gestão de TI, alinhamento, PDTI, comitês, riscos e serviços",
@@ -2515,12 +2516,11 @@
           },
           "observacao": "Revisão do resumo + questões já vistas (1–100): priorizar as erradas e simulado; sem conteúdo novo."
         }
-      ],
-      "observacao": "feriado (Sexta-feira Santa) — bloco opcional/reposição"
+      ]
     },
     {
-      "data": "2027-03-29",
-      "diaSemana": "Segunda",
+      "data": "2027-03-30",
+      "diaSemana": "Terça",
       "semana": 14,
       "fase": 3,
       "blocos": [
@@ -2575,8 +2575,8 @@
       ]
     },
     {
-      "data": "2027-03-30",
-      "diaSemana": "Terça",
+      "data": "2027-03-31",
+      "diaSemana": "Quarta",
       "semana": 14,
       "fase": 3,
       "blocos": [
@@ -2626,15 +2626,15 @@
       ]
     },
     {
-      "data": "2027-03-31",
-      "diaSemana": "Quarta",
+      "data": "2027-04-01",
+      "diaSemana": "Quinta",
       "semana": 14,
       "fase": 3,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "revisao",
           "secoes": [
             "Fundamentos, âmbito, definições e princípios",
@@ -2658,7 +2658,7 @@
         {
           "periodo": 2,
           "slug": "08-etica-publica",
-          "nomeAtlas": "Ética Pública",
+          "nomeAtlas": "Ética Pública e Responsabilidade Profissional",
           "tipo": "revisao",
           "secoes": [
             "Princípios, regras deontológicas e âmbito do Código",
@@ -2678,8 +2678,8 @@
       ]
     },
     {
-      "data": "2027-04-01",
-      "diaSemana": "Quinta",
+      "data": "2027-04-02",
+      "diaSemana": "Sexta",
       "semana": 14,
       "fase": 3,
       "blocos": [
@@ -2711,7 +2711,7 @@
         {
           "periodo": 2,
           "slug": "11-criancas-adolescentes-digital",
-          "nomeAtlas": "Crianças e Adolescentes no Digital",
+          "nomeAtlas": "Proteção de Crianças e Adolescentes no Ambiente Digital",
           "tipo": "revisao",
           "secoes": [
             "Fundamentos, âmbito de aplicação e direitos",
@@ -2733,8 +2733,8 @@
       ]
     },
     {
-      "data": "2027-04-02",
-      "diaSemana": "Sexta",
+      "data": "2027-04-05",
+      "diaSemana": "Segunda",
       "semana": 14,
       "fase": 3,
       "blocos": [
@@ -2782,15 +2782,15 @@
       ]
     },
     {
-      "data": "2027-04-05",
-      "diaSemana": "Segunda",
+      "data": "2027-04-06",
+      "diaSemana": "Terça",
       "semana": 15,
       "fase": 3,
       "blocos": [
         {
           "periodo": 1,
           "slug": "12-protecao-de-dados-lgpd",
-          "nomeAtlas": "Proteção de Dados / LGPD",
+          "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
           "tipo": "revisao",
           "secoes": [
             "Fundamentos, âmbito, definições e princípios",
@@ -2838,8 +2838,8 @@
       ]
     },
     {
-      "data": "2027-04-06",
-      "diaSemana": "Terça",
+      "data": "2027-04-07",
+      "diaSemana": "Quarta",
       "semana": 15,
       "fase": 3,
       "blocos": [
@@ -2898,8 +2898,8 @@
       ]
     },
     {
-      "data": "2027-04-07",
-      "diaSemana": "Quarta",
+      "data": "2027-04-08",
+      "diaSemana": "Quinta",
       "semana": 15,
       "fase": 3,
       "blocos": [
@@ -2961,8 +2961,8 @@
       ]
     },
     {
-      "data": "2027-04-08",
-      "diaSemana": "Quinta",
+      "data": "2027-04-09",
+      "diaSemana": "Sexta",
       "semana": 15,
       "fase": 3,
       "blocos": [
@@ -3012,15 +3012,15 @@
       ]
     },
     {
-      "data": "2027-04-09",
-      "diaSemana": "Sexta",
+      "data": "2027-04-10",
+      "diaSemana": "Sábado",
       "semana": 15,
       "fase": 3,
       "blocos": [
         {
           "periodo": 1,
           "slug": "07-engenharia-de-software-apis-rest",
-          "nomeAtlas": "Engenharia de Software (APIs REST)",
+          "nomeAtlas": "Engenharia de Software",
           "tipo": "revisao",
           "secoes": [
             "Princípios e restrições do REST",

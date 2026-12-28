@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useQueryClient } from '@tanstack/react-query';
 import {
@@ -23,6 +23,11 @@ import {
   Edit3,
   BookOpen,
   TrendingUp,
+  Calendar,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Check,
 } from 'lucide-react';
 import { useAuth } from '@/features/auth/AuthContext';
 import { supabase } from '@/lib/supabase';
@@ -33,6 +38,8 @@ import {
   calculateAutoDistribution,
   saveStudyCycle,
   redistributeCycleRemainingTime,
+  sortStudyCycles,
+  pickDefaultStudyCycle,
   type StudyCycleWithSubjects,
 } from '@/features/studies/studiesApi';
 import { formatDateBR, formatDateTimeBR, formatMinutesHuman, getTodayISO } from '@/lib/dates';
@@ -58,6 +65,8 @@ export function CyclesPage() {
   const { data: sessions = [] } = useStudySessions(user?.id);
 
   const [selectedCycleId, setSelectedCycleId] = useState<string | null>(null);
+  const [cycleMenuOpen, setCycleMenuOpen] = useState(false);
+  const cycleMenuRef = useRef<HTMLDivElement | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [editingCycle, setEditingCycle] = useState<StudyCycleWithSubjects | null>(null);
 
@@ -80,13 +89,44 @@ export function CyclesPage() {
   const subjectMap = useMemo(() => new Map(subjects.map((s) => [s.id, s])), [subjects]);
   const subjectNameMap = useMemo(() => new Map(subjects.map((s) => [s.id, s.name])), [subjects]);
 
-  const activeCycle = useMemo(() => {
-    if (selectedCycleId) {
-      const found = cycles.find((c) => c.id === selectedCycleId);
-      if (found) return found;
+  const orderedCycles = useMemo(() => sortStudyCycles(cycles), [cycles]);
+
+  const activeCycle = useMemo(
+    () => pickDefaultStudyCycle(orderedCycles, selectedCycleId, today),
+    [orderedCycles, selectedCycleId, today],
+  );
+
+  const activeCycleIndex = useMemo(
+    () => (activeCycle ? orderedCycles.findIndex((c) => c.id === activeCycle.id) : -1),
+    [orderedCycles, activeCycle],
+  );
+
+  useEffect(() => {
+    if (!cycleMenuOpen) return;
+    function handleOutsideClick(event: MouseEvent) {
+      if (cycleMenuRef.current && !cycleMenuRef.current.contains(event.target as Node)) {
+        setCycleMenuOpen(false);
+      }
     }
-    return cycles.find((c) => c.status === 'active') ?? cycles[0] ?? null;
-  }, [cycles, selectedCycleId]);
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') setCycleMenuOpen(false);
+    }
+    document.addEventListener('mousedown', handleOutsideClick);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [cycleMenuOpen]);
+
+  function handleSelectRelativeCycle(delta: -1 | 1) {
+    if (activeCycleIndex < 0) return;
+    const next = orderedCycles[activeCycleIndex + delta];
+    if (next) {
+      setSelectedCycleId(next.id);
+      setCycleMenuOpen(false);
+    }
+  }
 
   async function invalidateAll() {
     await Promise.all([
@@ -295,30 +335,151 @@ export function CyclesPage() {
 
   return (
     <div className="space-y-5">
-      {/* Cabeçalho e seletor de ciclos */}
+      {/* Cabeçalho e seletor compacto de ciclos */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2">
-          {cycles.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              onClick={() => setSelectedCycleId(c.id)}
-              className={`px-3.5 py-2 rounded-xl border text-xs font-semibold transition-colors ${
-                activeCycle?.id === c.id
-                  ? 'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]'
-                  : 'border-[var(--border)] bg-[var(--bg-card)] text-[var(--text-secondary)]'
-              }`}
-            >
-              {c.name}
-              {c.status === 'paused' && ' (Pausado)'}
-            </button>
-          ))}
-        </div>
+        {orderedCycles.length > 0 && activeCycle ? (
+          <div
+            ref={cycleMenuRef}
+            className="relative flex items-center gap-2 min-w-0 flex-1 sm:flex-initial max-w-full"
+          >
+            {/* Navegação rápida entre semanas/ciclos */}
+            <div className="inline-flex items-center h-10 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] shadow-[var(--shadow-sm)] shrink-0 overflow-hidden">
+              <button
+                type="button"
+                onClick={() => handleSelectRelativeCycle(-1)}
+                disabled={activeCycleIndex <= 0}
+                title="Ciclo anterior"
+                aria-label="Ciclo anterior"
+                className="h-full px-2.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-hover)] disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
+              >
+                <ChevronLeft className="h-4 w-4" />
+              </button>
+              <span className="w-px h-5 bg-[var(--border)]" aria-hidden="true" />
+              <button
+                type="button"
+                onClick={() => handleSelectRelativeCycle(1)}
+                disabled={activeCycleIndex < 0 || activeCycleIndex >= orderedCycles.length - 1}
+                title="Próximo ciclo"
+                aria-label="Próximo ciclo"
+                className="h-full px-2.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-hover)] disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
+              >
+                <ChevronRight className="h-4 w-4" />
+              </button>
+            </div>
+
+            {/* Botão seletor dropdown */}
+            <div className="min-w-0 flex-1 sm:flex-initial">
+              <button
+                type="button"
+                onClick={() => setCycleMenuOpen((open) => !open)}
+                aria-haspopup="listbox"
+                aria-expanded={cycleMenuOpen}
+                aria-label="Selecionar ciclo de estudos"
+                className={`inline-flex items-center justify-between gap-2.5 h-10 px-3.5 rounded-xl border text-xs sm:text-[13px] font-semibold transition-all w-full sm:w-auto max-w-full bg-[var(--bg-card)] text-[var(--text-primary)] shadow-[var(--shadow-sm)] ${
+                  cycleMenuOpen
+                    ? 'border-[var(--accent)] ring-2 ring-[var(--accent-soft)]'
+                    : 'border-[var(--accent)]/60 hover:border-[var(--accent)]'
+                }`}
+              >
+                <span className="inline-flex items-center gap-2 min-w-0">
+                  <Calendar className="h-4 w-4 shrink-0 text-[var(--accent)]" />
+                  <span className="truncate">
+                    {activeCycle.name}
+                    {activeCycle.status === 'paused' ? ' (Pausado)' : ''}
+                  </span>
+                </span>
+                <span className="inline-flex items-center gap-2 shrink-0">
+                  <span className="px-2 py-0.5 rounded-full text-[11px] font-mono-num font-semibold bg-[var(--accent-soft)] text-[var(--accent)]">
+                    {orderedCycles.length} {orderedCycles.length === 1 ? 'ciclo' : 'ciclos'}
+                  </span>
+                  <ChevronDown
+                    className={`h-4 w-4 text-[var(--text-secondary)] transition-transform duration-150 ${
+                      cycleMenuOpen ? 'rotate-180 text-[var(--accent)]' : ''
+                    }`}
+                  />
+                </span>
+              </button>
+
+              {cycleMenuOpen && (
+                <div
+                  role="listbox"
+                  aria-label="Lista de ciclos de estudos"
+                  className="absolute left-0 top-full mt-2 w-[min(calc(100vw-2rem),480px)] max-h-[60vh] overflow-y-auto rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-[var(--shadow-md)] z-40 p-1.5 space-y-0.5"
+                >
+                  {orderedCycles.map((c, idx) => {
+                    const isSelected = c.id === activeCycle.id;
+                    const isCurrentWeek =
+                      c.status === 'active' &&
+                      c.start_date <= today &&
+                      (!c.end_date || c.end_date >= today);
+                    return (
+                      <button
+                        key={c.id}
+                        type="button"
+                        role="option"
+                        aria-selected={isSelected}
+                        onClick={() => {
+                          setSelectedCycleId(c.id);
+                          setCycleMenuOpen(false);
+                        }}
+                        className={`w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-3 transition-colors ${
+                          isSelected
+                            ? 'bg-[var(--accent-soft)] text-[var(--accent)]'
+                            : 'text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                        }`}
+                      >
+                        <div className="min-w-0 flex items-start gap-2.5">
+                          <span
+                            className={`mt-0.5 text-[10px] font-mono-num font-bold px-1.5 py-0.5 rounded-md shrink-0 ${
+                              isSelected
+                                ? 'bg-[var(--accent)] text-[var(--on-accent)]'
+                                : 'bg-[var(--bg-elevated)] text-[var(--text-muted)]'
+                            }`}
+                          >
+                            {String(idx + 1).padStart(2, '0')}
+                          </span>
+                          <div className="min-w-0">
+                            <p
+                              className={`text-xs font-semibold truncate ${
+                                isSelected ? 'text-[var(--accent)]' : 'text-[var(--text-primary)]'
+                              }`}
+                            >
+                              {c.name}
+                            </p>
+                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5 text-[11px] text-[var(--text-muted)] font-mono-num">
+                              <span>
+                                {formatDateBR(c.start_date)}
+                                {c.end_date ? ` – ${formatDateBR(c.end_date)}` : ''}
+                              </span>
+                              {isCurrentWeek && (
+                                <span className="px-1.5 py-0 rounded-full text-[10px] font-sans font-semibold bg-[var(--emerald-soft)] text-[var(--emerald)]">
+                                  Atual
+                                </span>
+                              )}
+                              {c.status === 'paused' && (
+                                <span className="px-1.5 py-0 rounded-full text-[10px] font-sans font-semibold bg-[var(--amber-soft)] text-[var(--amber)]">
+                                  Pausado
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+                        {isSelected && <Check className="h-4 w-4 shrink-0 text-[var(--accent)]" />}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </div>
+        ) : (
+          <div />
+        )}
 
         <button
           type="button"
           onClick={openNewCycleModal}
-          className="atlas-btn-primary px-4 py-2 text-xs inline-flex items-center gap-1.5"
+          className="atlas-btn-primary px-4 h-10 text-xs inline-flex items-center gap-1.5 shrink-0"
         >
           <Plus className="h-4 w-4" />
           Novo ciclo de estudos

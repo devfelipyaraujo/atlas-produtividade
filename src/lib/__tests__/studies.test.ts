@@ -2,6 +2,8 @@ import { describe, it, expect } from 'vitest';
 import {
   calculateAutoDistribution,
   calculateSessionNetSeconds,
+  pickDefaultStudyCycle,
+  sortStudyCycles,
 } from '@/features/studies/studiesApi';
 
 describe('Cronômetro Persistente de Estudos (Desconto de Pausas)', () => {
@@ -51,5 +53,68 @@ describe('Distribuição Proporcional de Ciclos de Estudos', () => {
     expect(dist.port).toBe(300);
     expect(dist.const).toBe(600);
     expect(dist.adm).toBe(300);
+  });
+
+  it('ordena ciclos cronologicamente da Semana 01 até a última semana', () => {
+    const sorted = sortStudyCycles([
+      {
+        id: 'w15',
+        name: 'ANPD — Semana 15 (06/04 a 10/04) — Fase 3 Revisão',
+        start_date: '2027-04-06',
+        end_date: '2027-04-10',
+        status: 'active' as const,
+        created_at: '2026-12-28T15:20:00Z',
+      },
+      {
+        id: 'w02',
+        name: 'ANPD — Semana 02 (05/01 a 11/01) — Fase 1 Base',
+        start_date: '2027-01-05',
+        end_date: '2027-01-11',
+        status: 'active' as const,
+        created_at: '2026-12-28T14:53:00Z',
+      },
+      {
+        id: 'w01',
+        name: 'ANPD — Semana 01 (29/12 a 04/01) — Fase 1 Base',
+        start_date: '2026-12-29',
+        end_date: '2027-01-04',
+        status: 'active' as const,
+        created_at: '2026-12-28T14:51:00Z',
+      },
+    ]);
+    expect(sorted.map((c) => c.id)).toEqual(['w01', 'w02', 'w15']);
+  });
+
+  it('seleciona a Semana 01 como padrão antes do início e a semana vigente durante o plano', () => {
+    const sorted = sortStudyCycles([
+      {
+        id: 'w01',
+        name: 'ANPD — Semana 01',
+        start_date: '2026-12-29',
+        end_date: '2027-01-04',
+        status: 'active' as const,
+        created_at: '2026-12-28T14:51:00Z',
+      },
+      {
+        id: 'w02',
+        name: 'ANPD — Semana 02',
+        start_date: '2027-01-05',
+        end_date: '2027-01-11',
+        status: 'active' as const,
+        created_at: '2026-12-28T14:53:00Z',
+      },
+      {
+        id: 'w15',
+        name: 'ANPD — Semana 15',
+        start_date: '2027-04-06',
+        end_date: '2027-04-10',
+        status: 'active' as const,
+        created_at: '2026-12-28T15:20:00Z',
+      },
+    ]);
+
+    expect(pickDefaultStudyCycle(sorted, null, '2026-12-28')?.id).toBe('w01');
+    expect(pickDefaultStudyCycle(sorted, null, '2027-01-07')?.id).toBe('w02');
+    expect(pickDefaultStudyCycle(sorted, 'w15', '2027-01-07')?.id).toBe('w15');
   });
 });

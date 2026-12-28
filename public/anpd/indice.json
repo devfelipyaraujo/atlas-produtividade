@@ -90,7 +90,7 @@
     "slug": "02-direito-administrativo",
     "numero": 2,
     "nomeMaterial": "Noções de Direito Administrativo",
-    "nomeAtlas": "Direito Administrativo",
+    "nomeAtlas": "Noções de Direito Administrativo",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -393,7 +393,7 @@
     "slug": "07-engenharia-de-software-apis-rest",
     "numero": 7,
     "nomeMaterial": "Engenharia de Software: APIs REST",
-    "nomeAtlas": "Engenharia de Software (APIs REST)",
+    "nomeAtlas": "Engenharia de Software",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -444,7 +444,7 @@
     "slug": "08-etica-publica",
     "numero": 8,
     "nomeMaterial": "Ética Pública e Responsabilidade Profissional",
-    "nomeAtlas": "Ética Pública",
+    "nomeAtlas": "Ética Pública e Responsabilidade Profissional",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -528,7 +528,7 @@
     "slug": "10-marco-civil-incidentes",
     "numero": 10,
     "nomeMaterial": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
-    "nomeAtlas": "Marco Civil + Incidentes",
+    "nomeAtlas": "Marco Civil da Internet + Regulamento de Comunicação de Incidente de Segurança",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -579,7 +579,7 @@
     "slug": "11-criancas-adolescentes-digital",
     "numero": 11,
     "nomeMaterial": "Proteção de Crianças e Adolescentes no Ambiente Digital (ECA Digital)",
-    "nomeAtlas": "Crianças e Adolescentes no Digital",
+    "nomeAtlas": "Proteção de Crianças e Adolescentes no Ambiente Digital",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -630,7 +630,7 @@
     "slug": "12-protecao-de-dados-lgpd",
     "numero": 12,
     "nomeMaterial": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais (LGPD)",
-    "nomeAtlas": "Proteção de Dados / LGPD",
+    "nomeAtlas": "Proteção de Dados Pessoais e Obrigações das Plataformas Digitais",
     "totalQuestoes": 100,
     "secoes": [
       {
@@ -888,7 +888,7 @@
     "slug": "16-governanca-de-ti",
     "numero": 16,
     "nomeMaterial": "Governança de TI e Legislação Aplicada",
-    "nomeAtlas": "Governança de TI",
+    "nomeAtlas": "Governança de TI e Legislação Aplicada",
     "totalQuestoes": 100,
     "secoes": [
       {

@@ -41,7 +41,7 @@ import {
 
 // ============================================================================
 // Questões ANPD — resumos + prática certo/errado direcionada pelo conteúdo
-// do dia (cronograma 28/12/2026–09/04/2027, prova 18/04/2027).
+// do dia (cronograma 29/12/2026–10/04/2027, prova 18/04/2027).
 // ============================================================================
 
 interface PracticeItem {

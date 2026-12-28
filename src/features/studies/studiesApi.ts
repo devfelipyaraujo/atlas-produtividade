@@ -151,6 +151,49 @@ export interface StudyCycleWithSubjects extends StudyCycle {
   items: StudyCycleSubject[];
 }
 
+/**
+ * Ordena ciclos de estudo em ordem cronológica ascendente (Semana 01 → 02 → ... → última),
+ * usando data de início, ordem numérica natural do nome e data de criação como desempate.
+ */
+export function sortStudyCycles<
+  T extends Pick<StudyCycle, 'start_date' | 'name' | 'created_at'>,
+>(cycles: T[]): T[] {
+  return [...cycles].sort((a, b) => {
+    const startCmp = (a.start_date || '').localeCompare(b.start_date || '');
+    if (startCmp !== 0) return startCmp;
+    const nameCmp = (a.name || '').localeCompare(b.name || '', 'pt-BR', {
+      numeric: true,
+      sensitivity: 'base',
+    });
+    if (nameCmp !== 0) return nameCmp;
+    return (a.created_at || '').localeCompare(b.created_at || '');
+  });
+}
+
+/**
+ * Seleciona o ciclo padrão na tela de Ciclos de Estudos:
+ * 1. Mantém o ciclo explicitamente selecionado pelo usuário.
+ * 2. Caso contrário, prioriza o ciclo ativo que cobre a data atual (se houver),
+ *    depois o primeiro ciclo ativo na ordem cronológica (ex.: Semana 01), ou o primeiro da lista.
+ */
+export function pickDefaultStudyCycle<
+  T extends Pick<StudyCycle, 'id' | 'status' | 'start_date' | 'end_date'>,
+>(sortedCycles: T[], selectedCycleId: string | null, todayISO: string): T | null {
+  if (sortedCycles.length === 0) return null;
+  if (selectedCycleId) {
+    const found = sortedCycles.find((c) => c.id === selectedCycleId);
+    if (found) return found;
+  }
+  const currentActive = sortedCycles.find(
+    (c) =>
+      c.status === 'active' &&
+      c.start_date <= todayISO &&
+      (!c.end_date || c.end_date >= todayISO),
+  );
+  if (currentActive) return currentActive;
+  return sortedCycles.find((c) => c.status === 'active') ?? sortedCycles[0] ?? null;
+}
+
 export function useStudyCycles(userId?: string) {
   return useQuery({
     queryKey: ['study_cycles', userId],
@@ -162,7 +205,8 @@ export function useStudyCycles(userId?: string) {
           .from('study_cycles')
           .select('*')
           .neq('status', 'archived')
-          .order('created_at', { ascending: false }),
+          .order('start_date', { ascending: true })
+          .order('created_at', { ascending: true }),
         supabase
           .from('study_cycle_subjects')
           .select('*')
@@ -171,7 +215,7 @@ export function useStudyCycles(userId?: string) {
       if (cyclesRes.error) throw cyclesRes.error;
       if (itemsRes.error) throw itemsRes.error;
 
-      const cycles = (cyclesRes.data ?? []) as StudyCycle[];
+      const cycles = sortStudyCycles((cyclesRes.data ?? []) as StudyCycle[]);
       const items = (itemsRes.data ?? []) as StudyCycleSubject[];
 
       return cycles.map((c) => ({
