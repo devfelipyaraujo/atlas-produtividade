@@ -186,6 +186,14 @@ export interface AnpdAnswer {
 
 export type AnpdProgress = Record<string, Record<string, AnpdAnswer>>; // slug → n → resposta
 
+/**
+ * Gabarito/comentário só aparecem após responder Certo/Errado.
+ * "Em branco" não revela a resposta — o item fica p/ refazer depois.
+ */
+export function shouldShowAnswerKey(answer: AnpdAnswer | undefined): boolean {
+  return Boolean(answer) && answer?.choice !== 'B';
+}
+
 const PROGRESS_KEY = 'atlas-anpd-progress-v1';
 const listeners = new Set<() => void>();
 

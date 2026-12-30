@@ -27,6 +27,7 @@ import {
   loadAnpdIndice,
   loadAnpdMateria,
   proximaFaixaDaMateria,
+  shouldShowAnswerKey,
   statsForAnswers,
   statsForRange,
   useAnpdProgress,
@@ -211,7 +212,9 @@ function QuestionCard({
         </div>
       )}
 
-      {!discursiva && answered && (
+      {/* Em branco não revela gabarito nem comentário (ele refaz depois);
+          só mostra ao responder Certo/Errado. Vale p/ principais e banco. */}
+      {!discursiva && shouldShowAnswerKey(answer) && (
         <div className="mt-3.5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-3.5 py-3">
           <p className="text-xs font-bold text-[var(--text-primary)]">
             Gabarito: <span className={gabarito === 'CERTO' ? 'text-[var(--emerald)]' : 'text-[var(--rose)]'}>{gabarito}</span>

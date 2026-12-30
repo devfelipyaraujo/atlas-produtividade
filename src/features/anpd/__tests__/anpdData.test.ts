@@ -5,6 +5,7 @@ import {
   faixaAposSessao,
   keepOnlyCorrectAnswers,
   proximaFaixaDaMateria,
+  shouldShowAnswerKey,
   statsForAnswers,
   type AnpdCronograma,
   type AnpdProgress,
@@ -185,5 +186,12 @@ describe('Material ANPD — direcionamento por conteúdo do dia', () => {
     });
     expect(Object.keys(kept).sort()).toEqual(['1', '4']);
     expect(keepOnlyCorrectAnswers(undefined)).toEqual({});
+  });
+
+  it('em branco não revela gabarito/comentário; Certo/Errado revelam', () => {
+    expect(shouldShowAnswerKey(undefined)).toBe(false);
+    expect(shouldShowAnswerKey({ choice: 'B', correct: null, at: '' })).toBe(false);
+    expect(shouldShowAnswerKey({ choice: 'C', correct: true, at: '' })).toBe(true);
+    expect(shouldShowAnswerKey({ choice: 'E', correct: false, at: '' })).toBe(true);
   });
 });
