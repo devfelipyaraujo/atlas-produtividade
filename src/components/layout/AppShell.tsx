@@ -32,6 +32,7 @@ import { useAuth } from '@/features/auth/AuthContext';
 import { useSyncStore, flushOfflineSyncQueue } from '@/lib/syncEngine';
 import { supabase } from '@/lib/supabase';
 import { formatDateBR, formatSecondsClock, getTodayISO } from '@/lib/dates';
+import { APP_VERSION_LABEL, APP_VERSION_TITLE } from '@/lib/appVersion';
 import type { StudySession } from '@/types/database';
 
 export interface NavItem {
@@ -321,10 +322,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="h-[var(--topbar-h)] px-4 flex items-center gap-2.5 border-b border-[var(--border)]">
           <img src={`${import.meta.env.BASE_URL}icons/atlas-icon.svg`} alt="ATLAS" className="h-8 w-8 rounded-lg" />
           <div className="min-w-0">
-            <span className="font-display text-lg font-extrabold tracking-tight block leading-none">
-              ATLAS
-            </span>
-            <span className="text-[11px] text-[var(--text-muted)]">Rotina & Estudos</span>
+            <div className="flex items-center gap-1.5">
+              <span className="font-display text-lg font-extrabold tracking-tight leading-none">
+                ATLAS
+              </span>
+              <span
+                title={APP_VERSION_TITLE}
+                className="font-mono-num text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-[var(--accent-soft)] text-[var(--accent)] leading-none shrink-0"
+              >
+                {APP_VERSION_LABEL}
+              </span>
+            </div>
+            <span className="text-[11px] text-[var(--text-muted)] block mt-0.5">Rotina & Estudos</span>
           </div>
         </div>
 
@@ -373,7 +382,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <div className="h-[var(--topbar-h)] px-4 flex items-center justify-between border-b border-[var(--border)]">
               <div className="flex items-center gap-2.5">
                 <img src={`${import.meta.env.BASE_URL}icons/atlas-icon.svg`} alt="ATLAS" className="h-8 w-8 rounded-lg" />
-                <span className="font-display text-lg font-extrabold">ATLAS</span>
+                <div className="flex items-center gap-1.5">
+                  <span className="font-display text-lg font-extrabold leading-none">ATLAS</span>
+                  <span
+                    title={APP_VERSION_TITLE}
+                    className="font-mono-num text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-[var(--accent-soft)] text-[var(--accent)] leading-none shrink-0"
+                  >
+                    {APP_VERSION_LABEL}
+                  </span>
+                </div>
               </div>
               <button
                 type="button"

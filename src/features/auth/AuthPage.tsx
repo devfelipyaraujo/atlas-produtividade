@@ -13,6 +13,7 @@ import {
   Loader2,
 } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
+import { APP_VERSION_LABEL, APP_VERSION_TITLE } from '@/lib/appVersion';
 import { useAuth } from './AuthContext';
 import { toast } from '@/components/ui/Primitives';
 
@@ -200,10 +201,18 @@ export function AuthPage() {
             className="h-11 w-11 rounded-xl shadow-md"
           />
           <div>
-            <span className="font-display text-2xl font-extrabold tracking-tight text-[var(--text-primary)]">
-              ATLAS
-            </span>
-            <p className="text-xs text-[var(--text-secondary)]">
+            <div className="flex items-center gap-2">
+              <span className="font-display text-2xl font-extrabold tracking-tight text-[var(--text-primary)] leading-none">
+                ATLAS
+              </span>
+              <span
+                title={APP_VERSION_TITLE}
+                className="font-mono-num text-[11px] font-bold px-2 py-0.5 rounded-md bg-[var(--accent-soft)] text-[var(--accent)] leading-none"
+              >
+                {APP_VERSION_LABEL}
+              </span>
+            </div>
+            <p className="text-xs text-[var(--text-secondary)] mt-1">
               Produtividade, Rotina e Controle de Estudos
             </p>
           </div>
@@ -269,10 +278,18 @@ export function AuthPage() {
               className="h-10 w-10 rounded-xl"
             />
             <div>
-              <span className="font-display text-2xl font-extrabold tracking-tight text-[var(--text-primary)]">
-                ATLAS
-              </span>
-              <p className="text-xs text-[var(--text-secondary)]">Produtividade & Estudos</p>
+              <div className="flex items-center gap-2">
+                <span className="font-display text-2xl font-extrabold tracking-tight text-[var(--text-primary)] leading-none">
+                  ATLAS
+                </span>
+                <span
+                  title={APP_VERSION_TITLE}
+                  className="font-mono-num text-[11px] font-bold px-2 py-0.5 rounded-md bg-[var(--accent-soft)] text-[var(--accent)] leading-none"
+                >
+                  {APP_VERSION_LABEL}
+                </span>
+              </div>
+              <p className="text-xs text-[var(--text-secondary)] mt-0.5">Produtividade & Estudos</p>
             </div>
           </div>
 

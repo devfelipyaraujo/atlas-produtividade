@@ -1,13 +1,29 @@
+import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 const basePath = process.env.VITE_BASE_PATH || '/';
+const pkgJson = JSON.parse(
+  fs.readFileSync(path.resolve(__dirname, 'package.json'), 'utf8'),
+) as { version?: string };
+const appVersion = pkgJson.version || '1.0.0';
+let appCommit = 'local';
+try {
+  appCommit = execSync('git rev-parse --short HEAD', { encoding: 'utf8' }).trim() || 'local';
+} catch {
+  appCommit = 'local';
+}
 
 export default defineConfig({
   base: basePath,
+  define: {
+    __APP_VERSION__: JSON.stringify(appVersion),
+    __APP_COMMIT__: JSON.stringify(appCommit),
+  },
   plugins: [
     react(),
     tailwindcss(),
