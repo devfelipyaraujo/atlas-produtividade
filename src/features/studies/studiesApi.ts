@@ -352,6 +352,160 @@ export async function archiveStudyTopic(topicId: string) {
 // MUTAÇÕES — CRONÔMETRO PERSISTENTE & SESSÕES DE ESTUDO
 // ============================================================================
 
+export interface CycleLink {
+  cycleId: string;
+  cycleSubjectId: string;
+}
+
+/**
+ * Resolve o vínculo de uma sessão com o ciclo de estudos.
+ *
+ * O vínculo é opcional na interface (cronômetro aberto direto e registro
+ * manual nascem sem ciclo selecionado), mas o progresso do ciclo só credita
+ * sessões vinculadas — sem esta resolução, as horas entram no total de
+ * estudo e somem do ciclo. A resolução casa matéria + data da sessão com o
+ * ciclo que cobre aquela data e contém a matéria na fila.
+ */
+export function resolveCycleLinkForSession(
+  cycles: StudyCycleWithSubjects[],
+  subjectId: string,
+  sessionDate: string,
+  preferredCycleId?: string | null,
+): CycleLink | null {
+  const ordered = sortStudyCycles(cycles.filter((c) => c.status !== 'archived'));
+  const candidates = preferredCycleId
+    ? ordered.filter((c) => c.id === preferredCycleId)
+    : ordered;
+  const covering = candidates.filter(
+    (c) => c.start_date <= sessionDate && (!c.end_date || c.end_date >= sessionDate),
+  );
+  // Ciclo ativo que cobre a data primeiro; depois qualquer um que cobre;
+  // com ciclo preferido explícito, aceita mesmo fora do intervalo.
+  const pools = preferredCycleId
+    ? [covering, candidates]
+    : [covering.filter((c) => c.status === 'active'), covering];
+  for (const pool of pools) {
+    for (const cycle of pool) {
+      const item = cycle.items.find((i) => i.subject_id === subjectId);
+      if (item) return { cycleId: cycle.id, cycleSubjectId: item.id };
+    }
+  }
+  return null;
+}
+
+export interface OrphanSessionLinkPlan {
+  sessionId: string;
+  cycleId: string;
+  cycleSubjectId: string;
+  addedMinutes: number;
+}
+
+/**
+ * Planeja a reconciliação de sessões concluídas sem vínculo com ciclo
+ * (ex.: sessão iniciada pelo cronômetro sem selecionar o ciclo). Só entram
+ * sessões sem cycle_subject_id — sessões já vinculadas nunca são
+ * recreditadas, então rodar de novo não duplica horas nem desfaz o reset
+ * de rodada (que zera completed_minutes mantendo o histórico vinculado).
+ */
+export function planOrphanStudySessionLinks(
+  sessions: Array<
+    Pick<
+      StudySession,
+      'id' | 'subject_id' | 'cycle_id' | 'cycle_subject_id' | 'session_date' | 'net_seconds' | 'status' | 'deleted_at'
+    >
+  >,
+  cycles: StudyCycleWithSubjects[],
+): OrphanSessionLinkPlan[] {
+  const plans: OrphanSessionLinkPlan[] = [];
+  for (const session of sessions) {
+    if (session.status !== 'completed' || session.deleted_at) continue;
+    if (session.cycle_subject_id) continue;
+    const addedMinutes = Math.round((session.net_seconds ?? 0) / 60);
+    if (addedMinutes <= 0) continue;
+    const link = resolveCycleLinkForSession(
+      cycles,
+      session.subject_id,
+      session.session_date,
+      session.cycle_id,
+    );
+    if (!link) continue;
+    plans.push({
+      sessionId: session.id,
+      cycleId: link.cycleId,
+      cycleSubjectId: link.cycleSubjectId,
+      addedMinutes,
+    });
+  }
+  return plans;
+}
+
+async function fetchCyclesWithItems(): Promise<StudyCycleWithSubjects[]> {
+  const [cyclesRes, itemsRes] = await Promise.all([
+    supabase.from('study_cycles').select('*').neq('status', 'archived'),
+    supabase.from('study_cycle_subjects').select('*').order('sort_order', { ascending: true }),
+  ]);
+  if (cyclesRes.error) throw cyclesRes.error;
+  if (itemsRes.error) throw itemsRes.error;
+  const cycles = sortStudyCycles((cyclesRes.data ?? []) as StudyCycle[]);
+  const items = (itemsRes.data ?? []) as StudyCycleSubject[];
+  return cycles.map((c) => ({
+    ...c,
+    items: items.filter((i) => i.cycle_id === c.id).sort((a, b) => a.sort_order - b.sort_order),
+  }));
+}
+
+/**
+ * Resolve o vínculo com o ciclo quando a sessão nasceu sem ele. Falha de
+ * rede não bloqueia a sessão: ela fica órfã e a reconciliação na tela de
+ * Ciclos vincula depois.
+ */
+async function resolveMissingCycleLink(params: {
+  subjectId: string;
+  sessionDate: string;
+  cycleId?: string | null;
+  cycleSubjectId?: string | null;
+}): Promise<CycleLink | null> {
+  if (params.cycleId && params.cycleSubjectId) {
+    return { cycleId: params.cycleId, cycleSubjectId: params.cycleSubjectId };
+  }
+  try {
+    const cycles = await fetchCyclesWithItems();
+    return resolveCycleLinkForSession(cycles, params.subjectId, params.sessionDate, params.cycleId);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Vincula e credita sessões concluídas órfãs ao ciclo correspondente.
+ * Idempotente: a atualização só acontece enquanto cycle_subject_id estiver
+ * nulo, e o crédito só é feito para a sessão efetivamente vinculada nesta
+ * passagem. Retorna quantas sessões foram reconciliadas.
+ */
+export async function reconcileOrphanStudySessions(
+  sessions: StudySession[],
+  cycles: StudyCycleWithSubjects[],
+): Promise<number> {
+  const plans = planOrphanStudySessionLinks(sessions, cycles);
+  let reconciled = 0;
+  for (const plan of plans) {
+    const { data, error } = await supabase
+      .from('study_sessions')
+      .update({ cycle_id: plan.cycleId, cycle_subject_id: plan.cycleSubjectId })
+      .eq('id', plan.sessionId)
+      .is('cycle_subject_id', null)
+      .select('id');
+    if (error || !data || data.length === 0) continue;
+    await creditStudyMinutesToCycle({
+      cycleId: plan.cycleId,
+      cycleSubjectId: plan.cycleSubjectId,
+      addedMinutes: plan.addedMinutes,
+    });
+    reconciled += 1;
+  }
+  return reconciled;
+}
+
 async function creditStudyMinutesToCycle(params: {
   cycleId?: string | null;
   cycleSubjectId?: string | null;
@@ -433,6 +587,13 @@ export async function startLiveStudySession(
     );
   }
 
+  const sessionDate = getTodayISO(input.timezone);
+  const link = await resolveMissingCycleLink({
+    subjectId: input.subject_id,
+    sessionDate,
+    cycleId: input.cycle_id,
+    cycleSubjectId: input.cycle_subject_id,
+  });
   const id = generateUuidV7();
   const nowIso = new Date().toISOString();
   const payload = {
@@ -440,9 +601,9 @@ export async function startLiveStudySession(
     user_id: userId,
     subject_id: input.subject_id,
     topic_id: input.topic_id || null,
-    cycle_id: input.cycle_id || null,
-    cycle_subject_id: input.cycle_subject_id || null,
-    session_date: getTodayISO(input.timezone),
+    cycle_id: link?.cycleId ?? input.cycle_id ?? null,
+    cycle_subject_id: link?.cycleSubjectId ?? input.cycle_subject_id ?? null,
+    session_date: sessionDate,
     started_at: nowIso,
     planned_minutes: input.planned_minutes ?? null,
     net_seconds: 0,
@@ -543,6 +704,15 @@ export async function finishLiveStudySession(params: {
     nowMs,
   );
 
+  // Sessão iniciada sem vínculo (cronômetro direto) é vinculada ao ciclo
+  // que cobre a data e contém a matéria, para creditar no ciclo também.
+  const link = await resolveMissingCycleLink({
+    subjectId: session.subject_id,
+    sessionDate: session.session_date,
+    cycleId: session.cycle_id,
+    cycleSubjectId: session.cycle_subject_id,
+  });
+
   const { error } = await supabase
     .from('study_sessions')
     .update({
@@ -550,6 +720,8 @@ export async function finishLiveStudySession(params: {
       ended_at: nowIso,
       net_seconds: netSeconds,
       paused_seconds: pausedSeconds,
+      cycle_id: link?.cycleId ?? session.cycle_id,
+      cycle_subject_id: link?.cycleSubjectId ?? session.cycle_subject_id,
       notes: notes !== undefined ? notes?.trim() || null : session.notes,
       topic_id: topicId !== undefined ? topicId || null : session.topic_id,
       activity_type: activityType ?? session.activity_type,
@@ -563,8 +735,8 @@ export async function finishLiveStudySession(params: {
   const addedMinutes = Math.max(1, Math.round(netSeconds / 60));
   if (netSeconds >= 30) {
     await creditStudyMinutesToCycle({
-      cycleId: session.cycle_id,
-      cycleSubjectId: session.cycle_subject_id,
+      cycleId: link?.cycleId ?? session.cycle_id,
+      cycleSubjectId: link?.cycleSubjectId ?? session.cycle_subject_id,
       addedMinutes,
     });
   }
@@ -595,6 +767,12 @@ export async function registerManualStudySession(
     notes?: string | null;
   },
 ) {
+  const link = await resolveMissingCycleLink({
+    subjectId: input.subject_id,
+    sessionDate: input.session_date,
+    cycleId: input.cycle_id,
+    cycleSubjectId: input.cycle_subject_id,
+  });
   const id = generateUuidV7();
   const startedAt = new Date(`${input.session_date}T${input.start_time}:00-03:00`).toISOString();
   const endedAt = new Date(`${input.session_date}T${input.end_time}:00-03:00`).toISOString();
@@ -609,8 +787,8 @@ export async function registerManualStudySession(
       user_id: userId,
       subject_id: input.subject_id,
       topic_id: input.topic_id || null,
-      cycle_id: input.cycle_id || null,
-      cycle_subject_id: input.cycle_subject_id || null,
+      cycle_id: link?.cycleId ?? input.cycle_id ?? null,
+      cycle_subject_id: link?.cycleSubjectId ?? input.cycle_subject_id ?? null,
       session_date: input.session_date,
       started_at: startedAt,
       ended_at: endedAt,
@@ -627,8 +805,8 @@ export async function registerManualStudySession(
   if (res.error) throw res.error;
 
   await creditStudyMinutesToCycle({
-    cycleId: input.cycle_id,
-    cycleSubjectId: input.cycle_subject_id,
+    cycleId: link?.cycleId ?? input.cycle_id,
+    cycleSubjectId: link?.cycleSubjectId ?? input.cycle_subject_id,
     addedMinutes: Math.round(input.effective_minutes),
   });
 

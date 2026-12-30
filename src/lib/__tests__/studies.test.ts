@@ -3,7 +3,10 @@ import {
   calculateAutoDistribution,
   calculateSessionNetSeconds,
   pickDefaultStudyCycle,
+  planOrphanStudySessionLinks,
+  resolveCycleLinkForSession,
   sortStudyCycles,
+  type StudyCycleWithSubjects,
 } from '@/features/studies/studiesApi';
 
 describe('Cronômetro Persistente de Estudos (Desconto de Pausas)', () => {
@@ -116,5 +119,87 @@ describe('Distribuição Proporcional de Ciclos de Estudos', () => {
     expect(pickDefaultStudyCycle(sorted, null, '2026-12-28')?.id).toBe('w01');
     expect(pickDefaultStudyCycle(sorted, null, '2027-01-07')?.id).toBe('w02');
     expect(pickDefaultStudyCycle(sorted, 'w15', '2027-01-07')?.id).toBe('w15');
+  });
+});
+
+describe('Vínculo de sessão com ciclo de estudos', () => {
+  const lgpd = 'subj-lgpd';
+  const semana1 = {
+    id: 'ciclo-semana-01',
+    name: 'ANPD — Semana 01 (29/12 a 04/01) — Fase 1',
+    start_date: '2026-12-29',
+    end_date: '2027-01-04',
+    status: 'active',
+    created_at: '2026-12-28T12:00:00.000Z',
+    items: [
+      { id: 'item-lgpd-s1', cycle_id: 'ciclo-semana-01', subject_id: lgpd, sort_order: 0 },
+      { id: 'item-port-s1', cycle_id: 'ciclo-semana-01', subject_id: 'subj-port', sort_order: 1 },
+    ],
+  } as unknown as StudyCycleWithSubjects;
+  const semana2 = {
+    id: 'ciclo-semana-02',
+    name: 'ANPD — Semana 02 (05/01 a 11/01) — Fase 1',
+    start_date: '2027-01-05',
+    end_date: '2027-01-11',
+    status: 'active',
+    created_at: '2026-12-28T12:01:00.000Z',
+    items: [{ id: 'item-lgpd-s2', cycle_id: 'ciclo-semana-02', subject_id: lgpd, sort_order: 0 }],
+  } as unknown as StudyCycleWithSubjects;
+  const cycles = [semana2, semana1];
+
+  it('casa matéria + data com o ciclo que cobre a data (sessão de 29/12 na Semana 01)', () => {
+    expect(resolveCycleLinkForSession(cycles, lgpd, '2026-12-29')).toEqual({
+      cycleId: 'ciclo-semana-01',
+      cycleSubjectId: 'item-lgpd-s1',
+    });
+    expect(resolveCycleLinkForSession(cycles, lgpd, '2027-01-06')).toEqual({
+      cycleId: 'ciclo-semana-02',
+      cycleSubjectId: 'item-lgpd-s2',
+    });
+    expect(resolveCycleLinkForSession(cycles, lgpd, '2026-12-20')).toBeNull();
+    expect(resolveCycleLinkForSession(cycles, 'subj-fora', '2026-12-29')).toBeNull();
+  });
+
+  it('planeja reconciliação só da sessão órfã de 2h, sem recreditar a já vinculada', () => {
+    const sessions = [
+      {
+        id: 'sessao-orfao-29-12',
+        subject_id: lgpd,
+        cycle_id: null,
+        cycle_subject_id: null,
+        session_date: '2026-12-29',
+        net_seconds: 2 * 60 * 60,
+        status: 'completed' as const,
+        deleted_at: null,
+      },
+      {
+        id: 'sessao-vinculada',
+        subject_id: lgpd,
+        cycle_id: 'ciclo-semana-01',
+        cycle_subject_id: 'item-lgpd-s1',
+        session_date: '2026-12-30',
+        net_seconds: 60 * 60,
+        status: 'completed' as const,
+        deleted_at: null,
+      },
+      {
+        id: 'sessao-cancelada',
+        subject_id: lgpd,
+        cycle_id: null,
+        cycle_subject_id: null,
+        session_date: '2026-12-29',
+        net_seconds: 60 * 60,
+        status: 'cancelled' as const,
+        deleted_at: null,
+      },
+    ];
+    expect(planOrphanStudySessionLinks(sessions, cycles)).toEqual([
+      {
+        sessionId: 'sessao-orfao-29-12',
+        cycleId: 'ciclo-semana-01',
+        cycleSubjectId: 'item-lgpd-s1',
+        addedMinutes: 120,
+      },
+    ]);
   });
 });

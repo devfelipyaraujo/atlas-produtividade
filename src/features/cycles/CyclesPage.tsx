@@ -40,6 +40,7 @@ import {
   redistributeCycleRemainingTime,
   sortStudyCycles,
   pickDefaultStudyCycle,
+  reconcileOrphanStudySessions,
   type StudyCycleWithSubjects,
 } from '@/features/studies/studiesApi';
 import { formatDateBR, formatDateTimeBR, formatMinutesHuman, getTodayISO } from '@/lib/dates';
@@ -127,6 +128,29 @@ export function CyclesPage() {
       setCycleMenuOpen(false);
     }
   }
+
+  // Reconcilia sessões concluídas sem vínculo com ciclo (ex.: cronômetro
+  // iniciado sem selecionar o ciclo): vincula à matéria/data e credita as
+  // horas no ciclo, uma única vez por sessão. Sem isso, as horas entram no
+  // total de estudo mas não aparecem no ciclo.
+  const reconciledRef = useRef(false);
+  useEffect(() => {
+    if (reconciledRef.current) return;
+    if (loadingCycles || cycles.length === 0 || sessions.length === 0) return;
+    reconciledRef.current = true;
+    void reconcileOrphanStudySessions(sessions, cycles)
+      .then(async (count) => {
+        if (count > 0) {
+          await Promise.all([
+            queryClient.invalidateQueries({ queryKey: ['study_cycles'] }),
+            queryClient.invalidateQueries({ queryKey: ['study_sessions'] }),
+          ]);
+        }
+      })
+      .catch(() => {
+        reconciledRef.current = false;
+      });
+  }, [loadingCycles, cycles, sessions, queryClient]);
 
   async function invalidateAll() {
     await Promise.all([
