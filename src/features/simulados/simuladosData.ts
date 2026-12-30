@@ -280,6 +280,11 @@ export function corrigirSimulado(
   };
 }
 
+/** Tentativas finalizadas (leitura avulsa, p/ agregação por período). */
+export function readSimuladoTentativas(): SimuladoTentativa[] {
+  return readState().tentativas;
+}
+
 export function useSimuladosState() {
   const [state, setState] = useState<SimuladosState>(() => readState());
 

@@ -34,6 +34,8 @@ import {
 } from '@/lib/dates';
 import { computeWeeklyReviewData, getPreviousWeekBounds } from '@/lib/productivity';
 import { PageLoader, StatCard, toast } from '@/components/ui/Primitives';
+import { lerQuestoesPeriodo } from '@/lib/questoesPeriodo';
+import { QuestoesPeriodoCard } from '@/components/ui/QuestoesPeriodoCard';
 import type {
   ProductivityGoal,
   StudyGoal,
@@ -164,6 +166,11 @@ export function WeeklyReviewPage() {
     tz,
   ]);
 
+  const questoesSemana = useMemo(
+    () => lerQuestoesPeriodo(weekStart, weekEnd, tz),
+    [weekStart, weekEnd, tz],
+  );
+
   const pendingOrPostponed = useMemo(
     () =>
       currentTasks.filter(
@@ -185,7 +192,7 @@ export function WeeklyReviewPage() {
           user_id: user.id,
           week_start_date: weekStart,
           week_end_date: weekEnd,
-          metrics: review.metrics,
+          metrics: { ...review.metrics, questoes: questoesSemana },
           comparison: review.comparison,
           insights: review.insights,
           next_week_plan: {
@@ -369,6 +376,8 @@ export function WeeklyReviewPage() {
           accentColor="var(--amber)"
         />
       </div>
+
+      <QuestoesPeriodoCard titulo="Questões da semana" questoes={questoesSemana} />
 
       {/* Análise Automática de Desempenho + Comparativo Semana Anterior */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">

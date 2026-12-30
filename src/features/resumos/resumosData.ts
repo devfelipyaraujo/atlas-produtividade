@@ -89,10 +89,25 @@ export const loadResumosMateria = (slug: string) =>
 /** 'C'/'E' (Certo/Errado), letra A–E (múltipla escolha) ou 'B' = em branco no CE; na ME, em branco é '—'. */
 export type RespostaResumo = string;
 
+export type ResultadoRespostaResumo = 'certa' | 'errada' | 'branco';
+
+/** Registro datado de uma resposta, p/ contagem por período (semana/relatórios). */
+export interface RegistroRespostaResumo {
+  /** ISO do momento da resposta. */
+  at: string;
+  resultado: ResultadoRespostaResumo;
+}
+
 export interface ResumosProgresso {
   respostas: Record<string, Record<number, RespostaResumo>>;
   /** Blocos marcados como concluídos, chave "<materiaSlug>/<resumoId>". */
   concluidos: Record<string, boolean>;
+  /**
+   * Data/resultado de cada resposta, chave "<materiaSlug>/<resumoId>".
+   * Respostas anteriores a este registro não têm data e não entram na
+   * contagem por período (sem retroativo inventado).
+   */
+  registros: Record<string, Record<number, RegistroRespostaResumo>>;
 }
 
 const PROGRESS_KEY = 'atlas-resumos-progress-v1';
@@ -110,13 +125,28 @@ function loadProgresso(): ResumosProgresso {
             parsed.concluidos && typeof parsed.concluidos === 'object'
               ? parsed.concluidos
               : {},
+          registros:
+            parsed.registros && typeof parsed.registros === 'object' ? parsed.registros : {},
         };
       }
     }
   } catch {
     // progresso corrompido: recomeça vazio
   }
-  return { respostas: {}, concluidos: {} };
+  return { respostas: {}, concluidos: {}, registros: {} };
+}
+
+export function resultadoDaResposta(
+  resposta: RespostaResumo,
+  gabarito: string | undefined,
+): ResultadoRespostaResumo {
+  if (resposta === 'B' || resposta === EM_BRANCO) return 'branco';
+  return gabarito !== undefined && resposta === gabarito ? 'certa' : 'errada';
+}
+
+/** Leitura avulsa do progresso (p/ agregação por período fora da tela). */
+export function readResumosProgresso(): ResumosProgresso {
+  return loadProgresso();
 }
 
 export function useResumosProgresso() {
@@ -130,12 +160,19 @@ export function useResumosProgresso() {
     }
   }, [progresso]);
 
-  const responder = (chave: string, n: number, resposta: RespostaResumo) =>
+  const responder = (chave: string, n: number, resposta: RespostaResumo, gabarito?: string) =>
     setProgresso((prev) => ({
       ...prev,
       respostas: {
         ...prev.respostas,
         [chave]: { ...prev.respostas[chave], [n]: resposta },
+      },
+      registros: {
+        ...prev.registros,
+        [chave]: {
+          ...prev.registros[chave],
+          [n]: { at: new Date().toISOString(), resultado: resultadoDaResposta(resposta, gabarito) },
+        },
       },
     }));
 
@@ -155,7 +192,16 @@ export function useResumosProgresso() {
       for (const [n, r] of Object.entries(atual)) {
         if (r !== 'B' && r !== '—' && gabarito.get(Number(n)) === r) mantidas[Number(n)] = r;
       }
-      return { ...prev, respostas: { ...prev.respostas, [chave]: mantidas } };
+      const registrosMantidos: Record<number, RegistroRespostaResumo> = {};
+      for (const n of Object.keys(mantidas)) {
+        const reg = prev.registros[chave]?.[Number(n)];
+        if (reg) registrosMantidos[Number(n)] = reg;
+      }
+      return {
+        ...prev,
+        respostas: { ...prev.respostas, [chave]: mantidas },
+        registros: { ...prev.registros, [chave]: registrosMantidos },
+      };
     });
 
   return { progresso, responder, limparErradasEmBranco, alternarConcluido };

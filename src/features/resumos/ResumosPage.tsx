@@ -168,13 +168,13 @@ export function ResumosPage() {
       ehErradaOuEmBranco(q, respostasAberto?.[q.n]),
     );
 
-    const botaoResposta = (n: number, valor: RespostaResumo, rotulo: string) => {
+    const botaoResposta = (n: number, valor: RespostaResumo, rotulo: string, gabarito?: string) => {
       const ativa = respostasAberto?.[n] === valor;
       return (
         <button
           key={valor}
           type="button"
-          onClick={() => responder(chave, n, valor)}
+          onClick={() => responder(chave, n, valor, gabarito)}
           className={`px-3.5 py-1.5 rounded-lg text-xs font-bold border transition-colors ${
             ativa
               ? valor === 'B' || valor === EM_BRANCO
@@ -321,7 +321,7 @@ export function ResumosPage() {
                                 <button
                                   key={letra}
                                   type="button"
-                                  onClick={() => responder(chave, q.n, letra)}
+                                  onClick={() => responder(chave, q.n, letra, q.gabarito)}
                                   className={`w-full text-left px-3.5 py-2 rounded-lg text-sm border transition-colors ${
                                     ativa
                                       ? 'bg-[var(--accent)]/15 border-[var(--accent)] text-[var(--text-primary)]'
@@ -337,8 +337,8 @@ export function ResumosPage() {
                           </div>
                         ) : (
                           <div className="flex flex-wrap gap-2 mt-3">
-                            {botaoResposta(q.n, 'C', 'CERTO')}
-                            {botaoResposta(q.n, 'E', 'ERRADO')}
+                            {botaoResposta(q.n, 'C', 'CERTO', q.gabarito)}
+                            {botaoResposta(q.n, 'E', 'ERRADO', q.gabarito)}
                             {botaoResposta(q.n, 'B', 'Em branco')}
                           </div>
                         )}

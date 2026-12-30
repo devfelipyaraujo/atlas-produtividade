@@ -37,6 +37,8 @@ import {
 } from '@/lib/dates';
 import { exportReportToPdf, exportToCsv } from '@/lib/export';
 import { PageLoader, StatCard, toast } from '@/components/ui/Primitives';
+import { lerQuestoesPeriodo } from '@/lib/questoesPeriodo';
+import { QuestoesPeriodoCard } from '@/components/ui/QuestoesPeriodoCard';
 import type { UnifiedTimelineEntry } from '@/types/database';
 
 type PeriodPreset =
@@ -234,6 +236,11 @@ export function ReportsPage() {
     };
   }, [bounds, prevBounds, tasks, occurrences, tz, timeline, categoryMap, sessions, subjectMap, topicMap]);
 
+  const questoesPeriodo = useMemo(
+    () => lerQuestoesPeriodo(bounds.start, bounds.end, tz),
+    [bounds, tz],
+  );
+
   function handleExportCsv() {
     exportToCsv(
       `atlas-relatorio-${bounds.start}-a-${bounds.end}.csv`,
@@ -243,6 +250,11 @@ export function ReportsPage() {
         ['Produtividade', 'Taxa de conclusão', `${report.completionRate}%`, `Período anterior: ${report.prevCompletionRate}%`],
         ['Tempo', 'Planejado vs Realizado', formatMinutesHuman(report.plannedMin), formatMinutesHuman(report.actualMin)],
         ['Estudos', 'Total estudado', formatMinutesHuman(report.curStudyMin), `Sessões: ${report.studySessionsCount}`],
+        ['Questões', 'Total no período', questoesPeriodo.total, `Certas: ${questoesPeriodo.certas} • Erradas: ${questoesPeriodo.erradas} • Em branco: ${questoesPeriodo.emBranco} • Líquida: ${questoesPeriodo.liquida}`],
+        ['Questões', 'Questões ANPD', questoesPeriodo.porArea.anpd.total, `Certas: ${questoesPeriodo.porArea.anpd.certas} • Erradas: ${questoesPeriodo.porArea.anpd.erradas} • Em branco: ${questoesPeriodo.porArea.anpd.emBranco}`],
+        ['Questões', 'Banco comentado', questoesPeriodo.porArea.banco.total, `Certas: ${questoesPeriodo.porArea.banco.certas} • Erradas: ${questoesPeriodo.porArea.banco.erradas} • Em branco: ${questoesPeriodo.porArea.banco.emBranco}`],
+        ['Questões', 'Resumos', questoesPeriodo.porArea.resumos.total, `Certas: ${questoesPeriodo.porArea.resumos.certas} • Erradas: ${questoesPeriodo.porArea.resumos.erradas} • Em branco: ${questoesPeriodo.porArea.resumos.emBranco}`],
+        ['Questões', 'Simulados finalizados', questoesPeriodo.porArea.simulados.total, `Certas: ${questoesPeriodo.porArea.simulados.certas} • Erradas: ${questoesPeriodo.porArea.simulados.erradas} • Em branco: ${questoesPeriodo.porArea.simulados.emBranco}`],
         ...report.subjectEvolution.map((s) => [
           'Matéria',
           s.materia,
@@ -273,8 +285,19 @@ export function ReportsPage() {
         { label: 'Tempo planejado vs. realizado', value: `${formatMinutesHuman(report.plannedMin)} vs. ${formatMinutesHuman(report.actualMin)}` },
         { label: 'Horas de estudo no período', value: `${formatMinutesHuman(report.curStudyMin)} (${report.studySessionsCount} sessões)` },
         { label: 'Média diária / semanal de estudo', value: `${formatMinutesHuman(report.studyAvgDailyMin)}/dia • ${formatMinutesHuman(report.studyAvgWeeklyMin)}/sem` },
+        { label: 'Questões no período', value: `${questoesPeriodo.total} (${questoesPeriodo.certas} certas, ${questoesPeriodo.erradas} erradas, ${questoesPeriodo.emBranco} em branco, líquida ${questoesPeriodo.liquida})` },
       ],
       tables: [
+        {
+          title: 'Questões por Área',
+          headers: ['Área', 'Total', 'Certas', 'Erradas', 'Em branco', 'Líquida'],
+          rows: [
+            ['Questões ANPD', questoesPeriodo.porArea.anpd.total, questoesPeriodo.porArea.anpd.certas, questoesPeriodo.porArea.anpd.erradas, questoesPeriodo.porArea.anpd.emBranco, questoesPeriodo.porArea.anpd.liquida],
+            ['Banco comentado', questoesPeriodo.porArea.banco.total, questoesPeriodo.porArea.banco.certas, questoesPeriodo.porArea.banco.erradas, questoesPeriodo.porArea.banco.emBranco, questoesPeriodo.porArea.banco.liquida],
+            ['Resumos', questoesPeriodo.porArea.resumos.total, questoesPeriodo.porArea.resumos.certas, questoesPeriodo.porArea.resumos.erradas, questoesPeriodo.porArea.resumos.emBranco, questoesPeriodo.porArea.resumos.liquida],
+            ['Simulados finalizados', questoesPeriodo.porArea.simulados.total, questoesPeriodo.porArea.simulados.certas, questoesPeriodo.porArea.simulados.erradas, questoesPeriodo.porArea.simulados.emBranco, questoesPeriodo.porArea.simulados.liquida],
+          ],
+        },
         {
           title: 'Evolução de Estudos por Matéria',
           headers: ['Matéria', 'Período Atual (h)', 'Período Anterior (h)'],
@@ -410,6 +433,8 @@ export function ReportsPage() {
           accentColor="var(--amber)"
         />
       </div>
+
+      <QuestoesPeriodoCard titulo="Questões no período" questoes={questoesPeriodo} />
 
       {/* Gráficos comparativos */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
