@@ -11,6 +11,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { Markdown } from '@/features/anpd/markdown';
+import { ResumoAudio } from '@/components/ui/ResumoAudio';
 import { EmptyState, PageLoader, toast } from '@/components/ui/Primitives';
 import {
   contarConcluidos,
@@ -231,9 +232,12 @@ export function ResumosPage() {
         </div>
 
         {aba === 'texto' ? (
-          <article className="rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-5 py-4">
-            <Markdown source={aberto.md} />
-          </article>
+          <div className="space-y-3">
+            <ResumoAudio markdown={aberto.md} />
+            <article className="rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-5 py-4">
+              <Markdown source={aberto.md} />
+            </article>
+          </div>
         ) : null}
 
         {aba === 'questoes' ? (

@@ -16,6 +16,7 @@ import { useAuth } from '@/features/auth/AuthContext';
 import { formatDateBR, getTodayISO } from '@/lib/dates';
 import { EmptyState, PageLoader, StatCard, toast } from '@/components/ui/Primitives';
 import { Markdown } from './markdown';
+import { ResumoAudio } from '@/components/ui/ResumoAudio';
 import {
   anpdDisplayName,
   answerAnpdQuestion,
@@ -543,8 +544,11 @@ export function AnpdPage() {
         </div>
 
         {subjectTab === 'resumo' ? (
-          <div className="atlas-card p-5 sm:p-7">
-            <Markdown source={materia.resumoMd} />
+          <div className="space-y-3">
+            <ResumoAudio markdown={materia.resumoMd} />
+            <div className="atlas-card p-5 sm:p-7">
+              <Markdown source={materia.resumoMd} />
+            </div>
           </div>
         ) : (
           <>
