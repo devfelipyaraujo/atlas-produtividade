@@ -34,7 +34,7 @@ import {
 } from '@/lib/dates';
 import { computeWeeklyReviewData, getPreviousWeekBounds } from '@/lib/productivity';
 import { PageLoader, StatCard, toast } from '@/components/ui/Primitives';
-import { lerQuestoesPeriodo } from '@/lib/questoesPeriodo';
+import { useQuestoesPeriodo } from '@/lib/questoesPeriodo';
 import { QuestoesPeriodoCard } from '@/components/ui/QuestoesPeriodoCard';
 import type {
   ProductivityGoal,
@@ -166,10 +166,7 @@ export function WeeklyReviewPage() {
     tz,
   ]);
 
-  const questoesSemana = useMemo(
-    () => lerQuestoesPeriodo(weekStart, weekEnd, tz),
-    [weekStart, weekEnd, tz],
-  );
+  const questoesSemana = useQuestoesPeriodo(weekStart, weekEnd, tz);
 
   const pendingOrPostponed = useMemo(
     () =>

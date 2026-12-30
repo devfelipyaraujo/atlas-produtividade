@@ -3,9 +3,11 @@
 // Fontes (todas em localStorage versionado, sem novas tabelas):
 // - Questões ANPD (principais + banco comentado): cada resposta guarda `at`
 //   (ISO) e `correct`, então o recorte por período é exato desde o início.
-// - Resumos: respostas passaram a guardar data/resultado em `registros`
-//   (30/12/2026); respostas anteriores não têm data e ficam fora da contagem
-//   por período — sem retroativo inventado.
+// - Resumos: respostas guardam data/resultado em `registros`. As feitas
+//   antes desse registro existir (lançamento da área em 30/12/2026) são
+//   datadas na migração de primeira leitura com a data atual, entrando na
+//   semana/período corrente — sem isso, respostas do próprio dia do
+//   lançamento apareciam como zero no Resumo da Semana.
 // - Simulados: tentativas finalizadas guardam `dataISO` e acertos/erros/
 //   em branco; entram somadas e também identificadas à parte.
 //
@@ -13,9 +15,14 @@
 // trocar a resposta atualiza data/resultado (não conta em dobro) e limpar
 // erradas/em branco remove o registro junto.
 
+import { useEffect, useState } from 'react';
 import { readAnpdProgress, type AnpdProgress } from '@/features/anpd/anpdData';
 import {
+  loadResumosMateria,
+  materiasComRespostasSemRegistro,
+  migrarRegistrosResumos,
   readResumosProgresso,
+  saveResumosProgresso,
   type RegistroRespostaResumo,
 } from '@/features/resumos/resumosData';
 import {
@@ -143,4 +150,64 @@ export function lerQuestoesPeriodo(
     resumosRegistros: readResumosProgresso().registros,
     tentativas: readSimuladoTentativas(),
   });
+}
+
+let migracaoResumos: Promise<boolean> | null = null;
+
+/**
+ * Data (uma única vez) as respostas de Resumos feitas antes do registro de
+ * data existir, usando os gabaritos dos cadernos para o resultado. Retorna
+ * true se algo foi migrado. Falha de rede ao carregar um caderno não quebra
+ * a tela: a migração tenta de novo na próxima leitura.
+ */
+export function garantirRegistrosResumosDatados(): Promise<boolean> {
+  migracaoResumos ??= (async () => {
+    const progresso = readResumosProgresso();
+    const slugs = materiasComRespostasSemRegistro(progresso);
+    if (slugs.length === 0) return false;
+    const gabaritos: Record<string, Record<number, string>> = {};
+    for (const slug of slugs) {
+      const dados = await loadResumosMateria(slug);
+      for (const resumo of dados.resumos) {
+        gabaritos[`${slug}/${resumo.id}`] = Object.fromEntries(
+          resumo.questoes.map((q) => [q.n, q.gabarito]),
+        );
+      }
+    }
+    // Relê o progresso: respostas novas durante o carregamento não se perdem.
+    const { progresso: migrado, migradas } = migrarRegistrosResumos(
+      readResumosProgresso(),
+      gabaritos,
+      new Date().toISOString(),
+    );
+    if (migradas === 0) return false;
+    saveResumosProgresso(migrado);
+    return true;
+  })().catch(() => {
+    migracaoResumos = null;
+    return false;
+  });
+  return migracaoResumos;
+}
+
+/** Questões do período, já com a migração de datas dos Resumos aplicada. */
+export function useQuestoesPeriodo(
+  inicio: string,
+  fim: string,
+  timeZone = 'America/Sao_Paulo',
+): QuestoesPeriodo {
+  const [questoes, setQuestoes] = useState(() => lerQuestoesPeriodo(inicio, fim, timeZone));
+
+  useEffect(() => {
+    let ativo = true;
+    setQuestoes(lerQuestoesPeriodo(inicio, fim, timeZone));
+    void garantirRegistrosResumosDatados().then((migrou) => {
+      if (ativo && migrou) setQuestoes(lerQuestoesPeriodo(inicio, fim, timeZone));
+    });
+    return () => {
+      ativo = false;
+    };
+  }, [inicio, fim, timeZone]);
+
+  return questoes;
 }

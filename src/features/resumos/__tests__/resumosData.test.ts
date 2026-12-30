@@ -3,8 +3,11 @@ import {
   alternarConcluidoEm,
   contarConcluidos,
   ehErradaOuEmBranco,
+  materiasComRespostasSemRegistro,
+  migrarRegistrosResumos,
   mostrarGabarito,
   statsQuestoes,
+  type ResumosProgresso,
   type ResumoQuestao,
 } from '../resumosData';
 
@@ -50,5 +53,47 @@ describe('resumos — bloco concluído', () => {
     expect(contarConcluidos(concluidos, 'seguranca', ['1-1', '1-2', '1-3'])).toBe(2);
     expect(contarConcluidos(concluidos, 'redes', ['1-1', '1-2'])).toBe(1);
     expect(contarConcluidos({}, 'seguranca', ['1-1'])).toBe(0);
+  });
+});
+
+describe('resumos — migração de datas das respostas antigas', () => {
+  const agora = '2026-12-30T21:00:00.000Z';
+  // Bloco 1.1 de Segurança: 8 respostas certas sem registro (lançamento).
+  const progresso: ResumosProgresso = {
+    respostas: {
+      'seguranca/1-1': { 1: 'C', 2: 'E', 3: 'C', 4: 'E', 5: 'C', 6: 'E', 7: 'C', 8: 'E' },
+      'seguranca/1-2': { 1: 'B', 2: 'C' },
+    },
+    concluidos: {},
+    registros: { 'seguranca/1-2': { 2: { at: '2026-12-30T15:00:00.000Z', resultado: 'errada' } } },
+  };
+  const gabaritos = {
+    'seguranca/1-1': { 1: 'C', 2: 'E', 3: 'C', 4: 'E', 5: 'C', 6: 'E', 7: 'C', 8: 'E' },
+    'seguranca/1-2': { 1: 'C', 2: 'C' },
+  };
+
+  it('data as respostas sem registro com o resultado do gabarito, sem redatar as demais', () => {
+    expect(materiasComRespostasSemRegistro(progresso)).toEqual(['seguranca']);
+    const { progresso: migrado, migradas } = migrarRegistrosResumos(progresso, gabaritos, agora);
+    expect(migradas).toBe(9);
+    expect(Object.values(migrado.registros['seguranca/1-1'])).toEqual(
+      Array.from({ length: 8 }, () => ({ at: agora, resultado: 'certa' })),
+    );
+    expect(migrado.registros['seguranca/1-2'][1]).toEqual({ at: agora, resultado: 'branco' });
+    // Registro já existente não é redatado nem recalculado.
+    expect(migrado.registros['seguranca/1-2'][2]).toEqual({
+      at: '2026-12-30T15:00:00.000Z',
+      resultado: 'errada',
+    });
+    // Original intacto.
+    expect(progresso.registros['seguranca/1-1']).toBeUndefined();
+  });
+
+  it('é idempotente: rodar de novo não migra nem conta em dobro', () => {
+    const { progresso: migrado } = migrarRegistrosResumos(progresso, gabaritos, agora);
+    const segunda = migrarRegistrosResumos(migrado, gabaritos, '2027-01-05T12:00:00.000Z');
+    expect(segunda.migradas).toBe(0);
+    expect(segunda.progresso).toBe(migrado);
+    expect(materiasComRespostasSemRegistro(migrado)).toEqual([]);
   });
 });

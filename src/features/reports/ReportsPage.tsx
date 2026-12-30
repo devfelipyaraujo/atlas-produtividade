@@ -37,7 +37,7 @@ import {
 } from '@/lib/dates';
 import { exportReportToPdf, exportToCsv } from '@/lib/export';
 import { PageLoader, StatCard, toast } from '@/components/ui/Primitives';
-import { lerQuestoesPeriodo } from '@/lib/questoesPeriodo';
+import { useQuestoesPeriodo } from '@/lib/questoesPeriodo';
 import { QuestoesPeriodoCard } from '@/components/ui/QuestoesPeriodoCard';
 import type { UnifiedTimelineEntry } from '@/types/database';
 
@@ -236,10 +236,7 @@ export function ReportsPage() {
     };
   }, [bounds, prevBounds, tasks, occurrences, tz, timeline, categoryMap, sessions, subjectMap, topicMap]);
 
-  const questoesPeriodo = useMemo(
-    () => lerQuestoesPeriodo(bounds.start, bounds.end, tz),
-    [bounds, tz],
-  );
+  const questoesPeriodo = useQuestoesPeriodo(bounds.start, bounds.end, tz);
 
   function handleExportCsv() {
     exportToCsv(

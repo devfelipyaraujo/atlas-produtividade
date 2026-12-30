@@ -104,8 +104,10 @@ export interface ResumosProgresso {
   concluidos: Record<string, boolean>;
   /**
    * Data/resultado de cada resposta, chave "<materiaSlug>/<resumoId>".
-   * Respostas anteriores a este registro não têm data e não entram na
-   * contagem por período (sem retroativo inventado).
+   * Respostas feitas antes deste registro existir são datadas na migração
+   * (primeira leitura) com a data atual — a área Resumos foi lançada em
+   * 30/12/2026, então as respostas existentes são desse lançamento e
+   * entram na semana/período corrente.
    */
   registros: Record<string, Record<number, RegistroRespostaResumo>>;
 }
@@ -147,6 +149,58 @@ export function resultadoDaResposta(
 /** Leitura avulsa do progresso (p/ agregação por período fora da tela). */
 export function readResumosProgresso(): ResumosProgresso {
   return loadProgresso();
+}
+
+/** Gravação avulsa do progresso (p/ migração fora da tela de Resumos). */
+export function saveResumosProgresso(progresso: ResumosProgresso): void {
+  try {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(progresso));
+  } catch {
+    // sem espaço: mantém só em memória
+  }
+}
+
+/** Matérias com respostas ainda sem registro datado (precisam de migração). */
+export function materiasComRespostasSemRegistro(progresso: ResumosProgresso): string[] {
+  const slugs = new Set<string>();
+  for (const [chave, respostas] of Object.entries(progresso.respostas)) {
+    const registros = progresso.registros[chave] ?? {};
+    if (Object.keys(respostas).some((n) => !registros[Number(n)])) {
+      slugs.add(chave.split('/')[0]);
+    }
+  }
+  return [...slugs];
+}
+
+/**
+ * Migração idempotente: data as respostas sem registro com `agoraISO` e o
+ * resultado calculado pelo gabarito já salvo. Respostas já registradas não
+ * são redatadas; sem gabarito conhecido (questão removida), só em branco é
+ * migrado. Não muta o progresso original.
+ */
+export function migrarRegistrosResumos(
+  progresso: ResumosProgresso,
+  gabaritos: Record<string, Record<number, string>>,
+  agoraISO: string,
+): { progresso: ResumosProgresso; migradas: number } {
+  let migradas = 0;
+  const registros: ResumosProgresso['registros'] = { ...progresso.registros };
+  for (const [chave, respostas] of Object.entries(progresso.respostas)) {
+    const atuais = registros[chave] ?? {};
+    let proximos: Record<number, RegistroRespostaResumo> | null = null;
+    for (const [nTexto, resposta] of Object.entries(respostas)) {
+      const n = Number(nTexto);
+      if (atuais[n]) continue;
+      const gabarito = gabaritos[chave]?.[n];
+      if (gabarito === undefined && resposta !== 'B' && resposta !== EM_BRANCO) continue;
+      proximos ??= { ...atuais };
+      proximos[n] = { at: agoraISO, resultado: resultadoDaResposta(resposta, gabarito) };
+      migradas += 1;
+    }
+    if (proximos) registros[chave] = proximos;
+  }
+  if (migradas === 0) return { progresso, migradas };
+  return { progresso: { ...progresso, registros }, migradas };
 }
 
 export function useResumosProgresso() {

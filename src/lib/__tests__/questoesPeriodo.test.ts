@@ -87,6 +87,28 @@ describe('agregarQuestoesPeriodo', () => {
     expect(r.total).toBe(0);
   });
 
+  it('8 respostas certas de Resumos datadas na migração entram na semana', () => {
+    const registros = Object.fromEntries(
+      Array.from({ length: 8 }, (_, i) => [
+        i + 1,
+        { at: '2026-12-30T21:00:00.000Z', resultado: 'certa' as const },
+      ]),
+    );
+    const r = agregarQuestoesPeriodo(INICIO, FIM, TZ, {
+      anpd: {},
+      resumosRegistros: { 'seguranca/1-1': registros },
+      tentativas: [],
+    });
+    expect(r.porArea.resumos).toEqual({
+      total: 8,
+      certas: 8,
+      erradas: 0,
+      emBranco: 0,
+      liquida: 8,
+    });
+    expect(r.total).toBe(8);
+  });
+
   it('período vazio retorna zeros', () => {
     const r = agregarQuestoesPeriodo(INICIO, FIM, TZ, {
       anpd: {},

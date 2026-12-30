@@ -61,8 +61,7 @@ export function QuestoesPeriodoCard({
 
       <p className="text-[11px] text-[var(--text-muted)]">
         Conta o estado atual das respostas datadas no período (trocar ou limpar não conta em
-        dobro). Questões dos Resumos entram a partir do registro de data ativado em 30/12/2026;
-        respostas anteriores a isso não têm data e ficam fora desta contagem.
+        dobro).
       </p>
     </section>
   );
