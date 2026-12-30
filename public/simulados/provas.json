@@ -1,0 +1,280 @@
+{
+  "titulo": "Provas Cebraspe equivalentes — ANPD TI",
+  "descricao": "Simulado autoral ANPD (baseado no conteúdo do Estratégia e no edital, com gabarito comentado) e provas reais Cebraspe equivalentes de cargos/matérias parecidos com Especialista em Regulação de Proteção de Dados – TI, transcritas item a item dos PDFs oficiais. É o primeiro concurso da ANPD, então não há prova anterior do mesmo cargo.",
+  "comoUsar": "Inicie a prova, responda tudo sem feedback (como na prova de verdade) e finalize para ver a nota e se atingiu o mínimo do edital. Só depois da finalização a correção item a item é liberada. Marque só o que tiver certeza: erro desconta ponto, em branco vale zero. Comece pelo simulado autoral e pela ANATEL (cargo mais parecido).",
+  "fonte": "Arquivo \"00 - PROVAS CEBRASPE EQUIVALENTES.md\" do Felipy (links oficiais Cebraspe conferidos em 30/12/2026)",
+  "provas": [
+    {
+      "id": "simulado-autoral-anpd-1",
+      "numero": 0,
+      "orgao": "Simulado autoral ANPD 1",
+      "cargo": "Especialista em Regulação de Proteção de Dados · Cargo 4: Tecnologia da Informação",
+      "dataProva": "simulado autoral baseado no conteúdo do Estratégia e no edital (não é prova oficial)",
+      "materiasQueBatem": "120 itens certo/errado: 50 de Conhecimentos Básicos + 70 Específicos de TI. Tempo sugerido: 3h30 (a prova real tem 5h incluindo a discursiva). Gabarito comentado item a item.",
+      "criterioAprovacao": "Mínimos do edital (como consta no gabarito comentado): 10 nos básicos, 21 nos específicos e 36 no total. Pontuação: +1 acerto, −1 erro, 0 em branco.",
+      "cadernos": [
+        {
+          "id": "simulado-autoral-anpd-1-caderno",
+          "nome": "Caderno único (120 itens)",
+          "tipo": "objetiva",
+          "totalItens": 120,
+          "gabaritoTipo": "autoral",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 36,
+          "blocos": [
+            {
+              "nome": "Conhecimentos Básicos",
+              "inicio": 1,
+              "fim": 50,
+              "notaMinima": 10
+            },
+            {
+              "nome": "Conhecimentos Específicos — TI",
+              "inicio": 51,
+              "fim": 120,
+              "notaMinima": 21
+            }
+          ],
+          "provaUrl": "",
+          "gabaritoUrl": "",
+          "gabaritoRotulo": "gabarito comentado"
+        }
+      ]
+    },
+    {
+      "id": "anatel-2024",
+      "numero": 1,
+      "orgao": "ANATEL 2024",
+      "cargo": "Especialista em Regulação, Ciências de Dados",
+      "dataProva": "15/09/2024",
+      "materiasQueBatem": "português, regulação, LGPD, ciência de dados, IA/ML, BD, programação.",
+      "cadernos": [
+        {
+          "id": "anatel-2024-basicos",
+          "nome": "Básicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_CB1_01.PDF",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_CB1_01.PDF",
+          "tipo": "objetiva",
+          "totalItens": 50,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 10
+        },
+        {
+          "id": "anatel-2024-ciencias-de-dados",
+          "nome": "Ciências de Dados",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF",
+          "tipo": "objetiva",
+          "totalItens": 70,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 21
+        }
+      ],
+      "criterioAprovacao": "Edital: mínimo de 10 nos básicos, 21 nos específicos e 36 no conjunto das objetivas (erro desconta 1 ponto)."
+    },
+    {
+      "id": "tcu-2026",
+      "numero": 2,
+      "orgao": "TCU 2026",
+      "cargo": "Auditor, Auditoria de TI",
+      "dataProva": "22/02/2026",
+      "materiasQueBatem": "português, direito administrativo, governança de TI, segurança, redes, BD, IA + discursiva.",
+      "cadernos": [
+        {
+          "id": "tcu-2026-basicos",
+          "nome": "Básicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/FC2383E92E294F91C8C350498AC15C7A00B7B145773F86084285F93A425AC852.pdf",
+          "tipo": "objetiva",
+          "totalItens": 100,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 20
+        },
+        {
+          "id": "tcu-2026-especificos-ti",
+          "nome": "Específicos TI",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/D599023DB31F3467DB9CC03BE3D58BFE91CD7351624DDF045C0FDB71B3569A51.pdf",
+          "tipo": "objetiva",
+          "totalItens": 100,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 30
+        },
+        {
+          "id": "tcu-2026-discursiva",
+          "nome": "Discursiva",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/C755AC0EC03CD62E8802C6DFF89130043E61CE191AD3673D2A017293C5CFBB6E.pdf",
+          "gabaritoRotulo": "padrão de respostas",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/tcu_25_aufc/arquivos/9DE5A2A09DFA527B96AEDBB3838F7B448A59C7E4A2564F4A5778CA44B8613573.pdf",
+          "tipo": "discursiva",
+          "totalItens": 0,
+          "gabaritoTipo": "definitivo"
+        }
+      ],
+      "criterioAprovacao": "Edital: mínimo de 20 nos básicos (P1), 30 nos específicos (P2) e 60 no conjunto das objetivas (erro desconta 1 ponto). Discursiva vale 60, mínimo 30 — aqui só comando e espelho, fora da nota objetiva."
+    },
+    {
+      "id": "cgu-2026",
+      "numero": 3,
+      "orgao": "CGU 2026",
+      "cargo": "Auditor",
+      "dataProva": "13/12/2026; gabaritos ainda preliminares",
+      "materiasQueBatem": "português, direito administrativo, ética, governança, segurança, redes, BD, IA, desenvolvimento.",
+      "cadernos": [
+        {
+          "id": "cgu-2026-basicos",
+          "nome": "Básicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/2FC018D7788215B4D897906B226D5A8791625562C3F9F31DEA151C75CA0DCB2B.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/093DCE994AA2E7718337E49F381EFBB5CF655BFBFF325DDA5BCF9ED341D41706.pdf",
+          "tipo": "objetiva",
+          "totalItens": 40,
+          "gabaritoTipo": "preliminar",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 8
+        },
+        {
+          "id": "cgu-2026-complementares",
+          "nome": "Complementares",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/85A1CAB648F73C1EB375B6E64F5E14F2A4DAE70BA4722534E1D3FB4E4B15B024.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/A9BC529546C9EE8F926E2CEFAAE350D3E7129583BE417AD98A675818361D6F65.pdf",
+          "tipo": "objetiva",
+          "totalItens": 40,
+          "gabaritoTipo": "preliminar",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 12
+        },
+        {
+          "id": "cgu-2026-ciencia-de-dados",
+          "nome": "Ciência de Dados",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/6302F3703622B0AF76A492177643CE788AF6EEF2226169C67EB3526DD40FDE2C.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/256EC665FAF62312B8061DF9F576D3402000F44B0212BF69D5EF111A007D5F88.pdf",
+          "tipo": "objetiva",
+          "totalItens": 90,
+          "gabaritoTipo": "preliminar",
+          "pesoItem": 2,
+          "descontoErro": 2,
+          "notaMinima": 54
+        },
+        {
+          "id": "cgu-2026-infraestrutura-de-ti",
+          "nome": "Infraestrutura de TI",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/2EF09A566BBB6580DA606D39C1CA3DEFA3F1A16BB400C0E3B7FAB84A641AFA00.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/C5282515AA072617D97F1567266D9DA5CF18A088CD05724613BFF7D1D9CAFEF4.pdf",
+          "tipo": "objetiva",
+          "totalItens": 90,
+          "gabaritoTipo": "preliminar",
+          "pesoItem": 2,
+          "descontoErro": 2,
+          "notaMinima": 54
+        },
+        {
+          "id": "cgu-2026-desenvolvimento-de-sistemas",
+          "nome": "Desenvolvimento de Sistemas",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/5B1E673EDB5538EA9E18A376A14373DA5223FA13F17367745B78E38B6EE394E5.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/B3FF4F8645807075ACF15853F9F0AC3FA30BBF2471BF101940BDDC1B6FAF2C0F.pdf",
+          "tipo": "objetiva",
+          "totalItens": 90,
+          "gabaritoTipo": "preliminar",
+          "pesoItem": 2,
+          "descontoErro": 2,
+          "notaMinima": 54
+        }
+      ],
+      "criterioAprovacao": "Edital: mínimo de 8 nos básicos (P1), 12 nos complementares (P2), 54 nos específicos (P3, item vale 2 pontos) e 78 no conjunto. Gabaritos ainda preliminares."
+    },
+    {
+      "id": "pf-2025",
+      "numero": 4,
+      "orgao": "PF 2025",
+      "cargo": "Perito Criminal, Informática Forense",
+      "dataProva": "27/07/2025",
+      "materiasQueBatem": "português, ética, IA, forense, segurança, redes, BD, SO, criptografia.",
+      "cadernos": [
+        {
+          "id": "pf-2025-basicos",
+          "nome": "Básicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/106_PF_CB1_01.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/5A49198A6084706823226C79C28FFDBB1129FD5D938C9919AD9C1FC97E54701A.pdf",
+          "tipo": "objetiva",
+          "totalItens": 50,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 10
+        },
+        {
+          "id": "pf-2025-especificos",
+          "nome": "Específicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/106_PF_004_01.pdf",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/C3612023C0E2243979FBA27DE2DD60A80FA5FCD9054B4D9664D9E51356E599EE.pdf",
+          "tipo": "objetiva",
+          "totalItens": 70,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 1,
+          "notaMinima": 21
+        }
+      ],
+      "criterioAprovacao": "Edital (Perito): mínimo de 10 nos básicos, 21 nos específicos e 48 no total da objetiva (erro desconta 1 ponto)."
+    },
+    {
+      "id": "banco-central-2024",
+      "numero": 5,
+      "orgao": "Banco Central 2024",
+      "cargo": "Analista TI",
+      "dataProva": "04/08/2024",
+      "materiasQueBatem": "português, direito administrativo, regulação, segurança, redes, BD, desenvolvimento, governança.",
+      "cadernos": [
+        {
+          "id": "banco-central-2024-basicos",
+          "nome": "Básicos",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_CB1_01.PDF",
+          "tipo": "objetiva",
+          "totalItens": 50,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 0.5,
+          "notaMinima": 10
+        },
+        {
+          "id": "banco-central-2024-especificos-ti",
+          "nome": "Específicos TI",
+          "provaUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
+          "gabaritoRotulo": "gabarito",
+          "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_002_01.PDF",
+          "tipo": "objetiva",
+          "totalItens": 70,
+          "gabaritoTipo": "definitivo",
+          "pesoItem": 1,
+          "descontoErro": 0.5,
+          "notaMinima": 21
+        }
+      ],
+      "criterioAprovacao": "Edital: mínimo de 10 nos básicos (P1), 21 nos específicos (P2) e 36 no conjunto (erro desconta 0,5 ponto)."
+    }
+  ]
+}

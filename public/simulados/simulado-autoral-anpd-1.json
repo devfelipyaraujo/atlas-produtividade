@@ -1,0 +1,855 @@
+{
+  "provaId": "simulado-autoral-anpd-1",
+  "cadernos": [
+    {
+      "id": "simulado-autoral-anpd-1-caderno",
+      "gabaritoTipo": "autoral",
+      "itens": [
+        {
+          "n": 1,
+          "disciplina": "Língua Portuguesa",
+          "contexto": "Texto para os itens de 1 a 4: \"A fiscalização orientativa não se confunde com omissão do Estado. Quando a ANPD orienta antes de sancionar, ela não renuncia ao poder de punir; apenas escolhe, diante do caso concreto, o instrumento mais capaz de fazer cessar o risco aos titulares. Em situações de dano grave ou de reincidência, contudo, a resposta estatal deve ser imediata e proporcional à gravidade da conduta.\"",
+          "texto": "De acordo com o texto, a fiscalização orientativa representa uma renúncia da ANPD ao seu poder de sancionar.",
+          "gabarito": "E",
+          "comentario": "(Interpretação de texto). O texto afirma o contrário: orientar não é renunciar ao poder de punir, mas escolher o instrumento mais adequado ao caso concreto."
+        },
+        {
+          "n": 2,
+          "disciplina": "Língua Portuguesa",
+          "contexto": "Texto para os itens de 1 a 4: \"A fiscalização orientativa não se confunde com omissão do Estado. Quando a ANPD orienta antes de sancionar, ela não renuncia ao poder de punir; apenas escolhe, diante do caso concreto, o instrumento mais capaz de fazer cessar o risco aos titulares. Em situações de dano grave ou de reincidência, contudo, a resposta estatal deve ser imediata e proporcional à gravidade da conduta.\"",
+          "texto": "Infere-se do texto que, em caso de reincidência, a atuação da ANPD deve considerar a gravidade da conduta.",
+          "gabarito": "C",
+          "comentario": "(Inferência). O trecho final determina resposta imediata e proporcional à gravidade em dano grave ou reincidência."
+        },
+        {
+          "n": 3,
+          "disciplina": "Língua Portuguesa",
+          "contexto": "Texto para os itens de 1 a 4: \"A fiscalização orientativa não se confunde com omissão do Estado. Quando a ANPD orienta antes de sancionar, ela não renuncia ao poder de punir; apenas escolhe, diante do caso concreto, o instrumento mais capaz de fazer cessar o risco aos titulares. Em situações de dano grave ou de reincidência, contudo, a resposta estatal deve ser imediata e proporcional à gravidade da conduta.\"",
+          "texto": "A reescrita \"A ANPD, ao orientar antes de sancionar, renuncia ao poder de punir para fazer cessar o risco aos titulares\" preserva o sentido do segundo período do texto.",
+          "gabarito": "E",
+          "comentario": "(Reescrita). A reescrita inverte o sentido: o texto diz expressamente que a ANPD não renuncia ao poder de punir."
+        },
+        {
+          "n": 4,
+          "disciplina": "Língua Portuguesa",
+          "contexto": "Texto para os itens de 1 a 4: \"A fiscalização orientativa não se confunde com omissão do Estado. Quando a ANPD orienta antes de sancionar, ela não renuncia ao poder de punir; apenas escolhe, diante do caso concreto, o instrumento mais capaz de fazer cessar o risco aos titulares. Em situações de dano grave ou de reincidência, contudo, a resposta estatal deve ser imediata e proporcional à gravidade da conduta.\"",
+          "texto": "No segundo período, o pronome \"ela\" retoma \"a ANPD\" e o termo \"apenas\" restringe o alcance da escolha feita pela agência.",
+          "gabarito": "C",
+          "comentario": "(Coesão e referenciação). \"Ela\" é elemento anafórico de ANPD; \"apenas\" tem valor restritivo sobre a escolha do instrumento."
+        },
+        {
+          "n": 5,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Está gramaticalmente correta a frase: \"Fazem três anos que a agência publicou o regulamento e houveram poucas autuações no período.\"",
+          "gabarito": "E",
+          "comentario": "(Concordância verbal). Verbos impessoais: \"faz três anos\" e \"houve poucas autuações\", ambos na terceira pessoa do singular."
+        },
+        {
+          "n": 6,
+          "disciplina": "Língua Portuguesa",
+          "texto": "O sinal indicativo de crase é obrigatório em: \"O controlador deve responder à solicitação do titular no prazo regulamentar.\"",
+          "gabarito": "C",
+          "comentario": "(Crase). Responder a + a solicitação (artigo definido feminino) gera crase obrigatória."
+        },
+        {
+          "n": 7,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Está correta a regência em: \"O relatório a que o diretor se referiu foi publicado ontem.\"",
+          "gabarito": "C",
+          "comentario": "(Regência verbal). Referir-se a exige a preposição \"a\", retomada corretamente pelo pronome relativo \"que\" precedido de \"a\"."
+        },
+        {
+          "n": 8,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Está correta a pontuação em: \"Os agentes de tratamento, que descumprirem a lei, serão sancionados.\" quando se pretende restringir a sanção apenas aos que descumprirem a lei.",
+          "gabarito": "E",
+          "comentario": "(Pontuação). Com vírgulas, a oração é explicativa e abrange todos os agentes; para restringir, devem-se retirar as vírgulas."
+        },
+        {
+          "n": 9,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Em documento oficial, está correta a colocação em: \"Encaminhar-se-á o processo à área técnica para análise.\"",
+          "gabarito": "C",
+          "comentario": "(Colocação pronominal). No futuro, admite-se a mesóclise \"encaminhar-se-á\"; a ênclise também seria possível em outras construções, mas a forma apresentada está correta."
+        },
+        {
+          "n": 10,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Estão grafadas conforme a ortografia oficial as palavras: \"auto-avaliação\", \"infra-estrutura\" e \"bem vindo\" (como adjetivo).",
+          "gabarito": "E",
+          "comentario": "(Ortografia oficial). O correto é \"autoavaliação\", \"infraestrutura\" e \"bem-vindo\" (adjetivo com hífen)."
+        },
+        {
+          "n": 11,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Na frase \"Se o controlador tivesse adotado medidas de segurança, o incidente poderia ter sido evitado\", o pretérito mais-que-perfeito do subjuntivo indica hipótese não realizada no passado.",
+          "gabarito": "C",
+          "comentario": "(Tempos e modos verbais). \"Tivesse adotado\" expressa condição passada contrafactual, combinada com \"poderia ter sido evitado\"."
+        },
+        {
+          "n": 12,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Na frase \"A agência deferiu o pedido da empresa\", o verbo \"deferir\" pode ser substituído por \"indeferir\" sem alteração de sentido.",
+          "gabarito": "E",
+          "comentario": "(Significação das palavras). Deferir é conceder/aprovar; indeferir é negar. São antônimos no uso administrativo."
+        },
+        {
+          "n": 13,
+          "disciplina": "Língua Portuguesa",
+          "texto": "Conforme o Manual de Redação da Presidência da República, a redação oficial deve primar pela impessoalidade, pela clareza e pela concisão.",
+          "gabarito": "C",
+          "comentario": "(Correspondência oficial). São atributos centrais da redação oficial, ao lado de formalidade, uniformidade e uso do padrão culto."
+        },
+        {
+          "n": 14,
+          "disciplina": "Língua Portuguesa",
+          "texto": "O ofício é gênero predominantemente narrativo, destinado a relatar fatos em ordem cronológica a destinatário indeterminado.",
+          "gabarito": "E",
+          "comentario": "(Tipos e gêneros textuais). O ofício é comunicação oficial entre órgãos/autoridades, de natureza predominantemente informativa/expositiva, com destinatário determinado."
+        },
+        {
+          "n": 15,
+          "disciplina": "Ética Pública",
+          "texto": "Servidor que percebe erro material em processo que instruiu deve comunicar o fato à chefia e adotar as providências para corrigi-lo, ainda que isso exponha falha própria.",
+          "gabarito": "C",
+          "comentario": "(Decreto 1.171/1994 — deveres). Probidade, diligência e lealdade à instituição impõem corrigir o erro; esconder falha própria viola a ética pública."
+        },
+        {
+          "n": 16,
+          "disciplina": "Ética Pública",
+          "texto": "A Comissão de Ética do órgão pode aplicar ao servidor, por violação ao Código de Ética, as penas de advertência, suspensão e demissão.",
+          "gabarito": "E",
+          "comentario": "(Comissão de Ética e censura). A única pena prevista no Decreto 1.171/1994 é a censura ética; sanções disciplinares seguem a Lei 8.112/1990, em processo próprio."
+        },
+        {
+          "n": 17,
+          "disciplina": "Ética Pública",
+          "texto": "Diante de dúvida sobre configurar conflito de interesses, o agente público pode consultar a Comissão de Ética Pública ou a Controladoria-Geral da União, conforme o caso.",
+          "gabarito": "C",
+          "comentario": "(Conflito de interesses — Lei 12.813/2013). A Lei 12.813/2013 prevê consulta preventiva para prevenir ou impedir conflito de interesses."
+        },
+        {
+          "n": 18,
+          "disciplina": "Ética Pública",
+          "texto": "Amizade íntima com o interessado é hipótese de impedimento expressamente listada na Lei 9.784/1999, e não de suspeição.",
+          "gabarito": "E",
+          "comentario": "(Impedimento e suspeição — Lei 9.784/1999). Amizade íntima ou inimizade notória é hipótese de suspeição (art. 20); impedimento envolve interesse direto, parentesco, atuação anterior e litígio."
+        },
+        {
+          "n": 19,
+          "disciplina": "Ética Pública",
+          "texto": "Servidor não está obrigado a cumprir ordem manifestamente ilegal de superior hierárquico, devendo representar contra a ilegalidade.",
+          "gabarito": "C",
+          "comentario": "(Obediência hierárquica). A obediência hierárquica tem limite na legalidade; a Lei 8.112/1990 prevê representação contra ilegalidade, omissão ou abuso de poder."
+        },
+        {
+          "n": 20,
+          "disciplina": "Ética Pública",
+          "texto": "É permitido ao servidor aceitar presentes de empresa fiscalizada por ele, desde que o bem seja de pequeno valor e a entrega ocorra em data festiva.",
+          "gabarito": "E",
+          "comentario": "(Vedações — Decreto 1.171/1994). O Código de Ética veda aceitar presentes de quem tenha interesse em decisão do servidor; a exceção é estreita e não abrange fiscalizado com interesse no ato."
+        },
+        {
+          "n": 21,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "A seleção adversa decorre de assimetria de informação anterior à contratação, quando uma parte conhece características relevantes que a outra desconhece.",
+          "gabarito": "C",
+          "comentario": "(Falhas de mercado). Seleção adversa é problema pré-contratual de informação oculta; perigo moral é, em regra, pós-contratual."
+        },
+        {
+          "n": 22,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "O perigo moral caracteriza-se exclusivamente pela ocultação de informações antes da celebração do contrato, sem relação com incentivos posteriores.",
+          "gabarito": "E",
+          "comentario": "(Falhas de mercado). Perigo moral liga-se a ações/incentivos após a contratação ou a cobertura do risco, quando o agente passa a se comportar de modo mais arriscado."
+        },
+        {
+          "n": 23,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "A Análise de Impacto Regulatório deve comparar alternativas de intervenção, inclusive a de não regular, antes da edição de ato normativo de interesse geral.",
+          "gabarito": "C",
+          "comentario": "(Análise de Impacto Regulatório). A AIR (Lei 13.848/2019 e Decreto 10.411/2020) avalia problema, alternativas, custos e benefícios, incluindo não agir."
+        },
+        {
+          "n": 24,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "Os dirigentes das agências reguladoras ocupam cargo em comissão de livre nomeação e exoneração, podendo ser demitidos a qualquer tempo pelo Presidente da República.",
+          "gabarito": "E",
+          "comentario": "(Lei 13.848/2019 — dirigentes). Há mandato fixo e estabilidade reforçada; a perda do cargo ocorre nas hipóteses legais, como renúncia, condenação ou processo administrativo disciplinar."
+        },
+        {
+          "n": 25,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "Após deixar o cargo, o ex-dirigente de agência reguladora fica impedido, por seis meses, de atuar em atividade relacionada ao setor regulado, com direito à remuneração compensatória prevista em lei.",
+          "gabarito": "C",
+          "comentario": "(Quarentena). A quarentena de seis meses consta da Lei 9.986/2000 e da Lei 13.848/2019, com remuneração compensatória."
+        },
+        {
+          "n": 26,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "Segundo a LINDB, a decisão administrativa pode fundamentar-se exclusivamente em valores jurídicos abstratos, sem considerar as consequências práticas da decisão.",
+          "gabarito": "E",
+          "comentario": "(LINDB). O art. 20 da LINDB veda decisão baseada apenas em valores abstratos sem considerar consequências práticas."
+        },
+        {
+          "n": 27,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "Atividade econômica de baixo risco pode ser exercida sem necessidade de atos públicos de liberação, observados os critérios legais e regulamentares.",
+          "gabarito": "C",
+          "comentario": "(Lei da Liberdade Econômica). É garantia da Lei 13.874/2019 para atividades de baixo risco, ressalvadas hipóteses legais específicas."
+        },
+        {
+          "n": 28,
+          "disciplina": "Regulação e Agências Reguladoras",
+          "texto": "A Agenda Regulatória dispensa consulta pública porque se trata de instrumento interno de planejamento da agência.",
+          "gabarito": "E",
+          "comentario": "(Agenda Regulatória e participação social). A agenda é instrumento de transparência e previsibilidade, construída com participação social; atos normativos de interesse geral passam por consulta pública."
+        },
+        {
+          "n": 29,
+          "disciplina": "Direito Administrativo",
+          "texto": "Supremacia do interesse público e indisponibilidade do interesse público são pedras de toque do regime jurídico-administrativo.",
+          "gabarito": "C",
+          "comentario": "(Regime jurídico-administrativo). São os dois princípios basilares identificados pela doutrina clássica, ao lado dos princípios expressos no art. 37 da CF."
+        },
+        {
+          "n": 30,
+          "disciplina": "Direito Administrativo",
+          "texto": "A anulação do ato administrativo decorre de juízo de conveniência e oportunidade, ao passo que a revogação pressupõe ilegalidade do ato.",
+          "gabarito": "E",
+          "comentario": "(Extinção do ato administrativo). É o inverso: anulação pressupõe ilegalidade; revogação decorre de conveniência e oportunidade, respeitados direitos adquiridos."
+        },
+        {
+          "n": 31,
+          "disciplina": "Direito Administrativo",
+          "texto": "Vício sanável de forma, que não cause prejuízo ao interesse público nem a terceiros, pode ser convalidado pela Administração.",
+          "gabarito": "C",
+          "comentario": "(Convalidação). A Lei 9.784/1999 admite convalidação de atos com defeitos sanáveis, sem lesão ao interesse público ou prejuízo a terceiros."
+        },
+        {
+          "n": 32,
+          "disciplina": "Direito Administrativo",
+          "texto": "A competência administrativa pode ser delegada mesmo quando a lei a atribui com exclusividade a determinado órgão ou agente.",
+          "gabarito": "E",
+          "comentario": "(Delegação de competência). Competência exclusiva não pode ser delegada; também são indelegáveis edição de atos normativos, decisão de recursos e matérias de competência exclusiva."
+        },
+        {
+          "n": 33,
+          "disciplina": "Direito Administrativo",
+          "texto": "A autoexecutoriedade do poder de polícia não é absoluta: quando a lei exige intervenção judicial, a Administração não pode executar o ato por meios próprios.",
+          "gabarito": "C",
+          "comentario": "(Poder de polícia). Autoexecutoriedade depende de previsão legal ou urgência; fora dessas hipóteses, exige-se o Judiciário."
+        },
+        {
+          "n": 34,
+          "disciplina": "Direito Administrativo",
+          "texto": "Após a Lei 14.230/2021, atos de improbidade administrativa podem ser punidos a título de culpa, desde que comprovado o prejuízo ao erário.",
+          "gabarito": "E",
+          "comentario": "(Improbidade administrativa). A reforma exigiu dolo para todas as modalidades de improbidade; não há improbidade culposa."
+        },
+        {
+          "n": 35,
+          "disciplina": "Direito Administrativo",
+          "texto": "Na LAI, a publicidade é a regra e o sigilo é a exceção, devendo a restrição de acesso ser fundamentada nas hipóteses legais.",
+          "gabarito": "C",
+          "comentario": "(Lei de Acesso à Informação). É diretriz expressa da Lei 12.527/2011, com prazos máximos de sigilo conforme o grau de classificação."
+        },
+        {
+          "n": 36,
+          "disciplina": "Direito Administrativo",
+          "texto": "O processo administrativo federal é regido por formalismo rígido, sendo vedado o aproveitamento de atos que não causem prejuízo às partes.",
+          "gabarito": "E",
+          "comentario": "(Processo administrativo). Vigora o informalismo moderado: formas simples e aproveitamento de atos sem prejuízo, com garantia de contraditório e ampla defesa."
+        },
+        {
+          "n": 37,
+          "disciplina": "Direito Administrativo",
+          "texto": "A Lei 9.986/2000 prevê mandatos não coincidentes para dirigentes das agências reguladoras, de modo a preservar a autonomia decisória do colegiado.",
+          "gabarito": "C",
+          "comentario": "(Lei 9.986/2000). Mandatos fixos e não coincidentes reduzem captura política e garantem continuidade regulatória."
+        },
+        {
+          "n": 38,
+          "disciplina": "Direito Administrativo",
+          "texto": "Autarquia é pessoa jurídica de direito privado, criada por lei para executar atividade típica da Administração Pública.",
+          "gabarito": "E",
+          "comentario": "(Organização administrativa). Autarquia é pessoa jurídica de direito público, criada por lei, com autonomia administrativa e financeira."
+        },
+        {
+          "n": 39,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "A proteção de dados pessoais, inclusive nos meios digitais, é direito fundamental expresso na Constituição Federal.",
+          "gabarito": "C",
+          "comentario": "(Direito fundamental). Art. 5º, LXXIX, da CF, incluído pela EC 115/2022, assegura a proteção de dados pessoais."
+        },
+        {
+          "n": 40,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Dado anonimizado está sempre fora do âmbito da LGPD, ainda que o processo de anonimização possa ser revertido com esforços razoáveis.",
+          "gabarito": "E",
+          "comentario": "(Dados anonimizados). Se a reversão for possível com meios razoáveis, o dado volta a ser considerado pessoal e a LGPD se aplica."
+        },
+        {
+          "n": 41,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "O legítimo interesse pode fundamentar tratamento de dados pessoais, desde que respeitados os direitos do titular e realizado o balanceamento previsto na LGPD.",
+          "gabarito": "C",
+          "comentario": "(Bases legais). Art. 10 da LGPD exige finalidade legítima, necessidade e salvaguardas aos direitos do titular."
+        },
+        {
+          "n": 42,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "O tratamento de dados pessoais de criança pode apoiar-se apenas no consentimento dado pela própria criança, sem participação de responsável legal.",
+          "gabarito": "E",
+          "comentario": "(Dados de crianças). A LGPD exige consentimento específico e em destaque de pelo menos um dos pais ou responsável legal para criança."
+        },
+        {
+          "n": 43,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "O encarregado atua como canal de comunicação entre controlador, titulares e ANPD, devendo sua identidade e contato ser divulgados publicamente pelo controlador.",
+          "gabarito": "C",
+          "comentario": "(Encarregado — Resolução ANPD 18/2024). É atribuição prevista na LGPD e detalhada na Resolução CD/ANPD nº 18/2024."
+        },
+        {
+          "n": 44,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Todo incidente de segurança, ainda que sem risco ou dano relevante aos titulares, deve ser comunicado à ANPD e aos titulares afetados.",
+          "gabarito": "E",
+          "comentario": "(Incidentes de segurança). A comunicação é exigida quando o incidente puder acarretar risco ou dano relevante aos titulares (art. 48 da LGPD e Resolução 15/2024)."
+        },
+        {
+          "n": 45,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Produtos e serviços digitais de acesso provável por crianças e adolescentes devem adotar, por padrão, configurações mais protetivas à privacidade e à segurança desse público.",
+          "gabarito": "C",
+          "comentario": "(ECA Digital — melhor interesse). É dever de prevenção do ECA Digital (Lei 15.211/2025), orientado pelo melhor interesse e pela proteção integral."
+        },
+        {
+          "n": 46,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "As caixas de recompensa (loot boxes) em jogos direcionados a crianças e adolescentes são permitidas desde que o preço seja informado antes da compra.",
+          "gabarito": "E",
+          "comentario": "(ECA Digital — jogos e publicidade). O ECA Digital veda caixas de recompensa em jogos direcionados a crianças e adolescentes ou de acesso provável por eles."
+        },
+        {
+          "n": 47,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Mecanismos de aferição de idade devem ser proporcionais e preservar a privacidade, evitando coleta excessiva de dados pessoais.",
+          "gabarito": "C",
+          "comentario": "(Aferição de idade). A aferição deve ser confiável e proporcional, com minimização de dados, conforme ECA Digital e princípios da LGPD."
+        },
+        {
+          "n": 48,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Pelo Marco Civil da Internet, o provedor de aplicações responde civilmente por conteúdo de terceiros independentemente de ordem judicial específica, em qualquer hipótese.",
+          "gabarito": "E",
+          "comentario": "(Marco Civil — responsabilidade de provedores). A regra do art. 19 condiciona a responsabilidade, em regra, ao descumprimento de ordem judicial específica, com exceções legais e interpretação do STF."
+        },
+        {
+          "n": 49,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "Na aplicação de sanções pela ANPD, devem ser considerados, entre outros critérios, a gravidade da infração, a boa-fé do infrator e a adoção de boas práticas de governança.",
+          "gabarito": "C",
+          "comentario": "(Fiscalização e sanções). São critérios de dosimetria do art. 52, § 1º, da LGPD, regulamentados pela Resolução CD/ANPD nº 4/2023."
+        },
+        {
+          "n": 50,
+          "disciplina": "Proteção de Dados, ECA Digital e Plataformas",
+          "texto": "A transferência internacional de dados pessoais é proibida pela LGPD em qualquer circunstância, ainda que o país de destino assegure nível adequado de proteção.",
+          "gabarito": "E",
+          "comentario": "(Transferência internacional). A LGPD admite transferência internacional nas hipóteses do art. 33, como país com nível adequado, garantias contratuais e consentimento específico."
+        },
+        {
+          "n": 51,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Uma organização que adota a NBR ISO/IEC 27001:2022 deve elaborar a Declaração de Aplicabilidade indicando os controles do Anexo A selecionados e a justificativa para inclusões e exclusões, ao passo que a ISO/IEC 27002:2022 fornece diretrizes de implementação e não é norma certificável.",
+          "gabarito": "C",
+          "comentario": "(ISO 27001/27002). A 27001 estabelece requisitos do SGSI e exige a SoA (cláusula 6.1.3, d); a 27002 é guia de controles (93 controles em 4 temas), sem certificação própria."
+        },
+        {
+          "n": 52,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "No NIST CSF 2.0, foram mantidas apenas as cinco funções da versão 1.1, sem acréscimo de função de governança, e os CIS Controls v8 organizam suas salvaguardas em grupos de implementação (IG1, IG2 e IG3) conforme a maturidade da organização.",
+          "gabarito": "E",
+          "comentario": "(CIS Controls / NIST CSF). Errado: o CSF 2.0 acrescentou a função Governar (GV), totalizando seis. A parte dos CIS Controls v8 (IG1–IG3) está correta."
+        },
+        {
+          "n": 53,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Em uma federação de identidade, o OAuth 2.0, por si só, autentica o usuário final perante a aplicação cliente, dispensando o OpenID Connect, pois o access token emitido já contém a identidade verificada do titular.",
+          "gabarito": "E",
+          "comentario": "(SSO/SAML/OAuth/OIDC). OAuth 2.0 é protocolo de autorização (acesso delegado); autenticação é papel do OIDC, camada de identidade sobre o OAuth que emite o ID Token. SAML, por sua vez, troca asserções XML entre IdP e SP."
+        },
+        {
+          "n": 54,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Na autenticação FIDO2/WebAuthn, a chave privada permanece no autenticador do usuário e o servidor armazena apenas a chave pública, de modo que um vazamento do banco de credenciais do servidor não expõe segredos reutilizáveis para impersonação.",
+          "gabarito": "C",
+          "comentario": "(MFA/FIDO2). WebAuthn usa par de chaves assimétrico por origem; o servidor guarda a chave pública e verifica a assinatura do desafio, sem segredo compartilhado."
+        },
+        {
+          "n": 55,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Em sistemas biométricos, o ajuste do limiar de decisão que reduz a taxa de falsa aceitação (FAR) tende também a reduzir a taxa de falsa rejeição (FRR), melhorando simultaneamente as duas taxas.",
+          "gabarito": "E",
+          "comentario": "(Biometria). Errado: há compromisso entre FAR e FRR; limiar mais rigoroso reduz falsa aceitação, mas eleva falsa rejeição."
+        },
+        {
+          "n": 56,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Segundo o OWASP Top 10, a falha de controle de acesso quebrado (Broken Access Control) e as falhas criptográficas são categorias distintas, e a validação de entrada no servidor, isoladamente, elimina o risco de injeção mesmo quando consultas SQL são montadas por concatenação de strings.",
+          "gabarito": "E",
+          "comentario": "(SDL/CLASP/OWASP). A primeira parte é correta, mas concatenar SQL mantém risco de injeção; a defesa é consulta parametrizada/prepared statements, não só validação de entrada."
+        },
+        {
+          "n": 57,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Em Kubernetes, executar contêineres como usuário não root, com raiz somente leitura e sem modo privileged substitui a varredura de vulnerabilidades das imagens e as políticas de rede entre pods, por eliminar a superfície de ataque relevante.",
+          "gabarito": "E",
+          "comentario": "(Contêineres). Errado: hardening de runtime é uma camada; scanning de imagem e NetworkPolicies continuam necessários em defesa em profundidade."
+        },
+        {
+          "n": 58,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "A esteganografia busca ocultar a própria existência da comunicação, diferindo da criptografia, que protege o conteúdo sem necessariamente esconder que houve troca de mensagens; técnicas de OSINT exploram fontes abertas e podem revelar dados pessoais expostos inadvertidamente.",
+          "gabarito": "C",
+          "comentario": "(OSINT/esteganografia). Esteganografia oculta a existência; criptografia oculta o conteúdo. OSINT usa fontes públicas, relevantes para privacidade e inteligência de ameaças."
+        },
+        {
+          "n": 59,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "Na coleta de evidências digitais, recomenda-se analisar diretamente o dispositivo original, sem gerar imagem forense, pois o cálculo de hash posterior é suficiente para garantir a cadeia de custódia.",
+          "gabarito": "E",
+          "comentario": "(Cadeia de custódia). Errado: deve-se gerar imagem forense com hash, registrar a custódia e analisar cópia, preservando o original."
+        },
+        {
+          "n": 60,
+          "disciplina": "Segurança da Informação, Gestão de Riscos e Privacidade",
+          "texto": "O CLASP e o SDL são arcabouços de desenvolvimento seguro que inserem atividades de segurança ao longo do ciclo de vida do software, e não apenas testes de penetração ao final do projeto.",
+          "gabarito": "C",
+          "comentario": "(SDL/CLASP). Ambos integram segurança desde requisitos/projeto até operação; teste final isolado não caracteriza desenvolvimento seguro."
+        },
+        {
+          "n": 61,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "Um IDS baseado em rede é posicionado em linha (inline) e bloqueia pacotes maliciosos antes que atinjam o destino, enquanto um IPS opera de forma passiva, apenas gerando alertas.",
+          "gabarito": "E",
+          "comentario": "(Firewall/IDS/IPS). Errado: é o inverso — IDS detecta/alerta (tipicamente passivo) e IPS, inline, pode bloquear."
+        },
+        {
+          "n": 62,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "Um SIEM correlaciona logs e eventos de múltiplas fontes para detecção e investigação, ao passo que o SOAR automatiza respostas e orquestra ações, como isolar um host ou desabilitar uma conta, a partir de playbooks.",
+          "gabarito": "C",
+          "comentario": "(EDR/XDR/SIEM/SOAR). SIEM centraliza e correlaciona; SOAR automatiza resposta. EDR/XDR atuam em endpoints e, no XDR, de forma estendida entre camadas."
+        },
+        {
+          "n": 63,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "No modo transporte do IPsec, o pacote IP original inteiro é encapsulado com novo cabeçalho, sendo esse o modo usual em VPNs site-to-site, enquanto o modo túnel protege apenas a carga útil mantendo o cabeçalho original visível.",
+          "gabarito": "E",
+          "comentario": "(IPsec/VPN). Errado: é o inverso — túnel encapsula o pacote inteiro; transporte protege a carga e mantém o cabeçalho original."
+        },
+        {
+          "n": 64,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "O DMARC permite ao domínio publicar política de tratamento de mensagens que falham nas verificações de SPF e DKIM e receber relatórios, mas, isoladamente, não criptografa o conteúdo do e-mail em trânsito.",
+          "gabarito": "C",
+          "comentario": "(DNSSEC/SPF/DKIM/DMARC). DMARC é política e relatório sobre autenticação (SPF/DKIM e alinhamento); confidencialidade em trânsito depende de TLS, por exemplo."
+        },
+        {
+          "n": 65,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "O WPA3 mantém o handshake de chave pré-compartilhada do WPA2 sem alterações relevantes de segurança, e o 802.1X com EAP é restrito a redes cabeadas, não se aplicando a WLANs corporativas.",
+          "gabarito": "E",
+          "comentario": "(WPA3/802.1X). Errado: o WPA3 usa SAE, mitigando dicionário offline, e 802.1X/EAP é amplamente usado em WLAN corporativa (WPA2/WPA3-Enterprise)."
+        },
+        {
+          "n": 66,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "Em um ataque de ARP spoofing, o atacante envia respostas ARP forjadas associando seu endereço MAC ao IP do gateway, podendo interceptar o tráfego da rede local em um ataque man-in-the-middle.",
+          "gabarito": "C",
+          "comentario": "(Ataques). Envenenamento da tabela ARP redireciona o tráfego pelo atacante na LAN."
+        },
+        {
+          "n": 67,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "No MITRE ATT&CK, táticas descrevem como o adversário executa uma ação e técnicas representam seu objetivo final, como persistência e exfiltração.",
+          "gabarito": "E",
+          "comentario": "(MITRE ATT&CK). Errado: tática é o objetivo (porquê); técnica é o método (como)."
+        },
+        {
+          "n": 68,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "A Política Nacional de Cibersegurança (PNCiber), instituída pelo Decreto nº 11.856/2023, e a Estratégia Nacional de Cibersegurança (E-Ciber) são instrumentos distintos, cabendo à estratégia detalhar objetivos e ações para implementar a política.",
+          "gabarito": "C",
+          "comentario": "(PNCiber/PNSI/E-Ciber). PNCiber é a política (Decreto 11.856/2023, que também criou o CNCiber); a E-Ciber a operacionaliza. A PNSI trata da segurança da informação em âmbito mais amplo."
+        },
+        {
+          "n": 69,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "Um proxy reverso fica à frente dos servidores de aplicação e o NAT, por traduzir endereços, inspeciona o conteúdo das aplicações e substitui um firewall de borda.",
+          "gabarito": "E",
+          "comentario": "(Proxy/NAT). Errado: NAT só traduz endereços, sem inspeção de aplicação; não substitui firewall."
+        },
+        {
+          "n": 70,
+          "disciplina": "Segurança de Redes de Computadores e Defesa Cibernética",
+          "texto": "Em um ataque de Cross-Site Scripting (XSS) armazenado, o script malicioso é persistido no servidor e executado no navegador de outras vítimas, enquanto no SQL injection o alvo é a consulta ao banco de dados construída com entrada não tratada.",
+          "gabarito": "C",
+          "comentario": "(Ataques web). XSS executa no cliente (armazenado, refletido ou DOM); SQLi manipula a consulta no servidor."
+        },
+        {
+          "n": 71,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "O AES é uma cifra de bloco de 256 bits, com chaves de 128, 192 ou 256 bits, enquanto o 3DES mantém bloco de 64 bits.",
+          "gabarito": "E",
+          "comentario": "(Simétrica/assimétrica). Errado: o bloco do AES é de 128 bits; 128/192/256 são os tamanhos de chave."
+        },
+        {
+          "n": 72,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "O RC4 é uma cifra de fluxo simétrica cujos vieses estatísticos e a ausência de integridade o tornaram inadequado para uso em protocolos modernos, tendo sido proibido no TLS por RFC específica.",
+          "gabarito": "C",
+          "comentario": "(Algoritmos). RC4 foi proibido no TLS (RFC 7465) por fraquezas exploráveis; é cifra de fluxo, não de bloco."
+        },
+        {
+          "n": 73,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "No modo ECB, blocos idênticos de texto claro geram blocos diferentes de texto cifrado sob a mesma chave, ocultando padrões da mensagem original.",
+          "gabarito": "E",
+          "comentario": "(Modos de operação). Errado: no ECB, blocos iguais geram cifras iguais, revelando padrões; por isso CBC/CTR/GCM são preferidos."
+        },
+        {
+          "n": 74,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "O protocolo Diffie-Hellman permite a duas partes derivar um segredo compartilhado por canal inseguro sem transmiti-lo, mas, sem autenticação das partes, é vulnerável a ataque man-in-the-middle.",
+          "gabarito": "C",
+          "comentario": "(Diffie-Hellman/Signal). DH clássico não autentica; é preciso assinar/certificar as chaves efêmeras. O Signal combina X3DH e Double Ratchet para sigilo futuro."
+        },
+        {
+          "n": 75,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "Em uma infraestrutura de chaves públicas, a autoridade certificadora (AC) apenas identifica o solicitante e a autoridade de registro (AR) emite e revoga os certificados, consultáveis por CRL ou OCSP.",
+          "gabarito": "E",
+          "comentario": "(Certificação digital). Errado: é o inverso — AR identifica/valida; AC emite e revoga."
+        },
+        {
+          "n": 76,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "O MD5 produz resumo de 128 bits e o SHA-256, de 256 bits; como colisões práticas foram demonstradas para o MD5 e o SHA-1, nenhum dos dois deve ser usado onde resistência a colisão é requisito de segurança.",
+          "gabarito": "C",
+          "comentario": "(Hashes). MD5 (128) e SHA-1 (160) têm colisões práticas; SHA-2/SHA-3 são as opções atuais."
+        },
+        {
+          "n": 77,
+          "disciplina": "Criptografia e Tecnologias de Proteção de Dados",
+          "texto": "Em uma blockchain pública, a imutabilidade prática dos registros decorre do encadeamento por hashes e do consenso distribuído, o que não significa que os dados pessoais gravados na cadeia possam ser apagados com facilidade, gerando tensão com direitos de eliminação.",
+          "gabarito": "C",
+          "comentario": "(Blockchain). Hash encadeado + consenso dificultam alteração; apagar dado on-chain é problemático para a LGPD, exigindo desenho cuidadoso (ex.: off-chain)."
+        },
+        {
+          "n": 78,
+          "disciplina": "Análise de Código Malicioso e Engenharia Reversa de Software",
+          "texto": "Um worm necessita anexar-se a um arquivo hospedeiro e da ação do usuário para se propagar, ao contrário do vírus clássico, que se espalha autonomamente pela rede.",
+          "gabarito": "E",
+          "comentario": "(Taxonomia de malware). Errado: é o inverso — worm é autopropagável; vírus depende de hospedeiro."
+        },
+        {
+          "n": 79,
+          "disciplina": "Análise de Código Malicioso e Engenharia Reversa de Software",
+          "texto": "Malware fileless executa predominantemente em memória e abusa de ferramentas legítimas do sistema, como PowerShell e WMI, o que reduz artefatos em disco e dificulta a detecção por assinaturas tradicionais.",
+          "gabarito": "C",
+          "comentario": "(Ransomware/fileless). Execução em memória e living-off-the-land reduzem pegadas em disco."
+        },
+        {
+          "n": 80,
+          "disciplina": "Análise de Código Malicioso e Engenharia Reversa de Software",
+          "texto": "A análise estática de malware executa a amostra em sandbox observando seu comportamento, enquanto a análise dinâmica examina o código sem executá-lo.",
+          "gabarito": "E",
+          "comentario": "(Análise dinâmica/estática). Errado: é o inverso — estática não executa; dinâmica observa comportamento em ambiente controlado."
+        },
+        {
+          "n": 81,
+          "disciplina": "Análise de Código Malicioso e Engenharia Reversa de Software",
+          "texto": "Um desmontador (disassembler) traduz código de máquina para linguagem assembly, ao passo que um descompilador tenta reconstruir código-fonte em linguagem de alto nível, e um debugger permite executar o programa passo a passo inspecionando registradores e memória.",
+          "gabarito": "C",
+          "comentario": "(Engenharia reversa). Disassembler gera assembly; decompiler aproxima alto nível; debugger controla a execução."
+        },
+        {
+          "n": 82,
+          "disciplina": "Análise de Código Malicioso e Engenharia Reversa de Software",
+          "texto": "Um rootkit em modo kernel pode ocultar processos, arquivos e conexões do próprio sistema operacional, e malware polimórfico altera sua aparência a cada infecção mantendo a funcionalidade, para evadir detecção por assinatura.",
+          "gabarito": "C",
+          "comentario": "(Rootkit/polimórfico). Rootkit oculta presença com privilégio elevado; polimorfismo muda a forma, não a função."
+        },
+        {
+          "n": 83,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "No modelo relacional, uma chave estrangeira pode admitir valor nulo quando a participação da entidade no relacionamento é opcional, e esse nulo não deve ser confundido com zero nem com cadeia vazia.",
+          "gabarito": "C",
+          "comentario": "(Arquitetura/modelos). NULL indica ausência/desconhecido e é distinto de 0 ou ''; FK anulável modela relacionamento opcional."
+        },
+        {
+          "n": 84,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "O SQLite é um SGBD cliente-servidor que exige processo servidor separado e armazena cada tabela em arquivo próprio, com tipagem rígida por coluna em todas as tabelas.",
+          "gabarito": "E",
+          "comentario": "(SQLite). Errado: SQLite é embarcado/serverless, banco em arquivo único e tipagem flexível (salvo tabelas STRICT)."
+        },
+        {
+          "n": 85,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "Em um esquema relacional bem normalizado até a terceira forma normal, atributos não chave dependem da chave primária inteira e não de outros atributos não chave, reduzindo anomalias de atualização ao custo potencial de mais junções em consultas.",
+          "gabarito": "C",
+          "comentario": "(Modelos lógicos). 3FN elimina dependências transitivas; normalização reduz redundância/anomalias e pode exigir joins."
+        },
+        {
+          "n": 86,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "Em uma consulta SQL, ao se utilizar LEFT JOIN entre as tabelas Titular e Consentimento, com COUNT(c.id) agrupado por titular, os titulares sem nenhum consentimento registrado serão mantidos no resultado, com contagem igual a zero.",
+          "gabarito": "C",
+          "comentario": "(SQL — junções e agregação). O LEFT JOIN preserva todas as linhas da tabela da esquerda; onde não há correspondência, as colunas da direita vêm nulas e COUNT(c.id) ignora nulos, resultando em zero — diferente de COUNT(*), que contaria a linha."
+        },
+        {
+          "n": 87,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "No mecanismo de recuperação baseado em log com escrita antecipada (write-ahead logging), as páginas de dados alteradas por uma transação devem ser gravadas em disco antes do registro correspondente no log, a fim de garantir a atomicidade.",
+          "gabarito": "E",
+          "comentario": "(Transações e logs). É o inverso: no WAL, o registro de log vai para disco antes da página de dados. Assim, após uma falha, é possível refazer (redo) transações confirmadas e desfazer (undo) as não confirmadas."
+        },
+        {
+          "n": 88,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "Em bancos NoSQL distribuídos que adotam consistência eventual, réplicas podem apresentar valores divergentes por algum tempo após uma escrita, convergindo posteriormente caso não haja novas atualizações.",
+          "gabarito": "C",
+          "comentario": "(NoSQL). Consistência eventual troca consistência forte imediata por disponibilidade e tolerância a partições; a divergência temporária entre réplicas é esperada e some com a propagação."
+        },
+        {
+          "n": 89,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "No esquema em floco de neve (snowflake), as tabelas de dimensão são mantidas desnormalizadas em uma única tabela por dimensão, ao passo que o esquema em estrela normaliza as dimensões em tabelas relacionadas.",
+          "gabarito": "E",
+          "comentario": "(Bancos multidimensionais). A banca trocou os esquemas: a estrela desnormaliza as dimensões (uma tabela por dimensão); o floco de neve as normaliza, criando tabelas relacionadas e reduzindo redundância."
+        },
+        {
+          "n": 90,
+          "disciplina": "Bancos de Dados e Engenharia de Dados",
+          "texto": "Se a subconsulta de uma cláusula NOT IN retornar algum valor NULL, o resultado da condição ainda assim incluirá todas as linhas cujo valor não conste da lista retornada.",
+          "gabarito": "E",
+          "comentario": "(SQL — NULL e subconsultas). Com NULL na lista, NOT IN produz UNKNOWN para valores não encontrados (comparação com NULL não é verdadeira nem falsa), e essas linhas são descartadas. A alternativa segura é NOT EXISTS."
+        },
+        {
+          "n": 91,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "Ajustar o escalonador de variáveis (fit) sobre toda a base, incluindo o conjunto de teste, antes da divisão treino/teste constitui vazamento de dados (data leakage) e tende a superestimar o desempenho do modelo.",
+          "gabarito": "C",
+          "comentario": "(Aprendizado de máquina — vazamento de dados). Parâmetros de pré-processamento devem ser aprendidos só no treino; usar o teste contamina a avaliação e infla as métricas em relação ao desempenho real."
+        },
+        {
+          "n": 92,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "No aprendizado por reforço, o agente aprende a partir de exemplos rotulados fornecidos por um supervisor, que indica a ação correta em cada estado visitado.",
+          "gabarito": "E",
+          "comentario": "(Aprendizado por reforço). Isso descreve aprendizado supervisionado. No reforço, o agente aprende por tentativa e erro, guiado por recompensas e penalidades do ambiente, sem rótulo da ação correta."
+        },
+        {
+          "n": 93,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "Em redes neurais convolucionais aplicadas a imagens, camadas de pooling reduzem a dimensionalidade dos mapas de características, o que diminui o custo computacional e confere certa invariância a pequenas translações.",
+          "gabarito": "C",
+          "comentario": "(Redes neurais convolucionais). Pooling (ex.: max pooling) resume regiões do mapa, reduzindo tamanho e parâmetros das camadas seguintes e tornando a representação menos sensível a deslocamentos pequenos."
+        },
+        {
+          "n": 94,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "A arquitetura Transformer processa sequências de forma recorrente, token a token, razão pela qual não permite paralelização do treinamento ao longo da sequência.",
+          "gabarito": "E",
+          "comentario": "(Transformers e LLMs). O Transformer dispensa recorrência: o mecanismo de autoatenção processa os tokens em paralelo, o que justamente viabilizou o treinamento em larga escala dos LLMs."
+        },
+        {
+          "n": 95,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "Na técnica de geração aumentada por recuperação (RAG), trechos de documentos são recuperados de uma base externa e fornecidos como contexto ao modelo de linguagem, o que pode reduzir alucinações e permitir atualizar o conhecimento sem retreinar o modelo.",
+          "gabarito": "C",
+          "comentario": "(PLN, LLMs e RAG). O RAG ancora a resposta em fontes recuperadas na hora da consulta; atualizar a base dispensa novo treinamento, embora não elimine por completo o risco de alucinação."
+        },
+        {
+          "n": 96,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "Em um classificador de incidentes de segurança, a precisão mede a proporção de incidentes reais que foram detectados, enquanto a revocação mede a proporção de alertas emitidos que eram incidentes reais.",
+          "gabarito": "E",
+          "comentario": "(Métricas de classificação). Conceitos trocados: precisão = acertos entre os alertas emitidos (VP/(VP+FP)); revocação (recall) = incidentes reais detectados (VP/(VP+FN))."
+        },
+        {
+          "n": 97,
+          "disciplina": "Inteligência Artificial e Aprendizado de Máquina",
+          "texto": "Modelos de difusão geram imagens aprendendo a reverter gradualmente um processo de adição de ruído, partindo de ruído puro até obter uma amostra coerente com o comando fornecido.",
+          "gabarito": "C",
+          "comentario": "(IA generativa). No treinamento, adiciona-se ruído progressivamente; na geração, o modelo aprende o processo reverso de remoção de ruído, condicionado ao prompt."
+        },
+        {
+          "n": 98,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "Em APIs REST, os métodos PUT e DELETE são idempotentes, ao passo que o POST, em regra, não o é, pois requisições repetidas podem criar múltiplos recursos.",
+          "gabarito": "C",
+          "comentario": "(APIs REST). Idempotência: repetir a mesma requisição produz o mesmo efeito no servidor. PUT (substitui) e DELETE (remove) são idempotentes; POST de criação, em geral, não."
+        },
+        {
+          "n": 99,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "No GraphQL, cada tipo de consulta exige um endpoint próprio no servidor, de modo que o cliente precisa conhecer uma URL distinta para cada recurso que deseja obter.",
+          "gabarito": "E",
+          "comentario": "(GraphQL). O GraphQL opera tipicamente sobre um único endpoint; é o cliente quem especifica, na consulta, quais campos quer receber, evitando over e under-fetching típicos do REST."
+        },
+        {
+          "n": 100,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "Considere o código Python: a = [1, 2]; b = a; b.append(3); print(a). A saída produzida será [1, 2, 3], pois b é uma referência para a mesma lista referenciada por a.",
+          "gabarito": "C",
+          "comentario": "(Python). Em Python, a atribuição b = a não copia a lista: ambas as variáveis apontam para o mesmo objeto mutável, logo o append via b aparece em a. Saída conferida por execução."
+        },
+        {
+          "n": 101,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "Em JavaScript, as expressões 0 == '0' e 0 === '0' retornam ambas true, pois o operador de igualdade sempre converte os operandos para o mesmo tipo antes de comparar.",
+          "gabarito": "E",
+          "comentario": "(JavaScript). Só o == faz coerção de tipos (0 == '0' é true); o === compara tipo e valor sem conversão (0 === '0' é false). Conferido em Node."
+        },
+        {
+          "n": 102,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "A sobrecarga de métodos ocorre quando uma mesma classe possui métodos com o mesmo nome e listas de parâmetros distintas, diferindo da sobrescrita, em que a subclasse redefine método herdado com a mesma assinatura.",
+          "gabarito": "C",
+          "comentario": "(Orientação a objetos). Sobrecarga (overload) é polimorfismo em tempo de compilação, dentro da classe; sobrescrita (override) é polimorfismo dinâmico, entre superclasse e subclasse."
+        },
+        {
+          "n": 103,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "Em C, ao se passar um vetor como argumento para uma função, é feita uma cópia integral de seus elementos, de modo que alterações no vetor dentro da função não afetam o vetor original.",
+          "gabarito": "E",
+          "comentario": "(Linguagem C). Vetores decaem para ponteiro para o primeiro elemento: a função recebe o endereço e altera o vetor original. Não há cópia dos elementos."
+        },
+        {
+          "n": 104,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "Diferentemente do XML, o JSON admite comentários no corpo do documento, recurso amplamente utilizado para documentar arquivos de configuração.",
+          "gabarito": "E",
+          "comentario": "(HTML, XML e JSON). JSON não possui sintaxe de comentários; quem admite comentários é o XML (<!-- -->). Arquivos JSON com comentários são inválidos para parsers estritos."
+        },
+        {
+          "n": 105,
+          "disciplina": "Desenvolvimento Web, APIs e Linguagens de Programação",
+          "texto": "O SonarQube realiza análise estática de código-fonte e pode bloquear a promoção de uma versão por meio de quality gates, critérios mínimos de qualidade como cobertura de testes e ausência de vulnerabilidades críticas.",
+          "gabarito": "C",
+          "comentario": "(Qualidade de código — SonarQube). A ferramenta inspeciona o código sem executá-lo, apontando bugs, vulnerabilidades e code smells; o quality gate funciona como portão de aprovação no pipeline."
+        },
+        {
+          "n": 106,
+          "disciplina": "Sistemas Operacionais, Auditoria e Forense Digital",
+          "texto": "A TLB (translation lookaside buffer) é uma memória cache de traduções de endereços virtuais para físicos, cuja função é reduzir o custo dos acessos à tabela de páginas durante a paginação.",
+          "gabarito": "C",
+          "comentario": "(Gerência de memória). Sem TLB, cada acesso exigiria consultas adicionais à tabela de páginas em memória; a TLB guarda traduções recentes e acelera a conversão de endereços."
+        },
+        {
+          "n": 107,
+          "disciplina": "Sistemas Operacionais, Auditoria e Forense Digital",
+          "texto": "O sistema de arquivos FAT32 oferece suporte nativo a permissões de acesso por usuário e a journaling, características que o tornam mais adequado que o NTFS para volumes de sistema em estações Windows atuais.",
+          "gabarito": "E",
+          "comentario": "(Sistemas de arquivos). FAT32 não tem permissões por usuário nem journaling e limita arquivos a 4 GB; quem oferece esses recursos é o NTFS."
+        },
+        {
+          "n": 108,
+          "disciplina": "Sistemas Operacionais, Auditoria e Forense Digital",
+          "texto": "Em sistemas Linux, um hard link é uma entrada de diretório adicional apontando para o mesmo inode do arquivo original, de modo que o conteúdo só é removido quando o último link é apagado.",
+          "gabarito": "C",
+          "comentario": "(Linux — permissões e links). Hard links compartilham o inode e o contador de links; diferente do link simbólico, que é um arquivo apontando para um caminho e pode ficar órfão."
+        },
+        {
+          "n": 109,
+          "disciplina": "Sistemas Operacionais, Auditoria e Forense Digital",
+          "texto": "No Android, todos os aplicativos instalados executam sob o mesmo identificador de usuário (UID), compartilhando livremente seus diretórios privados de dados.",
+          "gabarito": "E",
+          "comentario": "(Sistemas móveis — Android). Cada aplicativo recebe UID próprio e diretório privado isolado (sandbox); o compartilhamento exige mecanismos explícitos, como intents e content providers com permissão."
+        },
+        {
+          "n": 110,
+          "disciplina": "Sistemas Operacionais, Auditoria e Forense Digital",
+          "texto": "Em unidades SSD com o comando TRIM ativo, a recuperação de arquivos apagados tende a ser inviável pouco após a exclusão, pois os blocos são marcados para apagamento e reutilização pelo controlador.",
+          "gabarito": "C",
+          "comentario": "(Recuperação de dados). O TRIM avisa ao SSD quais blocos não são mais usados; o garbage collection os apaga, eliminando o conteúdo que técnicas de carving tentariam recuperar em HDs."
+        },
+        {
+          "n": 111,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "O UDP garante entrega ordenada e sem perdas dos datagramas, sendo por isso preferido ao TCP em aplicações de transferência de arquivos.",
+          "gabarito": "E",
+          "comentario": "(Protocolos de transporte). Quem garante entrega confiável e ordenada é o TCP. O UDP é sem conexão e sem garantias, indicado para aplicações sensíveis a latência, como voz e vídeo ao vivo."
+        },
+        {
+          "n": 112,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "No IPv6, um host pode configurar seu endereço automaticamente por SLAAC, combinando o prefixo anunciado pelo roteador com um identificador de interface, sem necessidade de servidor DHCPv6.",
+          "gabarito": "C",
+          "comentario": "(IPv6). O SLAAC (stateless address autoconfiguration) usa mensagens Router Advertisement do ICMPv6; o DHCPv6 é alternativa stateful, não requisito."
+        },
+        {
+          "n": 113,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "O BGP é um protocolo de roteamento interno (IGP) baseado em estado de enlace, enquanto o OSPF é o protocolo externo (EGP) usado entre sistemas autônomos na Internet.",
+          "gabarito": "E",
+          "comentario": "(Roteamento — OSPF e BGP). Trocados: OSPF é IGP de estado de enlace, usado dentro de um sistema autônomo; BGP é o EGP de vetor de caminho que interliga sistemas autônomos."
+        },
+        {
+          "n": 114,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "Além de atribuir endereços IP, o DHCP pode fornecer ao cliente parâmetros como máscara de sub-rede, gateway padrão e servidores DNS.",
+          "gabarito": "C",
+          "comentario": "(DNS e DHCP). A concessão DHCP entrega um conjunto de parâmetros de configuração de rede, não apenas o endereço IP."
+        },
+        {
+          "n": 115,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "No modelo SaaS, o cliente gerencia o sistema operacional e o middleware, enquanto no modelo PaaS ele apenas utiliza a aplicação pronta fornecida pelo provedor.",
+          "gabarito": "E",
+          "comentario": "(Computação em nuvem). Invertido: no SaaS o cliente só usa a aplicação; no PaaS, gerencia aplicações e dados sobre plataforma do provedor; no IaaS, gerencia também SO e middleware."
+        },
+        {
+          "n": 116,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "Diferentemente do hub, que repete quadros para todas as portas, o switch encaminha quadros apenas para a porta de destino conhecida e pode segmentar a rede em VLANs.",
+          "gabarito": "C",
+          "comentario": "(Elementos de interconexão e VLANs). O switch aprende endereços MAC por porta e reduz colisões e tráfego desnecessário; VLANs criam domínios de broadcast lógicos separados."
+        },
+        {
+          "n": 117,
+          "disciplina": "Redes de Computadores e Computação em Nuvem",
+          "texto": "Na rede Tor, o tráfego do usuário é cifrado em camadas e roteado por relés, o que garante anonimato absoluto inclusive em relação ao nó de saída, que jamais pode observar o conteúdo das comunicações.",
+          "gabarito": "E",
+          "comentario": "(Redes Tor). O nó de saída vê o tráfego em claro se o destino não usar criptografia de ponta a ponta (ex.: HTTP sem TLS); o Tor protege origem e caminho, não dispensa HTTPS."
+        },
+        {
+          "n": 118,
+          "disciplina": "Governança de TI e Legislação Aplicada",
+          "texto": "No ITIL 4, o sistema de valor de serviço (SVS) integra princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua para a cocriação de valor.",
+          "gabarito": "C",
+          "comentario": "(ITIL 4). Esses são os cinco componentes do SVS; as 34 práticas (gerais, de serviço e técnicas) substituem a lógica de processos do ITIL v3."
+        },
+        {
+          "n": 119,
+          "disciplina": "Governança de TI e Legislação Aplicada",
+          "texto": "Conforme o Marco Civil da Internet, os registros de acesso a aplicações devem ser guardados pelo provedor de conexão pelo prazo de um ano, e os registros de conexão, pelo provedor de aplicações, por seis meses.",
+          "gabarito": "E",
+          "comentario": "(Marco Civil — guarda de logs). Prazos e responsáveis trocados: registros de conexão, 1 ano, pelo administrador de sistema autônomo/provedor de conexão (art. 13); registros de acesso a aplicações, 6 meses, pelo provedor de aplicações (art. 15)."
+        },
+        {
+          "n": 120,
+          "disciplina": "Governança de TI e Legislação Aplicada",
+          "texto": "Segundo a Resolução CD/ANPD nº 15/2024, o controlador deve comunicar à ANPD e aos titulares a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante no prazo de três dias úteis, contados do conhecimento do incidente.",
+          "gabarito": "C",
+          "comentario": "(Resolução CD/ANPD nº 15/2024). É o prazo do art. 6º da resolução, com possibilidade de complementação posterior das informações; agentes de pequeno porte têm prazos em dobro."
+        }
+      ]
+    }
+  ]
+}

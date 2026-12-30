@@ -1,0 +1,738 @@
+{
+  "provaId": "pf-2025",
+  "cadernos": [
+    {
+      "id": "pf-2025-basicos",
+      "gabaritoTipo": "definitivo",
+      "itens": [
+        {
+          "n": 1,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "Para seu propósito comunicativo, os autores empregam no texto, majoritariamente, a tipologia expositiva.",
+          "gabarito": "C"
+        },
+        {
+          "n": 2,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "De acordo com o texto, a IA surgiu com foco em questões mais abstratas do mundo real e, depois, passou a centrar-se em questões mais concretas, como, por exemplo, dirigir carros.",
+          "gabarito": "E"
+        },
+        {
+          "n": 3,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "No primeiro período do último parágrafo, a flexão da forma verbal “tem” no plural — têm — prejudicaria a correção gramatical do texto.",
+          "gabarito": "C"
+        },
+        {
+          "n": 4,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "No primeiro período do último parágrafo, a oração “desenvolver ferramentas computacionais avançadas e personalizadas” funciona sintaticamente como complemento do adjetivo “necessário”.",
+          "gabarito": "E"
+        },
+        {
+          "n": 5,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "No texto, os autores argumentam que, à medida que a IA cresce e se desenvolve, também se aprimoram as discussões em torno de seu uso e se tornam mais complexas as preocupações éticas referentes a seu uso e seus impactos na sociedade.",
+          "gabarito": "E"
+        },
+        {
+          "n": 6,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "As expressões “Esses programas” (segundo período do segundo parágrafo) e “esse desenvolvimento” (último período do texto) contribuem para a coesão textual.",
+          "gabarito": "C"
+        },
+        {
+          "n": 7,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "A correção do texto seria preservada caso fosse eliminada a vírgula subsequente à conjunção “e” (primeiro período do último parágrafo).",
+          "gabarito": "E"
+        },
+        {
+          "n": 8,
+          "contexto": "A inteligência artificial (IA) tem desempenhado papel cada vez mais importante nos últimos anos. Máquinas não se limitam mais a executar tarefas físicas, pois também desempenham funções intelectuais que exigem o que se considera inteligência.\n\nInicialmente, a IA foi aplicada principalmente na solução de problemas do mundo real por meio da programação do conhecimento de especialistas em programas de computador. Esses programas, chamados de sistemas especialistas ou sistemas baseados em conhecimento, foram desenvolvidos com base em entrevistas com especialistas em determinadas áreas. No entanto, havia limitações, como subjetividade e falta de cooperação dos especialistas.\n\nAtualmente é grande o entusiasmo em relação aos potenciais benefícios da IA, de forma que máquinas estão aprendendo a dirigir carros independentes e tradutores automáticos estão se tornando cada vez mais precisos. Além disso, a IA está presente em tarefas cotidianas como ler emails, lavar roupas e recomendar filmes em plataformas de streaming.\n\nO rápido desenvolvimento de tecnologias para processamento e armazenamento de dados tem impulsionado o crescimento da IA e, à medida que os problemas se tornam mais complexos e a quantidade de dados aumenta, é necessário desenvolver ferramentas computacionais avançadas e personalizadas, baseadas no aprendizado de máquina, que dependem cada vez menos da intervenção humana. No entanto, esse desenvolvimento vem acompanhado de preocupações, principalmente em relação à ética e ao impacto na sociedade, considerando-se questões legais e de responsabilidade, para garantir que a IA seja benéfica e justa.\n\nJhadson Silva Leonel, Camila Ferreira Silva Leonel, Jonas Byk, Silvania da Conceição Furtado. Inteligência artificial: desafios éticos e futuros. Revista Bioética, 32, 2024 (com adaptações).\n\nA respeito do texto precedente, de suas ideias e de seus aspectos linguísticos, julgue os itens subsequentes.",
+          "texto": "A substituição da expressão “foi aplicada principalmente na” (primeiro período do segundo parágrafo) por aplicou-se principalmente à manteria a correção gramatical, mas implicaria prejuízo aos sentidos originais do texto.",
+          "gabarito": "C"
+        },
+        {
+          "n": 9,
+          "contexto": "Com base no Manual de Redação da Presidência da República, julgue os seguintes itens.",
+          "texto": "Respeitosamente e Atenciosamente são os dois fechos indicados para as comunicações oficiais, sendo o seu uso regulado pela relação de hierarquia entre emissor e destinatário da comunicação.",
+          "gabarito": "C"
+        },
+        {
+          "n": 10,
+          "contexto": "Com base no Manual de Redação da Presidência da República, julgue os seguintes itens.",
+          "texto": "Exposição de motivos é o expediente oficial a ser elaborado para se submeter projeto de ato normativo à consideração do presidente ou vice-presidente da República.",
+          "gabarito": "C"
+        },
+        {
+          "n": 11,
+          "contexto": "Com base no Manual de Redação da Presidência da República, julgue os seguintes itens.",
+          "texto": "Em expedientes oficiais que tenham mais de uma página, todas as páginas devem conter cabeçalho que apresente o brasão de Armas da República, o nome do órgão principal e, se necessário, o nome de órgãos secundários.",
+          "gabarito": "E"
+        },
+        {
+          "n": 12,
+          "contexto": "Com base no Manual de Redação da Presidência da República, julgue os seguintes itens.",
+          "texto": "Com vistas a garantir o caráter público e a finalidade das comunicações oficiais, nelas deve ser empregado o padrão oficial de linguagem, que, desenvolvido a partir da norma padrão da língua portuguesa, é o modelo reconhecido como regra para os documentos oficiais.",
+          "gabarito": "E"
+        },
+        {
+          "n": 13,
+          "contexto": "A respeito do Windows e do MS Excel, julgue os itens subsequentes.",
+          "texto": "No Windows, um arquivo pode estar distribuído em diversos volumes.",
+          "gabarito": "E"
+        },
+        {
+          "n": 14,
+          "contexto": "A respeito do Windows e do MS Excel, julgue os itens subsequentes.",
+          "texto": "O MS Excel permite a identificação de células precedentes e dependentes a partir de determinada célula, desde que ela possua uma fórmula associada.",
+          "gabarito": "C"
+        },
+        {
+          "n": 15,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "A técnica de clustering em data mining atribui categorias aos grupos de dados para facilitar a análise e a tomada de decisão.",
+          "gabarito": "E"
+        },
+        {
+          "n": 16,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "Em geral, projetos de Big Data caracterizam-se por cinco diferentes atributos: valor, variedade, velocidade, veracidade e volume.",
+          "gabarito": "C"
+        },
+        {
+          "n": 17,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "Firewalls e antivírus são ferramentas de proteção da rede por meio do controle do tráfego de dados e do impedimento a acessos não autorizados.",
+          "gabarito": "E"
+        },
+        {
+          "n": 18,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "Ataques do tipo zero-day exploits ocorrem a partir de vulnerabilidades em aplicativos ainda desconhecidas pelo próprio fornecedor deles.",
+          "gabarito": "X"
+        },
+        {
+          "n": 19,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "A otimização de desempenho e a garantia da integridade dos dados são objetivos da normalização em bancos de dados relacionais.",
+          "gabarito": "X"
+        },
+        {
+          "n": 20,
+          "contexto": "Acerca de segurança da informação, bancos de dados e aprendizado de máquina, julgue os próximos itens.",
+          "texto": "Cardinalidades são restrições em relacionamentos e podem ter quatro diferentes variações: 1:1, 1:N, N:1 e N:N.",
+          "gabarito": "E"
+        },
+        {
+          "n": 21,
+          "contexto": "No tocante à organização administrativa, julgue os seguintes itens.",
+          "texto": "Autarquias são entidades que compõem a administração pública descentralizada, criadas por lei específica, com patrimônio e receita próprios, e dotadas de autonomia administrativa e financeira.",
+          "gabarito": "C"
+        },
+        {
+          "n": 22,
+          "contexto": "No tocante à organização administrativa, julgue os seguintes itens.",
+          "texto": "Ocorre descentralização administrativa quando o Estado concede ao particular determinado serviço público mediante celebração de um contrato.",
+          "gabarito": "C"
+        },
+        {
+          "n": 23,
+          "contexto": "A respeito de licitação, julgue os próximos itens.",
+          "texto": "O sistema de registro de preços consiste em modalidade de licitação destinada a registrar formalmente os preços de bens e serviços para futuras contratações.",
+          "gabarito": "E"
+        },
+        {
+          "n": 24,
+          "contexto": "A respeito de licitação, julgue os próximos itens.",
+          "texto": "Nos casos de contratação direta por inexigibilidade de licitação em razão da inviabilidade de competição, a justificativa do preço a ser contratado é opcional.",
+          "gabarito": "E"
+        },
+        {
+          "n": 25,
+          "contexto": "Com base no disposto na Constituição Federal de 1988 (CF) e em seus princípios e normas, julgue os itens a seguir.",
+          "texto": "Os corpos de bombeiros militares integram o sistema de segurança pública, a eles incumbindo a execução das atividades de defesa civil.",
+          "gabarito": "C"
+        },
+        {
+          "n": 26,
+          "contexto": "Com base no disposto na Constituição Federal de 1988 (CF) e em seus princípios e normas, julgue os itens a seguir.",
+          "texto": "Os partidos políticos são dotados de autonomia, entretanto sua criação, fusão, incorporação e extinção dependem de autorização do Congresso Nacional.",
+          "gabarito": "E"
+        },
+        {
+          "n": 27,
+          "contexto": "Com base no disposto na Constituição Federal de 1988 (CF) e em seus princípios e normas, julgue os itens a seguir.",
+          "texto": "O direito à vida é protegido como cláusula pétrea pela CF, sendo vedada a pena de morte, salvo no caso de guerra declarada.",
+          "gabarito": "C"
+        },
+        {
+          "n": 28,
+          "contexto": "Com base no disposto na Constituição Federal de 1988 (CF) e em seus princípios e normas, julgue os itens a seguir.",
+          "texto": "No sistema presidencialista, o presidente da República exerce exclusivamente as funções de chefe de Estado.",
+          "gabarito": "E"
+        },
+        {
+          "n": 29,
+          "contexto": "Durante a investigação de um crime de homicídio doloso, ficou constatado que, no dia 10 de janeiro de 2020, o agente (à época, menor de idade) efetuara disparos de arma de fogo contra a vítima no território brasileiro, em uma cidade que fazia fronteira com a Argentina. Dias depois, em 15 de janeiro do mesmo ano, a vítima faleceu em uma cidade na Argentina, em decorrência dos ferimentos provocados pelos disparos. Nessa data, o autor do crime já havia completado dezoito anos de idade.\n\nConsiderando essa situação hipotética, julgue os itens seguintes.",
+          "texto": "Nos termos da teoria da ubiquidade adotada pelo Código Penal brasileiro, o crime em questão deverá ser considerado praticado apenas no local onde o resultado morte se consumou, ou seja, na Argentina.",
+          "gabarito": "E"
+        },
+        {
+          "n": 30,
+          "contexto": "Durante a investigação de um crime de homicídio doloso, ficou constatado que, no dia 10 de janeiro de 2020, o agente (à época, menor de idade) efetuara disparos de arma de fogo contra a vítima no território brasileiro, em uma cidade que fazia fronteira com a Argentina. Dias depois, em 15 de janeiro do mesmo ano, a vítima faleceu em uma cidade na Argentina, em decorrência dos ferimentos provocados pelos disparos. Nessa data, o autor do crime já havia completado dezoito anos de idade.\n\nConsiderando essa situação hipotética, julgue os itens seguintes.",
+          "texto": "Conforme a teoria da atividade adotada pelo Código Penal brasileiro, o tempo do crime deve ser fixado no momento da ação ou omissão, razão pela qual, na situação apresentada, o agente deverá ser considerado inimputável.",
+          "gabarito": "C"
+        },
+        {
+          "n": 31,
+          "contexto": "A autoridade policial instaurou inquérito de ofício e passou a realizar diligências para apuração de crime de falsificação de documento público. Depois de ter ouvido o ofendido, a autoridade policial recebeu requerimento do advogado dele para que fosse realizada perícia nos documentos que haviam sido apreendidos.\n\nA partir dessa situação hipotética, julgue o próximo item.",
+          "texto": "A autoridade policial está vinculada ao requerimento do advogado da vítima para a realização da perícia, ou seja, é obrigada a realizar a diligência solicitada.",
+          "gabarito": "X"
+        },
+        {
+          "n": 32,
+          "contexto": "Durante investigação de crime de homicídio cometido dentro de uma residência, a autoridade policial realizou uma busca e apreensão no local, com o consentimento válido do morador, preservou os vestígios encontrados e providenciou seu encaminhamento ao instituto de criminalística. Após a elaboração do laudo pericial, a defesa do investigado requereu acesso ao material analisado, com o objetivo de produzir parecer técnico por meio de assistente técnico.\n\nEm relação à situação hipotética precedente, julgue os itens que se seguem.",
+          "texto": "A requisição formulada pela defesa do investigado poderá ser atendida, desde que possível a conservação do material probatório, mas sua análise por assistente técnico deverá ocorrer no ambiente do órgão oficial e perante perito oficial.",
+          "gabarito": "C"
+        },
+        {
+          "n": 33,
+          "contexto": "Durante investigação de crime de homicídio cometido dentro de uma residência, a autoridade policial realizou uma busca e apreensão no local, com o consentimento válido do morador, preservou os vestígios encontrados e providenciou seu encaminhamento ao instituto de criminalística. Após a elaboração do laudo pericial, a defesa do investigado requereu acesso ao material analisado, com o objetivo de produzir parecer técnico por meio de assistente técnico.\n\nEm relação à situação hipotética precedente, julgue os itens que se seguem.",
+          "texto": "No caso, a busca domiciliar realizada pela autoridade policial é considerada válida, ainda que ausente mandado judicial.",
+          "gabarito": "C"
+        },
+        {
+          "n": 34,
+          "contexto": "Durante investigação de crime de homicídio cometido dentro de uma residência, a autoridade policial realizou uma busca e apreensão no local, com o consentimento válido do morador, preservou os vestígios encontrados e providenciou seu encaminhamento ao instituto de criminalística. Após a elaboração do laudo pericial, a defesa do investigado requereu acesso ao material analisado, com o objetivo de produzir parecer técnico por meio de assistente técnico.\n\nEm relação à situação hipotética precedente, julgue os itens que se seguem.",
+          "texto": "A cadeia de custódia do crime iniciou-se com o transporte dos vestígios ao instituto de criminalística, momento em que se registra formalmente sua entrada no sistema pericial.",
+          "gabarito": "E"
+        },
+        {
+          "n": 35,
+          "contexto": "Considerando que um dos fundamentos mais relevantes da criminalística é o estudo dos vestígios, julgue os itens a seguir.",
+          "texto": "Os vestígios morfológicos incluem restos de fluidos corporais, como sangue e sêmen, encontrados na cena do crime.",
+          "gabarito": "E"
+        },
+        {
+          "n": 36,
+          "contexto": "Considerando que um dos fundamentos mais relevantes da criminalística é o estudo dos vestígios, julgue os itens a seguir.",
+          "texto": "De acordo com o princípio de Locard, não há crime sem vestígio e, com a aplicação das técnicas adequadas, os vestígios do crime podem ser localizados.",
+          "gabarito": "C"
+        },
+        {
+          "n": 37,
+          "contexto": "A atuação pericial exige o domínio de conhecimentos e práticas como a documentação fotográfica do local, a análise dos vestígios, a preservação do cenário e o processamento de provas materiais. Acerca desse assunto, julgue os itens subsequentes.",
+          "texto": "Quando ampliada, a imagem raster, predominantemente utilizada em registros fotográficos periciais, pode sofrer o processo de pixelização, que compromete a nitidez e os detalhes da imagem da cena.",
+          "gabarito": "C"
+        },
+        {
+          "n": 38,
+          "contexto": "A atuação pericial exige o domínio de conhecimentos e práticas como a documentação fotográfica do local, a análise dos vestígios, a preservação do cenário e o processamento de provas materiais. Acerca desse assunto, julgue os itens subsequentes.",
+          "texto": "Os sinais de Hofmann, de Puppe-Werkgartner e de Benassi são efeitos secundários encontrados nos casos de disparos efetuados com a extremidade do cano da arma encostada à superfície adjacente à lesão de entrada do projétil.",
+          "gabarito": "X"
+        },
+        {
+          "n": 39,
+          "contexto": "A atuação pericial exige o domínio de conhecimentos e práticas como a documentação fotográfica do local, a análise dos vestígios, a preservação do cenário e o processamento de provas materiais. Acerca desse assunto, julgue os itens subsequentes.",
+          "texto": "O isolamento e a preservação do local do crime são etapas prescindíveis nos casos em que haja confirmação de que o fato criminoso ocorreu há mais de 48 horas da chegada do perito criminal ao local.",
+          "gabarito": "E"
+        },
+        {
+          "n": 40,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "Os Estados-partes da Convenção Relativa ao Estatuto dos Refugiados devem conferir aos refugiados que residam regularmente em seu território tratamento tão favorável quanto possível, e não menos favorável do que é dado aos estrangeiros em geral, no que diz respeito ao exercício de profissões liberais por aqueles refugiados que assim o desejarem e que possuam diploma devidamente reconhecido pelo Estado-parte.",
+          "gabarito": "C"
+        },
+        {
+          "n": 41,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "As regras mínimas da ONU para o tratamento de pessoas presas, em observância ao princípio da igualdade, vedam qualquer tratamento diferenciado entre reclusos com deficiência e os demais.",
+          "gabarito": "E"
+        },
+        {
+          "n": 42,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "O STF consolidou o entendimento de que os tratados e as convenções referentes a direitos humanos e subscritos pelo Brasil sem seguir o rito constitucionalmente determinado são considerados normas supralegais, de maneira a assegurar a supremacia da Constituição e, ao mesmo tempo, reconhecer a importância dos direitos humanos no ordenamento jurídico.",
+          "gabarito": "C"
+        },
+        {
+          "n": 43,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "Os Estados-partes da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher comprometem-se a garantir que nem o casamento com um estrangeiro nem a mudança de nacionalidade do marido durante o casamento modifiquem automaticamente a nacionalidade da esposa, convertam-na em apátrida ou a obriguem a adotar a nacionalidade do cônjuge.",
+          "gabarito": "C"
+        },
+        {
+          "n": 44,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "O duplo grau de jurisdição é um direito reconhecido pela Convenção Americana de Direitos Humanos, a qual foi incorporada ao direito brasileiro.",
+          "gabarito": "C"
+        },
+        {
+          "n": 45,
+          "contexto": "A respeito dos direitos humanos e da sua previsão em tratados e convenções, julgue os itens a seguir.",
+          "texto": "Devido ao princípio da subsidiariedade, para que uma pessoa possa apresentar diretamente à Comissão Americana de Direitos Humanos petição com denúncia ou queixa acerca de violação da Convenção Americana de Direitos Humanos por Estado-membro da Organização dos Estados Americanos, é preciso que tenha havido o esgotamento de todos os recursos na jurisdição interna, não bastando a simples mora do Estado-parte no julgamento de tais recursos, ainda que injustificada.",
+          "gabarito": "E"
+        },
+        {
+          "n": 46,
+          "contexto": "Durante uma investigação policial, a análise das imagens de câmeras de segurança de um laboratório forense indicou a presença, em horários distintos, de um indivíduo não autorizado no recinto. Os peritos estabeleceram os seguintes registros lógicos:\nP: “As luzes do corredor estavam apagadas.”\nQ: “O sensor de presença foi ativado.”\nR: “A porta do arquivo foi aberta.”\nS: “O alarme de movimentação foi disparado.”\nAlém disso, o relatório de perícia apontou que:\n• Sempre que o sensor de presença foi ativado, as luzes estavam apagadas ou a porta do arquivo foi aberta.\n• O alarme de movimentação só é disparado se o sensor de presença for ativado e a porta do arquivo estiver aberta.\n• Em um dos registros, o alarme de movimentação não foi disparado.\n• Em outro registro, as luzes estavam apagadas e o alarme de movimentação foi disparado.\n• A proposição Q → (P ∨ R) foi verificada como verdadeira para os eventos registrados.\n\nA partir das informações que constam nessa situação hipotética, julgue os seguintes itens.",
+          "texto": "Se existirem 3 câmeras e se o campo de visão de cada câmera puder cobrir, no máximo, duas salas distintas, então a quantidade de salas que podem ser cobertas por essas câmeras varia de 3 a 5 salas.",
+          "gabarito": "E"
+        },
+        {
+          "n": 47,
+          "contexto": "Durante uma investigação policial, a análise das imagens de câmeras de segurança de um laboratório forense indicou a presença, em horários distintos, de um indivíduo não autorizado no recinto. Os peritos estabeleceram os seguintes registros lógicos:\nP: “As luzes do corredor estavam apagadas.”\nQ: “O sensor de presença foi ativado.”\nR: “A porta do arquivo foi aberta.”\nS: “O alarme de movimentação foi disparado.”\nAlém disso, o relatório de perícia apontou que:\n• Sempre que o sensor de presença foi ativado, as luzes estavam apagadas ou a porta do arquivo foi aberta.\n• O alarme de movimentação só é disparado se o sensor de presença for ativado e a porta do arquivo estiver aberta.\n• Em um dos registros, o alarme de movimentação não foi disparado.\n• Em outro registro, as luzes estavam apagadas e o alarme de movimentação foi disparado.\n• A proposição Q → (P ∨ R) foi verificada como verdadeira para os eventos registrados.\n\nA partir das informações que constam nessa situação hipotética, julgue os seguintes itens.",
+          "texto": "Se o sensor de presença foi ativado e se a porta do arquivo estava fechada, então as luzes estavam acesas.",
+          "gabarito": "E"
+        },
+        {
+          "n": 48,
+          "contexto": "Durante uma investigação policial, a análise das imagens de câmeras de segurança de um laboratório forense indicou a presença, em horários distintos, de um indivíduo não autorizado no recinto. Os peritos estabeleceram os seguintes registros lógicos:\nP: “As luzes do corredor estavam apagadas.”\nQ: “O sensor de presença foi ativado.”\nR: “A porta do arquivo foi aberta.”\nS: “O alarme de movimentação foi disparado.”\nAlém disso, o relatório de perícia apontou que:\n• Sempre que o sensor de presença foi ativado, as luzes estavam apagadas ou a porta do arquivo foi aberta.\n• O alarme de movimentação só é disparado se o sensor de presença for ativado e a porta do arquivo estiver aberta.\n• Em um dos registros, o alarme de movimentação não foi disparado.\n• Em outro registro, as luzes estavam apagadas e o alarme de movimentação foi disparado.\n• A proposição Q → (P ∨ R) foi verificada como verdadeira para os eventos registrados.\n\nA partir das informações que constam nessa situação hipotética, julgue os seguintes itens.",
+          "texto": "A possibilidade de o alarme de movimentação ter sido disparado ainda que o sensor de presença não tenha sido ativado contradiz a proposição lógica fornecida.",
+          "gabarito": "C"
+        },
+        {
+          "n": 49,
+          "contexto": "Durante uma investigação policial, a análise das imagens de câmeras de segurança de um laboratório forense indicou a presença, em horários distintos, de um indivíduo não autorizado no recinto. Os peritos estabeleceram os seguintes registros lógicos:\nP: “As luzes do corredor estavam apagadas.”\nQ: “O sensor de presença foi ativado.”\nR: “A porta do arquivo foi aberta.”\nS: “O alarme de movimentação foi disparado.”\nAlém disso, o relatório de perícia apontou que:\n• Sempre que o sensor de presença foi ativado, as luzes estavam apagadas ou a porta do arquivo foi aberta.\n• O alarme de movimentação só é disparado se o sensor de presença for ativado e a porta do arquivo estiver aberta.\n• Em um dos registros, o alarme de movimentação não foi disparado.\n• Em outro registro, as luzes estavam apagadas e o alarme de movimentação foi disparado.\n• A proposição Q → (P ∨ R) foi verificada como verdadeira para os eventos registrados.\n\nA partir das informações que constam nessa situação hipotética, julgue os seguintes itens.",
+          "texto": "A proposição Q → (P ∨ R) é logicamente equivalente à proposição Q ∧ (P ∨ R).",
+          "gabarito": "E"
+        },
+        {
+          "n": 50,
+          "contexto": "Durante uma investigação policial, a análise das imagens de câmeras de segurança de um laboratório forense indicou a presença, em horários distintos, de um indivíduo não autorizado no recinto. Os peritos estabeleceram os seguintes registros lógicos:\nP: “As luzes do corredor estavam apagadas.”\nQ: “O sensor de presença foi ativado.”\nR: “A porta do arquivo foi aberta.”\nS: “O alarme de movimentação foi disparado.”\nAlém disso, o relatório de perícia apontou que:\n• Sempre que o sensor de presença foi ativado, as luzes estavam apagadas ou a porta do arquivo foi aberta.\n• O alarme de movimentação só é disparado se o sensor de presença for ativado e a porta do arquivo estiver aberta.\n• Em um dos registros, o alarme de movimentação não foi disparado.\n• Em outro registro, as luzes estavam apagadas e o alarme de movimentação foi disparado.\n• A proposição Q → (P ∨ R) foi verificada como verdadeira para os eventos registrados.\n\nA partir das informações que constam nessa situação hipotética, julgue os seguintes itens.",
+          "texto": "Se o alarme de movimentação não foi disparado, então o sensor de presença não foi ativado ou a porta estava fechada.",
+          "gabarito": "C"
+        }
+      ]
+    },
+    {
+      "id": "pf-2025-especificos",
+      "gabaritoTipo": "definitivo",
+      "itens": [
+        {
+          "n": 51,
+          "contexto": "Julgue os itens a seguir, a respeito de organização e arquitetura de computadores, gerenciamento de memórias e de arquivos, bem como de tecnologias de virtualização.",
+          "texto": "Quando se usa a paravirtualização, o sistema operacional convidado é modificado para chamar diretamente o hipervisor por meio de hiperchamadas, o que melhora o desempenho do ambiente virtualizado por meio da redução do overhead.",
+          "gabarito": "C"
+        },
+        {
+          "n": 52,
+          "contexto": "Julgue os itens a seguir, a respeito de organização e arquitetura de computadores, gerenciamento de memórias e de arquivos, bem como de tecnologias de virtualização.",
+          "texto": "A memória flash é do tipo volátil, a exemplo da RAM, sendo muito utilizada em diversos dispositivos computacionais por sua capacidade de reter dados apenas durante a execução do sistema.",
+          "gabarito": "E"
+        },
+        {
+          "n": 53,
+          "contexto": "Julgue os itens a seguir, a respeito de organização e arquitetura de computadores, gerenciamento de memórias e de arquivos, bem como de tecnologias de virtualização.",
+          "texto": "No modelo de paginação, o espaço de endereçamento lógico de um processo é dividido em páginas (blocos de tamanho fixo) e o espaço de memória físico é dividido em molduras (frames) de tamanhos iguais.",
+          "gabarito": "C"
+        },
+        {
+          "n": 54,
+          "contexto": "Julgue os itens a seguir, a respeito de organização e arquitetura de computadores, gerenciamento de memórias e de arquivos, bem como de tecnologias de virtualização.",
+          "texto": "Em sistemas de arquivos com journaling, tais como Ext4 e ReiserFS, as alterações realizadas são aplicadas diretamente ao sistema de arquivos, e o journal funciona como uma cópia completa dos arquivos, destinada à recuperação em caso de falhas.",
+          "gabarito": "E"
+        },
+        {
+          "n": 55,
+          "contexto": "Em relação às características do RAID e do NTFS, julgue os seguintes itens.",
+          "texto": "Diferentemente do XFS, o sistema de arquivos NTFS não suporta estrutura de dados especializada para tratamento de blocos defeituosos (bad clusters).",
+          "gabarito": "E"
+        },
+        {
+          "n": 56,
+          "contexto": "Em relação às características do RAID e do NTFS, julgue os seguintes itens.",
+          "texto": "RAID 0 (striping) distribui dados em blocos de mesmo tamanho entre múltiplos discos para melhorar o desempenho; esse nível de RAID, no entanto, não oferece redundância.",
+          "gabarito": "C"
+        },
+        {
+          "n": 57,
+          "contexto": "Acerca de bancos de dados, julgue os seguintes itens.",
+          "texto": "A técnica de agregação em bancos de dados multidimensionais permite pré-computar somatórios e médias, o que otimiza o tempo de resposta nas consultas analíticas.",
+          "gabarito": "C"
+        },
+        {
+          "n": 58,
+          "contexto": "Acerca de bancos de dados, julgue os seguintes itens.",
+          "texto": "Nos sistemas de gerenciamento de banco de dados relacionais, o modelo lógico descreve como os dados são organizados em tabelas, relacionamentos e restrições, independentemente da forma como são fisicamente armazenados no disco.",
+          "gabarito": "C"
+        },
+        {
+          "n": 59,
+          "contexto": "Acerca de bancos de dados, julgue os seguintes itens.",
+          "texto": "O SQLite exige configuração prévia de usuários e permissões de acesso nativas para garantir controle de acesso a dados.",
+          "gabarito": "E"
+        },
+        {
+          "n": 60,
+          "contexto": "Julgue os itens subsecutivos, a respeito de bancos de dados.",
+          "texto": "Durante uma recuperação após falha, o sistema aplica apenas os registros presentes no log de transações já confirmadas (commit), ignorando qualquer operação registrada após o último checkpoint.",
+          "gabarito": "E"
+        },
+        {
+          "n": 61,
+          "contexto": "Julgue os itens subsecutivos, a respeito de bancos de dados.",
+          "texto": "Em SQL, as junções externas (LEFT OUTER JOIN, RIGHT OUTER JOIN e FULL OUTER JOIN) permitem incluir registros de uma ou de ambas as tabelas, mesmo quando não há correspondência entre as chaves de junção.",
+          "gabarito": "C"
+        },
+        {
+          "n": 62,
+          "contexto": "No que se refere a NoSQL, julgue os itens subsequentes.",
+          "texto": "A escalabilidade horizontal, uma característica comum em bancos de dados NoSQL, permite a distribuição de dados por múltiplos servidores.",
+          "gabarito": "C"
+        },
+        {
+          "n": 63,
+          "contexto": "No que se refere a NoSQL, julgue os itens subsequentes.",
+          "texto": "Os bancos de dados NoSQL garantem atomicidade, consistência, isolamento e durabilidade em todas as operações realizadas em arquiteturas distribuídas.",
+          "gabarito": "E"
+        },
+        {
+          "n": 64,
+          "contexto": "No que se refere a NoSQL, julgue os itens subsequentes.",
+          "texto": "Sistemas NoSQL de grafos armazenam dados sem explorar conexões e relacionamentos entre as informações.",
+          "gabarito": "E"
+        },
+        {
+          "n": 65,
+          "contexto": "A fim de identificar vulnerabilidades e entender o algoritmo criptográfico, foi realizada a análise de um firmware embarcado proprietário, compilado para uma arquitetura customizada RISC com instruções não padrão (ISA extension), que implementa rotinas criptográficas e anti-depuração avançadas, incluindo anti-tampering e control flow flattening, além de otimizações de compilador de tempo de ligação.\n\nA partir da situação hipotética precedente, julgue os itens que se seguem.",
+          "texto": "O control flow flattening implementado no firmware pode ser eficientemente revertido por meio de técnicas de análise estática de descompiladores que utilizam algoritmos de reconhecimento de padrões baseados em grafos de fluxo de controle, restaurando o fluxo de execução original sem a necessidade de taint analysis ou execução simbólica.",
+          "gabarito": "E"
+        },
+        {
+          "n": 66,
+          "contexto": "A fim de identificar vulnerabilidades e entender o algoritmo criptográfico, foi realizada a análise de um firmware embarcado proprietário, compilado para uma arquitetura customizada RISC com instruções não padrão (ISA extension), que implementa rotinas criptográficas e anti-depuração avançadas, incluindo anti-tampering e control flow flattening, além de otimizações de compilador de tempo de ligação.\n\nA partir da situação hipotética precedente, julgue os itens que se seguem.",
+          "texto": "A utilização de uma ISA extension customizada requer que o descompilador possua um processador específico (ou uma extensão) que compreenda as novas instruções; desse modo, deve-se criar ou adaptar o processador do descompilador, para evitar que a descompilação resulte em pseudocódigo incoerente ou em erros na interpretação de blocos inteiros.",
+          "gabarito": "C"
+        },
+        {
+          "n": 67,
+          "contexto": "Em relação à análise de código malicioso e às técnicas de sandboxing, julgue os itens a seguir.",
+          "texto": "Uma sandbox é um ambiente de segurança isolado que permite a execução de programas ou códigos potencialmente perigosos sem que eles afetem diretamente o sistema operacional principal ou outros arquivos importantes da máquina.",
+          "gabarito": "C"
+        },
+        {
+          "n": 68,
+          "contexto": "Em relação à análise de código malicioso e às técnicas de sandboxing, julgue os itens a seguir.",
+          "texto": "A análise estática de um vírus se concentra na execução do código malicioso em um ambiente controlado, como uma sandbox, a fim de se observar seu comportamento dinâmico no que concerne, por exemplo, a chamadas de sistema, modificações no registro e comunicações de rede.",
+          "gabarito": "E"
+        },
+        {
+          "n": 69,
+          "contexto": "Considerando os princípios da programação orientada a objetos, bem como os conceitos de linguagens de programação procedurais, julgue os itens subsequentes.",
+          "texto": "Inteiro (int) e caractere (char) são dados do tipo elementar, ou seja, que armazenam valores únicos e indivisíveis, enquanto um registro (struct, em C) é um dado do tipo estruturado, que permite agrupar variáveis de diferentes tipos sob um único nome.",
+          "gabarito": "C"
+        },
+        {
+          "n": 70,
+          "contexto": "Considerando os princípios da programação orientada a objetos, bem como os conceitos de linguagens de programação procedurais, julgue os itens subsequentes.",
+          "texto": "Em linguagens de programação como Java e C#, a herança múltipla de classes é um recurso amplamente suportado e incentivado para maximizar a reutilização de código.",
+          "gabarito": "E"
+        },
+        {
+          "n": 71,
+          "contexto": "Considerando os princípios da programação orientada a objetos, bem como os conceitos de linguagens de programação procedurais, julgue os itens subsequentes.",
+          "texto": "Em linguagens procedurais, um array (vetor) é um tipo de dado estruturado que, tipicamente, permite armazenar uma coleção de elementos de tipos de dados variados, como um inteiro, um texto e um valor booleano, sob um único nome de variável, acessível por meio de um índice.",
+          "gabarito": "E"
+        },
+        {
+          "n": 72,
+          "contexto": "Julgue os próximos itens, a respeito das características e das aplicações básicas das linguagens Java e JavaScript.",
+          "texto": "Devido à compilação do código-fonte em bytecode, que é executado pela máquina virtual Java (JVM), os programas Java podem ser executados em diversos sistemas operacionais, sem a necessidade de recompilação.",
+          "gabarito": "C"
+        },
+        {
+          "n": 73,
+          "contexto": "Julgue os próximos itens, a respeito das características e das aplicações básicas das linguagens Java e JavaScript.",
+          "texto": "A linguagem JavaScript é executada principalmente no lado do servidor (back-end) para construir a lógica de banco de dados e APIs, sendo incapaz de interagir com o navegador web do cliente.",
+          "gabarito": "E"
+        },
+        {
+          "n": 74,
+          "contexto": "Julgue os itens seguintes, em relação às tecnologias e aos conceitos do desenvolvimento web.",
+          "texto": "A principal desvantagem da GraphQL, que é uma linguagem de consulta para APIs, é que ela não suporta consultas complexas que envolvam a combinação de dados de múltiplos recursos em uma única requisição.",
+          "gabarito": "E"
+        },
+        {
+          "n": 75,
+          "contexto": "Julgue os itens seguintes, em relação às tecnologias e aos conceitos do desenvolvimento web.",
+          "texto": "Uma característica fundamental de uma API RESTful é que as requisições entre cliente e servidor devem ser stateless (sem estado), não devendo o servidor armazenar informações sobre o estado do cliente entre as requisições.",
+          "gabarito": "C"
+        },
+        {
+          "n": 76,
+          "contexto": "No que se refere ao SonarQube, às estruturas de dados e à complexidade de algoritmos, julgue os itens subsecutivos.",
+          "texto": "Para gerenciar a ordem de execução de chamadas de função em um programa recursivo, a estrutura de dados mais adequada é a pilha (stack), pois sua característica LIFO (last-in, first-out) espelha o fluxo de execução em que a última função chamada é a primeira a finalizar sua execução e retornar.",
+          "gabarito": "C"
+        },
+        {
+          "n": 77,
+          "contexto": "No que se refere ao SonarQube, às estruturas de dados e à complexidade de algoritmos, julgue os itens subsecutivos.",
+          "texto": "No SonarQube, um QualityGate representa um conjunto de condições que um projeto deve satisfazer a fim de que seu código seja considerado aceitável para prosseguir no pipeline de desenvolvimento ou para ser liberado.",
+          "gabarito": "C"
+        },
+        {
+          "n": 78,
+          "contexto": "No que se refere ao SonarQube, às estruturas de dados e à complexidade de algoritmos, julgue os itens subsecutivos.",
+          "texto": "Para grandes volumes de dados, um algoritmo com complexidade de tempo O(n) (linear) é considerado menos eficiente que um algoritmo com complexidade de tempo O(n log n), uma vez que o crescimento linear é mais acentuado que o crescimento logarítmico.",
+          "gabarito": "E"
+        },
+        {
+          "n": 79,
+          "contexto": "Acerca dos protocolos SSH e HTTPS, julgue os itens a seguir.",
+          "texto": "De acordo com o modelo TCP/IP, o HTTPS opera na camada de transporte.",
+          "gabarito": "E"
+        },
+        {
+          "n": 80,
+          "contexto": "Acerca dos protocolos SSH e HTTPS, julgue os itens a seguir.",
+          "texto": "O SSHv2 não limita o número de sessões de shell em uma única conexão SSH.",
+          "gabarito": "X"
+        },
+        {
+          "n": 81,
+          "contexto": "Certa aplicação web tem uma funcionalidade de busca de usuários por nome, realizada em PHP, conforme os parâmetros a seguir.\n$ username = $ _GET['username'];\n$ query = “SELECT * FROM users WHERE username = '$ username'“;\n$ result = mysqli_query($ connection, $ query);\n\nA partir dessas informações, julgue os itens subsequentes, considerando o que é definido pelo OWASP Top 10 de 2021 no que diz respeito a falhas de aplicação.",
+          "texto": "Na URL a seguir, o uso de -- indica o início de um comentário em SQL, de modo que o restante da consulta é ignorado.\nhttp://prova.com/busca?username=admin'--",
+          "gabarito": "C"
+        },
+        {
+          "n": 82,
+          "contexto": "Certa aplicação web tem uma funcionalidade de busca de usuários por nome, realizada em PHP, conforme os parâmetros a seguir.\n$ username = $ _GET['username'];\n$ query = “SELECT * FROM users WHERE username = '$ username'“;\n$ result = mysqli_query($ connection, $ query);\n\nA partir dessas informações, julgue os itens subsequentes, considerando o que é definido pelo OWASP Top 10 de 2021 no que diz respeito a falhas de aplicação.",
+          "texto": "Considere que um atacante tenha acesso à aplicação em apreço e realize a seguinte chamada.\nhttp://prova.com/busca?username=admin'--\n\nNesse caso, essa chamada equivale à consulta SQL a seguir.\nSELECT * FROM users WHERE username = 'admin'--'",
+          "gabarito": "C"
+        },
+        {
+          "n": 83,
+          "contexto": "A respeito do OAuth 2.0 e do OpenId Connect (OIDC), julgue os itens subsequentes.",
+          "texto": "O OIDC é uma camada de autorização construída sobre o OAuth 2.0 que permite que os clientes usem a identidade do usuário final com base na autorização realizada pelo servidor de autenticação.",
+          "gabarito": "E"
+        },
+        {
+          "n": 84,
+          "contexto": "A respeito do OAuth 2.0 e do OpenId Connect (OIDC), julgue os itens subsequentes.",
+          "texto": "OAuth 2.0 permite que serviços de terceiros acessem os dados de um usuário em determinado serviço, mas essa ação expõe a senha do usuário.",
+          "gabarito": "E"
+        },
+        {
+          "n": 85,
+          "contexto": "Julgue os próximos itens, no que se refere à esteganografia.",
+          "texto": "Na área de informática forense digital, os peritos usam técnicas de esteganografia para realizar a alteração da assinatura digital de arquivos.",
+          "gabarito": "E"
+        },
+        {
+          "n": 86,
+          "contexto": "Julgue os próximos itens, no que se refere à esteganografia.",
+          "texto": "A técnica do LSB (least significant bit) altera o bit menos significativo de pixels em imagens para codificar dados, mantendo a alteração visual imperceptível.",
+          "gabarito": "C"
+        },
+        {
+          "n": 87,
+          "contexto": "Considerando que, em uma rede local interna, um computador use o IP 192.168.1.10 e que a rede local acessa a Internet usando o IP 203.0.113.12 público, julgue os itens subsecutivos.",
+          "texto": "O dispositivo responsável por fazer o NAT importa uma tabela de endereços do servidor DHCP, que, por sua vez, é o responsável por associar endereços internos com conexões externas.",
+          "gabarito": "E"
+        },
+        {
+          "n": 88,
+          "contexto": "Considerando que, em uma rede local interna, um computador use o IP 192.168.1.10 e que a rede local acessa a Internet usando o IP 203.0.113.12 público, julgue os itens subsecutivos.",
+          "texto": "Se o computador em questão enviar uma solicitação para um site na Internet, o dispositivo que faz o NAT na rede local deverá traduzir o endereço privado para o endereço 203.0.113.12 e manter o controle dessa tradução para a solicitação.",
+          "gabarito": "C"
+        },
+        {
+          "n": 89,
+          "contexto": "Em relação ao DNSSEC e às suas chaves, julgue os itens que se seguem.",
+          "texto": "A key signing key é usada para assinar as chaves zone signing keys e não deve ser compartilhada com nenhuma entidade.",
+          "gabarito": "E"
+        },
+        {
+          "n": 90,
+          "contexto": "Em relação ao DNSSEC e às suas chaves, julgue os itens que se seguem.",
+          "texto": "A zone signing key é usada para assinar os registros DNS de uma zona de domínio.",
+          "gabarito": "C"
+        },
+        {
+          "n": 91,
+          "contexto": "Julgue os itens seguintes, relativos ao WPA3.",
+          "texto": "A técnica denominada simultaneous authentication of equals torna o WPA3 resistente a ataques de dicionário e força bruta em tentativas de senha.",
+          "gabarito": "C"
+        },
+        {
+          "n": 92,
+          "contexto": "Julgue os itens seguintes, relativos ao WPA3.",
+          "texto": "A técnica denominada opportunistic wireless encryption, utilizada em WPA3, é destinada para uso em dispositivos que possuem senha compartilhada.",
+          "gabarito": "E"
+        },
+        {
+          "n": 93,
+          "contexto": "Julgue os próximos itens, a respeito do algoritmo Twofish e da técnica MITM (man-in-the-middle).",
+          "texto": "Considerando-se que a figura a seguir descreve um acordo de chave Diffie-Hellman, é correto afirmar que, nesse cenário, o protocolo de acordo de chave é vulnerável ao ataque MITM porque não autentica os participantes, vulnerabilidade que pode ser superada com a utilização de assinaturas digitais e certificados de chave pública.\n[Figura: usuário A — gera X_A < q aleatória; calcula Y_A = a^X_A mod q; calcula K = (Y_B)^X_A mod q. usuário B — gera X_B < q aleatória; calcula Y_B = a^X_B mod q; calcula K = (Y_A)^X_B mod q. Setas: Y_A de A para B e Y_B de B para A.]",
+          "gabarito": "C",
+          "figura": true
+        },
+        {
+          "n": 94,
+          "contexto": "Julgue os próximos itens, a respeito do algoritmo Twofish e da técnica MITM (man-in-the-middle).",
+          "texto": "Twofish é uma cifra simétrica com um tamanho de bloco de 128 bits e uma chave de até 256 bits que, semelhante aos algoritmos AES e DES, depende da estrutura de Feistel — especificamente 16 rodadas na rede Feistel (16-round Feistel network).",
+          "gabarito": "C"
+        },
+        {
+          "n": 95,
+          "contexto": "Julgue os itens subsequentes, relativos ao sistema operacional Windows Server 2022.",
+          "texto": "No Windows Server 2022, quando o DoH (DNS-over-HTTPS) está habilitado, as consultas DNS entre o cliente DNS do Windows Server e o servidor DNS passam por uma conexão HTTPS segura, de modo que a consulta fica protegida contra interceptação por terceiros não confiáveis.",
+          "gabarito": "C"
+        },
+        {
+          "n": 96,
+          "contexto": "Julgue os itens subsequentes, relativos ao sistema operacional Windows Server 2022.",
+          "texto": "No Windows Server 2022, o servidor secured-core é projetado para fornecer maior segurança por meio de três pilares: raiz de confiança apoiada por hardware; defesa contra ataques de nível de firmware; e proteção do sistema operacional contra a execução de código não verificado.",
+          "gabarito": "C"
+        },
+        {
+          "n": 97,
+          "contexto": "No que diz respeito ao sistema operacional Linux, julgue os seguintes itens.",
+          "texto": "No Linux, os arquivos de log do sistema contêm informações sobre as atividades do sistema operacional (SO); como exemplo, o arquivo /var/log/dmesg contém mensagens internas do SO, inclusive notificações de serviços do sistema e erros de aplicativos.",
+          "gabarito": "E"
+        },
+        {
+          "n": 98,
+          "contexto": "No que diz respeito ao sistema operacional Linux, julgue os seguintes itens.",
+          "texto": "Considere que a sequência de comandos a seguir tenha sido executada no Linux por certo usuário com permissão de root no arquivo em comento.\ntouch testepf\nchmod 664 testepf\nchmod o+x testepf\n\nNesse caso, é correto afirmar que o arquivo testepf terá as permissões -rwx-rw-r-- se o comando ls -la testepf for executado.",
+          "gabarito": "E"
+        },
+        {
+          "n": 99,
+          "contexto": "No que diz respeito ao sistema operacional Linux, julgue os seguintes itens.",
+          "texto": "No Linux, systemd é um sistema de registro centralizado que coleta e armazena dados de log de várias fontes, incluindo serviços do sistema, eventos do kernel e aplicativos do usuário, e cujo conteúdo pode ser consultado com o uso do comando journalctl.",
+          "gabarito": "C"
+        },
+        {
+          "n": 100,
+          "contexto": "A respeito dos sistemas operacionais Android e iOS, julgue os itens que se seguem.",
+          "texto": "No Android, a UID (user identifier) é utilizada para configurar um sandbox de aplicativo, no entanto, por questão de segurança, o sandbox não se estende ao código nativo e aos apps e bibliotecas do Android, os quais são executados em área de memória protegida, com acesso somente pelo kernel.",
+          "gabarito": "E"
+        },
+        {
+          "n": 101,
+          "contexto": "A respeito dos sistemas operacionais Android e iOS, julgue os itens que se seguem.",
+          "texto": "No iOS, a aleatorização de espaço de endereço ajuda a proteger o sistema contra a exploração de erros de corrupção da memória, sendo usada pelos apps integrados para aleatorizar as regiões da memória na inicialização.",
+          "gabarito": "C"
+        },
+        {
+          "n": 102,
+          "contexto": "Com base nas legislações aplicáveis à governança de TI, julgue os itens seguintes.",
+          "texto": "Considere que o comando da Polícia Federal tenha solicitado ao Ministério da Justiça e Segurança Pública (MJSP) a aquisição urgente de um sistema avançado para quebrar senhas e descriptografia de dispositivos eletrônicos para comunicação em operações estratégicas e fronteiriças do Brasil. Considere, ainda, que a aquisição se ampara em uma ameaça iminente de ciberataques identificada pela PF que poderia comprometer a segurança nacional, de acordo como o estabelecido pelo Ministro de Estado da Defesa. Nessa situação hipotética, conforme a Lei n.º 14.133/2021, a PF poderia realizar a aquisição em apreço por meio de contratação direta por inexigibilidade de licitação.",
+          "gabarito": "E"
+        },
+        {
+          "n": 103,
+          "contexto": "Com base nas legislações aplicáveis à governança de TI, julgue os itens seguintes.",
+          "texto": "De acordo com o Marco Civil da Internet, o provedor de aplicações de Internet somente poderá ser responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros se, após ordem judicial ou notificação extrajudicial, não tomar as providências, no prazo assinalado, para tornar indisponível o conteúdo apontado como infringente.",
+          "gabarito": "E"
+        },
+        {
+          "n": 104,
+          "contexto": "Julgue os itens a seguir, relativos à inteligência artificial (IA).",
+          "texto": "Deepfakes são vídeos gerados por IA para produzir conteúdo altamente realista e podem ser criados por meio de rede adversária generativa (GAN), a qual corresponde a uma arquitetura de aprendizado profundo que treina duas redes neurais para competirem entre si.",
+          "gabarito": "C"
+        },
+        {
+          "n": 105,
+          "contexto": "Julgue os itens a seguir, relativos à inteligência artificial (IA).",
+          "texto": "LLM (Large Language Models) são modelos de aprendizado profundo pré-treinados em grandes quantidades de dados que podem ser utilizados para gerar texto e outros conteúdos, além de executar outras tarefas de processamento de linguagem natural.",
+          "gabarito": "C"
+        },
+        {
+          "n": 106,
+          "contexto": "Julgue os itens a seguir, considerando que uma equipe forense tenha sido acionada para investigar possíveis crimes cibernéticos relacionados a um incidente de segurança que comprometeu o servidor de arquivos de uma instituição.",
+          "texto": "A criptografia ponta a ponta inviabiliza completamente a extração de qualquer vestígio útil em uma análise forense.",
+          "gabarito": "E"
+        },
+        {
+          "n": 107,
+          "contexto": "Julgue os itens a seguir, considerando que uma equipe forense tenha sido acionada para investigar possíveis crimes cibernéticos relacionados a um incidente de segurança que comprometeu o servidor de arquivos de uma instituição.",
+          "texto": "A coleta de vestígios digitais deve ser precedida pela identificação e pelo isolamento do ambiente comprometido, como forma de preservar a integridade da evidência.",
+          "gabarito": "C"
+        },
+        {
+          "n": 108,
+          "contexto": "Julgue os itens a seguir, considerando que uma equipe forense tenha sido acionada para investigar possíveis crimes cibernéticos relacionados a um incidente de segurança que comprometeu o servidor de arquivos de uma instituição.",
+          "texto": "A mera visualização de arquivos realizada por perito diretamente no material suspeito e antes de uma cópia pericial não interfere na cadeia de custódia da evidência.",
+          "gabarito": "E"
+        },
+        {
+          "n": 109,
+          "contexto": "Julgue os itens a seguir, considerando que uma equipe forense tenha sido acionada para investigar possíveis crimes cibernéticos relacionados a um incidente de segurança que comprometeu o servidor de arquivos de uma instituição.",
+          "texto": "Na análise do incidente, o perito deve buscar vestígios nos metadados de arquivos em diferentes formatos, tais como PDF e JPG, além de logs do sistema e artefatos armazenados em memória.",
+          "gabarito": "C"
+        },
+        {
+          "n": 110,
+          "contexto": "Supondo que dados sigilosos de clientes de uma empresa tenham vazado por meio de uma aplicação hospedada em nuvem, julgue os itens que se seguem.",
+          "texto": "Se documentos tiverem sido impressos em uma impressora da rede, será possível resgatar informações como usuário que solicitou a impressão, data da impressão, nome do arquivo impresso e quantidade de folhas impressas.",
+          "gabarito": "C"
+        },
+        {
+          "n": 111,
+          "contexto": "Supondo que dados sigilosos de clientes de uma empresa tenham vazado por meio de uma aplicação hospedada em nuvem, julgue os itens que se seguem.",
+          "texto": "Arquivos de configuração são irrelevantes para a análise de incidentes em nuvem.",
+          "gabarito": "E"
+        },
+        {
+          "n": 112,
+          "contexto": "Supondo que dados sigilosos de clientes de uma empresa tenham vazado por meio de uma aplicação hospedada em nuvem, julgue os itens que se seguem.",
+          "texto": "A coleta de vestígios em ambiente de nuvem requer atenção especial à legislação vigente e aos acordos com os provedores.",
+          "gabarito": "C"
+        },
+        {
+          "n": 113,
+          "contexto": "Supondo que dados sigilosos de clientes de uma empresa tenham vazado por meio de uma aplicação hospedada em nuvem, julgue os itens que se seguem.",
+          "texto": "Em ambientes de nuvem, a coleta de evidências pode ser feita diretamente nos arquivos hospedados, mesmo sem autorização judicial.",
+          "gabarito": "E"
+        },
+        {
+          "n": 114,
+          "contexto": "Julgue os próximos itens, considerando que, em uma operação contra crimes financeiros, haja suspeita de que um aparelho celular apreendido contenha provas relevantes.",
+          "texto": "A análise de arquivos temporários, de caches e de histórico de navegação pode revelar informações importantes, mesmo após a exclusão intencional do conteúdo feita pelo usuário.",
+          "gabarito": "C"
+        },
+        {
+          "n": 115,
+          "contexto": "Julgue os próximos itens, considerando que, em uma operação contra crimes financeiros, haja suspeita de que um aparelho celular apreendido contenha provas relevantes.",
+          "texto": "Metadados EXIF são encontrados em arquivos separados do arquivo original analisado.",
+          "gabarito": "E"
+        },
+        {
+          "n": 116,
+          "contexto": "Julgue os próximos itens, considerando que, em uma operação contra crimes financeiros, haja suspeita de que um aparelho celular apreendido contenha provas relevantes.",
+          "texto": "A correta identificação da versão do sistema operacional é fundamental para a escolha das ferramentas e técnicas de extração forense aplicáveis ao dispositivo.",
+          "gabarito": "C"
+        },
+        {
+          "n": 117,
+          "contexto": "Considerando que um suspeito de ataques de ransomware utilize máquinas virtuais para encobrir sua identidade durante esses ataques, julgue os itens subsequentes.",
+          "texto": "A identificação de vestígios cibernéticos pode envolver a análise de arquivos temporários, tarefas agendadas e entradas de registro do sistema operacional analisado.",
+          "gabarito": "C"
+        },
+        {
+          "n": 118,
+          "contexto": "Considerando que um suspeito de ataques de ransomware utilize máquinas virtuais para encobrir sua identidade durante esses ataques, julgue os itens subsequentes.",
+          "texto": "A aplicação do princípio da proporcionalidade justifica a omissão de etapas do processo pericial para acelerar a obtenção da prova.",
+          "gabarito": "E"
+        },
+        {
+          "n": 119,
+          "contexto": "Considerando que um suspeito de ataques de ransomware utilize máquinas virtuais para encobrir sua identidade durante esses ataques, julgue os itens subsequentes.",
+          "texto": "A duplicação forense de um disco virtual pode ser feita sem necessidade de validação por hash, uma vez que a imagem original está preservada.",
+          "gabarito": "E"
+        },
+        {
+          "n": 120,
+          "contexto": "Considerando que um suspeito de ataques de ransomware utilize máquinas virtuais para encobrir sua identidade durante esses ataques, julgue os itens subsequentes.",
+          "texto": "A análise forense em ambientes virtualizados deve considerar logs de hypervisor, snapshots e arquivos do tipo .vmdk.",
+          "gabarito": "C"
+        }
+      ]
+    }
+  ]
+}

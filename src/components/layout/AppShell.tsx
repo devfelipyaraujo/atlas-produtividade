@@ -9,6 +9,7 @@ import {
   BookOpen,
   Repeat,
   GraduationCap,
+  ClipboardList,
   Timer,
   Target,
   BarChart3,
@@ -103,6 +104,13 @@ export const NAV_ITEMS: NavItem[] = [
     label: 'Questões ANPD',
     shortLabel: 'ANPD',
     icon: <GraduationCap className="h-4 w-4" />,
+    section: 'studies',
+  },
+  {
+    to: '/simulados',
+    label: 'Simulados',
+    shortLabel: 'Simulados',
+    icon: <ClipboardList className="h-4 w-4" />,
     section: 'studies',
   },
   {
