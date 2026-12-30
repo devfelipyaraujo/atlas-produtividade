@@ -10,6 +10,7 @@ import {
   Repeat,
   GraduationCap,
   ClipboardList,
+  NotebookText,
   Timer,
   Target,
   BarChart3,
@@ -111,6 +112,13 @@ export const NAV_ITEMS: NavItem[] = [
     label: 'Simulados',
     shortLabel: 'Simulados',
     icon: <ClipboardList className="h-4 w-4" />,
+    section: 'studies',
+  },
+  {
+    to: '/resumos',
+    label: 'Resumos',
+    shortLabel: 'Resumos',
+    icon: <NotebookText className="h-4 w-4" />,
     section: 'studies',
   },
   {

@@ -37,6 +37,9 @@ const AnpdPage = lazy(() =>
 const SimuladosPage = lazy(() =>
   import('@/features/simulados/SimuladosPage').then((m) => ({ default: m.SimuladosPage })),
 );
+const ResumosPage = lazy(() =>
+  import('@/features/resumos/ResumosPage').then((m) => ({ default: m.ResumosPage })),
+);
 const GoalsPage = lazy(() =>
   import('@/features/goals/GoalsPage').then((m) => ({ default: m.GoalsPage })),
 );
@@ -155,6 +158,7 @@ function AuthenticatedApp() {
           <Route path="/cronometro" element={<TimerPage />} />
           <Route path="/anpd" element={<AnpdPage />} />
           <Route path="/simulados" element={<SimuladosPage />} />
+          <Route path="/resumos" element={<ResumosPage />} />
           <Route path="/metas" element={<GoalsPage />} />
           <Route path="/relatorios" element={<ReportsPage />} />
           <Route path="/historico" element={<HistoryPage />} />

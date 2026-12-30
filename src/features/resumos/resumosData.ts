@@ -1,0 +1,191 @@
+import { useEffect, useState } from 'react';
+
+// ============================================================================
+// Resumos — cadernos de estudo por matéria (public/resumos/indice.json +
+// public/resumos/<materia>.json, carregados sob demanda), transcritos da
+// pasta RESUMOS do Felipy. Cada resumo traz o texto, as questões Certo/Errado
+// do simulado do bloco (com gabarito comentado) e a revisão ativa.
+// Progresso em localStorage versionado; sem novas tabelas no Supabase.
+// Regra da casa: "Em branco" NÃO revela gabarito nem comentário.
+// ============================================================================
+
+export interface ResumoQuestao {
+  n: number;
+  tipo: 'CE' | 'ME';
+  texto: string;
+  alternativas: string[];
+  /** 'C'/'E' no Certo/Errado; letra da alternativa na múltipla escolha. */
+  gabarito: string;
+  comentario: string;
+}
+
+export interface ResumoRevisao {
+  n: number;
+  texto: string;
+  resposta: string;
+}
+
+export interface Resumo {
+  id: string;
+  titulo: string;
+  arquivo: string;
+  md: string;
+  questoes: ResumoQuestao[];
+  revisao: ResumoRevisao[];
+}
+
+export interface ResumoIndiceItem {
+  id: string;
+  titulo: string;
+  questoes: number;
+  revisao: number;
+}
+
+export interface ResumosMateria {
+  slug: string;
+  nome: string;
+  nomePasta: string;
+  totalResumos: number;
+  totalQuestoes: number;
+  totalRevisao: number;
+  resumos: ResumoIndiceItem[];
+}
+
+export interface ResumosIndice {
+  materias: ResumosMateria[];
+  totalResumos: number;
+  totalQuestoes: number;
+  totalRevisao: number;
+}
+
+export interface ResumosMateriaDados {
+  slug: string;
+  resumos: Resumo[];
+}
+
+const cache = new Map<string, Promise<unknown>>();
+
+function loadJson<T>(path: string): Promise<T> {
+  let promise = cache.get(path) as Promise<T> | undefined;
+  if (!promise) {
+    promise = fetch(`${import.meta.env.BASE_URL}resumos/${path}`).then((res) => {
+      if (!res.ok) throw new Error(`Falha ao carregar resumos (${res.status})`);
+      return res.json() as Promise<T>;
+    });
+    promise.catch(() => cache.delete(path));
+    cache.set(path, promise);
+  }
+  return promise;
+}
+
+export const loadResumosIndice = () => loadJson<ResumosIndice>('indice.json');
+export const loadResumosMateria = (slug: string) =>
+  loadJson<ResumosMateriaDados>(`${slug}.json`);
+
+// ---------------------------------------------------------------------------
+// Progresso: respostas por resumo (chave "<materiaSlug>/<resumoId>")
+// ---------------------------------------------------------------------------
+
+/** 'C'/'E' (Certo/Errado), letra A–E (múltipla escolha) ou 'B' = em branco no CE; na ME, em branco é '—'. */
+export type RespostaResumo = string;
+
+export interface ResumosProgresso {
+  respostas: Record<string, Record<number, RespostaResumo>>;
+}
+
+const PROGRESS_KEY = 'atlas-resumos-progress-v1';
+
+function loadProgresso(): ResumosProgresso {
+  try {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw) as ResumosProgresso;
+      if (parsed && typeof parsed.respostas === 'object') return parsed;
+    }
+  } catch {
+    // progresso corrompido: recomeça vazio
+  }
+  return { respostas: {} };
+}
+
+export function useResumosProgresso() {
+  const [progresso, setProgresso] = useState<ResumosProgresso>(loadProgresso);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(progresso));
+    } catch {
+      // sem espaço: mantém só em memória
+    }
+  }, [progresso]);
+
+  const responder = (chave: string, n: number, resposta: RespostaResumo) =>
+    setProgresso((prev) => ({
+      respostas: {
+        ...prev.respostas,
+        [chave]: { ...prev.respostas[chave], [n]: resposta },
+      },
+    }));
+
+  /** Limpa só erradas/em branco do resumo, preservando os acertos. */
+  const limparErradasEmBranco = (chave: string, questoes: ResumoQuestao[]) =>
+    setProgresso((prev) => {
+      const atual = prev.respostas[chave] ?? {};
+      const gabarito = new Map(questoes.map((q) => [q.n, q.gabarito]));
+      const mantidas: Record<number, RespostaResumo> = {};
+      for (const [n, r] of Object.entries(atual)) {
+        if (r !== 'B' && r !== '—' && gabarito.get(Number(n)) === r) mantidas[Number(n)] = r;
+      }
+      return { respostas: { ...prev.respostas, [chave]: mantidas } };
+    });
+
+  return { progresso, responder, limparErradasEmBranco };
+}
+
+// ---------------------------------------------------------------------------
+// Lógica pura (testável)
+// ---------------------------------------------------------------------------
+
+export interface ResumoStats {
+  respondidas: number;
+  acertos: number;
+  erros: number;
+  emBranco: number;
+  liquida: number;
+}
+
+export function statsQuestoes(
+  questoes: ResumoQuestao[],
+  respostas: Record<number, RespostaResumo> | undefined,
+): ResumoStats {
+  let acertos = 0;
+  let erros = 0;
+  let emBranco = 0;
+  for (const q of questoes) {
+    const r = respostas?.[q.n];
+    if (r === 'B' || r === '—') emBranco += 1;
+    else if (r === q.gabarito) acertos += 1;
+    else if (r) erros += 1;
+  }
+  return {
+    respondidas: acertos + erros + emBranco,
+    acertos,
+    erros,
+    emBranco,
+    liquida: acertos - erros,
+  };
+}
+
+/** Gabarito/comentário só aparecem após responder Certo ou Errado. */
+export const EM_BRANCO = '—';
+
+export function mostrarGabarito(resposta: RespostaResumo | undefined): boolean {
+  return resposta !== undefined && resposta !== 'B' && resposta !== EM_BRANCO;
+}
+
+export function ehErradaOuEmBranco(
+  questao: ResumoQuestao,
+  resposta: RespostaResumo | undefined,
+): boolean {
+  return resposta === 'B' || resposta === '—' || (resposta !== undefined && resposta !== questao.gabarito);
+}
