@@ -665,5 +665,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Uma rede pessoal (PAN), como a ligação Bluetooth entre um fone de ouvido e um telefone celular, tem alcance tipicamente de poucos metros, ao passo que uma LAN interliga equipamentos em uma área restrita, como um prédio ou um campus; a classificação por abrangência geográfica não se confunde com a velocidade da rede.",
+      "resposta": "C",
+      "comentario": "PAN = poucos metros; LAN = área restrita (prédio/campus); MAN = cidade; WAN = grandes distâncias. Abrangência ≠ taxa de transmissão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Em uma topologia em estrela, a falha de um nó periférico — por exemplo, o desligamento de uma estação de trabalho — interrompe a comunicação entre todos os demais nós da rede.",
+      "resposta": "E",
+      "comentario": "Na estrela, a falha de um nó periférico isola apenas esse nó. O ponto único de falha é o elemento central (switch/hub).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Em uma topologia em malha (mesh), a existência de caminhos redundantes entre os nós aumenta a tolerância a falhas, ao custo de maior complexidade e, nas malhas cabeadas completas, de grande quantidade de enlaces.",
+      "resposta": "C",
+      "comentario": "Redundância de caminhos = resiliência. Malha completa de n nós exige n(n−1)/2 enlaces: caro e complexo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Na topologia em barramento, todos os nós compartilham um único meio de transmissão, razão pela qual a falha de qualquer estação necessariamente impede a comunicação entre as demais.",
+      "resposta": "E",
+      "comentario": "O meio é compartilhado (daí colisões e necessidade de terminação), mas a falha de uma estação não derruba o barramento; o problema crítico é a ruptura do cabo principal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Na comutação de pacotes, os enlaces são compartilhados estatisticamente entre fluxos distintos e não há reserva prévia de recursos fim a fim, o que pode gerar atrasos variáveis; na comutação de circuitos, ao contrário, há alocação dedicada durante a sessão.",
+      "resposta": "C",
+      "comentario": "Pacotes: multiplexação estatística, sem reserva, jitter possível. Circuitos: recurso dedicado, atraso mais previsível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Tipos, tecnologias e topologias de redes",
+      "tipo": "certo_errado",
+      "texto": "Um enlace half-duplex permite transmissão e recepção simultâneas nos dois sentidos, enquanto um enlace full-duplex alterna os sentidos, transmitindo ou recebendo a cada instante.",
+      "resposta": "E",
+      "comentario": "Trocado: half-duplex alterna os sentidos; full-duplex transmite e recebe ao mesmo tempo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Considere um switch de camada 2 que receba um quadro cujo endereço MAC de destino ainda não conste de sua tabela de comutação. Nessa situação, o switch encaminha o quadro por todas as portas, exceto a de origem (flooding), e aprende o MAC de origem associando-o à porta de entrada.",
+      "resposta": "C",
+      "comentario": "Aprendizado pelo MAC de origem; destino desconhecido ou broadcast → flooding. É assim que a tabela CAM é construída.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Um hub segmenta a rede em domínios de colisão distintos por porta, de modo que duas estações ligadas a portas diferentes do mesmo hub podem transmitir simultaneamente sem risco de colisão.",
+      "resposta": "E",
+      "comentario": "O hub é repetidor multiporta (camada 1): todas as portas formam um único domínio de colisão. Quem separa domínios de colisão por porta é o switch.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Um roteador separa domínios de broadcast e encaminha pacotes com base no endereço IP de destino, podendo atuar como gateway padrão das estações de uma rede local.",
+      "resposta": "C",
+      "comentario": "Roteador = camada 3: não propaga broadcast de enlace, decide pela tabela de rotas e é o default gateway típico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Um repetidor opera na camada de enlace, interpretando os endereços MAC dos quadros para decidir se deve ou não retransmiti-los ao outro segmento.",
+      "resposta": "E",
+      "comentario": "Repetidor é camada 1: apenas regenera o sinal, sem interpretar MAC. Filtrar por MAC é função de bridge/switch.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Um gateway de aplicação pode operar nas camadas superiores convertendo protocolos de arquiteturas distintas, ao passo que um modem realiza a modulação/demodulação do sinal para adequá-lo ao meio de transmissão.",
+      "resposta": "C",
+      "comentario": "Gateway (no sentido estrito) converte protocolos, inclusive de aplicação; modem adapta o sinal ao meio (ex.: DSL, cabo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Elementos de interconexão e equipamentos de rede",
+      "tipo": "certo_errado",
+      "texto": "Um switch de camada 3, por comutar quadros com base em endereços MAC, é incapaz de rotear tráfego entre VLANs distintas, função exclusiva de roteadores dedicados.",
+      "resposta": "E",
+      "comentario": "Switch L3 roteia entre VLANs (interfaces SVI) em hardware; dispensa roteador externo para o roteamento inter-VLAN.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "No modelo OSI, a camada física trata da transmissão de bits pelo meio, a camada de enlace organiza os dados em quadros e a camada de rede encaminha pacotes entre redes distintas.",
+      "resposta": "C",
+      "comentario": "PDUs: bit (física), quadro (enlace), pacote (rede), segmento/datagrama (transporte).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "No modelo OSI, cabe à camada de apresentação estabelecer, gerenciar e encerrar sessões de diálogo entre aplicações, enquanto a camada de sessão cuida da sintaxe dos dados, como criptografia e compressão.",
+      "resposta": "E",
+      "comentario": "Trocado: sessão = diálogo/sincronização; apresentação = sintaxe, codificação, compressão e criptografia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "Na arquitetura TCP/IP, a camada de aplicação reúne funções que, no modelo OSI, são atribuídas às camadas de sessão, de apresentação e de aplicação.",
+      "resposta": "C",
+      "comentario": "TCP/IP tem 4 camadas (ou 5, desdobrando acesso à rede): aplicação, transporte, internet e acesso à rede.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "No encapsulamento, à medida que os dados descem da camada de aplicação em direção à camada física, os cabeçalhos de cada camada são removidos, sendo recolocados no destino.",
+      "resposta": "E",
+      "comentario": "Ao descer, cada camada ADICIONA seu cabeçalho (e, no enlace, também o trailer/FCS); a remoção ocorre na subida, no receptor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "Um segmento TCP encapsulado em um pacote IP, por sua vez encapsulado em um quadro Ethernet, ilustra a relação entre as PDUs das camadas de transporte, de rede e de enlace, respectivamente.",
+      "resposta": "C",
+      "comentario": "Segmento (transporte) ⊂ pacote (rede) ⊂ quadro (enlace).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "A arquitetura TCP/IP foi desenvolvida posteriormente ao modelo OSI, como implementação prática e simplificada das sete camadas definidas pela ISO.",
+      "resposta": "E",
+      "comentario": "Cronologia invertida: o TCP/IP nasceu nos anos 1970 (ARPANET) e antecede a padronização do OSI (1984); o OSI é modelo de referência, não implementação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "A multiplexação na camada de transporte, por meio dos números de porta, permite que múltiplos processos de aplicação em um mesmo hospedeiro compartilhem a infraestrutura de rede, sendo demultiplexados no destino.",
+      "resposta": "C",
+      "comentario": "Portas identificam o processo/aplicação; o par IP:porta (socket) identifica o extremo da comunicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Arquiteturas e modelos de referência (OSI e TCP/IP)",
+      "tipo": "certo_errado",
+      "texto": "A camada de rede do TCP/IP, por meio do protocolo IP, garante a entrega confiável e ordenada dos pacotes, retransmitindo os que se perderem no caminho.",
+      "resposta": "E",
+      "comentario": "O IP é best-effort: sem garantia, sem ordem, sem retransmissão. Confiabilidade é do TCP (transporte) ou da aplicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "O padrão IEEE 802.3 (Ethernet) utiliza endereços MAC de 48 bits e, em operação half-duplex, emprega o método de acesso CSMA/CD para tratar colisões no meio compartilhado.",
+      "resposta": "C",
+      "comentario": "802.3 = Ethernet; MAC de 48 bits (24 OUI + 24 do dispositivo); CSMA/CD só faz sentido em half-duplex.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "Em enlaces Ethernet full-duplex comutados, o CSMA/CD continua obrigatório, pois colisões permanecem um evento normal da operação, apenas detectadas mais rapidamente.",
+      "resposta": "E",
+      "comentario": "Em full-duplex não há meio compartilhado nem colisão: o CSMA/CD é desativado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "Em uma rede com VLANs conforme o IEEE 802.1Q, o quadro transportado em um enlace tronco (trunk) recebe uma tag de 4 bytes cujo campo identificador de VLAN (VID) possui 12 bits, e o protocolo STP atua para evitar loops de camada 2.",
+      "resposta": "C",
+      "comentario": "Tag 802.1Q: 4 bytes, VID de 12 bits (até 4.094 VLANs utilizáveis). STP (802.1D) bloqueia portas redundantes contra loops/broadcast storm.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "O RSTP (IEEE 802.1w) foi concebido para convergir mais lentamente que o STP clássico, priorizando a estabilidade da árvore de spanning tree em detrimento da velocidade de recuperação.",
+      "resposta": "E",
+      "comentario": "O RSTP converge muito mais rápido (segundos ou menos) que o STP clássico (30–50 s).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "Na Ethernet padrão, o MTU de 1.500 bytes refere-se à carga útil máxima do quadro, e o tamanho mínimo do quadro é de 64 bytes, valor relacionado à detecção de colisões em redes half-duplex.",
+      "resposta": "C",
+      "comentario": "MTU 1.500 bytes de payload; quadro mínimo de 64 bytes (512 tempos de bit) para o CSMA/CD detectar a colisão a tempo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "A tecnologia ATM transporta a informação em células de tamanho fixo de 64 bytes, compostas por 59 bytes de carga útil e 5 bytes de cabeçalho.",
+      "resposta": "E",
+      "comentario": "Célula ATM: 53 bytes no total — 48 de payload + 5 de cabeçalho. O 'imposto de célula' é pegadinha clássica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "Em redes de acesso, a tecnologia ADSL é assimétrica, com taxa de download tipicamente maior que a de upload, enquanto arquiteturas FTTH com GPON levam a fibra óptica até a residência do assinante.",
+      "resposta": "C",
+      "comentario": "ADSL: assimétrico sobre par de cobre. GPON/FTTH: fibra até o usuário, com divisores ópticos passivos (splitter).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "O protocolo PPP, usado em enlaces ponto a ponto, não suporta mecanismos de autenticação, razão pela qual conexões seriais que exigem identificação do usuário devem recorrer ao Frame Relay.",
+      "resposta": "E",
+      "comentario": "O PPP suporta autenticação PAP e CHAP (este, com desafio-resposta). Frame Relay é tecnologia de comutação de quadros por circuitos virtuais (DLCI).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Ethernet, comutação e tecnologias de acesso",
+      "tipo": "certo_errado",
+      "texto": "Na comutação store-and-forward, o switch recebe o quadro inteiro e pode verificar o FCS antes de encaminhá-lo; na comutação cut-through, o encaminhamento começa após a leitura do endereço de destino, com menor latência, mas sem a verificação completa de erros.",
+      "resposta": "C",
+      "comentario": "Store-and-forward: íntegro, mais lento. Cut-through: rápido, pode propagar quadros corrompidos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "Em redes IEEE 802.11, o método de acesso CSMA/CA busca evitar colisões, e o mecanismo RTS/CTS pode ser empregado para mitigar o problema do terminal oculto.",
+      "resposta": "C",
+      "comentario": "Sem fio não detecta colisão como no cabo: usa CSMA/CA + ACK. RTS/CTS reserva o meio e ajuda contra terminal oculto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "O padrão IEEE 802.11n opera exclusivamente na faixa de 5 GHz, característica que o distingue do IEEE 802.11ac, que opera em 2,4 GHz e 5 GHz.",
+      "resposta": "E",
+      "comentario": "Trocado: 802.11n é dual-band (2,4/5 GHz); 802.11ac é só 5 GHz; 802.11ax (Wi-Fi 6) volta a ser dual-band (e 6 GHz no 6E).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "O WPA2 utiliza AES com CCMP para a confidencialidade dos dados, enquanto o WEP, baseado em RC4 com vetores de inicialização curtos, é considerado inseguro; o WPA3 introduziu o SAE para a autenticação por senha.",
+      "resposta": "C",
+      "comentario": "WEP/RC4 quebrado; WPA2/AES-CCMP; WPA3/SAE (resistente a ataques de dicionário offline).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "Ocultar o SSID da rede sem fio e filtrar endereços MAC no ponto de acesso são controles fortes de segurança, suficientes para impedir o acesso de um atacante determinado.",
+      "resposta": "E",
+      "comentario": "SSID oculto aparece em quadros de associação e MAC pode ser forjado (spoofing): são medidas fracas, não substituem WPA2/WPA3 e 802.1X.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "Na autenticação IEEE 802.1X, o suplicante (cliente) autentica-se por meio do autenticador (por exemplo, o ponto de acesso ou switch), que consulta um servidor de autenticação, tipicamente RADIUS, usando o protocolo EAP.",
+      "resposta": "C",
+      "comentario": "802.1X: supplicant ↔ authenticator ↔ authentication server (RADIUS), com EAP. Base do WPA2/WPA3-Enterprise.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "O Bluetooth, padronizado como IEEE 802.15.1, é uma tecnologia de rede metropolitana sem fio (WMAN) com alcance típico de dezenas de quilômetros, função semelhante à do WiMAX (802.16).",
+      "resposta": "E",
+      "comentario": "Bluetooth é WPAN (802.15.1), alcance de metros. WMAN é o WiMAX (802.16); Zigbee é 802.15.4.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "Na faixa de 2,4 GHz, os canais 1, 6 e 11 são usualmente empregados no planejamento de redes 802.11 por não se sobreporem entre si, reduzindo a interferência cocanal entre pontos de acesso vizinhos.",
+      "resposta": "C",
+      "comentario": "Canais de 2,4 GHz se sobrepõem; 1/6/11 são os não sobrepostos clássicos (largura de 20 MHz).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Redes sem fio (802.11, 802.1X e outros padrões)",
+      "tipo": "certo_errado",
+      "texto": "O IEEE 802.11ac (Wi-Fi 5) introduziu o OFDMA como mecanismo de acesso multiusuário, recurso posteriormente removido no IEEE 802.11ax (Wi-Fi 6).",
+      "resposta": "E",
+      "comentario": "OFDMA é novidade do 802.11ax (Wi-Fi 6), junto com MU-MIMO uplink/downlink e BSS Coloring. O ac trouxe MU-MIMO apenas downlink.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "O endereço IPv4 possui 32 bits, o cabeçalho IPv4 tem tamanho mínimo de 20 bytes e o campo TTL é decrementado a cada roteador, descartando-se o pacote quando ele chega a zero, o que evita que pacotes circulem indefinidamente em loops de roteamento.",
+      "resposta": "C",
+      "comentario": "IPv4: 32 bits; cabeçalho de 20–60 bytes; TTL decrementado por salto (no IPv6, chama-se Hop Limit).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "Com o CIDR, o tamanho do prefixo de rede pode assumir apenas os valores correspondentes às antigas classes A, B e C, ou seja, /8, /16 ou /24.",
+      "resposta": "E",
+      "comentario": "O CIDR justamente aboliu as classes: o prefixo pode ter qualquer comprimento (ex.: /26, /27), permitindo agregação e uso eficiente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "Uma rede 192.168.10.0/26 comporta 62 endereços de host utilizáveis por sub-rede, e a primeira sub-rede tem endereço de broadcast 192.168.10.63.",
+      "resposta": "C",
+      "comentario": "/26 deixa 6 bits de host: 2⁶−2 = 62 hosts. Sub-redes de 64 em 64: .0 (broadcast .63), .64, .128, .192.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "Ao dividir a rede 10.0.0.0/24 em sub-redes /27, obtêm-se 8 sub-redes, cada uma com 62 endereços de host utilizáveis.",
+      "resposta": "E",
+      "comentario": "São 8 sub-redes (3 bits emprestados), mas /27 deixa 5 bits de host: 2⁵−2 = 30 hosts por sub-rede, não 62.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "Um hospedeiro com endereço 172.16.5.130/25 pertence à sub-rede 172.16.5.128, cujo endereço de broadcast é 172.16.5.255 e cujos hosts utilizáveis vão de 172.16.5.129 a 172.16.5.254.",
+      "resposta": "C",
+      "comentario": "/25 divide o último octeto em .0–.127 e .128–.255. O .130 está na segunda metade: rede .128, broadcast .255.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "O endereço 192.168.1.64/26 pode ser atribuído normalmente a uma estação de trabalho, pois está dentro da faixa de endereços privados definida pela RFC 1918.",
+      "resposta": "E",
+      "comentario": "192.168.1.64/26 é o endereço de rede da segunda sub-rede /26; não é atribuível a host. Ser privado não o torna utilizável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "A máscara de sub-rede 255.255.255.240 corresponde ao prefixo /28 e permite 14 endereços de host utilizáveis por sub-rede.",
+      "resposta": "C",
+      "comentario": "240 = 11110000: 4 bits de rede no último octeto → /28; restam 4 bits de host: 2⁴−2 = 14.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "O endereço 172.32.0.1 pertence à faixa de endereços privados 172.16.0.0/12 e, portanto, não deve ser roteado na Internet pública.",
+      "resposta": "E",
+      "comentario": "A faixa privada é 172.16.0.0–172.31.255.255. O 172.32.x.x já é endereço público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "No IPv4, um roteador pode fragmentar um pacote maior que o MTU do enlace de saída, desde que o bit DF não esteja ativo, cabendo a remontagem exclusivamente ao hospedeiro de destino.",
+      "resposta": "C",
+      "comentario": "Fragmentação IPv4 pode ocorrer em roteadores (DF=0); remontagem só no destino. Com DF=1, descarta e sinaliza via ICMP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "IPv4, endereçamento e sub-redes",
+      "tipo": "certo_errado",
+      "texto": "O campo checksum do cabeçalho IPv4 protege tanto o cabeçalho quanto os dados transportados, dispensando verificações de integridade nas camadas superiores.",
+      "resposta": "E",
+      "comentario": "O checksum do IPv4 cobre apenas o cabeçalho (recalculado a cada salto, pois o TTL muda). Payload é protegido por TCP/UDP/aplicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "O IPv6 utiliza endereços de 128 bits, não possui endereço de broadcast — substituído por multicast e anycast — e seu cabeçalho básico tem tamanho fixo de 40 bytes.",
+      "resposta": "C",
+      "comentario": "IPv6: 128 bits, sem broadcast, cabeçalho fixo de 40 bytes + cabeçalhos de extensão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "Assim como no IPv4, os roteadores intermediários em uma rede IPv6 fragmentam pacotes maiores que o MTU do enlace de saída, cabendo ao destino a remontagem.",
+      "resposta": "E",
+      "comentario": "No IPv6, roteador não fragmenta: descarta e envia ICMPv6 Packet Too Big; só a origem fragmenta (cabeçalho de extensão Fragment).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "Endereços IPv6 de enlace local pertencem ao prefixo fe80::/10, o endereço de loopback é ::1 e os endereços locais únicos (ULA) estão no bloco fc00::/7.",
+      "resposta": "C",
+      "comentario": "Link-local fe80::/10 (obrigatório em toda interface); loopback ::1; ULA fc00::/7 (na prática fd00::/8).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "Para descobrir o endereço MAC associado a um endereço IPv6 no mesmo enlace, um hospedeiro envia uma requisição ARP em broadcast, à qual o detentor do endereço responde em unicast.",
+      "resposta": "E",
+      "comentario": "IPv6 não usa ARP: usa NDP (ICMPv6 Neighbor Solicitation/Advertisement) com multicast solicited-node.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "No protocolo ARP, a requisição pelo endereço MAC correspondente a um IP é enviada em broadcast no enlace, a resposta é normalmente em unicast e o resultado pode ser armazenado em cache pelo solicitante.",
+      "resposta": "C",
+      "comentario": "ARP Request broadcast, Reply unicast, cache ARP com expiração. Gratuitous ARP anuncia o próprio mapeamento e detecta IP duplicado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "O ICMP é um protocolo da camada de transporte, identificado por números de porta, utilizado pelo comando ping para medir o tempo de ida e volta entre hospedeiros.",
+      "resposta": "E",
+      "comentario": "ICMP é da camada de rede, sem portas; o ping usa Echo Request/Reply. Mensagens ICMP são encapsuladas em IP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "No NAT com sobrecarga (PAT/NAPT), múltiplos hospedeiros internos compartilham um único endereço IP público, sendo as sessões distinguidas pelos números de porta traduzidos.",
+      "resposta": "C",
+      "comentario": "PAT traduz IP+porta; é o que permite a uma LAN inteira sair com um só IP público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "A implantação de NAT em uma rede garante, por si só, a confidencialidade do tráfego que sai para a Internet, pois os endereços internos ficam ocultos e o conteúdo é criptografado na tradução.",
+      "resposta": "E",
+      "comentario": "NAT oculta endereços, mas não criptografa nada: o conteúdo trafega em claro se a aplicação não usar TLS etc. NAT não é controle de segurança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "Na autoconfiguração de endereços sem estado (SLAAC) do IPv6, o hospedeiro constrói seu endereço a partir do prefixo anunciado pelo roteador em mensagens Router Advertisement, podendo dispensar um servidor DHCPv6 para a obtenção do endereço.",
+      "resposta": "C",
+      "comentario": "SLAAC: prefixo via RA (ICMPv6) + identificador de interface. DHCPv6 pode ser stateful ou apenas complementar (stateless: DNS etc.).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "IPv6, ARP, ICMP, IGMP e NAT/PAT",
+      "tipo": "certo_errado",
+      "texto": "Na representação textual de um endereço IPv6, a sequência '::' pode ser empregada múltiplas vezes no mesmo endereço para comprimir diferentes grupos de zeros.",
+      "resposta": "E",
+      "comentario": "'::' só pode aparecer uma vez por endereço; do contrário, seria impossível saber quantos grupos cada compressão representa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O estabelecimento de uma conexão TCP ocorre por meio de uma negociação em três vias (SYN, SYN-ACK e ACK), e o protocolo oferece entrega confiável e ordenada, com controle de fluxo e de congestionamento.",
+      "resposta": "C",
+      "comentario": "Three-way handshake; confiabilidade por ACKs e retransmissões; fluxo (janela do receptor) e congestionamento (janela da rede).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O UDP estabelece uma conexão por meio de handshake antes de enviar dados e retransmite automaticamente os datagramas perdidos, embora sem garantir a ordem de entrega.",
+      "resposta": "E",
+      "comentario": "UDP é sem conexão e sem retransmissão: datagrama simples, sem garantia de entrega nem de ordem. É o TCP que faz handshake.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "As portas bem conhecidas (well-known) vão de 0 a 1.023 e são associadas a serviços padronizados, enquanto as portas efêmeras são escolhidas pelo cliente para identificar suas sessões.",
+      "resposta": "C",
+      "comentario": "0–1.023 well-known; 1.024–49.151 registradas; 49.152–65.535 dinâmicas/efêmeras.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "No TCP, o controle de fluxo protege a rede contra congestionamento, ao passo que o controle de congestionamento protege o receptor contra o recebimento de dados em velocidade superior à sua capacidade de processamento.",
+      "resposta": "E",
+      "comentario": "Trocado: fluxo protege o receptor (janela anunciada); congestionamento protege a rede (slow start, AIMD).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O SCTP suporta multihoming — uma associação pode usar múltiplos endereços IP em cada extremo — e multistreaming, com entrega ordenada independente por fluxo, além de empregar uma negociação em quatro vias com cookies contra ataques de inundação de SYN.",
+      "resposta": "C",
+      "comentario": "SCTP: multihoming, multistreaming (sem head-of-line blocking entre fluxos) e handshake de 4 vias com cookie.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O MPLS é um protocolo da camada de aplicação que substitui o roteamento IP, eliminando a necessidade de tabelas de rotas nos equipamentos da rede do provedor.",
+      "resposta": "E",
+      "comentario": "MPLS opera entre as camadas 2 e 3 ('2,5'): comuta por rótulos, mas o plano de controle continua baseado em roteamento IP (LDP/RSVP-TE).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "Em uma rede MPLS, os roteadores de borda (LER) impõem e retiram rótulos, os roteadores internos (LSR) comutam os pacotes com base no rótulo de topo da pilha e um conjunto de pacotes tratado da mesma forma forma uma FEC associada a um LSP.",
+      "resposta": "C",
+      "comentario": "LER classifica e rotula (push/pop); LSR faz swap; FEC → LSP; pilha de rótulos permite túneis hierárquicos (VPN).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O encerramento de uma conexão TCP é feito pelo envio de um único segmento FIN, que fecha simultânea e imediatamente os dois sentidos da comunicação.",
+      "resposta": "E",
+      "comentario": "Cada sentido fecha separadamente (FIN/ACK em cada direção; half-close é possível). São tipicamente 4 segmentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Camada de transporte (TCP, UDP, SCTP) e MPLS",
+      "tipo": "certo_errado",
+      "texto": "O checksum do UDP é opcional no IPv4, podendo ser enviado como zero, mas é obrigatório quando o UDP é transportado sobre IPv6.",
+      "resposta": "C",
+      "comentario": "IPv4: checksum UDP opcional (zero = não calculado). IPv6: obrigatório, pois o cabeçalho IPv6 não tem checksum próprio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "O OSPF é um protocolo de estado de enlace (link-state) que usa o algoritmo de Dijkstra (SPF) para calcular os caminhos de menor custo, organiza a rede em áreas e troca mensagens Hello para descobrir e manter vizinhanças.",
+      "resposta": "C",
+      "comentario": "OSPF: link-state, LSAs, custo baseado na largura de banda, áreas com backbone (área 0), Hello multicast 224.0.0.5.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "O OSPF é um protocolo de vetor de distância que utiliza o algoritmo de Bellman-Ford e anuncia periodicamente sua tabela de rotas completa aos vizinhos, como faz o RIP.",
+      "resposta": "E",
+      "comentario": "Isso descreve o RIP. O OSPF é link-state: inunda LSAs e cada roteador monta o mapa completo da área.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "O BGP é o protocolo de roteamento entre sistemas autônomos, opera sobre TCP na porta 179, distingue sessões eBGP e iBGP e decide rotas com base em atributos como AS-PATH e políticas administrativas.",
+      "resposta": "C",
+      "comentario": "BGP: path-vector, TCP/179, eBGP entre ASs e iBGP dentro do AS; decisão por política, não só por métrica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "Na seleção de rotas do BGP, o primeiro critério avaliado é sempre o menor comprimento do AS-PATH, que prevalece sobre qualquer preferência local configurada pelo administrador.",
+      "resposta": "E",
+      "comentario": "A preferência local (e o weight, na Cisco) é avaliada ANTES do AS-PATH: política interna manda primeiro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "No RIP, a métrica é o número de saltos, rotas com 15 saltos são o máximo utilizável e o valor 16 representa rede inalcançável; o protocolo usa UDP na porta 520.",
+      "resposta": "C",
+      "comentario": "RIP: hop count, máximo 15, 16 = infinito, UDP/520, atualizações periódicas (30 s).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "Em uma rede OSPF com múltiplas áreas, as áreas que não são o backbone podem ser interligadas diretamente entre si, dispensando a conexão com a área 0.",
+      "resposta": "E",
+      "comentario": "Toda área deve se conectar ao backbone (área 0), diretamente ou por virtual link; tráfego entre áreas passa pelo backbone.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Protocolos de roteamento (OSPF, BGP e RIP)",
+      "tipo": "certo_errado",
+      "texto": "Diante de rotas sobrepostas para um mesmo destino, um roteador aplica o critério da correspondência de prefixo mais longo (longest prefix match), e uma rota padrão (0.0.0.0/0) só é usada quando nenhuma rota mais específica corresponde ao destino.",
+      "resposta": "C",
+      "comentario": "Longest prefix match decide; a rota default /0 é a menos específica e funciona como último recurso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O HTTP é um protocolo sem estado (stateless), no qual o método GET é seguro e idempotente, ao passo que o método POST, em regra, não é idempotente.",
+      "resposta": "C",
+      "comentario": "Stateless (cookies/sessões são artifícios da aplicação); GET seguro e idempotente; POST pode gerar efeitos a cada repetição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O HTTPS utiliza TLS sobre a porta TCP 443, e o HTTP/2 é o protocolo que transporta as requisições sobre UDP por meio do QUIC.",
+      "resposta": "E",
+      "comentario": "HTTPS = HTTP sobre TLS, porta 443. Quem usa QUIC/UDP é o HTTP/3; o HTTP/2 roda sobre TCP (com multiplexação de fluxos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "No correio eletrônico, o SMTP é usado para o envio e a transferência de mensagens entre servidores, o POP3 permite baixar as mensagens para o cliente e o IMAP mantém as mensagens e pastas sincronizadas no servidor.",
+      "resposta": "C",
+      "comentario": "SMTP 25 (relay) / 587 (submission); POP3 110/995 baixa; IMAP 143/993 sincroniza no servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O POP3 e o IMAP oferecem, de forma equivalente, sincronização de pastas e do estado de leitura das mensagens entre múltiplos dispositivos do mesmo usuário.",
+      "resposta": "E",
+      "comentario": "Sincronização entre dispositivos é característica do IMAP. O POP3 baixa (e tipicamente remove) as mensagens do servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O SPF permite que o dono de um domínio publique, em registro DNS, quais servidores estão autorizados a enviar e-mails em nome desse domínio, possibilitando ao receptor verificar a origem do envio.",
+      "resposta": "C",
+      "comentario": "SPF (registro TXT): lista de IPs/hosts autorizados; o receptor confere o IP remetente contra a política do domínio do envelope.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O DKIM criptografa o corpo da mensagem de e-mail com a chave pública do domínio remetente, garantindo a confidencialidade do conteúdo durante o trânsito.",
+      "resposta": "E",
+      "comentario": "DKIM ASSINA (chave privada) partes da mensagem; a chave pública no DNS verifica integridade e autenticidade do domínio. Não há criptografia do conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "O DMARC permite ao dono do domínio indicar a política a ser aplicada quando uma mensagem falha nas verificações de SPF e DKIM — como nenhuma ação, quarentena ou rejeição — e receber relatórios sobre essas ocorrências.",
+      "resposta": "C",
+      "comentario": "DMARC: p=none/quarantine/reject, exige alinhamento (alignment) de SPF ou DKIM com o domínio do From e gera relatórios agregados/forenses.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "HTTP/HTTPS e correio eletrônico (SMTP, IMAP, POP3, SPF/DKIM/DMARC)",
+      "tipo": "certo_errado",
+      "texto": "Nos códigos de status do HTTP, respostas da classe 4xx indicam erros do servidor, enquanto respostas da classe 5xx indicam erros do cliente, como uma página não encontrada.",
+      "resposta": "E",
+      "comentario": "Trocado: 4xx = erro do cliente (404 não encontrado); 5xx = erro do servidor (500 erro interno).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "Consultas DNS comuns usam tipicamente UDP na porta 53, enquanto transferências de zona entre servidores DNS e respostas muito grandes utilizam TCP, também na porta 53.",
+      "resposta": "C",
+      "comentario": "DNS: UDP/53 para consultas; TCP/53 para zone transfer (AXFR/IXFR) e respostas truncadas/grandes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "O registro MX de um domínio aponta diretamente para o endereço IP do servidor de correio responsável pelo recebimento das mensagens daquele domínio.",
+      "resposta": "E",
+      "comentario": "O MX aponta para um NOME de hospedeiro (com prioridade); o IP vem dos registros A/AAAA desse nome.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "A obtenção de um endereço IPv4 via DHCP segue, em regra, a sequência Discover, Offer, Request e ACK, com o cliente usando a porta UDP 68 e o servidor, a porta UDP 67; em redes com múltiplas sub-redes, um agente de relay pode encaminhar as requisições ao servidor.",
+      "resposta": "C",
+      "comentario": "DORA; cliente UDP/68, servidor UDP/67; relay agent (ip helper) leva o broadcast a outra sub-rede em unicast.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "O FTP utiliza uma única conexão TCP, na porta 21, tanto para os comandos de controle quanto para a transferência dos dados dos arquivos.",
+      "resposta": "E",
+      "comentario": "O FTP usa duas conexões: controle (TCP/21) e dados (TCP/20 no modo ativo; porta negociada no passivo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "O SSH, na porta TCP 22, oferece acesso remoto e transferência de arquivos (SFTP) com criptografia, substituindo protocolos em texto claro como o Telnet (porta 23); já o FTPS é o FTP protegido por TLS.",
+      "resposta": "C",
+      "comentario": "SSH/22 criptografado; SFTP roda sobre SSH; FTPS = FTP + TLS. Telnet/23 é texto claro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "O DNSSEC criptografa as consultas e respostas DNS, garantindo a confidencialidade das resoluções realizadas pelos clientes.",
+      "resposta": "E",
+      "comentario": "DNSSEC garante autenticidade e integridade (assinaturas RRSIG, cadeia de confiança), não confidencialidade. Sigilo é com DoH/DoT.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "Em uma zona DNS, registros do tipo A associam um nome a um endereço IPv4, registros AAAA associam um nome a um endereço IPv6 e registros PTR são empregados na resolução reversa, de endereço para nome.",
+      "resposta": "C",
+      "comentario": "A → IPv4; AAAA → IPv6; CNAME → apelido; PTR → reverso (in-addr.arpa/ip6.arpa); NS/SOA estruturam a zona.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "Um servidor DHCP limita-se a atribuir o endereço IP ao cliente, não podendo fornecer parâmetros como máscara de sub-rede, gateway padrão e servidores DNS.",
+      "resposta": "E",
+      "comentario": "O DHCP entrega o pacote completo: IP, máscara, gateway, DNS, domínio, tempo de concessão (lease) etc.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "DNS, DHCP, FTP, SSH e DNSSEC",
+      "tipo": "certo_errado",
+      "texto": "Um resolvedor recursivo realiza consultas em nome do cliente até obter a resposta final, podendo consultar servidores raiz, de TLD e autoritativos, e armazena respostas em cache respeitando o TTL dos registros.",
+      "resposta": "C",
+      "comentario": "Recursivo trabalha pelo cliente (consultas iterativas aos autoritativos); cache conforme o TTL. Servidor autoritativo responde pela própria zona.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Monitoramento e análise de tráfego",
+      "tipo": "certo_errado",
+      "texto": "Um analisador de tráfego (sniffer), como o Wireshark ou o tcpdump, pode operar com a interface em modo promíscuo e, em redes comutadas, receber cópia do tráfego por meio de espelhamento de porta (SPAN/port mirroring) configurado no switch.",
+      "resposta": "C",
+      "comentario": "Modo promíscuo captura quadros não endereçados à interface; em switch, usa-se SPAN/mirror ou TAP para enxergar tráfego de terceiros.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Monitoramento e análise de tráfego",
+      "tipo": "certo_errado",
+      "texto": "Em uma rede com switches, um sniffer conectado a uma porta comum captura, por padrão, todo o tráfego unicast trocado entre as demais estações da rede.",
+      "resposta": "E",
+      "comentario": "O switch entrega unicast só à porta de destino: sem SPAN/TAP, o sniffer vê apenas o próprio tráfego, broadcast e multicast.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Monitoramento e análise de tráfego",
+      "tipo": "certo_errado",
+      "texto": "O traffic shaping, por exemplo com token bucket, suaviza rajadas de tráfego atrasando pacotes excedentes em fila, enquanto o policing tende a descartar ou remarcar o tráfego que excede a taxa contratada.",
+      "resposta": "C",
+      "comentario": "Shaping atrasa (buffer) para conformar à taxa; policing descarta/remarca o excedente de imediato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Monitoramento e análise de tráfego",
+      "tipo": "certo_errado",
+      "texto": "Protocolos de telemetria de fluxo, como NetFlow/IPFIX e sFlow, capturam integralmente o conteúdo (payload) de cada pacote, gerando registros equivalentes a uma captura completa em formato pcap.",
+      "resposta": "E",
+      "comentario": "Fluxo registra metadados (IPs, portas, contadores) e o sFlow ainda amostra pacotes; payload completo é captura de pacotes (pcap).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "Nos modelos de serviço de nuvem, o IaaS entrega infraestrutura virtualizada, o PaaS entrega uma plataforma para desenvolvimento e implantação de aplicações e o SaaS entrega a aplicação pronta ao usuário, com responsabilidades de segurança compartilhadas entre provedor e cliente.",
+      "resposta": "C",
+      "comentario": "IaaS < PaaS < SaaS em abstração; o modelo de responsabilidade compartilhada muda conforme o serviço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "Uma nuvem privada é aquela oferecida ao público em geral por um provedor, enquanto a nuvem pública é de uso exclusivo de uma única organização.",
+      "resposta": "E",
+      "comentario": "Trocado: pública = aberta ao público (multitenant); privada = exclusiva de uma organização; híbrida combina ambas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "Um cluster pode ser empregado para alta disponibilidade, com nós que assumem os serviços de um nó que falhou (failover), bem como para balanceamento de carga entre servidores.",
+      "resposta": "C",
+      "comentario": "Cluster: failover (HA) e/ou distribuição de carga; nós vistos como um sistema único.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "Em uma grade computacional (grid), os recursos são necessariamente homogêneos, estão no mesmo local físico e são ligados por rede de baixa latência, como ocorre em um cluster.",
+      "resposta": "E",
+      "comentario": "Grid é distribuído geograficamente e heterogêneo, reunindo recursos de organizações distintas. Homogeneidade e proximidade são típicas de cluster.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "A elasticidade da computação em nuvem permite ajustar automaticamente os recursos alocados à demanda — por exemplo, com auto scaling —, e o modelo de pagamento pelo uso (pay-as-you-go) é uma de suas características econômicas.",
+      "resposta": "C",
+      "comentario": "Elasticidade = crescer/encolher com a demanda; escalabilidade é a capacidade de crescer. Cobrança por uso medido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Computação em nuvem, cluster e grid",
+      "tipo": "certo_errado",
+      "texto": "Ao contratar um serviço SaaS, o cliente permanece responsável pela instalação, pela atualização (patching) e pela manutenção do sistema operacional dos servidores que hospedam a aplicação.",
+      "resposta": "E",
+      "comentario": "No SaaS, o provedor cuida de infraestrutura, SO e aplicação; ao cliente restam dados, usuários e configurações. Patching de SO é preocupação do IaaS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

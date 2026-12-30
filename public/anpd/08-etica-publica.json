@@ -630,5 +630,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Ética e moral são termos rigorosamente sinônimos: ambos designam o conjunto de costumes efetivamente praticados por um grupo, sem qualquer dimensão reflexiva ou normativa.",
+      "resposta": "E",
+      "comentario": "Moral = costumes/valores vividos; ética = reflexão crítica sobre a moral, buscando fundamentar o agir. A banca troca os dois conceitos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "A ética no serviço público não se esgota na observância da legalidade formal: um ato pode cumprir a letra da lei e, ainda assim, ser eticamente reprovável se orientado por finalidade estranha ao interesse público.",
+      "resposta": "C",
+      "comentario": "É o núcleo do Decreto 1.171/1994, II e XIV, 'u': moralidade administrativa vai além do legal/illegal; exige honestidade e finalidade pública.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Por ser a moral um fenômeno cultural, o servidor está dispensado de padrões éticos comuns sempre que sua convicção pessoal divergir das normas de conduta do órgão.",
+      "resposta": "E",
+      "comentario": "Convicção pessoal não afasta o Código de Ética. O padrão é objetivo e vincula o servidor no exercício da função.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "A integridade pública resume-se ao cumprimento de ordens superiores, ainda que elas priorizem interesses privados em detrimento do interesse público.",
+      "resposta": "E",
+      "comentario": "Integridade é adesão consistente a valores e normas éticas com primazia do interesse público sobre o privado; ordem superior não legitima desvio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Cidadania, no contexto da ética pública, resume-se ao direito de votar e ser votado, não abrangendo deveres como fiscalizar a administração e respeitar o patrimônio público.",
+      "resposta": "E",
+      "comentario": "Cidadania é mais ampla: direitos e deveres, participação e controle social, respeito ao bem comum — não só direitos políticos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Um servidor que, fora do expediente, usa as redes sociais para divulgar informação sigilosa obtida em razão do cargo viola dever ético, ainda que a conduta ocorra em sua vida privada.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, VI: a função pública se integra à vida particular; fatos privados podem acrescer ou diminuir o conceito funcional. Sigilo não tem 'horário'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "A conduta antiética exige, necessariamente, obtenção de vantagem econômica pelo servidor; favoritismo sem ganho financeiro é mera falha administrativa, sem relevância ética.",
+      "resposta": "E",
+      "comentario": "Favorecimento, nepotismo, assédio, procrastinação e parcialidade são antiéticos mesmo sem vantagem econômica (XV, 'a' e 'f').",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Nepotismo, clientelismo e patrimonialismo são fenômenos que caracterizam ações antiéticas por confundirem a esfera pública com interesses privados e relações pessoais.",
+      "resposta": "C",
+      "comentario": "São vícios clássicos da gestão pública: apropriação privada do público, troca de favores e nomeação por parentesco/afeto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "A ética profissional do servidor aplica-se apenas a quem ocupa cargo efetivo, ficando excluídos empregados públicos, temporários e quem presta serviço sem retribuição financeira ligado ao poder estatal.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, XXIV: servidor, para fins éticos, é conceito amplíssimo — inclui temporário, excepcional e até sem retribuição, ligado direta ou indiretamente ao poder estatal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Programas de integridade têm caráter exclusivamente punitivo: sua função é aplicar sanções depois que a irregularidade já ocorreu, sem papel preventivo ou cultural.",
+      "resposta": "E",
+      "comentario": "Integridade é sobretudo preventiva: gestão de riscos, código de conduta, canal de denúncias, capacitação e cultura ética — punição é só uma dimensão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "O dever de prestar contas (accountability) abrange não só a dimensão financeira, mas também a justificativa das decisões e a responsabilização por resultados perante a sociedade.",
+      "resposta": "C",
+      "comentario": "Accountability = informação + justificação + responsabilização; não se limita a contas contábeis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Tema 1 — Ética, moral, cidadania e integridade pública",
+      "tipo": "certo_errado",
+      "texto": "Se determinado comportamento é comum e tolerado no setor, como aceitar pequenos presentes de fornecedores fiscalizados, ele deixa de ser antiético por força do costume local.",
+      "resposta": "E",
+      "comentario": "Costume não legitima vedação expressa: XV, 'g', veda receber vantagem de qualquer espécie em razão da função. Normalização do desvio é justamente fator antiético.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Segundo as regras deontológicas do Decreto nº 1.171/1994, a dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor público.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, I: são os primados maiores da conduta do servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Para o Código de Ética, o servidor deve decidir sempre pela opção mais vantajosa para si, desde que ela não seja expressamente proibida em lei.",
+      "resposta": "E",
+      "comentario": "O critério é o bem comum (III e XIV, 'c'): entre duas opções, a melhor e mais vantajosa para o bem comum, não para si.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O servidor deve respeitar a hierarquia, mas esse respeito não o obriga a compactuar com atos que comprometam indevidamente a estrutura do poder estatal, podendo representar contra eles.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, IV e XIV, 'h': respeito à hierarquia sem temor de representar contra comprometimento indevido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Segundo o Código de Ética, a remuneração do servidor é custeada exclusivamente por taxas pagas pelos usuários por ele diretamente atendidos.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, XI: a remuneração é custeada pelos tributos pagos direta ou indiretamente por todos, inclusive pelo próprio servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O elemento ético da conduta pode ser desprezado quando o ato administrativo for formalmente legal e tiver sido praticado por autoridade competente.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, X: jamais desprezar o elemento ético da conduta; legalidade formal não basta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Entre os princípios que devem nortear o servidor estão o bem comum, a verdade, a moralidade, a legalidade, a justiça, a conveniência, a oportunidade, a honestidade e a integridade.",
+      "resposta": "C",
+      "comentario": "Rol do Decreto 1.171/1994, VIII — lista clássica de memorização para prova.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "A cortesia e a boa vontade no atendimento são virtudes desejáveis, mas o tempo dedicado ao usuário deve ser o menor possível, ainda que isso prejudique a qualidade da informação prestada.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, VII: o tempo dedicado ao atendimento deve ser o necessário para bem atender, evitando filas e dano moral ao usuário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O trabalho desenvolvido pelo servidor perante a comunidade deve ser entendido como acréscimo ao seu próprio bem-estar, já que, como cidadão, ele é parte integrante da sociedade.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, V: servir à comunidade beneficia também o servidor-cidadão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O servidor pode abster-se de praticar atos contrários à dignidade da função pública apenas quando houver previsão expressa de punição disciplinar para a conduta.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, IX: deve abster-se de atos contrários à dignidade da função, independentemente de sanção disciplinar prevista.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, pois prejudica o trabalho ordenado e reflete negativamente em todo o sistema.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XII (e dever de assiduidade, XIV, 'l'): ausência injustificada desmoraliza o serviço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação oficial, por ser formalidade burocrática, pode ser retardada pelo servidor sempre que ele julgar o conteúdo pouco relevante.",
+      "resposta": "E",
+      "comentario": "Decreto 1.171/1994, XIII: a comunicação oficial deve ser a mais clara e rápida possível; retardá-la desmoraliza o serviço público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O Código de Ética Profissional aprovado pelo Decreto nº 1.171/1994 aplica-se ao servidor público civil do Poder Executivo federal.",
+      "resposta": "C",
+      "comentario": "Âmbito expresso do decreto: servidor público civil do Poder Executivo Federal (conceito de servidor, no XXIV, é amplo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "Por integrar-se a função pública à vida particular do servidor, fatos de sua vida privada jamais podem influir em seu conceito funcional.",
+      "resposta": "E",
+      "comentario": "É o inverso (VI): fatos da vida privada podem acrescer ou diminuir o conceito na vida funcional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Tema 2 — Regras deontológicas do Decreto nº 1.171/1994 (itens I a XIII)",
+      "tipo": "certo_errado",
+      "texto": "O servidor que se depara com ordem superior manifestamente ilegal deve cumpri-la em nome da hierarquia, cabendo-lhe apenas registrar ressalva posterior.",
+      "resposta": "E",
+      "comentario": "Hierarquia não impõe obediência a ordem manifestamente ilegal; deve resistir/representar (IV, XIV 'h' e 'i'; Lei 8.112/1990, art. 116, IV).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "É dever fundamental do servidor desempenhar a tempo as atribuições do cargo, função ou emprego público de que seja titular.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'a'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "O dever de exercer as atribuições com rapidez, perfeição e rendimento inclui procurar resolver situações procrastinatórias, principalmente diante de filas ou atrasos, para evitar dano moral ao usuário.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'b' — texto quase literal da alínea.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Jamais retardar qualquer prestação de contas é dever do servidor, por ser condição essencial da gestão dos bens, direitos e serviços da coletividade a seu cargo.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'd'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "O dever de tratar cuidadosamente os usuários dos serviços dispensa o aperfeiçoamento do processo de comunicação e contato com o público.",
+      "resposta": "E",
+      "comentario": "XIV, 'e' impõe justamente aperfeiçoar comunicação e contato com o público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Ser cortês e ter urbanidade no atendimento admite distinções de tratamento conforme raça, religião, cunho político ou posição social do usuário.",
+      "resposta": "E",
+      "comentario": "XIV, 'g' veda qualquer preconceito ou distinção por raça, sexo, nacionalidade, cor, idade, religião, cunho político e posição social.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Resistir a pressões de superiores hierárquicos, contratantes e interessados que visem obter favores ou vantagens indevidas, denunciando-as, é dever fundamental do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'i' — resistir e denunciar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "No exercício do direito de greve, o servidor está dispensado de zelar pelas exigências específicas da defesa da vida e da segurança coletiva.",
+      "resposta": "E",
+      "comentario": "XIV, 'j' impõe exatamente esse zelo durante a greve.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Comunicar imediatamente aos superiores todo ato ou fato contrário ao interesse público, exigindo as providências cabíveis, é dever do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'm'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Manter limpo e em perfeita ordem o local de trabalho é mera recomendação de boa educação, não figurando entre os deveres fundamentais do Código de Ética.",
+      "resposta": "E",
+      "comentario": "Figura sim: XIV, 'n'. A banca adora transformar dever 'menor' em inexistente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Participar dos movimentos e estudos relacionados à melhoria do exercício de suas funções, tendo por escopo o bem comum, é dever fundamental do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'o'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Apresentar-se ao trabalho com vestimentas adequadas ao exercício da função é questão de gosto pessoal, sem previsão entre os deveres do Código de Ética.",
+      "resposta": "E",
+      "comentario": "É dever expresso: Decreto 1.171/1994, XIV, 'p'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Manter-se atualizado com instruções, normas de serviço e legislação pertinentes ao órgão é dever do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'q'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Facilitar a fiscalização de todos os atos ou serviços por quem de direito é dever fundamental do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 's' — transparência e controle.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "O servidor deve exercer suas prerrogativas funcionais com a máxima amplitude, ainda que contrariamente aos legítimos interesses dos usuários do serviço público.",
+      "resposta": "E",
+      "comentario": "XIV, 't': exercício com estrita moderação, abstendo-se de fazê-lo contra os legítimos interesses dos usuários e jurisdicionados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Abster-se, de forma absoluta, de exercer função, poder ou autoridade com finalidade estranha ao interesse público é dever do servidor, mesmo observando as formalidades legais e sem violar expressamente a lei.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'u' — desvio de finalidade mesmo com forma legal é vedado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Divulgar e informar a todos os integrantes de sua classe sobre a existência do Código de Ética, estimulando seu integral cumprimento, é dever do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'v', última alínea dos deveres.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Ser probo, reto, leal e justo, escolhendo sempre, diante de duas opções, a melhor e mais vantajosa para o bem comum, é dever fundamental do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XIV, 'c'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Tema 3 — Deveres fundamentais do servidor (item XIV)",
+      "tipo": "certo_errado",
+      "texto": "Cumprir as tarefas do cargo com critério, segurança e rapidez, mantendo tudo em boa ordem, é dever que independe das normas do serviço e das instruções superiores.",
+      "resposta": "E",
+      "comentario": "XIV, 'r': cumprir de acordo com as normas do serviço e as instruções superiores, com critério, segurança e rapidez.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "É vedado ao servidor usar cargo, função, facilidades, amizades, tempo, posição e influências para obter qualquer favorecimento, para si ou para outrem.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'a' — vedação ao 'jeitinho' e ao favorecimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Prejudicar deliberadamente a reputação de outros servidores ou de cidadãos que deles dependam é conduta vedada pelo Código de Ética.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'b'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Ser conivente, em função do espírito de solidariedade, com erro ou infração ao Código de Ética é conduta tolerada quando se trata de colega próximo.",
+      "resposta": "E",
+      "comentario": "XV, 'c' veda a conivência por solidariedade — espírito de corpo não justifica omissão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, causando-lhe dano moral ou material, é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'd'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para o atendimento de seu mister é conduta vedada ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'e' — especialmente cobrável para cargo de TI da ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses pessoais interfiram no trato com o público, jurisdicionados ou colegas é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'f' — imparcialidade no trato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Solicitar ou receber gratificação, prêmio, comissão, doação ou vantagem de qualquer espécie para o cumprimento de sua missão é permitido se o valor for de pequena monta.",
+      "resposta": "E",
+      "comentario": "XV, 'g' veda qualquer tipo de vantagem para si, familiares ou qualquer pessoa, sem exceção de valor no Código.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Alterar ou deturpar o teor de documentos que deva encaminhar para providências é conduta vedada ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'h'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Iludir ou tentar iludir qualquer pessoa que necessite do atendimento em serviços públicos é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'i'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Desviar servidor público para atendimento a interesse particular é permitido quando o beneficiário for autoridade do próprio órgão.",
+      "resposta": "E",
+      "comentario": "XV, 'j' veda desviar servidor para interesse particular, sem exceção para autoridade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Fazer uso de informações privilegiadas obtidas no âmbito interno de seu serviço, em benefício próprio, de parentes, amigos ou terceiros, é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'm' — sigilo e vedação ao insider; note que não há alínea 'k' no rol.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Apresentar-se embriagado no serviço, ou fora dele habitualmente, é conduta vedada ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'n'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Dar o seu concurso a qualquer instituição que atente contra a moral, a honestidade ou a dignidade da pessoa humana é permitido ao servidor em sua vida privada.",
+      "resposta": "E",
+      "comentario": "XV, 'o' veda dar concurso a instituição que atente contra moral, honestidade ou dignidade da pessoa humana.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Exercer atividade profissional aética ou ligar o seu nome a empreendimentos de cunho duvidoso é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'p'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Retirar da repartição pública, sem estar legalmente autorizado, qualquer documento, livro ou bem pertencente ao patrimônio público é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XV, 'l'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "Usar pessoal ou recursos materiais da repartição em serviços ou atividades particulares é vedado ao servidor.",
+      "resposta": "C",
+      "comentario": "Lei 8.112/1990, art. 117, XVI (vedação correlata; não é alínea do XV do Decreto 1.171/1994, cujo rol vai até 'p').",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "A vedação de pleitear ajuda financeira ou vantagem abrange apenas o próprio servidor, não alcançando vantagens destinadas a seus familiares.",
+      "resposta": "E",
+      "comentario": "XV, 'g' abrange si, familiares ou qualquer pessoa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Tema 4 — Vedações ao servidor (item XV)",
+      "tipo": "certo_errado",
+      "texto": "O rol de vedações do item XV do Código de Ética é meramente exemplificativo, de modo que condutas nele não previstas são sempre permitidas.",
+      "resposta": "E",
+      "comentario": "Condutas não listadas podem violar princípios/deveres (I–XIV) e outras normas; o rol não é salvo-conduto para o não previsto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "Em todos os órgãos e entidades da Administração Pública Federal direta, indireta, autárquica e fundacional deverá ser criada uma Comissão de Ética, encarregada de orientar e aconselhar sobre a ética profissional do servidor.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XVI — criação obrigatória, não facultativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A criação de Comissão de Ética é facultativa nos órgãos federais, dependendo de juízo de conveniência do dirigente máximo.",
+      "resposta": "E",
+      "comentario": "XVI: 'deverá ser criada' — obrigatória, inclusive em entidade que exerça atribuições delegadas pelo poder público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "Compete à Comissão de Ética conhecer concretamente de imputação ou de procedimento susceptível de censura.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XVI, parte final.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A única pena aplicável pela Comissão de Ética ao servidor público é a de censura.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XXII. Advertência, suspensão e demissão são penas disciplinares da Lei 8.112/1990, não da Comissão de Ética.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A Comissão de Ética pode aplicar, conforme a gravidade, advertência, suspensão de até trinta dias ou censura ao servidor faltoso.",
+      "resposta": "E",
+      "comentario": "Só censura (XXII). Advertência/suspensão pertencem ao regime disciplinar da Lei 8.112/1990.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A fundamentação da censura constará do respectivo parecer, assinado por todos os integrantes da Comissão de Ética, com a ciência do faltoso.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XXII — parecer fundamentado, assinado por todos, com ciência do servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A pena de censura pode ser aplicada sem fundamentação escrita, bastando a comunicação verbal ao servidor, em razão de seu caráter meramente moral.",
+      "resposta": "E",
+      "comentario": "XXII exige fundamentação em parecer assinado por todos os integrantes, com ciência do faltoso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "É vedado à Comissão de Ética fornecer registros sobre a conduta ética do servidor aos organismos de pessoal, ainda que para fundamentar promoções e procedimentos de carreira.",
+      "resposta": "E",
+      "comentario": "É justamente incumbência da Comissão (XVIII): fornecer registros de conduta ética para promoções e demais procedimentos de carreira.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "Para fins de apuração do comprometimento ético, entende-se por servidor público apenas quem presta serviços de natureza permanente e remunerada a órgão do poder estatal.",
+      "resposta": "E",
+      "comentario": "XXIV é amplo: natureza permanente, temporária ou excepcional, ainda que sem retribuição, ligado direta ou indiretamente a órgão do poder estatal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "Das decisões da Comissão de Ética desfavoráveis aos investigados ou denunciados cabe pedido de reconsideração à própria Comissão, no prazo de dez dias contados da ciência da decisão.",
+      "resposta": "C",
+      "comentario": "Decreto 1.171/1994, XXV — reconsideração em 10 dias da ciência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "O prazo para pedido de reconsideração de decisão desfavorável da Comissão de Ética é de trinta dias, dirigido à autoridade máxima do órgão.",
+      "resposta": "E",
+      "comentario": "XXV: 10 dias, à própria Comissão — não 30 dias à autoridade máxima.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A Comissão de Ética atua apenas mediante denúncia formal de terceiro, não podendo proceder de ofício nem a pedido do próprio servidor.",
+      "resposta": "E",
+      "comentario": "A Comissão pode atuar de ofício, por denúncia fundamentada ou a pedido do próprio servidor (XIX/XXI do Código).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A apuração ética pela Comissão substitui o processo administrativo disciplinar, de modo que, aplicada a censura, o servidor não pode responder disciplinarmente pelo mesmo fato.",
+      "resposta": "E",
+      "comentario": "Esferas distintas e independentes: censura ética não impede PAD nem responsabilização civil/penal/improbidade pelo mesmo fato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Tema 5 — Comissão de Ética e pena de censura (itens XVI a XXV)",
+      "tipo": "certo_errado",
+      "texto": "A Comissão de Ética tem função apenas punitiva, não lhe cabendo orientar e aconselhar os servidores sobre ética profissional no tratamento com as pessoas e com o patrimônio público.",
+      "resposta": "E",
+      "comentario": "XVI: orientar e aconselhar é função expressa, ao lado de conhecer imputação susceptível de censura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "O sigilo profissional do servidor da ANPD alcança informações obtidas em fiscalização de agentes de tratamento, cuja divulgação indevida pode violar o Código de Ética e a legislação de proteção de dados.",
+      "resposta": "C",
+      "comentario": "XV, 'm' (informação privilegiada) + dever de sigilo; na ANPD, somam-se LGPD e sigilo das informações fiscalizadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Informação sigilosa obtida em razão do cargo pode ser compartilhada com familiares e amigos desde que não haja ganho financeiro para o servidor.",
+      "resposta": "E",
+      "comentario": "XV, 'm' veda uso em benefício próprio, de parentes, amigos ou terceiros — ganho financeiro não é requisito.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "O exercício da autoridade estatal deve ser moderado e orientado ao interesse público; usar prerrogativas funcionais contra os legítimos interesses dos usuários viola dever ético.",
+      "resposta": "C",
+      "comentario": "XIV, 't' (estrita moderação das prerrogativas) e 'u' (vedação a finalidade estranha ao interesse público).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Por deter poder de fiscalização e sanção, o servidor da ANPD pode ameaçar autuado com rigor maior para obter colaboração informal fora do processo.",
+      "resposta": "E",
+      "comentario": "Abuso de autoridade e desvio de finalidade: prerrogativa deve ser exercida com moderação e finalidade pública (XIV, 't' e 'u').",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "A ética digital no serviço público resume-se a não divulgar a senha a estranhos, sendo indiferentes o uso de sistemas para fins particulares e a proteção de dados pessoais neles tratados.",
+      "resposta": "E",
+      "comentario": "Ética digital abrange uso responsável de sistemas, proteção de dados, credencial intransferível e rastreabilidade de acessos/alterações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Compartilhar senha de sistema corporativo com colega de confiança é conduta eticamente neutra, pois a finalidade é agilizar o serviço.",
+      "resposta": "E",
+      "comentario": "Senha é pessoal e intransferível; compartilhamento quebra rastreabilidade, sigilo e segurança — ainda que bem-intencionado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Acessar, por curiosidade, base de dados pessoais de cidadãos sem necessidade funcional viola a ética pública, ainda que nenhuma informação seja divulgada a terceiros.",
+      "resposta": "C",
+      "comentario": "Acesso sem finalidade funcional já é desvio; na ANPD/LGPD, tratamento exige finalidade e necessidade. Divulgação não é requisito da infração ética.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "O servidor pode usar e-mail institucional e recursos de TI do órgão para atividade privada lucrativa, desde que fora do horário de expediente.",
+      "resposta": "E",
+      "comentario": "Uso de pessoal/recursos da repartição em atividade particular é vedado (Lei 8.112/1990, art. 117, XVI); horário não legitima.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Diante de ordem para alterar registro em sistema de modo a ocultar irregularidade, o servidor deve resistir à pressão e comunicar o fato, ainda que a ordem parta de superior hierárquico.",
+      "resposta": "C",
+      "comentario": "XIV, 'h', 'i' e 'm'; XV, 'h' veda alterar/deturpar documentos. Hierarquia não ampara ordem ilegal/aética.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Tema 6 — Sigilo profissional, autoridade e ética digital (foco ANPD/TI)",
+      "tipo": "certo_errado",
+      "texto": "Publicar em rede social pessoal foto de tela de sistema interno contendo dados pessoais de fiscalizados é permitido se o perfil for fechado e a intenção for apenas ilustrar a rotina de trabalho.",
+      "resposta": "E",
+      "comentario": "Divulgação de dado sigiloso/pessoal viola sigilo (XV, 'm') e LGPD; perfil fechado e boa intenção não afastam a infração.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "Após a Lei nº 14.230/2021, os atos de improbidade administrativa exigem dolo, não sendo mais punível a modalidade culposa.",
+      "resposta": "C",
+      "comentario": "Lei 8.429/1992, art. 1º, §§ 1º e 2º (redação da Lei 14.230/2021): improbidade exige conduta dolosa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "O servidor que, por mera negligência, causar dano ao erário responde por improbidade administrativa na modalidade culposa, nos termos atuais da Lei nº 8.429/1992.",
+      "resposta": "E",
+      "comentario": "A Lei 14.230/2021 extinguiu a improbidade culposa; negligência pode gerar outras responsabilizações, não improbidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "Enriquecimento ilícito, dano ao erário e violação aos princípios da administração são as três espécies de atos de improbidade previstas na Lei nº 8.429/1992.",
+      "resposta": "C",
+      "comentario": "Arts. 9º, 10 e 11 da Lei 8.429/1992.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "O rol de condutas que atentam contra os princípios da administração, no art. 11 da Lei de Improbidade, é exemplificativo, admitindo enquadramento de qualquer violação genérica a princípio.",
+      "resposta": "E",
+      "comentario": "Após a Lei 14.230/2021, o rol do art. 11 é taxativo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "Entre as sanções por enriquecimento ilícito estão perda dos bens acrescidos ilicitamente, ressarcimento integral do dano e suspensão dos direitos políticos por até quatorze anos.",
+      "resposta": "C",
+      "comentario": "Lei 8.429/1992, art. 12, I: suspensão de direitos políticos até 14 anos no enriquecimento ilícito.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "Na violação aos princípios da administração (art. 11), a Lei de Improbidade prevê suspensão dos direitos políticos por até oito anos.",
+      "resposta": "E",
+      "comentario": "Art. 12, III: no art. 11 não há suspensão de direitos políticos; há multa até 24x a remuneração e proibição de contratar até 4 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Tema 7 — Improbidade administrativa (Lei nº 8.429/1992, redação da Lei nº 14.230/2021)",
+      "tipo": "certo_errado",
+      "texto": "A ação de improbidade administrativa prescreve em oito anos, contados da ocorrência do fato ou, no caso de infração permanente, do dia em que cessou a permanência.",
+      "resposta": "C",
+      "comentario": "Lei 8.429/1992, art. 23 (redação da Lei 14.230/2021): prescrição de 8 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "Conflito de interesses, na Lei nº 12.813/2013, é a situação gerada pelo confronto entre interesses públicos e privados que possa comprometer o interesse coletivo ou influenciar, de maneira imprópria, o desempenho da função pública.",
+      "resposta": "C",
+      "comentario": "Lei 12.813/2013, art. 3º, I — definição legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "A Lei nº 12.813/2013 aplica-se, entre outros, a ministros de Estado, ocupantes de cargos de natureza especial ou DAS 6 e 5 e dirigentes de autarquias e fundações públicas.",
+      "resposta": "C",
+      "comentario": "Lei 12.813/2013, art. 2º — rol de agentes sujeitos, incluindo dirigentes de autarquia como a ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "Durante o exercício do cargo, o agente sujeito à Lei de Conflito de Interesses pode prestar serviço a pessoa jurídica cuja atividade seja fiscalizada pelo órgão em que atua, desde que fora do expediente.",
+      "resposta": "E",
+      "comentario": "Lei 12.813/2013, art. 5º, I: vedado prestar serviço a pessoa jurídica relacionada à área de competência/fiscalização, ainda que fora do horário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "Após deixar o cargo, o agente sujeito à Lei nº 12.813/2013 fica impedido, por seis meses, de prestar serviço a pessoa jurídica com a qual tenha estabelecido relacionamento relevante em razão do cargo, salvo autorização.",
+      "resposta": "C",
+      "comentario": "Lei 12.813/2013, art. 6º, II: quarentena de 6 meses (salvo autorização da CEP/CGU, conforme o caso).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "A quarentena prevista na Lei de Conflito de Interesses é de dois anos, sem possibilidade de remuneração compensatória.",
+      "resposta": "E",
+      "comentario": "São 6 meses (art. 6º), com possibilidade de remuneração compensatória equivalente à do cargo (art. 6º, § 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "Divulgar ou fazer uso de informação privilegiada obtida em razão do cargo é vedado ao agente mesmo após o desligamento do cargo.",
+      "resposta": "C",
+      "comentario": "Lei 12.813/2013, art. 6º, I: vedação a qualquer tempo após deixar o cargo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Tema 8 — Conflito de interesses (Lei nº 12.813/2013)",
+      "tipo": "certo_errado",
+      "texto": "É vedada a consulta prévia sobre conflito de interesses, devendo o agente decidir sozinho e responder depois, se for o caso, pela conduta adotada.",
+      "resposta": "E",
+      "comentario": "Lei 12.813/2013, art. 9º prevê consulta à Comissão de Ética Pública ou à CGU, conforme o cargo — mecanismo preventivo central da lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

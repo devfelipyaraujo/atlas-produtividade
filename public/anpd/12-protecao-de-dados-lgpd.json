@@ -12,73 +12,73 @@
           "n": 1,
           "texto": "A autodeterminação informativa é fundamento expresso da disciplina da proteção de dados pessoais na LGPD, ao lado, entre outros, da liberdade de expressão e do desenvolvimento econômico e tecnológico.",
           "resposta": "C",
-          "comentario": "Autodeterminação informativa, liberdade de expressão e desenvolvimento econômico/tecnológico são fundamentos do art. 2º da LGPD."
+          "comentario": "Porque o art. 2º da LGPD lista autodeterminação informativa ao lado de liberdade de expressão, informação, comunicação e opinião e desenvolvimento econômico, tecnológico e inovação. Pegadinha: são sete fundamentos expressos."
         },
         {
           "n": 2,
           "texto": "A LGPD aplica-se apenas ao tratamento de dados pessoais realizado em meios digitais, ficando fora de seu alcance o tratamento em suporte físico.",
           "resposta": "E",
-          "comentario": "A LGPD alcança tratamento inclusive nos meios digitais (art. 1º); suporte físico também está abrangido. Correção: não se limita ao meio digital."
+          "comentario": "Porque o art. 1º alcança tratamento inclusive nos meios digitais, abrangendo também suporte físico. Pegadinha: “inclusive” amplia o âmbito; não limita a LGPD a dados eletrônicos ou online."
         },
         {
           "n": 3,
           "texto": "Empresa sediada no exterior que oferece serviços a indivíduos localizados no Brasil e trata dados deles pode estar sujeita à LGPD, ainda que o tratamento ocorra fora do território nacional.",
           "resposta": "C",
-          "comentario": "Art. 3º, II: aplica-se ao tratamento com objetivo de oferecer bens/serviços ou tratar dados de indivíduos localizados no Brasil, mesmo por agente no exterior."
+          "comentario": "Porque o art. 3º, II, aplica a LGPD ao tratamento destinado a oferecer bens ou serviços ou tratar dados de indivíduos no Brasil, mesmo por agente sediado no exterior."
         },
         {
           "n": 4,
           "texto": "O tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos está integralmente sujeito à LGPD, sem qualquer exclusão legal.",
           "resposta": "E",
-          "comentario": "Art. 4º, I exclui o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos. Correção: essa hipótese está fora da LGPD."
+          "comentario": "Porque o art. 4º, I, exclui da LGPD o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos. Pegadinha: agenda pessoal não vira tratamento regulado só por conter nomes."
         },
         {
           "n": 5,
           "texto": "Dado anonimizado, em regra, não é considerado dado pessoal para os fins da LGPD, salvo se o processo de anonimização puder ser revertido com esforços razoáveis ou for efetivamente revertido.",
           "resposta": "C",
-          "comentario": "Art. 12: dado anonimizado não é dado pessoal, salvo reversão possível com esforços razoáveis ou efetivamente realizada."
+          "comentario": "Porque o art. 12 dispõe que dado anonimizado não é dado pessoal, salvo reversão possível com esforços razoáveis ou efetivamente realizada. Pegadinha: anonimização irreversível sai do âmbito da lei."
         },
         {
           "n": 6,
           "texto": "Na pseudoanonimização, como a associação ao indivíduo depende de informação adicional mantida separadamente, o dado deixa de ser dado pessoal e sai do alcance da LGPD.",
           "resposta": "E",
-          "comentario": "Pseudoanonimizado continua dado pessoal, pois é reversível com a informação adicional (art. 13, § 4º). Correção: permanece sob a LGPD."
+          "comentario": "Porque dado pseudoanonimizado continua pessoal: a informação adicional separada permite reidentificar o titular, conforme o art. 13, § 4º. Pegadinha: pseudoanonimização reduz risco, mas não exclui a LGPD."
         },
         {
           "n": 7,
           "texto": "Pelo princípio da necessidade, o tratamento deve limitar-se ao mínimo necessário para a realização de suas finalidades, com dados pertinentes, proporcionais e não excessivos.",
           "resposta": "C",
-          "comentario": "É a definição do princípio da necessidade (art. 6º, III): minimização ao estritamente necessário."
+          "comentario": "Porque necessidade, no art. 6º, III, é minimização: tratar só o mínimo necessário, com dados pertinentes, proporcionais e não excessivos. Pegadinha: coletar “para o futuro” viola esse princípio."
         },
         {
           "n": 8,
           "texto": "O princípio da transparência obriga o controlador a revelar ao titular, sem qualquer ressalva, seus segredos comercial e industrial relacionados ao tratamento.",
           "resposta": "E",
-          "comentario": "Transparência resguarda segredos comercial e industrial (art. 6º, VI). Correção: não há dever de revelá-los sem ressalva."
+          "comentario": "Porque transparência, no art. 6º, VI, garante informação clara e acessível, observados segredos comercial e industrial. Pegadinha: transparência ao titular não obriga revelar segredo empresarial sem ressalva."
         },
         {
           "n": 9,
           "texto": "Segurança e prevenção são princípios distintos: o primeiro exige medidas aptas a proteger os dados contra acessos não autorizados e situações ilícitas ou acidentais; o segundo, medidas para prevenir a ocorrência de danos em virtude do tratamento.",
           "resposta": "C",
-          "comentario": "Distinção correta entre segurança (art. 6º, VII) e prevenção (art. 6º, VIII)."
+          "comentario": "Porque segurança, art. 6º, VII, protege contra acessos não autorizados e situações ilícitas ou acidentais; prevenção, inciso VIII, adota medidas para evitar danos decorrentes do tratamento realizado."
         },
         {
           "n": 10,
           "texto": "Informada uma finalidade específica ao titular, o princípio da finalidade permite tratamento posterior incompatível com ela, desde que o novo uso seja útil ao controlador.",
           "resposta": "E",
-          "comentario": "Finalidade veda tratamento posterior incompatível com os propósitos informados (art. 6º, I). Correção: utilidade ao controlador não autoriza desvio de finalidade."
+          "comentario": "Porque finalidade, no art. 6º, I, exige propósitos legítimos, específicos, explícitos e informados, vedado tratamento posterior incompatível. Pegadinha: utilidade ao controlador não autoriza desvio da finalidade original."
         },
         {
           "n": 11,
           "texto": "O princípio da qualidade assegura ao titular exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade e para o cumprimento da finalidade do tratamento.",
           "resposta": "C",
-          "comentario": "É o princípio da qualidade dos dados (art. 6º, V)."
+          "comentario": "Porque qualidade dos dados, no art. 6º, V, assegura exatidão, clareza, relevância e atualização, conforme necessidade e finalidade. Pegadinha: dado desatualizado ou irrelevante também fere princípio expresso."
         },
         {
           "n": 12,
           "texto": "O número de CNPJ de uma empresa, isoladamente, sem relação com pessoa natural identificada ou identificável, é dado pessoal sensível nos termos da LGPD.",
           "resposta": "E",
-          "comentario": "CNPJ isolado não se refere a pessoa natural, logo não é dado pessoal, muito menos sensível (art. 5º, I e II). Correção: só seria dado pessoal se relacionado a pessoa natural identificada/identificável."
+          "comentario": "Porque CNPJ isolado identifica empresa, não pessoa natural, logo não é dado pessoal nem sensível, nos termos do art. 5º, I e II. Só seria pessoal se ligado a indivíduo identificável."
         }
       ]
     },
@@ -89,85 +89,85 @@
           "n": 13,
           "texto": "O consentimento é apenas uma das hipóteses legais de tratamento de dados pessoais comuns, de modo que nem todo tratamento lícito depende dele.",
           "resposta": "C",
-          "comentario": "Art. 7º traz dez bases legais; consentimento (inciso I) é apenas uma delas."
+          "comentario": "Porque o art. 7º traz dez bases legais para dados comuns, sendo o consentimento, inciso I, apenas uma delas. Pegadinha: tratar sem consentimento pode ser lícito com outra base adequada."
         },
         {
           "n": 14,
           "texto": "Autorização genérica para o tratamento de dados pessoais é válida, desde que o titular tenha assinado o documento em que ela consta.",
           "resposta": "E",
-          "comentario": "Autorizações genéricas são nulas (art. 8º, § 4º). Correção: consentimento deve ser para finalidades determinadas."
+          "comentario": "Porque autorizações genéricas para tratamento são nulas, conforme o art. 8º, § 4º; consentimento válido refere-se a finalidades determinadas. Pegadinha: assinatura não salva cláusula ampla e indeterminada."
         },
         {
           "n": 15,
           "texto": "O consentimento pode ser revogado a qualquer momento, mediante procedimento gratuito e facilitado, ratificados os tratamentos realizados sob o consentimento anteriormente manifestado até a revogação.",
           "resposta": "C",
-          "comentario": "Art. 8º, § 5º: revogação a qualquer momento, gratuita e facilitada, sem retroagir sobre tratamentos anteriores."
+          "comentario": "Porque o art. 8º, § 5º, permite revogar o consentimento a qualquer momento, por procedimento gratuito e facilitado, ratificados tratamentos anteriores à revogação. Pegadinha: revogação não retroage automaticamente."
         },
         {
           "n": 16,
           "texto": "Em caso de controvérsia, cabe ao titular comprovar que não consentiu com o tratamento, pois o ônus da prova do consentimento é de quem alega sua ausência.",
           "resposta": "E",
-          "comentario": "O ônus da prova do consentimento é do controlador (art. 8º, § 2º). Correção: cabe ao controlador comprovar que o obteve em conformidade com a lei."
+          "comentario": "Porque o ônus de provar consentimento obtido em conformidade com a LGPD é do controlador, pelo art. 8º, § 2º. Pegadinha: não cabe ao titular provar que nunca consentiu."
         },
         {
           "n": 17,
           "texto": "Loja que conserva notas e dados de clientes para cumprir obrigação fiscal prevista em lei pode fundamentar esse tratamento no cumprimento de obrigação legal, sem depender de consentimento para essa finalidade.",
           "resposta": "C",
-          "comentario": "Cumprimento de obrigação legal/regulatória é base do art. 7º, II e dispensa consentimento para essa finalidade."
+          "comentario": "Porque cumprimento de obrigação legal ou regulatória é base do art. 7º, II, dispensando consentimento para essa finalidade fiscal. Pegadinha: a dispensa vale para a obrigação, não para marketing adicional."
         },
         {
           "n": 18,
           "texto": "A base legal da execução de contrato autoriza qualquer tratamento que interesse economicamente ao controlador, ainda que não relacionado a contrato do qual o titular seja parte nem realizado a pedido do titular.",
           "resposta": "E",
-          "comentario": "Execução de contrato exige contrato do qual o titular seja parte ou procedimentos preliminares a pedido do titular (art. 7º, V). Correção: interesse econômico genérico do controlador não basta."
+          "comentario": "Porque execução de contrato, art. 7º, V, exige contrato do qual o titular seja parte ou procedimentos preliminares a seu pedido. Pegadinha: interesse econômico genérico do controlador não basta."
         },
         {
           "n": 19,
           "texto": "O legítimo interesse somente autoriza o tratamento de dados pessoais estritamente necessários para a finalidade pretendida, devendo o controlador adotar medidas de transparência e garantir as legítimas expectativas e os direitos fundamentais do titular.",
           "resposta": "C",
-          "comentario": "Art. 10: legítimo interesse exige dados estritamente necessários, transparência e garantia de legítimas expectativas e direitos fundamentais."
+          "comentario": "Porque o art. 10 exige, no legítimo interesse, dados estritamente necessários, transparência e garantia de legítimas expectativas e direitos fundamentais do titular. Pegadinha: balanceamento não é carta branca ao controlador."
         },
         {
           "n": 20,
           "texto": "Por ser fundamento interno do controlador, o legítimo interesse dispensa transparência perante o titular quanto ao tratamento realizado com base nele.",
           "resposta": "E",
-          "comentario": "Transparência é requisito expresso do legítimo interesse (art. 10, § 2º). Correção: o titular deve ser informado do tratamento."
+          "comentario": "Porque transparência é requisito expresso do legítimo interesse, no art. 10, § 2º, devendo o titular ser informado do tratamento. Pegadinha: fundamento interno não significa tratamento oculto ao titular."
         },
         {
           "n": 21,
           "texto": "A proteção do crédito é hipótese legal autônoma de tratamento de dados pessoais comuns prevista na LGPD, inclusive nos termos da legislação pertinente.",
           "resposta": "C",
-          "comentario": "Proteção do crédito é a base do art. 7º, X, inclusive nos termos da legislação pertinente."
+          "comentario": "Porque proteção do crédito é base autônoma do art. 7º, X, inclusive nos termos da legislação pertinente. Pegadinha: é hipótese própria, não subespécie do legítimo interesse do controlador."
         },
         {
           "n": 22,
           "texto": "Dados tornados manifestamente públicos pelo titular podem ser tratados para qualquer finalidade, sem observância dos princípios da LGPD, pois a publicidade afasta a proteção legal.",
           "resposta": "E",
-          "comentario": "Dado público não é livre para qualquer uso: devem ser observados finalidade, boa-fé, interesse público, direitos do titular e princípios (art. 7º, §§ 3º-4º). Correção: publicidade dispensa consentimento em certos casos, não a LGPD."
+          "comentario": "Porque dados manifestamente públicos ainda observam finalidade, boa-fé, interesse público, direitos do titular e princípios, pelo art. 7º, §§ 3º e 4º. Pegadinha: publicidade dispensa consentimento em casos, não a LGPD."
         },
         {
           "n": 23,
           "texto": "A tutela da saúde, como base legal para dados comuns, somente pode ser invocada em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
           "resposta": "C",
-          "comentario": "Art. 7º, VIII restringe a tutela da saúde a profissionais/serviços de saúde ou autoridade sanitária."
+          "comentario": "Porque tutela da saúde, no art. 7º, VIII, só pode ser invocada em procedimento por profissionais de saúde, serviços de saúde ou autoridade sanitária. Pegadinha: empresa comum não usa essa base livremente."
         },
         {
           "n": 24,
           "texto": "Se o consentimento for fornecido por escrito em contrato, a cláusula de consentimento pode estar diluída entre as demais cláusulas, sem destaque, desde que o contrato seja assinado.",
           "resposta": "E",
-          "comentario": "Consentimento por escrito em contrato deve constar de cláusula destacada das demais (art. 8º, § 1º). Correção: destaque é obrigatório."
+          "comentario": "Porque consentimento por escrito em contrato deve constar de cláusula destacada das demais, conforme o art. 8º, § 1º. Pegadinha: assinatura do contrato não dispensa o destaque obrigatório."
         },
         {
           "n": 25,
           "texto": "No tratamento para realização de estudos por órgão de pesquisa, deve ser garantida, sempre que possível, a anonimização dos dados pessoais.",
           "resposta": "C",
-          "comentario": "Art. 7º, IV: estudos por órgão de pesquisa, garantida sempre que possível a anonimização."
+          "comentario": "Porque estudos por órgão de pesquisa, art. 7º, IV, devem garantir, sempre que possível, a anonimização dos dados pessoais. Pegadinha: pesquisa não autoriza identificar titulares sem necessidade demonstrada."
         },
         {
           "n": 26,
           "texto": "Empresa privada de marketing pode invocar, para campanhas comerciais próprias, a base legal do tratamento pela administração pública para execução de políticas públicas.",
           "resposta": "E",
-          "comentario": "A base de políticas públicas (art. 7º, III) é da administração pública. Correção: empresa privada não a invoca para marketing próprio."
+          "comentario": "Porque a base de execução de políticas públicas, art. 7º, III, pertence à administração pública, prevista em leis ou regulamentos. Pegadinha: marketing privado não se veste de política pública."
         }
       ]
     },
@@ -178,61 +178,61 @@
           "n": 27,
           "texto": "Dados referentes à saúde, à vida sexual, à opinião política e dados genéticos ou biométricos vinculados a pessoa natural são exemplos de dados pessoais sensíveis.",
           "resposta": "C",
-          "comentario": "São exemplos do rol de dados sensíveis do art. 5º, II."
+          "comentario": "Porque saúde, vida sexual, opinião política e dados genéticos ou biométricos vinculados a pessoa natural integram o rol de sensíveis do art. 5º, II. Pegadinha: biométrico precisa estar vinculado ao indivíduo."
         },
         {
           "n": 28,
           "texto": "Dado financeiro, por si só, integra a definição legal de dado pessoal sensível, ao lado de origem racial e convicção religiosa.",
           "resposta": "E",
-          "comentario": "Dado financeiro não consta da definição de sensível (art. 5º, II), embora possa implicar risco relevante. Correção: o rol legal é o do art. 5º, II."
+          "comentario": "Porque dado financeiro não consta da definição de sensível do art. 5º, II, embora possa gerar risco relevante. Pegadinha: sigiloso ou importante não é sinônimo jurídico de dado sensível."
         },
         {
           "n": 29,
           "texto": "Dado pessoal sensível pode ser tratado sem consentimento do titular quando indispensável ao cumprimento de obrigação legal ou regulatória pelo controlador.",
           "resposta": "C",
-          "comentario": "Art. 11, II, \"a\": sensível sem consentimento quando indispensável a obrigação legal/regulatória."
+          "comentario": "Porque o art. 11, II, “a”, permite tratar dado sensível sem consentimento quando indispensável ao cumprimento de obrigação legal ou regulatória. Pegadinha: indispensabilidade é requisito, não conveniência do controlador."
         },
         {
           "n": 30,
           "texto": "O legítimo interesse do controlador é base legal suficiente para o tratamento de dados pessoais sensíveis, desde que haja balanceamento documentado.",
           "resposta": "E",
-          "comentario": "Legítimo interesse não está entre as bases do art. 11 para dados sensíveis. Correção: exige-se consentimento específico e destacado ou hipótese do art. 11, II."
+          "comentario": "Porque legítimo interesse não está entre as bases do art. 11 para dados sensíveis, mesmo com balanceamento documentado. Pegadinha: sensível exige consentimento específico destacado ou hipótese do inciso II."
         },
         {
           "n": 31,
           "texto": "A garantia da prevenção à fraude e à segurança do titular, nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, é hipótese de tratamento de dado sensível sem consentimento, quando indispensável.",
           "resposta": "C",
-          "comentario": "Art. 11, II, \"g\": prevenção à fraude e segurança do titular em identificação/autenticação de cadastro eletrônico."
+          "comentario": "Porque o art. 11, II, “g”, admite sensível sem consentimento, quando indispensável, para prevenção à fraude e segurança do titular em identificação e autenticação de cadastro eletrônico."
         },
         {
           "n": 32,
           "texto": "Operadora de plano privado de assistência à saúde pode tratar dados de saúde de beneficiários para seleção de riscos na contratação, desde que obtenha consentimento específico e destacado.",
           "resposta": "E",
-          "comentario": "É vedado à operadora de plano privado de saúde tratar dados de saúde para seleção de riscos ou exclusão de beneficiários (art. 11, § 5º). Correção: consentimento não afasta a vedação."
+          "comentario": "Porque o art. 11, § 5º, veda a operadora de plano privado de saúde tratar dados de saúde para seleção de riscos ou exclusão de beneficiários. Consentimento não afasta a vedação."
         },
         {
           "n": 33,
           "texto": "O tratamento de dados pessoais de crianças deve ser realizado com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal, ressalvadas as exceções legais.",
           "resposta": "C",
-          "comentario": "Art. 14, § 1º: consentimento específico e em destaque de pelo menos um dos pais ou responsável legal, ressalvadas exceções."
+          "comentario": "Porque o art. 14, § 1º, exige consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal para dados de crianças, ressalvadas exceções legais."
         },
         {
           "n": 34,
           "texto": "A LGPD exige, em qualquer hipótese, o consentimento conjunto de ambos os pais para o tratamento de dados pessoais de criança, sendo inválido o consentimento de apenas um deles ou do responsável legal.",
           "resposta": "E",
-          "comentario": "Basta pelo menos um dos pais ou o responsável legal (art. 14, § 1º). Correção: não se exige consentimento conjunto de ambos."
+          "comentario": "Porque basta pelo menos um dos pais ou o responsável legal, conforme o art. 14, § 1º, sem consentimento conjunto obrigatório. Pegadinha: “pelo menos um” é o detalhe que decide o item."
         },
         {
           "n": 35,
           "texto": "É vedado ao controlador condicionar a participação de criança em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade.",
           "resposta": "C",
-          "comentario": "Art. 14, § 4º veda condicionar participação de criança ao fornecimento de dados além do estritamente necessário."
+          "comentario": "Porque o art. 14, § 4º, veda condicionar participação de criança em jogos, aplicações ou atividades ao fornecimento de dados além dos estritamente necessários. Pegadinha: excesso não é pedágio de acesso."
         },
         {
           "n": 36,
           "texto": "Dado pessoal sensível somente pode ser tratado com consentimento específico e destacado do titular, não havendo hipótese legal de tratamento sem consentimento.",
           "resposta": "E",
-          "comentario": "Art. 11, II prevê hipóteses de tratamento de sensível sem consentimento, quando indispensável. Correção: consentimento específico e destacado é uma via, não a única."
+          "comentario": "Porque o art. 11, II, prevê hipóteses de tratamento de dado sensível sem consentimento, quando indispensável às finalidades ali listadas. Pegadinha: consentimento destacado é uma via, não a única."
         }
       ]
     },
@@ -243,73 +243,73 @@
           "n": 37,
           "texto": "A confirmação da existência de tratamento ou o acesso aos dados deve ser providenciado, mediante requisição do titular, em formato simplificado e imediatamente, ou por declaração clara e completa no prazo de até quinze dias contados do requerimento.",
           "resposta": "C",
-          "comentario": "Art. 19: simplificado, imediatamente; declaração clara e completa em até 15 dias do requerimento."
+          "comentario": "Porque o art. 19 prevê confirmação ou acesso em formato simplificado e imediatamente, ou declaração clara e completa em até quinze dias do requerimento do titular dos dados."
         },
         {
           "n": 38,
           "texto": "Mesmo quando o titular pede confirmação ou acesso em formato simplificado, o controlador tem sempre o prazo de quinze dias para responder, pois esse é o prazo único previsto na LGPD.",
           "resposta": "E",
-          "comentario": "Formato simplificado é imediato (art. 19, I); 15 dias é o prazo da declaração completa. Correção: não há prazo único."
+          "comentario": "Porque formato simplificado é imediato, pelo art. 19, I; quinze dias é prazo da declaração clara e completa do inciso II. Pegadinha: não existe prazo único para ambas as respostas."
         },
         {
           "n": 39,
           "texto": "O titular tem direito à correção de dados incompletos, inexatos ou desatualizados tratados pelo controlador.",
           "resposta": "C",
-          "comentario": "Direito de correção previsto no art. 18, III."
+          "comentario": "Porque correção de dados incompletos, inexatos ou desatualizados é direito expresso do titular no art. 18, III. Pegadinha: conecta-se ao princípio da qualidade dos dados do art. 6º, V."
         },
         {
           "n": 40,
           "texto": "O direito à portabilidade abrange também os dados que já tenham sido anonimizados pelo controlador, que devem ser entregues ao novo fornecedor.",
           "resposta": "E",
-          "comentario": "Portabilidade não inclui dados já anonimizados (art. 18, § 7º). Correção: anonimizados ficam fora da portabilidade."
+          "comentario": "Porque portabilidade não inclui dados já anonimizados pelo controlador, conforme o art. 18, § 7º. Pegadinha: dado anonimizado, em regra, nem é dado pessoal para fins da LGPD."
         },
         {
           "n": 41,
           "texto": "O titular pode obter a eliminação dos dados pessoais tratados com o seu consentimento, ressalvadas as hipóteses legais de conservação dos dados.",
           "resposta": "C",
-          "comentario": "Art. 18, VI, ressalvadas hipóteses de conservação do art. 16."
+          "comentario": "Porque o art. 18, VI, garante eliminação de dados tratados com consentimento, ressalvadas hipóteses legais de conservação do art. 16. Pegadinha: eliminar não apaga dado que lei manda guardar."
         },
         {
           "n": 42,
           "texto": "O exercício dos direitos do titular perante o controlador depende do pagamento de taxa proporcional ao volume de dados tratados.",
           "resposta": "E",
-          "comentario": "Direitos do art. 18 são exercidos gratuitamente (art. 18, § 5º). Correção: não cabe taxa do controlador."
+          "comentario": "Porque direitos do art. 18 são exercidos gratuitamente, conforme o § 5º, mediante requerimento ao controlador. Pegadinha: taxa proporcional ao volume é cobrança vedada para exercício desses direitos."
         },
         {
           "n": 43,
           "texto": "O titular pode opor-se a tratamento realizado com fundamento em hipótese de dispensa de consentimento, em caso de descumprimento do disposto na LGPD.",
           "resposta": "C",
-          "comentario": "Direito de oposição do art. 18, § 2º, em caso de descumprimento da LGPD."
+          "comentario": "Porque o art. 18, § 2º, assegura oposição a tratamento fundado em dispensa de consentimento, em caso de descumprimento da LGPD. Pegadinha: oposição não é veto genérico a tratamento lícito."
         },
         {
           "n": 44,
           "texto": "A revisão de decisões automatizadas prevista na LGPD alcança apenas decisões que definam perfil de crédito, excluídas as que definam perfil de consumo ou aspectos da personalidade.",
           "resposta": "E",
-          "comentario": "Art. 20 abrange perfil pessoal, profissional, de consumo e de crédito e aspectos da personalidade. Correção: não se limita a crédito."
+          "comentario": "Porque o art. 20 alcança decisões automatizadas que definam perfil pessoal, profissional, de consumo e de crédito ou aspectos da personalidade. Pegadinha: revisão não se limita a score de crédito."
         },
         {
           "n": 45,
           "texto": "O titular tem direito a obter informação das entidades públicas e privadas com as quais o controlador realizou uso compartilhado de seus dados.",
           "resposta": "C",
-          "comentario": "Direito à informação sobre uso compartilhado (art. 18, VII)."
+          "comentario": "Porque informação sobre entidades públicas e privadas com as quais houve uso compartilhado é direito do art. 18, VII. Pegadinha: compartilhar dado sem poder informar destinatários viola transparência."
         },
         {
           "n": 46,
           "texto": "Contra o controlador que descumpre a LGPD, o titular somente pode recorrer ao Poder Judiciário, sendo vedada petição à ANPD sobre o tratamento de seus dados.",
           "resposta": "E",
-          "comentario": "Titular pode peticionar contra o controlador perante a ANPD (art. 18, § 1º), além de ir a juízo. Correção: via administrativa é permitida."
+          "comentario": "Porque o titular pode peticionar contra o controlador perante a ANPD, pelo art. 18, § 1º, além de recorrer ao Judiciário. Pegadinha: via administrativa e judicial coexistem na LGPD."
         },
         {
           "n": 47,
           "texto": "Corrigidos ou eliminados dados a pedido do titular, o controlador deve informar de forma imediata os agentes de tratamento com quem realizou uso compartilhado para que repitam o procedimento, salvo impossibilidade ou esforço desproporcional.",
           "resposta": "C",
-          "comentario": "Art. 18, § 6º: comunicação imediata aos agentes do uso compartilhado, salvo impossibilidade ou esforço desproporcional."
+          "comentario": "Porque o art. 18, § 6º, manda informar imediatamente agentes do uso compartilhado sobre correção ou eliminação, salvo impossibilidade ou esforço desproporcional. Pegadinha: corrigir só na própria base não basta."
         },
         {
           "n": 48,
           "texto": "A informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa não integra os direitos do titular, mas mera faculdade do controlador.",
           "resposta": "E",
-          "comentario": "Informação sobre não consentir e consequências da negativa é direito do titular (art. 18, VIII). Correção: não é mera faculdade do controlador."
+          "comentario": "Porque informação sobre possibilidade de não consentir e consequências da negativa é direito do art. 18, VIII. Pegadinha: não é faculdade do controlador omitir o custo da recusa."
         }
       ]
     },
@@ -320,61 +320,61 @@
           "n": 49,
           "texto": "Controlador é quem toma as decisões sobre o tratamento de dados pessoais; operador é quem realiza o tratamento em nome do controlador.",
           "resposta": "C",
-          "comentario": "Definições do art. 5º, VI (controlador decide) e VII (operador trata em nome do controlador)."
+          "comentario": "Porque controlador decide sobre o tratamento, art. 5º, VI, e operador trata dados em nome do controlador, inciso VII. Pegadinha: quem decide finalidade não é mero executor técnico."
         },
         {
           "n": 50,
           "texto": "Operador é o agente a quem competem as decisões sobre as finalidades e os meios essenciais do tratamento, cabendo ao controlador apenas executar suas instruções.",
           "resposta": "E",
-          "comentario": "Quem decide finalidades/meios é o controlador; operador segue instruções (arts. 5º e 39). Correção: papéis invertidos no item."
+          "comentario": "Porque quem decide finalidades e meios essenciais é o controlador; operador segue instruções lícitas, nos arts. 5º e 39. Pegadinha: o item inverte exatamente os papéis dos agentes."
         },
         {
           "n": 51,
           "texto": "O encarregado atua como canal de comunicação entre o controlador, os titulares e a ANPD, devendo sua identidade e suas informações de contato ser divulgadas publicamente, de forma clara e objetiva.",
           "resposta": "C",
-          "comentario": "Encarregado é canal de comunicação e seu contato é divulgado publicamente (arts. 5º, VIII e 41, § 1º)."
+          "comentario": "Porque encarregado é canal de comunicação entre controlador, titulares e ANPD, com identidade e contato divulgados publicamente, arts. 5º, VIII, e 41, § 1º. Pegadinha: contato oculto não cumpre a função."
         },
         {
           "n": 52,
           "texto": "A LGPD exige que o encarregado seja empregado do controlador e possua formação jurídica específica para o exercício da função.",
           "resposta": "E",
-          "comentario": "A LGPD não exige vínculo empregatício nem formação jurídica do encarregado; pode ser externo. Correção: exige-se indicação e divulgação de identidade/contato."
+          "comentario": "Porque a LGPD não exige vínculo empregatício nem formação jurídica específica do encarregado, que pode ser externo. Pegadinha: exige-se indicação formal e divulgação clara de identidade e contato."
         },
         {
           "n": 53,
           "texto": "O operador responde solidariamente pelos danos causados pelo tratamento quando descumprir as obrigações da LGPD ou não seguir as instruções lícitas do controlador.",
           "resposta": "C",
-          "comentario": "Art. 42, § 1º, I: operador responde solidariamente se descumprir a LGPD ou instruções lícitas do controlador."
+          "comentario": "Porque o art. 42, § 1º, I, faz o operador responder solidariamente se descumprir a LGPD ou não seguir instruções lícitas do controlador. Pegadinha: operador não é sempre isento de responsabilidade."
         },
         {
           "n": 54,
           "texto": "Controladores diretamente envolvidos no tratamento que causar dano ao titular nunca respondem solidariamente entre si, cabendo a cada um apenas a parcela que individualmente causou.",
           "resposta": "E",
-          "comentario": "Controladores diretamente envolvidos respondem solidariamente (art. 42, § 1º, II). Correção: solidariedade é a regra nessa hipótese, ressalvado regresso."
+          "comentario": "Porque controladores diretamente envolvidos no tratamento danoso respondem solidariamente, pelo art. 42, § 1º, II, ressalvado direito de regresso. Pegadinha: solidariedade protege o titular; rateio interno é posterior."
         },
         {
           "n": 55,
           "texto": "Controlador e operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseadas no legítimo interesse.",
           "resposta": "C",
-          "comentario": "Dever de registro das operações do art. 37, especialmente sob legítimo interesse."
+          "comentario": "Porque o art. 37 obriga controlador e operador a manter registro das operações de tratamento, especialmente quando baseadas no legítimo interesse. Pegadinha: registro prova responsabilização e prestação de contas."
         },
         {
           "n": 56,
           "texto": "A ANPD não pode determinar a elaboração de relatório de impacto à proteção de dados pessoais quando o tratamento envolver dados sensíveis, em razão do sigilo desses dados.",
           "resposta": "E",
-          "comentario": "ANPD pode determinar RIPD inclusive de dados sensíveis (art. 38), observados segredos. Correção: sensibilidade reforça, não afasta, o relatório."
+          "comentario": "Porque a ANPD pode determinar relatório de impacto inclusive quando o tratamento envolve dados sensíveis, pelo art. 38, observados segredos. Pegadinha: sensibilidade reforça o RIPD, não o afasta."
         },
         {
           "n": 57,
           "texto": "Não haverá responsabilidade do agente de tratamento quando ele provar que o dano decorre de culpa exclusiva do titular dos dados ou de terceiros.",
           "resposta": "C",
-          "comentario": "Excludente de responsabilidade do art. 43, III."
+          "comentario": "Porque o art. 43, III, exclui responsabilidade quando o agente prova dano decorrente de culpa exclusiva do titular ou de terceiros. Pegadinha: é excludente provada, não alegação genérica defensiva."
         },
         {
           "n": 58,
           "texto": "O empregado que trata dados pessoais no exercício de suas funções, sob o poder diretivo da empresa controladora, é, por si só, controlador autônomo desse tratamento.",
           "resposta": "E",
-          "comentario": "Empregado subordinado atua sob poder diretivo do controlador, não como controlador autônomo. Correção: controlador é a empresa que decide o tratamento."
+          "comentario": "Porque empregado subordinado trata dados sob poder diretivo da empresa controladora, sem ser controlador autônomo só por executar tarefas. Pegadinha: controlador é quem decide finalidades e meios do tratamento."
         }
       ]
     },
@@ -385,61 +385,61 @@
           "n": 59,
           "texto": "As medidas de segurança devem ser observadas desde a fase de concepção do produto ou do serviço até a sua execução.",
           "resposta": "C",
-          "comentario": "Art. 46, § 2º: medidas de segurança desde a concepção até a execução (privacidade por desenho)."
+          "comentario": "Porque o art. 46, § 2º, exige medidas de segurança desde a concepção do produto ou serviço até sua execução. Pegadinha: é privacidade por desenho, não remendo posterior ao lançamento."
         },
         {
           "n": 60,
           "texto": "O dever de garantir a segurança da informação cessa com o término do tratamento, não alcançando quem interveio em alguma de suas fases após esse momento.",
           "resposta": "E",
-          "comentario": "Sigilo e segurança devem ser garantidos mesmo após o término do tratamento (art. 47). Correção: dever persiste."
+          "comentario": "Porque o art. 47 obriga quem interveio no tratamento a garantir segurança da informação mesmo após seu término. Pegadinha: encerrar o tratamento não encerra dever de sigilo e proteção."
         },
         {
           "n": 61,
           "texto": "O controlador deve comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares.",
           "resposta": "C",
-          "comentario": "Art. 48: incidente com risco ou dano relevante deve ser comunicado à ANPD e ao titular."
+          "comentario": "Porque o art. 48 manda o controlador comunicar à ANPD e ao titular incidente de segurança que possa acarretar risco ou dano relevante. Pegadinha: risco relevante é o gatilho da comunicação."
         },
         {
           "n": 62,
           "texto": "Pelo regulamento da ANPD, o incidente comunicável deve ser informado em setenta e duas horas corridas contadas da ocorrência do evento, ainda que o controlador só depois saiba que dados pessoais foram afetados.",
           "resposta": "E",
-          "comentario": "Regulamento (Resolução CD/ANPD nº 15/2024) fixa 3 dias úteis contados do conhecimento de que o incidente afetou dados pessoais. Correção: não são 72 horas corridas da ocorrência."
+          "comentario": "Porque a Resolução CD/ANPD nº 15/2024 fixa três dias úteis do conhecimento de que o incidente afetou dados pessoais. Pegadinha: não são 72 horas corridas contadas da ocorrência."
         },
         {
           "n": 63,
           "texto": "Se faltarem informações no momento da comunicação do incidente à ANPD, ela pode ser complementada de forma fundamentada no prazo regulamentar de até vinte dias úteis contados da comunicação.",
           "resposta": "C",
-          "comentario": "Complementação fundamentada em até 20 dias úteis da comunicação, conforme o regulamento de incidentes."
+          "comentario": "Porque o regulamento de incidentes permite complementar fundamentadamente a comunicação em até vinte dias úteis, quando faltarem informações iniciais. Pegadinha: complementar não prorroga o prazo da comunicação inicial."
         },
         {
           "n": 64,
           "texto": "Todo incidente de segurança, ainda que sem possibilidade de risco ou dano relevante aos titulares, deve ser comunicado à ANPD e a todos os titulares.",
           "resposta": "E",
-          "comentario": "Só é comunicável o incidente que possa acarretar risco ou dano relevante (art. 48). Correção: os demais devem ser registrados, não necessariamente comunicados."
+          "comentario": "Porque só é comunicável incidente que possa acarretar risco ou dano relevante aos titulares, pelo art. 48. Pegadinha: incidente sem esse risco deve ser registrado, não necessariamente comunicado."
         },
         {
           "n": 65,
           "texto": "O controlador deve manter registro dos incidentes de segurança por no mínimo cinco anos, inclusive daqueles que não foram comunicados à ANPD por não apresentarem risco ou dano relevante.",
           "resposta": "C",
-          "comentario": "Regulamento de incidentes exige registro por no mínimo 5 anos, inclusive do incidente não comunicado."
+          "comentario": "Porque o regulamento de incidentes exige registro por no mínimo cinco anos, inclusive de incidente não comunicado por ausência de risco relevante. Pegadinha: não comunicar não significa não documentar."
         },
         {
           "n": 66,
           "texto": "Detectado incidente pelo operador, é ele, e não o controlador, quem tem a obrigação legal de comunicar o fato à ANPD e aos titulares.",
           "resposta": "E",
-          "comentario": "A obrigação legal de comunicar ANPD e titulares é do controlador (art. 48); operador deve informá-lo. Correção: operador não substitui o controlador nessa comunicação."
+          "comentario": "Porque a obrigação legal de comunicar ANPD e titulares é do controlador, pelo art. 48; o operador deve informá-lo do incidente. Pegadinha: operador detecta e avisa, controlador comunica oficialmente."
         },
         {
           "n": 67,
           "texto": "Verificada a gravidade do incidente, a ANPD pode determinar ao controlador a ampla divulgação do fato em meios de comunicação e a adoção de medidas para reverter ou mitigar seus efeitos, se necessário para salvaguardar direitos dos titulares.",
           "resposta": "C",
-          "comentario": "Art. 48, § 2º autoriza a ANPD a determinar divulgação ampla e medidas de reversão/mitigação."
+          "comentario": "Porque o art. 48, § 2º, autoriza a ANPD a determinar ampla divulgação do incidente e medidas para reverter ou mitigar efeitos, se necessário à salvaguarda de direitos dos titulares."
         },
         {
           "n": 68,
           "texto": "A adoção de política de boas práticas e governança é irrelevante para a aplicação de sanções administrativas pela ANPD, não figurando entre os critérios legais de dosimetria.",
           "resposta": "E",
-          "comentario": "Política de boas práticas e governança é critério expresso de dosimetria (art. 52, § 1º, IX). Correção: sua adoção pode atenuar a sanção."
+          "comentario": "Porque política de boas práticas e governança é critério expresso de dosimetria das sanções, no art. 52, § 1º, IX. Pegadinha: governança efetiva pode atenuar sanção; ignorá-la agrava exposição."
         }
       ]
     },
@@ -450,49 +450,49 @@
           "n": 69,
           "texto": "A transferência internacional de dados pessoais somente é permitida nas hipóteses previstas na LGPD, não bastando a conveniência operacional do controlador.",
           "resposta": "C",
-          "comentario": "Art. 33: transferência internacional somente nas hipóteses legais listadas."
+          "comentario": "Porque o art. 33 só permite transferência internacional de dados pessoais nas hipóteses legais listadas. Pegadinha: conveniência operacional, custo menor ou servidor estrangeiro, sozinhos, não autorizam a transferência."
         },
         {
           "n": 70,
           "texto": "O simples armazenamento de dados pessoais em servidor localizado no exterior torna o tratamento ilícito, ainda que presente hipótese legal de transferência internacional e garantidos os direitos do titular.",
           "resposta": "E",
-          "comentario": "Servidor no exterior não é ilícito por si; basta enquadrar a transferência no art. 33 e garantir direitos. Correção: ilicitude depende da ausência de hipótese/garantias."
+          "comentario": "Porque armazenar em servidor no exterior não é ilícito por si, se houver hipótese do art. 33 e garantia de direitos. Pegadinha: ilicitude nasce da ausência de hipótese ou garantias."
         },
         {
           "n": 71,
           "texto": "Cláusulas-padrão contratuais aprovadas pela ANPD podem servir como garantia para a transferência internacional de dados pessoais.",
           "resposta": "C",
-          "comentario": "Cláusulas-padrão contratuais são garantia prevista no art. 33, II, \"b\", com conteúdo definido pela ANPD."
+          "comentario": "Porque cláusulas-padrão contratuais aprovadas pela ANPD são garantia de transferência internacional prevista no art. 33, II, “b”. Pegadinha: conteúdo é definido pela autoridade, não livremente inventado pelas partes."
         },
         {
           "n": 72,
           "texto": "Para transferir dados ao exterior com base no consentimento, basta consentimento genérico do titular, sem necessidade de destaque nem de informação prévia sobre o caráter internacional da operação.",
           "resposta": "E",
-          "comentario": "Consentimento para transferência internacional deve ser específico, em destaque e com informação prévia sobre o caráter internacional (art. 33, VIII). Correção: genérico não basta."
+          "comentario": "Porque consentimento para transferência internacional deve ser específico, em destaque e precedido de informação sobre o caráter internacional, pelo art. 33, VIII. Pegadinha: consentimento genérico não basta aqui."
         },
         {
           "n": 73,
           "texto": "É permitida a transferência internacional para país ou organismo internacional que proporcione grau de proteção de dados pessoais adequado ao previsto na LGPD, avaliado pela ANPD.",
           "resposta": "C",
-          "comentario": "Art. 33, I: transferência para país/organismo com grau adequado de proteção, avaliado pela ANPD (art. 34)."
+          "comentario": "Porque o art. 33, I, permite transferir para país ou organismo com grau adequado de proteção, avaliado pela ANPD conforme o art. 34. Pegadinha: adequação é decisão da autoridade, não autoavaliação."
         },
         {
           "n": 74,
           "texto": "Enquadrada a transferência internacional em hipótese legal, fica dispensada a existência de base legal para o tratamento dos dados transferidos.",
           "resposta": "E",
-          "comentario": "Hipótese de transferência não dispensa base legal do tratamento; são requisitos cumulativos. Correção: é preciso base dos arts. 7º/11 e hipótese do art. 33."
+          "comentario": "Porque hipótese de transferência internacional não dispensa base legal do tratamento; são requisitos cumulativos dos arts. 7º ou 11 e 33. Pegadinha: cumprir um requisito não substitui o outro."
         },
         {
           "n": 75,
           "texto": "A cooperação jurídica internacional entre órgãos públicos de inteligência, de investigação e de persecução, conforme instrumentos de direito internacional, é hipótese de transferência internacional prevista na LGPD.",
           "resposta": "C",
-          "comentario": "Cooperação jurídica internacional é hipótese do art. 33, III."
+          "comentario": "Porque cooperação jurídica internacional entre órgãos públicos de inteligência, investigação e persecução, conforme instrumentos de direito internacional, é hipótese expressa do art. 33, III, da LGPD."
         },
         {
           "n": 76,
           "texto": "Normas corporativas globais de um grupo empresarial autorizam transferência internacional sem qualquer verificação ou aprovação pela ANPD, por serem normas internas da empresa.",
           "resposta": "E",
-          "comentario": "Normas corporativas globais dependem de verificação/aprovação pela ANPD (arts. 33, II, \"c\" e 35). Correção: não são autoexecutáveis sem crivo da autoridade."
+          "comentario": "Porque normas corporativas globais dependem de verificação e aprovação pela ANPD, nos arts. 33, II, “c”, e 35. Pegadinha: norma interna de grupo não se autoaprova para transferir dados."
         }
       ]
     },
@@ -503,61 +503,61 @@
           "n": 77,
           "texto": "A ANPD é autarquia de natureza especial, agência reguladora vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira.",
           "resposta": "C",
-          "comentario": "Natureza atual da ANPD (art. 55-A, redação da Lei nº 15.352/2026): autarquia especial/agência reguladora vinculada ao MJSP, com autonomia funcional, técnica, decisória, administrativa e financeira."
+          "comentario": "Porque o art. 55-A, na redação da Lei nº 15.352/2026, define a ANPD como autarquia especial e agência reguladora vinculada ao MJSP, com autonomias funcional, técnica, decisória, administrativa e financeira."
         },
         {
           "n": 78,
           "texto": "Atualmente, a ANPD é órgão sem personalidade jurídica própria, subordinado hierarquicamente à Presidência da República.",
           "resposta": "E",
-          "comentario": "ANPD hoje tem personalidade jurídica própria como autarquia/agência, sem subordinação hierárquica. Correção: vinculação ao ministério não é subordinação."
+          "comentario": "Porque a ANPD hoje tem personalidade jurídica própria como autarquia e agência reguladora, sem subordinação hierárquica à Presidência. Pegadinha: vinculação ministerial não significa subordinação hierárquica nem ausência de autonomia."
         },
         {
           "n": 79,
           "texto": "Compete à ANPD, entre outras atribuições, zelar pela proteção de dados pessoais, fiscalizar o cumprimento da LGPD, aplicar sanções e regulamentar matérias como comunicação de incidentes e transferência internacional.",
           "resposta": "C",
-          "comentario": "Competências do art. 55-J incluem zelar, fiscalizar, sancionar e regulamentar incidentes e transferência internacional."
+          "comentario": "Porque o art. 55-J atribui à ANPD zelar pela proteção de dados, fiscalizar, aplicar sanções e regulamentar temas como incidentes e transferência internacional. Pegadinha: competência é ampla, mas legal e delimitada."
         },
         {
           "n": 80,
           "texto": "A multa simples da LGPD pode chegar a quatro por cento do faturamento mundial do grupo, sem limite máximo por infração.",
           "resposta": "E",
-          "comentario": "Multa simples é de até 2% do faturamento no Brasil, excluídos tributos, limitada a R$ 50 milhões por infração (art. 52, II). Correção: não é 4% mundial sem teto."
+          "comentario": "Porque multa simples é de até 2% do faturamento no Brasil, excluídos tributos, limitada a R$ 50 milhões por infração, art. 52, II. Pegadinha: não é 4% mundial sem teto."
         },
         {
           "n": 81,
           "texto": "A multa simples prevista na LGPD é de até dois por cento do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitada a cinquenta milhões de reais por infração.",
           "resposta": "C",
-          "comentario": "Reproduz o art. 52, II: 2%, Brasil, último exercício, excluídos tributos, teto de R$ 50 milhões por infração."
+          "comentario": "Porque o art. 52, II, fixa até 2% do faturamento no Brasil no último exercício, excluídos tributos, com teto de R$ 50 milhões por infração. Todos os elementos importam na prova."
         },
         {
           "n": 82,
           "texto": "O teto de cinquenta milhões de reais da multa simples da LGPD é limite global por processo administrativo, ainda que nele sejam apuradas várias infrações distintas.",
           "resposta": "E",
-          "comentario": "O teto é por infração, não por processo (art. 52, II). Correção: várias infrações podem gerar tetos distintos, observada a dosimetria."
+          "comentario": "Porque o teto de R$ 50 milhões é por infração, não limite global por processo administrativo, conforme o art. 52, II. Pegadinha: várias infrações podem gerar tetos distintos, observada dosimetria."
         },
         {
           "n": 83,
           "texto": "A publicização da infração, como sanção administrativa, somente ocorre após a infração ter sido devidamente apurada e confirmada a sua ocorrência.",
           "resposta": "C",
-          "comentario": "Publicização só após apuração e confirmação da infração (art. 52, IV)."
+          "comentario": "Porque publicização da infração, art. 52, IV, só ocorre após apuração e confirmação de sua ocorrência. Pegadinha: não se publica sanção reputacional antes de comprovada a infração administrativa."
         },
         {
           "n": 84,
           "texto": "As sanções administrativas da LGPD podem ser aplicadas de imediato, sem procedimento administrativo que possibilite a ampla defesa do agente de tratamento.",
           "resposta": "E",
-          "comentario": "Sanções exigem procedimento administrativo com ampla defesa (art. 52, § 1º). Correção: não há aplicação imediata sem defesa."
+          "comentario": "Porque sanções administrativas exigem procedimento com ampla defesa do agente de tratamento, conforme o art. 52, § 1º. Pegadinha: gravidade da infração não elimina devido processo administrativo prévio."
         },
         {
           "n": 85,
           "texto": "A suspensão parcial do funcionamento do banco de dados a que se refere a infração pode durar, no máximo, seis meses, prorrogável por igual período, até a regularização da atividade pelo controlador.",
           "resposta": "C",
-          "comentario": "Suspensão parcial do banco de dados: máximo de 6 meses, prorrogável por igual período (art. 52, X)."
+          "comentario": "Porque suspensão parcial do banco de dados dura no máximo seis meses, prorrogável por igual período até regularização, pelo art. 52, X. Pegadinha: prorrogação é por igual período, não indefinida."
         },
         {
           "n": 86,
           "texto": "Órgão público que violar a LGPD está sujeito à multa simples de até dois por cento do faturamento, nos mesmos termos aplicáveis às pessoas jurídicas de direito privado.",
           "resposta": "E",
-          "comentario": "A órgãos públicos não se aplica multa; cabem apenas os incisos I, IV, V, VI, X, XI e XII do art. 52 (§ 3º). Correção: multa é para agentes privados."
+          "comentario": "Porque a órgãos públicos não se aplica multa simples; cabem apenas sanções dos incisos I, IV, V, VI, X, XI e XII do art. 52, § 3º."
         }
       ]
     },
@@ -568,87 +568,989 @@
           "n": 87,
           "texto": "Pelo princípio da neutralidade de rede, o responsável pela transmissão, comutação ou roteamento deve tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
           "resposta": "C",
-          "comentario": "Neutralidade de rede do art. 9º do MCI: tratamento isonômico de pacotes, sem distinção por conteúdo, origem/destino, serviço, terminal ou aplicação."
+          "comentario": "Porque neutralidade de rede, no art. 9º do Marco Civil, impõe tratamento isonômico de pacotes, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação utilizada pelo usuário."
         },
         {
           "n": 88,
           "texto": "A neutralidade de rede permite ao provedor de conexão discriminar ou degradar tráfego conforme o conteúdo acessado pelo usuário, como regra geral de gestão da rede.",
           "resposta": "E",
-          "comentario": "Discriminação/degradação só é admitida por requisitos técnicos indispensáveis ou priorização de emergência, com transparência (art. 9º, § 1º). Correção: não é regra geral de gestão."
+          "comentario": "Porque discriminação ou degradação de tráfego só cabe por requisitos técnicos indispensáveis ou priorização de emergência, com transparência, art. 9º, § 1º, do Marco Civil. Não é gestão discricionária comum."
         },
         {
           "n": 89,
           "texto": "O provedor de conexão deve manter os registros de conexão, sob sigilo, em ambiente controlado e seguro, pelo prazo de um ano.",
           "resposta": "C",
-          "comentario": "Registros de conexão: guarda por 1 ano, sob sigilo, em ambiente controlado e seguro (art. 13 MCI)."
+          "comentario": "Porque registros de conexão devem ser guardados por um ano, sob sigilo e em ambiente controlado e seguro, pelo art. 13 do Marco Civil. Pegadinha: conexão guarda mais que aplicação."
         },
         {
           "n": 90,
           "texto": "Os registros de acesso a aplicações de internet devem ser guardados pelo provedor de aplicações por um ano, e os registros de conexão, pelo provedor de conexão, por seis meses.",
           "resposta": "E",
-          "comentario": "Prazos invertidos: conexão, 1 ano (art. 13); acesso a aplicações, 6 meses (art. 15). Correção: aplicação guarda por menos tempo."
+          "comentario": "Porque prazos estão invertidos: conexão, um ano, art. 13; acesso a aplicações, seis meses, art. 15, ambos do Marco Civil. Pegadinha clássica de troca entre provedor de conexão e aplicação."
         },
         {
           "n": 91,
           "texto": "O provedor de conexão à internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
           "resposta": "C",
-          "comentario": "Art. 18 MCI: provedor de conexão não responde civilmente por conteúdo gerado por terceiros."
+          "comentario": "Porque o art. 18 do Marco Civil afasta responsabilidade civil do provedor de conexão por danos de conteúdo gerado por terceiros. Pegadinha: quem só conecta não responde pelo conteúdo alheio."
         },
         {
           "n": 92,
           "texto": "Após a decisão do STF sobre o art. 19 do Marco Civil da Internet, permanece como regra geral que o provedor de aplicações somente responde por conteúdo ilícito de terceiros após o descumprimento de ordem judicial específica de remoção.",
           "resposta": "E",
-          "comentario": "STF (Temas 987/533) declarou o art. 19 parcialmente inconstitucional; regra geral passou ao modelo de notificação para crime/ato ilícito. Correção: ordem judicial não é mais requisito geral."
+          "comentario": "Porque o STF, nos Temas 987 e 533, declarou o art. 19 parcialmente inconstitucional, adotando notificação para crime ou ato ilícito como regra geral. Ordem judicial deixou de ser requisito geral."
         },
         {
           "n": 93,
           "texto": "Nos crimes contra a honra, a responsabilização civil do provedor de aplicações continua a depender de ordem judicial, sem prejuízo de a plataforma remover o conteúdo após notificação extrajudicial.",
           "resposta": "C",
-          "comentario": "Crimes contra a honra mantêm ordem judicial para responsabilização, sem prejuízo de remoção voluntária após notificação extrajudicial, conforme a tese do STF."
+          "comentario": "Porque, na tese do STF, crimes contra a honra mantêm ordem judicial para responsabilizar o provedor, sem impedir remoção voluntária após notificação extrajudicial. Pegadinha: remover pode; responder exige ordem."
         },
         {
           "n": 94,
           "texto": "Na tese firmada pelo STF sobre a responsabilidade de plataformas por conteúdo de terceiros, foi adotada a responsabilidade objetiva do provedor pelo simples fato de hospedar o conteúdo ilícito.",
           "resposta": "E",
-          "comentario": "A tese do STF afasta a responsabilidade objetiva; responde-se por omissão/negligência própria. Correção: hospedar, por si, não gera dever de indenizar."
+          "comentario": "Porque a tese do STF afasta responsabilidade objetiva do provedor pela simples hospedagem de conteúdo ilícito; responde-se por omissão ou negligência própria. Pegadinha: hospedar não equivale a indenizar automaticamente."
         },
         {
           "n": 95,
           "texto": "Em anúncios e impulsionamentos pagos de conteúdo ilícito, presume-se a responsabilidade do provedor de aplicações, que pode afastá-la comprovando atuação diligente e em tempo razoável.",
           "resposta": "C",
-          "comentario": "Anúncios/impulsionamentos pagos geram presunção de responsabilidade, afastável por prova de diligência em tempo razoável."
+          "comentario": "Porque anúncios e impulsionamentos pagos de conteúdo ilícito geram presunção de responsabilidade do provedor, afastável por prova de atuação diligente em tempo razoável. Pegadinha: presunção é relativa, não absoluta."
         },
         {
           "n": 96,
           "texto": "Para e-mail e mensageria privada, nas comunicações interpessoais, a tese do STF afastou a aplicação do art. 19 do Marco Civil, passando a bastar a notificação extrajudicial para a responsabilização do provedor.",
           "resposta": "E",
-          "comentario": "E-mail, mensageria privada e reuniões fechadas mantêm o art. 19 nas comunicações interpessoais. Correção: nessas hipóteses, ordem judicial continua exigida para responsabilizar."
+          "comentario": "Porque e-mail, mensageria privada e reuniões fechadas mantêm o art. 19 nas comunicações interpessoais, exigindo ordem judicial para responsabilização. Pegadinha: notificação extrajudicial não basta nesses ambientes privados."
         },
         {
           "n": 97,
           "texto": "Na divulgação não autorizada de material com cenas de nudez ou atos sexuais de caráter privado, o provedor de aplicações responde subsidiariamente se, após notificação do participante ou de seu representante legal, não promover com diligência a indisponibilização do conteúdo.",
           "resposta": "C",
-          "comentario": "Art. 21 MCI: nudez/atos sexuais privados sem autorização geram responsabilidade subsidiária se, notificado, o provedor não indisponibilizar com diligência."
+          "comentario": "Porque o art. 21 do Marco Civil impõe responsabilidade subsidiária se, notificado pelo participante ou representante, o provedor não indisponibilizar com diligência nudez ou ato sexual privado não autorizado."
         },
         {
           "n": 98,
           "texto": "Autoridades administrativas podem obter, sem ordem judicial, quaisquer registros de conexão e de acesso a aplicações, inclusive para identificar usuários, por se tratar de dados de guarda obrigatória.",
           "resposta": "E",
-          "comentario": "Registros de conexão/acesso exigem, em regra, ordem judicial para disponibilização (art. 10, § 1º MCI). Correção: guarda obrigatória não é acesso livre."
+          "comentario": "Porque registros de conexão e acesso exigem, em regra, ordem judicial para disponibilização, pelo art. 10, § 1º, do Marco Civil. Pegadinha: guarda obrigatória não significa acesso administrativo livre."
         },
         {
           "n": 99,
           "texto": "Dados cadastrais, como filiação, endereço e qualificação pessoal, podem ser requisitados por autoridades administrativas que detenham competência legal para a requisição, independentemente de ordem judicial.",
           "resposta": "C",
-          "comentario": "Dados cadastrais podem ser requisitados por autoridade administrativa com competência legal, sem ordem judicial (art. 10, § 3º MCI)."
+          "comentario": "Porque dados cadastrais, como filiação, endereço e qualificação pessoal, podem ser requisitados por autoridade administrativa com competência legal, sem ordem judicial, art. 10, § 3º, do Marco Civil."
         },
         {
           "n": 100,
           "texto": "A multa prevista no Marco Civil da Internet para infrações às suas normas de guarda e privacidade é de até dois por cento do faturamento, no mesmo percentual da multa simples da LGPD.",
           "resposta": "E",
-          "comentario": "Multa do MCI é de até 10% do faturamento do grupo econômico no Brasil, excluídos tributos (art. 12, II). Correção: 2% é o percentual da LGPD."
+          "comentario": "Porque multa do Marco Civil chega a 10% do faturamento do grupo econômico no Brasil, excluídos tributos, pelo art. 12, II. Pegadinha: 2% é percentual da multa simples da LGPD."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Uma plataforma estrangeira, sem sede no Brasil, oferece aplicativo a usuários localizados no território nacional e armazena os dados em servidores no exterior. Nesse caso, a LGPD alcança o tratamento, pois basta que a atividade tenha por objetivo a oferta de serviços a indivíduos localizados no Brasil.",
+      "resposta": "C",
+      "comentario": "Art. 3º, II: é uma das três portas de aplicação. O local de armazenamento não afasta a lei; é a extraterritorialidade que atinge plataformas estrangeiras.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Entre os fundamentos da disciplina da proteção de dados pessoais previstos na LGPD está a liberdade de divulgar dados pessoais de terceiros, como desdobramento da liberdade de expressão.",
+      "resposta": "E",
+      "comentario": "Art. 2º: o fundamento é a liberdade de expressão, de informação, de comunicação e de opinião (III), ao lado do respeito à privacidade (I) — não uma 'liberdade de divulgar' dado alheio. São 7 fundamentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Em fiscalização, a ANPD constata que um site de notícias exige CPF, endereço completo e biometria facial apenas para enviar uma newsletter gratuita. Essa coleta afronta o princípio da necessidade, pois o tratamento deve limitar-se ao mínimo necessário à finalidade.",
+      "resposta": "C",
+      "comentario": "Art. 6º, III (necessidade/minimização): dados pertinentes, proporcionais e não excessivos. Biometria para newsletter é o excesso clássico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Para fins da LGPD, titular é a pessoa natural a quem se referem os dados pessoais; uma empresa, portanto, não é titular dos dados cadastrais que a identificam, embora possa ser controladora ou operadora.",
+      "resposta": "C",
+      "comentario": "Art. 5º, V: titular é sempre pessoa física. Empresa pode ser controladora (VI) ou operadora (VII), nunca titular.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O bloqueio de dados pessoais consiste na exclusão definitiva do dado armazenado em banco de dados, qualquer que seja o procedimento empregado.",
+      "resposta": "E",
+      "comentario": "Trocados: bloqueio (art. 5º, XIII) é suspensão temporária de qualquer operação, com guarda do dado; exclusão é eliminação (XIV). Bloqueio congela, eliminação apaga.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O dado sobre a renda mensal de uma pessoa é dado pessoal sensível, pois revela sua condição econômica e pode ensejar discriminação.",
+      "resposta": "E",
+      "comentario": "Art. 5º, II traz rol fechado: origem racial/étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa/filosófica/política, saúde, vida sexual, dado genético ou biométrico. Renda é dado comum (pode ser sigiloso, mas não é sensível).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O tratamento de dados pessoais realizado para fins exclusivamente jornalísticos não se submete à LGPD; já o realizado para fins exclusivamente acadêmicos, embora também excluído em regra, continua sujeito às bases legais dos arts. 7º e 11.",
+      "resposta": "C",
+      "comentario": "Art. 4º, II, 'a' e § 2º: exclusão dos fins exclusivamente jornalísticos, artísticos ou acadêmicos, com ressalva — no acadêmico, aplicam-se os arts. 7º e 11.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Tratamento de dados pessoais realizado exclusivamente para fins de investigação e repressão de infrações penais submete-se integralmente à LGPD, inclusive às suas sanções administrativas.",
+      "resposta": "E",
+      "comentario": "Art. 4º, III: a LGPD não se aplica a segurança pública, defesa nacional, segurança do Estado e investigação/repressão penal — matéria de legislação específica. Mas há travas: princípios, direitos do titular, limites ao privado e opiniões/RIPD da ANPD (§§ 1º a 4º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O princípio do livre acesso garante ao titular consulta facilitada e gratuita sobre a forma e a duração do tratamento e a integralidade de seus dados, ao passo que o princípio da transparência impõe informações claras e acessíveis sobre o tratamento e os agentes, resguardados os segredos comercial e industrial.",
+      "resposta": "C",
+      "comentario": "Art. 6º, IV e VI. Par vizinho que a banca troca: livre acesso é consultar os próprios dados; transparência é saber como e por quem são tratados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Capítulo 1 — LGPD: fundamentos, âmbito, conceitos e princípios (arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Considera-se tratamento de dados pessoais apenas a operação realizada por meio digital e de forma automatizada, ficando fora da LGPD o arquivo físico organizado de fichas de clientes.",
+      "resposta": "E",
+      "comentario": "Art. 5º, X: tratamento é toda operação (coleta, arquivamento, armazenamento, eliminação etc.), e o art. 3º alcança qualquer meio. Banco de dados pode ser físico (art. 5º, IV).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Um empregador que envia dados de seus empregados à Previdência Social em cumprimento de obrigação regulatória não precisa obter o consentimento de cada empregado para esse tratamento.",
+      "resposta": "C",
+      "comentario": "Art. 7º, II: cumprimento de obrigação legal ou regulatória pelo controlador é base autônoma. Consentimento é só uma das dez bases — e dispensá-lo não dispensa princípios nem direitos (§ 6º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "O tratamento fundado no legítimo interesse do controlador deve limitar-se aos dados estritamente necessários à finalidade, e o controlador deve adotar medidas de transparência desse tratamento.",
+      "resposta": "C",
+      "comentario": "Art. 10, §§ 1º e 2º. Legítimo interesse tem freio: finalidade legítima em situação concreta, minimização reforçada e transparência; a ANPD pode pedir RIPD (§ 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Uma loja virtual trata nome e endereço do comprador para entregar o produto adquirido, com base na execução do contrato; essa mesma base, porém, não autoriza, por si só, o envio dos dados a parceiros para campanhas de marketing estranhas ao contrato.",
+      "resposta": "C",
+      "comentario": "Art. 7º, V cobre a execução do contrato ou procedimentos preliminares a pedido do titular. Finalidade diversa exige outra base (ex.: consentimento específico para compartilhamento, § 5º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Se o titular tornou seus dados manifestamente públicos em rede social, qualquer empresa pode tratá-los para qualquer finalidade, sem observância dos princípios da LGPD.",
+      "resposta": "E",
+      "comentario": "Art. 7º, § 4º dispensa apenas o consentimento, resguardados direitos do titular e princípios. Dado público não é dado livre; vale também a finalidade que justificou a disponibilização (§ 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Em contrato de adesão, o consentimento do titular pode constar de cláusula genérica inserida no meio das demais, desde que o contrato seja assinado pelo titular.",
+      "resposta": "E",
+      "comentario": "Art. 8º, § 1º: consentimento escrito em contrato deve constar de cláusula destacada das demais. E autorização genérica é nula (§ 4º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Cabe ao controlador o ônus de provar que o consentimento foi obtido em conformidade com a LGPD; sem essa prova, não pode tratar dados com fundamento nessa base.",
+      "resposta": "C",
+      "comentario": "Art. 8º, § 2º: ônus da prova é do controlador. Consentimento é manifestação livre, informada e inequívoca para finalidade determinada (art. 5º, XII).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Revogado o consentimento pelo titular, os tratamentos realizados anteriormente com base nele tornam-se ilícitos retroativamente e devem ser desfeitos.",
+      "resposta": "E",
+      "comentario": "Art. 8º, § 5º: revogação a qualquer momento, por procedimento gratuito e facilitado, com efeitos prospectivos — ratificados os tratamentos anteriores. Para apagar, pede-se eliminação (art. 18, VI).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "O consentimento obtido por uma empresa para tratar dados de seus clientes autoriza, em regra, o compartilhamento desses dados com outros controladores, sem necessidade de consentimento específico para o compartilhamento.",
+      "resposta": "E",
+      "comentario": "Art. 7º, § 5º: o compartilhamento com outros controladores requer, em regra, consentimento específico do titular para esse fim, salvo hipóteses de dispensa da lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "Quando o tratamento se fundamenta no legítimo interesse, a ANPD pode solicitar ao controlador relatório de impacto à proteção de dados pessoais, observados os segredos comercial e industrial.",
+      "resposta": "C",
+      "comentario": "Art. 10, § 3º. É o instrumento de controle dessa base aberta: quem invoca legítimo interesse pode ter de demonstrá-lo no RIPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Capítulo 1 — LGPD: bases legais dos dados comuns e consentimento (arts. 7º a 10)",
+      "tipo": "certo_errado",
+      "texto": "É vedado o tratamento de dados pessoais mediante vício de consentimento, de modo que coação ou dolo na obtenção da manifestação do titular compromete a licitude do tratamento fundado nessa base.",
+      "resposta": "C",
+      "comentario": "Art. 8º, § 3º. Some-se o art. 9º, § 1º: consentimento é nulo se as informações forem enganosas/abusivas ou não apresentadas previamente com transparência, clareza e de forma inequívoca.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "O tratamento de dado pessoal sensível com base no consentimento exige manifestação específica e em destaque do titular, para finalidades específicas.",
+      "resposta": "C",
+      "comentario": "Art. 11, I: consentimento qualificado — específico + em destaque + finalidade específica, mais forte que o consentimento comum do art. 7º, I.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Uma academia pode tratar a biometria de seus alunos com fundamento no legítimo interesse, desde que demonstre finalidade legítima e adote medidas de transparência.",
+      "resposta": "E",
+      "comentario": "Biometria é dado sensível (art. 5º, II) e o art. 11 não prevê legítimo interesse nem proteção do crédito. Restam o consentimento específico e em destaque ou uma hipótese indispensável do inciso II.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Um banco que usa biometria facial para autenticar clientes e prevenir fraudes em seu aplicativo pode fundamentar o tratamento, sem consentimento, na garantia da prevenção à fraude e à segurança do titular em processos de identificação e autenticação em sistemas eletrônicos.",
+      "resposta": "C",
+      "comentario": "Art. 11, II, 'g': hipótese própria dos sensíveis, que não existe no art. 7º. Resguardados os direitos do art. 9º e salvo prevalência de direitos fundamentais que exijam proteção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Operadora de plano de saúde pode tratar dados de saúde de candidatos para seleção de riscos na contratação do plano, desde que obtenha consentimento específico e em destaque.",
+      "resposta": "E",
+      "comentario": "Art. 11, § 5º veda tratar dado de saúde para seleção de riscos na contratação de qualquer modalidade de plano e na contratação/exclusão de beneficiários. E o § 4º veda compartilhar sensíveis de saúde para vantagem econômica, com exceções estritas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Um jogo on-line voltado a crianças de 10 anos deve obter, para tratar seus dados pessoais, consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal.",
+      "resposta": "C",
+      "comentario": "Art. 14, § 1º: pelo menos UM dos pais/responsável — exigir 'ambos' é a troca clássica. Caput: tratamento no melhor interesse da criança e do adolescente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Sem o consentimento dos pais, uma plataforma pode coletar dados de criança para contatá-los uma única vez, armazenar o contato e repassá-lo a empresa parceira de publicidade infantil.",
+      "resposta": "E",
+      "comentario": "Art. 14, § 3º: sem esse consentimento, coleta só para contato único com os pais/responsável, sem armazenamento, ou para proteção da criança — e em nenhum caso repasse a terceiro sem o consentimento do § 1º.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Dados pseudonimizados, cuja associação ao titular só é possível com informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro, continuam sendo dados pessoais para fins da LGPD.",
+      "resposta": "C",
+      "comentario": "Art. 13, § 4º define pseudonimização; como a reidentificação é possível por desenho (chave separada), a LGPD incide. Diferente do anonimizado do art. 12.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Dado anonimizado nunca é dado pessoal para fins da LGPD, ainda que a anonimização possa ser revertida pelo controlador com seus meios próprios.",
+      "resposta": "E",
+      "comentario": "Art. 12: anonimizado não é dado pessoal, salvo se a anonimização for revertida com meios próprios ou puder ser revertida com esforços razoáveis (custo, tempo, tecnologia disponível).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Alcançada a finalidade do tratamento, os dados devem ser eliminados, admitida a conservação, entre outras hipóteses, para cumprimento de obrigação legal ou regulatória pelo controlador.",
+      "resposta": "C",
+      "comentario": "Arts. 15, I, e 16, I. Conservar após o término é exceção listada: obrigação legal, estudo por órgão de pesquisa (anonimização sempre que possível), transferência a terceiro nos termos da lei e uso exclusivo anonimizado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Capítulo 1 — LGPD: dados sensíveis, anonimização, crianças e término (arts. 11 a 16)",
+      "tipo": "certo_errado",
+      "texto": "Encerrada a relação com o cliente, a empresa pode conservar todos os seus dados indefinidamente, por precaução, para futuras campanhas ainda não definidas.",
+      "resposta": "E",
+      "comentario": "Arts. 15 e 16: terminou o tratamento, elimina-se; conservação só nas hipóteses do art. 16, cada uma com sua trava. 'Guardar para sempre por precaução' transforma exceção em regra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O titular que requer confirmação da existência de tratamento e acesso aos seus dados deve ser atendido imediatamente em formato simplificado ou, em até 15 dias do requerimento, por declaração clara e completa.",
+      "resposta": "C",
+      "comentario": "Art. 19, I e II: imediato simplificado OU até 15 dias com origem dos dados, inexistência de registro, critérios e finalidade. Meio eletrônico ou impresso, a critério do titular (§ 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O direito à portabilidade permite ao titular transferir a outro fornecedor, inclusive, os dados já anonimizados pelo controlador, sem qualquer ressalva quanto a segredos comercial e industrial.",
+      "resposta": "E",
+      "comentario": "Art. 18, V e § 7º: portabilidade mediante requisição expressa, observados segredos comercial/industrial e regulamentação da ANPD; não inclui dados já anonimizados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O titular pode obter a eliminação dos dados pessoais tratados com o seu consentimento, excetuadas as hipóteses de conservação previstas na LGPD, como o cumprimento de obrigação legal pelo controlador.",
+      "resposta": "C",
+      "comentario": "Art. 18, VI, c/c art. 16. É o caminho para apagar o passado — a revogação, sozinha, só corta o futuro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O titular tem direito à revisão, necessariamente por pessoa natural, de decisões tomadas unicamente com base em tratamento automatizado de dados que afetem seus interesses.",
+      "resposta": "E",
+      "comentario": "Art. 20 garante a revisão (incluídos perfis pessoal, profissional, de consumo, de crédito e de personalidade), mas desde a Lei 13.853/2019 a lei não impõe revisor humano. Alternativa com 'pessoa natural' está desatualizada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "Solicitadas informações sobre os critérios de decisão automatizada, se o controlador não as fornecer sob alegação de segredo comercial, a ANPD pode realizar auditoria para verificar aspectos discriminatórios do tratamento.",
+      "resposta": "C",
+      "comentario": "Art. 20, §§ 1º e 2º: informações claras e adequadas sobre critérios e procedimentos, observados segredos; a omissão abre auditoria da ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O atendimento aos direitos do titular previstos no art. 18 da LGPD pode ser condicionado ao pagamento de taxa administrativa pelo titular, em valor razoável.",
+      "resposta": "E",
+      "comentario": "Art. 18, § 5º: atendimento sem custos para o titular. Requerimento expresso do titular ou de representante legalmente constituído (§ 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "Ao corrigir ou eliminar dados a pedido do titular, o controlador deve informar imediatamente os agentes com quem compartilhou os dados, para que repitam o procedimento, salvo impossibilidade comprovada ou esforço desproporcional.",
+      "resposta": "C",
+      "comentario": "Art. 18, § 6º: propagação da correção, eliminação, anonimização ou bloqueio aos agentes compartilhados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Capítulo 1 — LGPD: direitos do titular e decisão automatizada (arts. 17 a 22)",
+      "tipo": "certo_errado",
+      "texto": "O titular pode peticionar contra o controlador perante a ANPD independentemente de reclamação prévia ao controlador, pois a autoridade deve apreciar de imediato toda petição recebida.",
+      "resposta": "E",
+      "comentario": "Art. 55-J, V: a ANPD aprecia petição após reclamação ao controlador não solucionada no prazo regulamentar (podendo analisar de forma agregada/padronizada). Também cabe peticionar a organismo de defesa do consumidor (art. 18, § 8º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "Órgão público que trata dados pessoais para executar política pública deve informar as hipóteses de tratamento em veículos de fácil acesso, preferencialmente em seu sítio eletrônico, e indicar encarregado.",
+      "resposta": "C",
+      "comentario": "Art. 23, I e II: finalidade pública + transparência das hipóteses + encarregado. Prazos de direitos seguem legislação específica (habeas data, processo administrativo, LAI — § 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "Empresa pública que explora atividade econômica em regime de concorrência recebe, quanto ao tratamento de dados, o mesmo regime dos órgãos do poder público, ao passo que a que operacionaliza políticas públicas recebe o regime dos particulares.",
+      "resposta": "E",
+      "comentario": "Invertido (art. 24): em concorrência (CF, art. 173), regime dos particulares; operacionalizando políticas públicas, regime do poder público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "O compartilhamento de dados pessoais entre órgãos públicos para execução de políticas públicas é admitido, desde que com propósitos legítimos, específicos e explícitos, compatibilidade com as finalidades informadas e limitação ao mínimo necessário.",
+      "resposta": "C",
+      "comentario": "Art. 26, caput, na leitura do STF (ADI 6.649 e ADPF 695): compartilhamento entre órgãos é constitucional com essas travas e cumprimento da LGPD no que for compatível com o setor público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "É absolutamente vedado ao poder público transferir dados pessoais de suas bases a entidades privadas, inclusive quando a transferência se destinar exclusivamente à prevenção de fraudes.",
+      "resposta": "E",
+      "comentario": "Art. 26, § 1º, IV: prevenção de fraudes/irregularidades e segurança do titular é justamente uma das exceções, com finalidade travada — vedado tratar para outras finalidades. Outras: descentralização, dado público e previsão legal/contrato comunicado à ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "Como regra, a comunicação ou o uso compartilhado de dados pessoais de pessoa jurídica de direito público a pessoa de direito privado deve ser informado à ANPD e depende de consentimento do titular, ressalvadas as exceções previstas em lei.",
+      "resposta": "C",
+      "comentario": "Art. 27: informar a ANPD + consentimento, exceto hipóteses do art. 26, § 1º, dispensas legais de consentimento e políticas públicas do art. 7º, III, com publicidade do art. 23, I.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "A ANPD pode solicitar, a qualquer momento, que órgãos do poder público realizem operações de tratamento de dados pessoais por ela determinadas.",
+      "resposta": "E",
+      "comentario": "Art. 29: a ANPD solicita informações específicas sobre âmbito, natureza dos dados e detalhes do tratamento, e emite parecer técnico complementar — não manda tratar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Capítulo 1 — LGPD: tratamento pelo poder público (arts. 23 a 32)",
+      "tipo": "certo_errado",
+      "texto": "Verificada infração à LGPD por entidade pública, a ANPD pode enviar-lhe informe com medidas cabíveis para fazer cessar a violação.",
+      "resposta": "C",
+      "comentario": "Art. 31. A ANPD também pode pedir publicação de RIPD e sugerir padrões e boas práticas ao poder público (art. 32).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Capítulo 1 — LGPD: transferência internacional de dados (arts. 33 a 36)",
+      "tipo": "certo_errado",
+      "texto": "É permitida a transferência internacional de dados pessoais para país que proporcione grau de proteção adequado ao da LGPD, reconhecido pela ANPD.",
+      "resposta": "C",
+      "comentario": "Art. 33, I. Na avaliação do destino (art. 34), a ANPD pondera normas locais, natureza dos dados, princípios/direitos, segurança e garantias judiciais e institucionais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Capítulo 1 — LGPD: transferência internacional de dados (arts. 33 a 36)",
+      "tipo": "certo_errado",
+      "texto": "O consentimento genérico do titular, obtido na contratação de um serviço, autoriza a transferência internacional de seus dados para qualquer país.",
+      "resposta": "E",
+      "comentario": "Art. 33, V: consentimento específico e em destaque, com informação prévia sobre o caráter internacional da operação. Consentimento genérico não autoriza.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Capítulo 1 — LGPD: transferência internacional de dados (arts. 33 a 36)",
+      "tipo": "certo_errado",
+      "texto": "Cabe à ANPD definir o conteúdo das cláusulas-padrão contratuais e verificar cláusulas contratuais específicas, normas corporativas globais e selos, certificados e códigos de conduta apresentados como garantia para transferência internacional.",
+      "resposta": "C",
+      "comentario": "Art. 35. A ANPD pode designar organismos de certificação, sob sua fiscalização, e deve ser comunicada de alterações nas garantias (art. 36). O regulamento de transferência é a Resolução CD/ANPD nº 19/2024.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Capítulo 1 — LGPD: transferência internacional de dados (arts. 33 a 36)",
+      "tipo": "certo_errado",
+      "texto": "A transferência internacional de dados pessoais só é permitida para países com grau de proteção adequado, não sendo admitidas garantias contratuais oferecidas pelo controlador.",
+      "resposta": "E",
+      "comentario": "Art. 33, II admite garantias do controlador: cláusulas específicas, cláusulas-padrão, normas corporativas globais ou selos/certificados/códigos regularmente emitidos. Desenho: adequação OU garantia OU hipótese legal específica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Capítulo 1 — LGPD: transferência internacional de dados (arts. 33 a 36)",
+      "tipo": "certo_errado",
+      "texto": "A transferência internacional necessária à cooperação jurídica internacional entre órgãos públicos de inteligência, de investigação e de persecução, conforme instrumentos de direito internacional, é hipótese permitida pela LGPD.",
+      "resposta": "C",
+      "comentario": "Art. 33, III. Completam o rol: políticas públicas/serviço público, obrigação legal, contrato a pedido do titular, exercício regular de direitos e proteção da vida (IV e VI a IX).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "Em uma fiscalização, verifica-se que determinada empresa decide as finalidades do tratamento, outra trata os dados em nome dela e uma pessoa indicada atua como canal de comunicação com titulares e ANPD. Essas figuras correspondem, respectivamente, a controlador, operador e encarregado.",
+      "resposta": "C",
+      "comentario": "Art. 5º, VI, VII e VIII: controlador decide, operador trata em nome do controlador, encarregado canaliza a comunicação. Trocar operador × encarregado é a pegadinha nº 1.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "O encarregado pelo tratamento de dados pessoais é agente de tratamento e responde solidariamente com o controlador pelos danos causados aos titulares.",
+      "resposta": "E",
+      "comentario": "Art. 5º, IX: agentes de tratamento são controlador e operador — o encarregado não é agente, não decide finalidade nem trata em nome do controlador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "Controlador e operador devem manter registro das operações de tratamento que realizarem, especialmente quando o tratamento se fundar no legítimo interesse.",
+      "resposta": "C",
+      "comentario": "Art. 37. O registro (na prática, o inventário de dados) é a prova material da responsabilização e prestação de contas (art. 6º, X).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "Todo e qualquer tratamento de dados pessoais exige a elaboração prévia de relatório de impacto à proteção de dados pessoais (RIPD), sob pena de ilicitude.",
+      "resposta": "E",
+      "comentario": "Art. 38: a ANPD pode determinar ao controlador a elaboração do RIPD, inclusive de dados sensíveis, observados segredos. Não é exigência universal e prévia de todo tratamento; também pode ser pedido no legítimo interesse (art. 10, § 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "A identidade e as informações de contato do encarregado devem ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador.",
+      "resposta": "C",
+      "comentario": "Art. 41, § 1º. Quem indica o encarregado é o controlador (caput); suas atividades incluem receber reclamações e comunicações da ANPD e orientar funcionários (§ 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "Operador que não segue as instruções lícitas do controlador e causa dano ao titular responde apenas subsidiariamente, após esgotadas as tentativas de reparação pelo controlador.",
+      "resposta": "E",
+      "comentario": "Art. 42, § 1º, I: responsabilidade solidária do operador que descumpre a legislação ou as instruções lícitas, equiparando-se ao controlador. 'Subsidiária' é o erro plantado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "Controlador ou operador não responde pelo dano se provar que o dano decorreu de culpa exclusiva do titular ou de terceiro.",
+      "resposta": "C",
+      "comentario": "Art. 43, III. Rol taxativo de excludentes: não realizou o tratamento (I), realizou sem violação à lei (II) ou culpa exclusiva do titular/terceiro (III).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Capítulo 1 — LGPD: agentes de tratamento, RIPD, encarregado e responsabilidade (arts. 37 a 45)",
+      "tipo": "certo_errado",
+      "texto": "A reparação prevista na LGPD alcança apenas danos patrimoniais individuais, não abrangendo dano moral nem dano coletivo.",
+      "resposta": "E",
+      "comentario": "Art. 42: dano patrimonial ou moral, individual ou coletivo, causado em violação à legislação de proteção de dados. Não confundir com sanção administrativa (art. 52); a LGPD não cria tipo penal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "As medidas de segurança da informação exigidas pela LGPD devem ser observadas desde a concepção do produto ou serviço até a sua execução.",
+      "resposta": "C",
+      "comentario": "Art. 46, § 2º: privacy by design/default — o dever de segurança nasce no desenho e acompanha a execução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "Encerrado o tratamento, cessa o dever de garantir a segurança dos dados pessoais para os agentes e demais pessoas que intervieram em alguma fase do tratamento.",
+      "resposta": "E",
+      "comentario": "Art. 47: a segurança deve ser garantida mesmo após o término do tratamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "Controlador que sofre incidente de segurança capaz de acarretar risco ou dano relevante aos titulares deve comunicá-lo à ANPD e aos titulares, no prazo de 3 dias úteis do conhecimento do incidente, conforme o regulamento da ANPD.",
+      "resposta": "C",
+      "comentario": "Art. 48: a lei fala em prazo razoável definido pela autoridade; o Regulamento de Comunicação de Incidente (Resolução CD/ANPD nº 15/2024) fixa 3 dias úteis, com complementação fundamentada. Quem comunica é o controlador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "Qualquer evento de tecnologia da informação, ainda que sem risco aos titulares, deve ser comunicado pelo controlador à ANPD e a todos os titulares de dados da empresa.",
+      "resposta": "E",
+      "comentario": "Art. 48, caput: o gatilho é incidente que possa acarretar risco ou dano relevante. Nem todo evento é incidente comunicável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação de incidente à ANPD e ao titular deve mencionar, entre outros elementos, a natureza dos dados afetados, os titulares envolvidos, os riscos relacionados e as medidas adotadas ou a adotar para reverter ou mitigar os prejuízos.",
+      "resposta": "C",
+      "comentario": "Art. 48, § 1º: conteúdo mínimo, incluídas medidas de segurança utilizadas (segredos resguardados) e motivos da demora, se não imediata. A ANPD pode determinar ampla divulgação (§ 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Capítulo 1 — LGPD: segurança, incidente e governança (arts. 46 a 51)",
+      "tipo": "certo_errado",
+      "texto": "A existência de programa de governança em privacidade e de boas práticas é irrelevante para a dosimetria de eventual sanção administrativa aplicada pela ANPD.",
+      "resposta": "E",
+      "comentario": "Art. 52, § 1º, IX: política de boas práticas e governança é parâmetro de dosimetria, ao lado de boa-fé, cooperação e pronta correção. Governança é dos arts. 50 e 51.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "A multa simples da LGPD pode alcançar até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil, no último exercício, excluídos os tributos, limitada a R$ 50 milhões por infração, e seu produto é destinado ao Fundo de Defesa de Direitos Difusos.",
+      "resposta": "C",
+      "comentario": "Art. 52, II e § 5º. Não é 1%, não é faturamento mundial, não é receita da ANPD. A multa diária também respeita o teto total (III).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "Órgão público que infrinja a LGPD está sujeito a multa simples e a multa diária, sem prejuízo de advertência e publicização da infração.",
+      "resposta": "E",
+      "comentario": "Art. 52, § 3º: ente público não se sujeita a multa simples nem diária, mas pode receber advertência, publicização, bloqueio, eliminação, suspensões e proibição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "A suspensão parcial do funcionamento do banco de dados a que se refere a infração pode ser aplicada pelo período máximo de 6 meses, prorrogável por igual período, até a regularização da atividade de tratamento pelo controlador.",
+      "resposta": "C",
+      "comentario": "Art. 52, X (e XI para suspensão da atividade de tratamento): máximo de 6 meses, prorrogável por igual período — não 3 meses.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "A proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados pode ser aplicada como primeira e única sanção em um caso concreto, sem sanção anterior no mesmo caso.",
+      "resposta": "E",
+      "comentario": "Art. 52, § 6º: suspensão/proibição são último degrau — só após já imposta ao menos uma sanção de multa, publicização, bloqueio ou eliminação no mesmo caso concreto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "A ANPD é autarquia de natureza especial, dotada de autonomia técnica e decisória, com patrimônio próprio e sede e foro no Distrito Federal.",
+      "resposta": "C",
+      "comentario": "Art. 55-A, com a natureza de autarquia especial consolidada pela Lei nº 14.460/2022. É o órgão central de interpretação da LGPD, não empresa pública nem órgão sem poder decisório.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "O Conselho Diretor da ANPD é composto por 5 diretores, escolhidos e nomeados pelo Presidente da República após aprovação do Senado Federal, com mandato de 2 anos.",
+      "resposta": "E",
+      "comentario": "Art. 55-D: 5 diretores (incluído o Diretor-Presidente), mandato de 4 anos. Dois anos é o mandato dos representantes não governamentais do CNPD. Vaga no curso: sucessor completa o prazo restante.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (CNPD) tem 23 representantes, exerce função consultiva e seus membros não governamentais têm mandato de 2 anos, permitida uma recondução.",
+      "resposta": "C",
+      "comentario": "Arts. 58-A e 58-B: 23 representantes (5 do Executivo, 2 do Legislativo, CNJ, CNMP, CGI.br e sociedade civil, ciência, sindicatos, setor empresarial e laboral). Propõe diretrizes e relatórios anuais da Política Nacional; não sanciona.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "Compete ao CNPD aplicar as sanções administrativas previstas na LGPD, cabendo à ANPD apenas a função consultiva e de proposição de diretrizes.",
+      "resposta": "E",
+      "comentario": "Invertido: sanção é competência exclusiva da ANPD (art. 55-K), que prevalece sobre competências correlatas de outros órgãos em proteção de dados; o CNPD é consultivo (art. 58-B).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "Na aplicação de sanções, a ANPD considera, entre outros parâmetros, a boa-fé do infrator, a vantagem auferida, sua condição econômica, a reincidência e sua cooperação.",
+      "resposta": "C",
+      "comentario": "Art. 52, § 1º: 11 parâmetros de dosimetria, com procedimento administrativo, ampla defesa e aplicação gradativa, isolada ou cumulativa. Metodologia de cálculo em regulamento (Resolução CD/ANPD nº 4/2023).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Capítulo 1 — LGPD: sanções, ANPD e CNPD (arts. 52 a 65)",
+      "tipo": "certo_errado",
+      "texto": "Entre as sanções administrativas previstas na LGPD estão a detenção do responsável pelo tratamento e a cassação do CNPJ da empresa infratora.",
+      "resposta": "E",
+      "comentario": "Art. 52 traz sanções administrativas: advertência, multas, publicização, bloqueio, eliminação, suspensões e proibição. Não há prisão nem cassação de CNPJ na LGPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "Os princípios do Marco Civil da Internet não excluem outros princípios previstos no ordenamento jurídico nacional ou em tratados internacionais de que o Brasil seja parte.",
+      "resposta": "C",
+      "comentario": "Art. 3º, parágrafo único, do MCI: lista de 8 princípios não exaustiva (liberdade de expressão, privacidade, proteção de dados, neutralidade, estabilidade da rede, responsabilização conforme as atividades, natureza participativa e liberdade dos modelos de negócios).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "Pela neutralidade de rede, uma operadora pode degradar o tráfego de um serviço de streaming concorrente para favorecer a plataforma de vídeos do próprio grupo econômico, invocando a livre iniciativa.",
+      "resposta": "E",
+      "comentario": "Art. 9º, caput: tratamento isonômico dos pacotes, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação. Livre iniciativa não autoriza discriminação comercial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "A discriminação ou degradação do tráfego só é admitida por requisitos técnicos indispensáveis à prestação adequada dos serviços ou por priorização de serviços de emergência, hipóteses regulamentadas por decreto, ouvidos o CGI.br e a Anatel.",
+      "resposta": "C",
+      "comentario": "Art. 9º, §§ 1º e 2º: só duas exceções, via decreto presidencial (Decreto nº 8.771/2016), com deveres de proporcionalidade, transparência, informação prévia e condições comerciais não discriminatórias.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "Na provisão de conexão, é permitido monitorar e filtrar o conteúdo dos pacotes de dados, desde que o usuário seja avisado dessa prática no contrato.",
+      "resposta": "E",
+      "comentario": "Art. 9º, § 3º: vedado bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes. Cláusula que ofende o sigilo das comunicações é nula de pleno direito (art. 8º, I) — aviso não convalida.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "O provedor não pode suspender a conexão à internet do usuário em razão de débito estranho à utilização do serviço, sendo a inadimplência do próprio serviço a hipótese admitida de suspensão.",
+      "resposta": "C",
+      "comentario": "Art. 7º, IV: não suspensão da conexão, salvo por débito diretamente decorrente de sua utilização. Não há graduated response no Brasil.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Capítulo 2 — Marco Civil: moldura, direitos do usuário e neutralidade (arts. 1º a 9º)",
+      "tipo": "certo_errado",
+      "texto": "O consentimento expresso do usuário sobre coleta, uso, armazenamento e tratamento de dados pessoais pode constar de cláusula comum do contrato de adesão, sem destaque em relação às demais cláusulas.",
+      "resposta": "E",
+      "comentario": "Art. 7º, IX, do MCI: consentimento expresso destacado das demais cláusulas. E o art. 7º, VII veda fornecer dados a terceiros salvo consentimento livre, expresso e informado ou hipóteses legais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "O administrador de sistema autônomo deve manter os registros de conexão, sob sigilo e em ambiente controlado e de segurança, pelo prazo de 1 ano.",
+      "resposta": "C",
+      "comentario": "Art. 13, caput, do MCI. Registro de conexão: data/hora de início e término, duração e IP do terminal (art. 5º, VI). Responsabilidade intransferível (§ 1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "Provedor de aplicações constituído como pessoa jurídica, organizado, profissional e com fins econômicos deve guardar os registros de acesso a aplicações pelo prazo de 1 ano.",
+      "resposta": "E",
+      "comentario": "Art. 15, caput: 6 meses para aplicações; 1 ano é conexão. Os três qualificadores (organizado, profissional, fins econômicos) são cobráveis — fora desse perfil, só por ordem judicial para fato específico (§ 1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "É vedado ao provedor de conexão, seja a conexão onerosa ou gratuita, guardar registros de acesso a aplicações de internet.",
+      "resposta": "C",
+      "comentario": "Art. 14 do MCI: a operadora sabe que o terminal conectou; não pode registrar o que foi acessado. Proibição, não mera dispensa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "Delegado de polícia pode requisitar diretamente ao provedor de aplicações os registros de acesso de um usuário investigado, sem autorização judicial, dada a urgência da investigação.",
+      "resposta": "E",
+      "comentario": "Art. 10, § 1º, e art. 15, § 3º: registros só com ordem judicial. Direto ao provedor, a autoridade pode pedir apenas a guarda cautelar por prazo superior (arts. 13, § 2º, e 15, § 2º) — guardar mais tempo não é ter acesso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "Autoridade administrativa que detenha competência legal pode requisitar ao provedor, sem ordem judicial, dados cadastrais do usuário, como qualificação pessoal, filiação e endereço.",
+      "resposta": "C",
+      "comentario": "Art. 10, § 3º: macete — registro é juiz, conteúdo é juiz, cadastro é autoridade administrativa competente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "O conteúdo de comunicações privadas armazenadas pode ser disponibilizado pelo provedor a autoridade administrativa competente, sem ordem judicial, para fins de investigação.",
+      "resposta": "E",
+      "comentario": "Art. 10, § 2º: conteúdo de comunicações privadas só mediante ordem judicial, nas hipóteses e na forma da lei. Sem juiz, só dado cadastral (§ 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "Requerida cautelarmente a guarda de registros de conexão por prazo superior a 1 ano, a autoridade requerente tem 60 dias, contados do requerimento, para ingressar com o pedido de autorização judicial de acesso, mantido sigilo sobre o requerimento.",
+      "resposta": "C",
+      "comentario": "Art. 13, §§ 2º a 4º: o relógio de 60 dias; o requerimento perde eficácia se o pedido judicial for indeferido ou não protocolado no prazo. Acesso sempre precedido de autorização judicial (§ 5º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "Provedor de aplicações sediado no exterior, que oferta serviço ao público brasileiro, não se submete à legislação brasileira quanto à coleta e ao tratamento de dados pessoais, por não ter estabelecimento no país.",
+      "resposta": "E",
+      "comentario": "Art. 11, § 2º: basta ofertar serviço ao público brasileiro OU ter integrante do grupo com estabelecimento no Brasil. Vale a lei brasileira e os direitos à privacidade, proteção de dados e sigilo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "A multa do Marco Civil da Internet por infração às normas de guarda e disponibilização de registros e dados pode alcançar até 10% do faturamento do grupo econômico no Brasil no último exercício, excluídos os tributos, sem o limite nominal de R$ 50 milhões previsto na LGPD.",
+      "resposta": "C",
+      "comentario": "Art. 12, II, do MCI: até 10% do grupo no Brasil, último exercício, sem tributos — não faturamento mundial. Na LGPD são até 2% com teto de R$ 50 milhões por infração. Empresa estrangeira: filial no país responde solidariamente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Capítulo 2 — Marco Civil: registros, acesso a dados, lei brasileira e sanções (arts. 10 a 17)",
+      "tipo": "certo_errado",
+      "texto": "É permitido ao provedor de aplicações guardar registros de acesso a outras aplicações sem consentimento prévio do titular e dados pessoais excessivos em relação à finalidade consentida.",
+      "resposta": "E",
+      "comentario": "Art. 16, I e II: proibições ao provedor de aplicações — é a minimização de dados dentro do MCI (excesso só nas hipóteses da LGPD). E optar por não guardar registros não gera responsabilidade por danos de terceiros (art. 17).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "O provedor de conexão à internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+      "resposta": "C",
+      "comentario": "Art. 18 do MCI: regra absoluta, sem exceção nem 'risco da atividade'. Quem só conecta não responde pelo conteúdo; cada um responde conforme sua atividade (art. 3º, VI).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Após a decisão do STF de junho de 2025, basta notificação extrajudicial para obrigar a plataforma a remover conteúdo ofensivo à honra de um usuário, bem como mensagens em serviço de mensageria privada interpessoal.",
+      "resposta": "E",
+      "comentario": "REs 1.037.396 e 1.057.258 (Temas 987 e 533): crimes contra a honra e e-mail/mensageria privada interpessoal mantêm o art. 19 — ordem judicial específica. Notificação simples não basta nesses casos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "No regime fixado pelo STF em junho de 2025, o provedor de aplicações responde civilmente se, notificado, não remover conteúdo que configure crime ou ato ilícito em geral, bem como contas denunciadas como inautênticas.",
+      "resposta": "C",
+      "comentario": "Art. 19 parcialmente inconstitucional: ilícitos/crimes em geral e contas inautênticas (perfis falsos) seguem o regime da notificação. Questão antiga exigindo ordem judicial para perfil falso está superada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Conteúdo ofensivo já reconhecido como ilícito por decisão judicial, quando replicado de forma idêntica em outra plataforma, só deve ser removido mediante nova ordem judicial específica dirigida a esse provedor.",
+      "resposta": "E",
+      "comentario": "Pós-STF/2025: replicações sucessivas idênticas de conteúdo já julgado ilícito devem ser removidas mediante notificação, sem nova decisão, por todos os provedores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Diante de conteúdo gravíssimo, como pornografia infantil e atos antidemocráticos, a plataforma tem dever de prevenção e remoção, respondendo por falha sistêmica se não adotar medidas adequadas.",
+      "resposta": "C",
+      "comentario": "Regime do STF: crimes graves (terrorismo, suicídio/automutilação, discriminação, tráfico de pessoas, crimes contra a mulher, sexuais contra vulneráveis, pornografia infantil etc.) exigem atuação proativa, responsável e transparente; a análise é do sistema de moderação, não de um post isolado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "O STF, ao redesenhar o regime de responsabilidade das plataformas em 2025, adotou a responsabilidade civil objetiva do provedor por todo conteúdo ilícito de terceiros publicado em sua plataforma.",
+      "resposta": "E",
+      "comentario": "O STF afastou a responsabilidade objetiva: há deveres de diligência e, nos crimes graves, de prevenção — não garantia absoluta de que nada ilícito aparecerá.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Em anúncios e impulsionamentos pagos e em rede artificial de distribuição por robôs, presume-se a responsabilidade da plataforma pelo conteúdo ilícito, presunção que só se afasta se ela provar diligência em tempo razoável para torná-lo indisponível.",
+      "resposta": "C",
+      "comentario": "Regime pós-STF/2025: presunção mesmo sem notificação, afastável pela prova de diligência em tempo razoável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Marketplaces respondem por conteúdo e ofertas de terceiros exclusivamente pelo regime do art. 19 do Marco Civil, afastada a aplicação do Código de Defesa do Consumidor.",
+      "resposta": "E",
+      "comentario": "Pós-STF/2025: marketplace segue o regime do CDC, respondendo como fornecedor — não o regime do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "Plataforma que, após notificação do participante, deixa de indisponibilizar diligentemente vídeo com cena de nudez privada divulgado sem autorização responde subsidiariamente pela violação da intimidade.",
+      "resposta": "C",
+      "comentario": "Art. 21 do MCI: notificação do participante ou representante legal sempre bastou (nunca se exigiu ordem judicial); responsabilidade subsidiária e subjetiva, pela omissão. Notificação deve identificar especificamente o material, sob pena de nulidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Capítulo 2 — Marco Civil: responsabilidade das plataformas e requisição judicial (arts. 18 a 23, com o STF de jun/2025)",
+      "tipo": "certo_errado",
+      "texto": "O requerimento judicial de fornecimento de registros de conexão ou de acesso a aplicações deve conter, sob pena de inadmissibilidade, fundados indícios do ilícito, justificativa motivada da utilidade dos registros e o período a que se referem.",
+      "resposta": "C",
+      "comentario": "Art. 22, parágrafo único, do MCI: os 3 requisitos. Recebidos os registros, o juiz garante sigilo e preservação da intimidade, podendo decretar segredo de justiça (art. 23).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

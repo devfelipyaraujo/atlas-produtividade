@@ -665,5 +665,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Um compilador traduz o programa-fonte para código executável (ou código intermediário) antes da execução, ao passo que um interpretador executa as instruções durante a leitura do fonte; a JVM combina as duas abordagens ao compilar para bytecode e executá-lo com compilação JIT em tempo de execução.",
+      "resposta": "C",
+      "comentario": "Correta a distinção clássica e o caráter híbrido da JVM: javac gera bytecode e o JIT compila trechos quentes para código nativo durante a execução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "No paradigma funcional, uma função é considerada pura mesmo quando altera uma variável global, desde que, para os mesmos argumentos, ela sempre devolva o mesmo valor de retorno.",
+      "resposta": "E",
+      "comentario": "Função pura exige ausência de efeitos colaterais: não altera estado externo (globais, E/S). Alterar variável global descaracteriza a pureza, ainda que o retorno seja determinístico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Considere o pseudocódigo a seguir, em que as atribuições são executadas sequencialmente. Ao final, os valores de a e b serão, respectivamente, 5 e 3.\n\na ← 3\nb ← 5\na ← a + b\nb ← a − b\na ← a − b",
+      "resposta": "C",
+      "comentario": "Teste de mesa: a=8; b=8−5=3; a=8−3=5. É a troca de valores sem variável auxiliar (saída conferida por execução equivalente em Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Uma função recursiva cujo caso base nunca é alcançado tende, na prática, a consumir a pilha de chamadas até provocar erro de estouro de pilha (stack overflow).",
+      "resposta": "C",
+      "comentario": "Sem caso base alcançável, cada chamada empilha um novo quadro sem retorno; a pilha é finita, logo ocorre stack overflow.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Em linguagem de tipagem dinâmica, como Python, não há verificação de tipos em tempo de execução, razão pela qual operações entre tipos incompatíveis são aceitas sem erro.",
+      "resposta": "E",
+      "comentario": "Tipagem dinâmica significa que o tipo é associado ao valor em tempo de execução — e é verificado então. Python é dinamicamente e fortemente tipado: '1' + 1 gera TypeError.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "A estrutura de repetição do-while (faça-enquanto) executa o bloco ao menos uma vez, pois o teste da condição ocorre após a primeira execução, diferentemente do while, que testa antes de entrar no bloco.",
+      "resposta": "C",
+      "comentario": "É a diferença essencial entre teste no início (while) e teste no fim (do-while).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "A busca binária em um vetor ordenado de n elementos tem complexidade de tempo O(n log n) no pior caso, por descartar metade do intervalo a cada comparação.",
+      "resposta": "E",
+      "comentario": "Descartar metade a cada passo gera O(log n) comparações. O(n log n) é típico de ordenações eficientes, não da busca binária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Na passagem de parâmetros por referência, a função chamada pode alterar o valor da variável do chamador, pois recebe acesso ao seu endereço de memória, e não apenas uma cópia do valor.",
+      "resposta": "C",
+      "comentario": "É exatamente o efeito da passagem por referência (ex.: parâmetros ref em C#, referências em C++), em contraste com a passagem por valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "No paradigma lógico, exemplificado por Prolog, o programador descreve principalmente a sequência imperativa de comandos que alteram o estado da máquina, cabendo ao motor de inferência apenas otimizar essa sequência.",
+      "resposta": "E",
+      "comentario": "O paradigma lógico é declarativo: descrevem-se fatos e regras, e o motor de inferência busca a prova da consulta. Não há sequência imperativa de comandos como elemento central.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Lógica de programação e paradigmas",
+      "tipo": "certo_errado",
+      "texto": "Na avaliação em curto-circuito da expressão (x != 0) && (10 / x > 2), se x for igual a zero, a segunda parte não é avaliada, o que evita a divisão por zero.",
+      "resposta": "C",
+      "comentario": "Com &&, resultado falso na primeira parte dispensa a avaliação da segunda — recurso clássico de proteção em condições compostas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "O encapsulamento, ao tornar atributos privados e expor métodos de acesso com validações, protege o estado interno do objeto contra atribuições inválidas feitas por código externo à classe.",
+      "resposta": "C",
+      "comentario": "Atributos private + getters/setters validados preservam invariantes do objeto; é a finalidade prática do encapsulamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Em Java, uma classe pode herdar diretamente de duas ou mais classes por meio da palavra-chave extends, desde que não haja conflito de nomes de métodos entre as superclasses.",
+      "resposta": "E",
+      "comentario": "Java não permite herança múltipla de classes: extends admite uma única superclasse. Herança múltipla só de tipos, via interfaces.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "No polimorfismo por sobrescrita (override), a escolha do método efetivamente executado ocorre em tempo de execução, com base no tipo real do objeto, e não no tipo declarado da referência.",
+      "resposta": "C",
+      "comentario": "É a ligação dinâmica (dynamic binding): a referência pode ser da superclasse, mas quem executa é a implementação da classe do objeto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Dois métodos de uma mesma classe que diferem apenas pelo tipo de retorno, mantidos nome e lista de parâmetros, constituem sobrecarga (overload) válida.",
+      "resposta": "E",
+      "comentario": "Sobrecarga exige listas de parâmetros distintas (quantidade, tipos ou ordem). Só mudar o retorno gera erro de compilação por ambiguidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Uma classe abstrata não pode ser instanciada diretamente, mas pode conter métodos concretos, atributos e construtores, estes invocados na criação de objetos das subclasses.",
+      "resposta": "C",
+      "comentario": "A proibição é instanciar a classe abstrata em si; construtores existem para inicializar a parte herdada quando a subclasse é instanciada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Em Java, uma interface pode conter apenas métodos abstratos: são vedados métodos com implementação e constantes declaradas na própria interface.",
+      "resposta": "E",
+      "comentario": "Desde o Java 8 há métodos default e static com corpo; constantes (implicitamente public static final) sempre foram permitidas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Na composição, a parte não faz sentido existir independentemente do todo — como um item de pedido em relação ao pedido —, diferentemente da agregação, em que a parte pode existir sem o todo.",
+      "resposta": "C",
+      "comentario": "Composição é relação todo-parte forte, com ciclo de vida vinculado; agregação é fraca, com existência independente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Orientação a objetos",
+      "tipo": "certo_errado",
+      "texto": "Pelo princípio da substituição de Liskov (SOLID), basta que a subclasse compile e respeite as assinaturas dos métodos da superclasse para que ela possa substituí-la em qualquer contexto sem quebrar o programa.",
+      "resposta": "E",
+      "comentario": "Liskov exige compatibilidade comportamental (contrato, pré/pós-condições), não só sintática. Subclasse que restringe o comportamento esperado viola o princípio mesmo compilando.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em C a seguir. Ao final da execução, o valor impresso será 20.\n\nint x = 10;\nint *p = &x;\n*p = 20;\nprintf(\"%d\", x);",
+      "resposta": "C",
+      "comentario": "p guarda o endereço de x; *p = 20 escreve nesse endereço, logo x passa a 20 (conferido por execução com gcc).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em C a seguir, executado no mesmo escopo em que o vetor foi declarado. O valor impresso será 20, pois corresponde ao tamanho do vetor em bytes.\n\nint v[5];\nprintf(\"%zu\", sizeof(v) / sizeof(v[0]));",
+      "resposta": "E",
+      "comentario": "sizeof(v)/sizeof(v[0]) é a quantidade de elementos: 5, e não o tamanho em bytes (conferido por execução com gcc).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Em C, a string \"ANPD\" ocupa 5 bytes quando armazenada em um vetor de char, pois ao conteúdo se soma o caractere terminador '\\0', que não é contado por strlen.",
+      "resposta": "C",
+      "comentario": "strlen(\"ANPD\") = 4; o vetor precisa de 5 posições por causa do '\\0' (conferido por execução com gcc).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Após a chamada free(p), a linguagem C atribui automaticamente NULL ao ponteiro p, de modo que não há risco de uso de ponteiro pendente (dangling pointer) se o programador esquecer de anulá-lo.",
+      "resposta": "E",
+      "comentario": "free libera a memória, mas não altera o valor de p, que continua apontando para região inválida. Anular o ponteiro é responsabilidade do programador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Em C++, uma referência deve ser inicializada na declaração e não pode ser reassociada a outro objeto depois disso, diferentemente de um ponteiro, que pode ser redirecionado e pode ser nulo.",
+      "resposta": "C",
+      "comentario": "Referência é um apelido permanente do objeto inicializado; ponteiro é variável que guarda endereço e pode mudar ou ser nullptr.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Ao inserir elementos em um std::vector com push_back, pode ocorrer realocação do bloco interno de memória, o que invalida iteradores, ponteiros e referências anteriormente obtidos para elementos do vetor.",
+      "resposta": "C",
+      "comentario": "Quando a capacidade se esgota, o vector aloca novo bloco e move os elementos; endereços antigos deixam de ser válidos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Na STL, std::map é implementado com tabela hash, oferecendo busca média O(1), enquanto std::unordered_map mantém as chaves ordenadas em árvore balanceada, com busca O(log n).",
+      "resposta": "E",
+      "comentario": "É o inverso: map é árvore balanceada (ordenado, O(log n)); unordered_map é tabela hash (média O(1), sem ordem).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em C++ a seguir, supondo Base com método virtual f() retornando \"Base\" e Derivada sobrescrevendo f() para retornar \"Derivada\". O valor impresso será Derivada.\n\nBase* b = new Derivada();\ncout << b->f();",
+      "resposta": "C",
+      "comentario": "Com f() virtual, vale o tipo real do objeto (Derivada), não o do ponteiro — polimorfismo dinâmico (conferido por execução com g++).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Em C++, as declarações const int* p e int* const p têm exatamente o mesmo significado: em ambas, nem o ponteiro nem o valor apontado podem ser alterados.",
+      "resposta": "E",
+      "comentario": "const int* p: valor apontado constante, ponteiro livre. int* const p: ponteiro constante, valor livre. São restrições diferentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em C a seguir. Ao final, i valerá 6 e j valerá 5.\n\nint i = 5;\nint j = i++;",
+      "resposta": "C",
+      "comentario": "O pós-incremento devolve o valor antigo (5) para j e depois incrementa i para 6 (conferido por execução com gcc).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Um std::unique_ptr pode ser copiado livremente entre variáveis, pois sua contagem de referências garante a liberação do objeto quando a última cópia sair de escopo.",
+      "resposta": "E",
+      "comentario": "unique_ptr expressa posse exclusiva: não é copiável, apenas movível (std::move). Contagem de referências é característica do shared_ptr.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "C e C++",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em C++ a seguir. Ao final da execução, x valerá 2.\n\nint x = 1;\nauto f = [&] { x++; };\nf();",
+      "resposta": "C",
+      "comentario": "A captura [&] captura x por referência; a lambda altera a variável original (conferido por execução com g++).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "O código-fonte Java é compilado para bytecode, executado pela JVM, o que permite que o mesmo arquivo .class rode em diferentes sistemas operacionais que possuam uma JVM compatível.",
+      "resposta": "C",
+      "comentario": "É o princípio 'write once, run anywhere': a portabilidade está no bytecode e na JVM de cada plataforma.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Em Java, objetos da classe String são mutáveis: a operação s += \"x\" altera o conteúdo do próprio objeto referenciado por s, sem criar novo objeto.",
+      "resposta": "E",
+      "comentario": "String é imutável; s += \"x\" cria um novo objeto e faz s apontar para ele. Para mutabilidade usa-se StringBuilder/StringBuffer.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Para objetos em Java, o operador == compara as referências (se apontam para o mesmo objeto), enquanto o método equals, quando sobrescrito adequadamente, compara o conteúdo dos objetos.",
+      "resposta": "C",
+      "comentario": "== em referências é identidade; equals é igualdade lógica definida pela classe (ex.: String compara os caracteres).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em Java a seguir. O valor de c ao final será 2.5.\n\nint a = 5, b = 2;\ndouble c = a / b;",
+      "resposta": "E",
+      "comentario": "a / b é divisão inteira (2), convertida depois para double: c = 2.0. Para 2.5 seria preciso (double) a / b.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Em Java, o bloco finally é executado mesmo quando o bloco try termina por meio de um return, salvo situações extremas como o encerramento da JVM por System.exit.",
+      "resposta": "C",
+      "comentario": "finally destina-se à liberação de recursos e roda em praticamente todas as saídas do try/catch, inclusive com return.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Em Java, os construtores são herdados pelas subclasses como os demais métodos, de modo que uma subclasse pode ser instanciada com o construtor da superclasse sem declarar construtor próprio.",
+      "resposta": "E",
+      "comentario": "Construtores não são herdados. Se a subclasse não declara construtor, o compilador gera um padrão que chama super() sem argumentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Um ArrayList oferece acesso aleatório eficiente por índice, ao passo que um LinkedList é mais adequado quando predominam inserções e remoções nas extremidades, pois seu acesso por índice exige percorrer os nós.",
+      "resposta": "C",
+      "comentario": "ArrayList: get O(1). LinkedList: get O(n), mas inserção/remoção nas pontas é O(1).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Um HashMap não aceita chave null nem valores null, comportamento idêntico ao da antiga classe Hashtable.",
+      "resposta": "E",
+      "comentario": "HashMap aceita uma chave null e vários valores null. Quem rejeita null (chave e valor) é Hashtable.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em Java a seguir. A expressão impressa será true, pois o autoboxing reutiliza objetos Integer em cache para valores entre −128 e 127.\n\nInteger a = 127, b = 127;\nSystem.out.println(a == b);",
+      "resposta": "C",
+      "comentario": "A especificação exige cache de −128 a 127 no boxing; logo a e b referenciam o mesmo objeto e == resulta true.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Em Java, declarar uma classe como final impede que ela seja instanciada, embora suas subclasses possam ser criadas normalmente.",
+      "resposta": "E",
+      "comentario": "final em classe impede herança (não pode ter subclasses), mas ela pode ser instanciada. Impedir instanciação é papel de classe abstrata/construtor privado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Declarar uma variável como volatile em Java garante visibilidade das escritas entre threads, mas não torna atômica uma operação composta como i++, que continua exigindo sincronização.",
+      "resposta": "C",
+      "comentario": "volatile trata de visibilidade/ordenação; i++ é ler-modificar-escrever e pode sofrer condição de corrida sem lock ou AtomicInteger.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Java",
+      "tipo": "certo_errado",
+      "texto": "Os genéricos em Java são reificados: em tempo de execução, a JVM distingue List<String> de List<Integer> e permite criar um array diretamente do parâmetro de tipo T.",
+      "resposta": "E",
+      "comentario": "Genéricos sofrem apagamento de tipos (type erasure): em runtime não há distinção entre List<String> e List<Integer>, e não se cria new T().",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em JavaScript a seguir. Ele imprimirá undefined, pois declarações com let sofrem hoisting da mesma forma que declarações com var.\n\nconsole.log(x);\nlet x = 1;",
+      "resposta": "E",
+      "comentario": "let tem zona morta temporal (TDZ): acessar antes da declaração lança ReferenceError (conferido por execução com Node). Com var, imprimiria undefined.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Em JavaScript, a expressão \"5\" == 5 resulta true, por haver conversão de tipos na igualdade frouxa, enquanto \"5\" === 5 resulta false, pois a igualdade estrita também compara os tipos.",
+      "resposta": "C",
+      "comentario": "== converte operandos; === exige mesmo tipo e mesmo valor (conferido por execução com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em JavaScript a seguir. As chamadas c() imprimirão, respectivamente, 1 e 2, pois a função interna mantém acesso à variável n do escopo em que foi criada.\n\nfunction contador() {\n  let n = 0;\n  return () => ++n;\n}\nconst c = contador();\nconsole.log(c(), c());",
+      "resposta": "C",
+      "comentario": "É uma closure: a função retornada captura n e o estado persiste entre chamadas (conferido por execução com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Funções arrow em JavaScript possuem this próprio, definido pelo objeto que as invoca no momento da chamada, tal como ocorre com funções declaradas com a palavra-chave function.",
+      "resposta": "E",
+      "comentario": "Arrow functions não têm this próprio: herdam o this do escopo léxico onde foram definidas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em JavaScript a seguir. A ordem de impressão será 1, 3, 2.\n\nconsole.log(1);\nPromise.resolve().then(() => console.log(2));\nconsole.log(3);",
+      "resposta": "C",
+      "comentario": "O callback da Promise é microtarefa: executa após o código síncrono (1 e 3) e antes de macrotarefas (conferido por execução com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Objetos criados a partir de uma class em JavaScript não participam de cadeia de protótipos, pois a sintaxe de classes introduziu um modelo de herança baseado em cópia, distinto do modelo prototípico original.",
+      "resposta": "E",
+      "comentario": "class é sintaxe sobre o modelo de protótipos: instâncias têm [[Prototype]] apontando para o prototype da classe, e a busca de propriedades percorre a cadeia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "O método map de um array em JavaScript altera o próprio array original, substituindo cada elemento pelo resultado da função de callback, sem criar um novo array.",
+      "resposta": "E",
+      "comentario": "map retorna um novo array e não modifica o original (conferido por execução com Node). Quem altera no local é, por exemplo, sort.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Em JavaScript, NaN !== NaN resulta true e typeof null resulta \"object\".",
+      "resposta": "C",
+      "comentario": "NaN é o único valor diferente de si mesmo; typeof null === 'object' é um comportamento histórico da linguagem (conferido com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Ao copiar um objeto com o operador spread ({...obj}), obtém-se uma cópia profunda: objetos aninhados também são duplicados, de modo que alterações neles não afetam o objeto original.",
+      "resposta": "E",
+      "comentario": "Spread faz cópia rasa (shallow): propriedades que são objetos continuam compartilhadas por referência (conferido por execução com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "JavaScript",
+      "tipo": "certo_errado",
+      "texto": "Um setTimeout com atraso zero em JavaScript executa seu callback somente após o término do código síncrono em andamento, pois o callback aguarda na fila de tarefas do event loop.",
+      "resposta": "C",
+      "comentario": "A pilha de chamadas precisa esvaziar antes de o event loop despachar a próxima tarefa (conferido por execução com Node).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Em Python, uma tupla é imutável quanto às suas referências, mas, se um de seus elementos for uma lista, o conteúdo dessa lista pode ser alterado sem violar a imutabilidade da tupla.",
+      "resposta": "C",
+      "comentario": "Não se pode trocar o elemento da tupla, mas o objeto mutável referenciado pode mudar internamente (conferido por execução com Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em Python a seguir. O valor impresso será DPNA.\n\nprint(\"ANPD\"[::-1])",
+      "resposta": "C",
+      "comentario": "O fatiamento com passo −1 percorre a string de trás para frente (conferido por execução com Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Em Python, um set preserva a ordem de inserção dos elementos e aceita valores duplicados, comportando-se como uma lista sem índices.",
+      "resposta": "E",
+      "comentario": "set é coleção de elementos únicos e sem ordem garantida de inserção; duplicados são descartados. Quem preserva ordem de inserção é o dict (desde 3.7).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Considere a função em Python a seguir. A primeira chamada f(1) retornará [1] e a segunda chamada f(2) retornará [1, 2], pois a lista padrão é criada uma única vez, na definição da função.\n\ndef f(x, lst=[]):\n    lst.append(x)\n    return lst",
+      "resposta": "C",
+      "comentario": "Argumento padrão mutável é avaliado uma só vez e compartilhado entre chamadas — armadilha clássica (conferido por execução com Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Em Python, ao se chamar uma função geradora (com yield), todo o seu corpo é executado imediatamente e o resultado completo é armazenado em memória antes do retorno.",
+      "resposta": "E",
+      "comentario": "A chamada apenas cria o objeto gerador; o corpo executa sob demanda, a cada next(), de forma preguiçosa (lazy).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em Python a seguir. O valor impresso será [1, 9].\n\nprint([x * x for x in range(5) if x % 2])",
+      "resposta": "C",
+      "comentario": "range(5) filtrado pelos ímpares dá 1 e 3; os quadrados são 1 e 9 (conferido por execução com Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Em um bloco try/except/else/finally em Python, o else é executado quando nenhuma exceção ocorre no try, e o finally é executado sempre, tenha havido exceção ou não.",
+      "resposta": "C",
+      "comentario": "else cobre o caminho sem erro; finally é o bloco de limpeza garantido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Graças ao GIL, threads em Python (CPython) executam código Python puro em paralelo real em múltiplos núcleos, sendo a escolha ideal para acelerar tarefas intensivas de CPU.",
+      "resposta": "E",
+      "comentario": "O GIL permite apenas uma thread executando bytecode por vez; para CPU-bound usa-se multiprocessing. Threads ajudam em tarefas de E/S.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Considere o trecho em Python a seguir. A expressão impressa será True False.\n\na = [1, 2]\nb = [1, 2]\nprint(a == b, a is b)",
+      "resposta": "C",
+      "comentario": "== compara valores (iguais); is compara identidade (objetos distintos) (conferido por execução com Python).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Python",
+      "tipo": "certo_errado",
+      "texto": "Python é uma linguagem fracamente tipada: a expressão \"1\" + 1 resulta em 2, pois a string é convertida automaticamente para inteiro.",
+      "resposta": "E",
+      "comentario": "Python é fortemente tipado: \"1\" + 1 levanta TypeError (conferido por execução). Conversão exige int(\"1\") + 1.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "O uso de elementos semânticos do HTML5, como header, nav, main e article, melhora a acessibilidade (leitores de tela) e a interpretação do conteúdo por mecanismos de busca, em comparação com divs genéricas.",
+      "resposta": "C",
+      "comentario": "Semântica comunica a função de cada região da página a tecnologias assistivas e indexadores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "No HTTP, o método POST é idempotente por definição, de modo que repetir a mesma requisição POST produz sempre o mesmo efeito no servidor, como ocorre com o GET.",
+      "resposta": "E",
+      "comentario": "GET, PUT e DELETE são idempotentes; POST não é — repeti-lo pode criar recursos duplicados (ex.: dois pedidos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Em uma API HTTP, responder 201 indica recurso criado; 401 indica ausência de autenticação válida; 403 indica que o servidor entendeu o pedido, mas recusa autorizá-lo; e 500 indica erro interno do servidor.",
+      "resposta": "C",
+      "comentario": "São os significados padronizados: 2xx sucesso, 4xx erro do cliente, 5xx erro do servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Uma arquitetura REST exige que o servidor mantenha, entre requisições, o estado da sessão de cada cliente, para que o cliente não precise reenviar informações de contexto.",
+      "resposta": "E",
+      "comentario": "REST é stateless: cada requisição carrega todo o contexto necessário; o servidor não guarda estado de sessão do cliente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "O CORS é um mecanismo aplicado pelo navegador: ele não impede que um cliente não navegador (como um script de servidor) acesse a API, pois a restrição de mesma origem é imposta no lado do navegador.",
+      "resposta": "C",
+      "comentario": "CORS relaxa a política de mesma origem no navegador via cabeçalhos do servidor; não é barreira de segurança do servidor contra clientes arbitrários.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Marcar um cookie de sessão como HttpOnly é a medida que impede ataques CSRF, pois impede que requisições forjadas de outros sites enviem o cookie.",
+      "resposta": "E",
+      "comentario": "HttpOnly impede leitura do cookie por JavaScript (mitiga roubo via XSS). Contra CSRF usam-se tokens anti-CSRF e o atributo SameSite.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Em um formulário HTML, o método GET envia os dados na própria URL, enquanto o POST os envia no corpo da requisição; para upload de arquivos, usa-se POST com enctype=\"multipart/form-data\".",
+      "resposta": "C",
+      "comentario": "GET expõe os dados na query string (limite de tamanho, fica em logs); upload exige multipart para transportar o conteúdo binário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Em CSS, uma regra de classe definida posteriormente no arquivo sempre prevalece sobre uma regra de id definida anteriormente, pois, em caso de conflito, vale a última declaração lida.",
+      "resposta": "E",
+      "comentario": "A ordem só desempata especificidades iguais. Seletor de id tem especificidade maior que o de classe e prevalece independentemente da ordem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "WebSocket estabelece um canal de comunicação full-duplex e persistente sobre uma única conexão, permitindo que o servidor envie mensagens ao cliente sem que este precise fazer novas requisições.",
+      "resposta": "C",
+      "comentario": "Após o handshake de upgrade a partir do HTTP, ambos os lados enviam mensagens a qualquer momento — adequado a chat e tempo real.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "HTML e desenvolvimento Web",
+      "tipo": "certo_errado",
+      "texto": "Ao adotar HTTPS, um site torna-se imune a ataques de XSS e de injeção de SQL, pois o TLS cifra e valida todo o conteúdo trocado com o navegador.",
+      "resposta": "E",
+      "comentario": "TLS protege o transporte (confidencialidade, integridade, autenticação do servidor), mas não corrige falhas da aplicação como XSS e SQL injection.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "Um documento XML bem formado obedece às regras sintáticas da linguagem, como tags corretamente fechadas e aninhadas; para ser válido, deve ainda conformar-se a um esquema, como DTD ou XSD.",
+      "resposta": "C",
+      "comentario": "Bem formado é requisito sintático; válido acrescenta conformidade com a gramática definida (DTD/XSD).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "Assim como o HTML, o XML é insensível a maiúsculas e minúsculas, de modo que <Nome> e </nome> formam um par válido de abertura e fechamento.",
+      "resposta": "E",
+      "comentario": "XML é case-sensitive: <Nome> deve fechar com </Nome>. A tolerância é característica do HTML, não do XML.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "O XML Schema (XSD) é mais expressivo que o DTD, pois permite definir tipos de dados (como inteiros e datas), restrições de valores e trabalha com namespaces.",
+      "resposta": "C",
+      "comentario": "DTD trata quase tudo como texto e tem suporte precário a namespaces; XSD é tipado e ele próprio escrito em XML.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "O XSLT é a linguagem usada para validar um documento XML contra um esquema, enquanto o XPath serve para transformar o documento em outro formato, como HTML.",
+      "resposta": "E",
+      "comentario": "Está invertido: XPath navega/seleciona nós; XSLT transforma. Validação é papel de DTD/XSD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "Namespaces em XML evitam colisão entre elementos de mesmo nome vindos de vocabulários diferentes, associando um prefixo a uma URI que identifica o vocabulário.",
+      "resposta": "C",
+      "comentario": "O prefixo é um apelido local; o que identifica o vocabulário é a URI do namespace.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "XML",
+      "tipo": "certo_errado",
+      "texto": "Dentro de uma seção CDATA, as marcações são interpretadas normalmente pelo parser, de modo que <b> dentro do CDATA cria um elemento filho chamado b.",
+      "resposta": "E",
+      "comentario": "CDATA faz o parser tratar o conteúdo como texto literal, sem interpretar marcações — é justamente sua finalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "JSON",
+      "tipo": "certo_errado",
+      "texto": "JSON admite como valores objetos, arrays, strings, números, booleanos e null, mas não admite comentários, funções nem o valor undefined.",
+      "resposta": "C",
+      "comentario": "São os seis tipos da gramática JSON; comentários e undefined são recursos de JavaScript, não de JSON.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "JSON",
+      "tipo": "certo_errado",
+      "texto": "Em JSON, as chaves de um objeto podem ser escritas com aspas simples e é permitido deixar uma vírgula após o último elemento de um array ou objeto.",
+      "resposta": "E",
+      "comentario": "JSON exige aspas duplas nas chaves/strings e proíbe vírgula final (trailing comma) — validado por execução com o parser json do Python.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "JSON",
+      "tipo": "certo_errado",
+      "texto": "O JSON Schema permite validar a estrutura de documentos JSON — tipos, campos obrigatórios e restrições — desempenhando papel análogo ao do XSD para documentos XML.",
+      "resposta": "C",
+      "comentario": "JSON por si não define esquema; o JSON Schema acrescenta a camada de validação estrutural.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "JSON",
+      "tipo": "certo_errado",
+      "texto": "A gramática do JSON prevê os valores especiais NaN e Infinity para representar resultados numéricos excepcionais.",
+      "resposta": "E",
+      "comentario": "NaN e Infinity não são JSON válido; serializadores que os emitem produzem JSON não padronizado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "JSON",
+      "tipo": "certo_errado",
+      "texto": "Em JSON, a ordem dos elementos de um array é irrelevante para o significado do documento, enquanto a ordem das chaves de um objeto é semanticamente significativa e deve ser preservada pelos parsers.",
+      "resposta": "E",
+      "comentario": "É o contrário: array é sequência ordenada; objeto é conjunto não ordenado de pares chave-valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "GraphQL",
+      "tipo": "certo_errado",
+      "texto": "Em GraphQL, query é usada para leitura de dados, mutation para operações que alteram dados e subscription para receber atualizações em tempo real por uma conexão persistente.",
+      "resposta": "C",
+      "comentario": "São os três tipos de operação do GraphQL; subscription mantém canal aberto (tipicamente WebSocket).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "GraphQL",
+      "tipo": "certo_errado",
+      "texto": "Em GraphQL, o servidor retorna sempre todos os campos do recurso solicitado, cabendo ao cliente descartar os dados excedentes, da mesma forma que em uma API REST típica.",
+      "resposta": "E",
+      "comentario": "O cliente especifica os campos desejados na consulta, o que evita over-fetching; a resposta contém apenas o que foi pedido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "GraphQL",
+      "tipo": "certo_errado",
+      "texto": "Cada campo de um schema GraphQL é resolvido por uma função resolver; consultas com listas aninhadas podem gerar o problema N+1, mitigável com técnicas de agrupamento como o DataLoader.",
+      "resposta": "C",
+      "comentario": "Sem agrupamento, cada item da lista dispara uma busca adicional (1 + N consultas); DataLoader agrega e faz cache por requisição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "GraphQL",
+      "tipo": "certo_errado",
+      "texto": "Em GraphQL, cada tipo de consulta exige um endpoint próprio no servidor, de forma semelhante às rotas de uma API REST.",
+      "resposta": "E",
+      "comentario": "O modelo usual é um único endpoint que recebe a operação GraphQL; a diferenciação está no corpo da requisição, não na URL.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "GraphQL",
+      "tipo": "certo_errado",
+      "texto": "Uma resposta GraphQL pode conter simultaneamente dados parciais e uma lista de erros, quando apenas alguns campos falham durante a resolução.",
+      "resposta": "C",
+      "comentario": "Erros de campo geram entradas em \"errors\" e null no campo (com propagação se o campo for non-null), sem necessariamente anular toda a resposta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "SonarQube e análise estática",
+      "tipo": "certo_errado",
+      "texto": "O SonarQube realiza análise estática do código-fonte, apontando bugs potenciais, vulnerabilidades, code smells, duplicações e métricas como complexidade ciclomática e cobertura de testes.",
+      "resposta": "C",
+      "comentario": "É a função central da ferramenta: inspeção contínua da qualidade sem executar o programa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "SonarQube e análise estática",
+      "tipo": "certo_errado",
+      "texto": "Alcançar 100% de cobertura de testes no SonarQube comprova que o código está livre de defeitos, dispensando revisões e testes adicionais.",
+      "resposta": "E",
+      "comentario": "Cobertura mede linhas executadas pelos testes, não a qualidade das asserções nem a correção lógica. Código totalmente coberto pode estar errado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "SonarQube e análise estática",
+      "tipo": "certo_errado",
+      "texto": "Um quality gate do SonarQube define condições mínimas de qualidade — por exemplo, cobertura do código novo e ausência de vulnerabilidades críticas — cuja violação pode reprovar a análise e bloquear a entrega no pipeline.",
+      "resposta": "C",
+      "comentario": "O quality gate é o critério de aprovação da análise, integrável ao CI para barrar código abaixo do padrão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "SonarQube e análise estática",
+      "tipo": "certo_errado",
+      "texto": "O SonarQube executa o programa em ambiente controlado para detectar falhas em tempo de execução, substituindo os testes dinâmicos e a integração contínua.",
+      "resposta": "E",
+      "comentario": "O SonarQube é análise estática (não executa o programa); ele consome relatórios de cobertura gerados pelos testes executados no CI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Em uma blockchain, cada bloco contém o hash do bloco anterior, de modo que alterar um bloco antigo exigiria refazer os hashes de todos os blocos seguintes e convencer a rede a aceitar a nova cadeia.",
+      "resposta": "C",
+      "comentario": "O encadeamento por hashes torna a adulteração detectável e computacionalmente custosa — base da imutabilidade prática.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "No proof of stake, os validadores competem resolvendo um problema computacional intensivo de busca de hash, exatamente como os mineradores no proof of work, diferenciando-se apenas pela recompensa recebida.",
+      "resposta": "E",
+      "comentario": "No PoS, a seleção do validador depende da participação (stake) travada como garantia, sem a corrida de hash do PoW — daí o consumo energético muito menor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Em criptomoedas, quem detém a chave privada controla os fundos associados ao endereço correspondente; a perda dessa chave, sem cópia de recuperação, implica a perda definitiva do acesso aos ativos.",
+      "resposta": "C",
+      "comentario": "A chave privada assina as transações que movimentam os fundos; sem ela (ou frase de recuperação), não há como autorizar transferências.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Um smart contract implantado em uma blockchain pública pode ser alterado unilateralmente por seu desenvolvedor a qualquer momento, como uma página web comum, sem necessidade de novo contrato ou de mecanismos previstos no código.",
+      "resposta": "E",
+      "comentario": "O código implantado é imutável; mudanças exigem novo contrato ou mecanismos de atualização previstos desde a implantação (ex.: proxies).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Uma carteira (wallet) de criptomoedas não armazena as moedas em si, mas sim as chaves que permitem movimentar os registros mantidos na blockchain.",
+      "resposta": "C",
+      "comentario": "Os saldos existem como registros na rede; a carteira guarda chaves privadas e assina transações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Um soft fork é uma atualização incompatível das regras de consenso, que obriga todos os nós a atualizar o software sob pena de a rede se dividir permanentemente em duas cadeias.",
+      "resposta": "E",
+      "comentario": "Soft fork é retrocompatível (nós antigos aceitam blocos novos). A atualização incompatível que pode dividir a rede é o hard fork.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Redes de registro distribuído permissionadas, usadas em consórcios, restringem quem pode validar transações e frequentemente empregam mecanismos de consenso do tipo tolerância a falhas bizantinas (BFT), sem mineração.",
+      "resposta": "C",
+      "comentario": "Com validadores conhecidos e identificados, dispensa-se PoW; protocolos BFT oferecem finalidade rápida entre participantes autorizados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Blockchain e criptomoedas",
+      "tipo": "certo_errado",
+      "texto": "Transações em Bitcoin são absolutamente anônimas: é impossível relacionar endereços entre si ou associá-los a pessoas, mesmo com análise do grafo de transações.",
+      "resposta": "E",
+      "comentario": "O Bitcoin é pseudônimo: todas as transações são públicas e rastreáveis; análise de grafo e dados externos podem desanonimizar endereços.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

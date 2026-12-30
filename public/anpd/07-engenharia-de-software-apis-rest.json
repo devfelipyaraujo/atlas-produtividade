@@ -12,91 +12,91 @@
           "n": 1,
           "texto": "REST é um estilo arquitetural, e não um protocolo de comunicação nem uma biblioteca de implementação.",
           "resposta": "C",
-          "comentario": "REST é um estilo arquitetural descrito por Fielding; não é protocolo, formato nem biblioteca."
+          "comentario": "REST é o estilo arquitetural descrito por Roy Fielding, definido por restrições como stateless e interface uniforme. Pegadinha: HTTP e JSON são meios usuais de implementação, não o próprio REST nem uma biblioteca."
         },
         {
           "n": 2,
           "texto": "Para ser considerada REST, uma API deve obrigatoriamente utilizar o protocolo SOAP com mensagens XML padronizadas por WSDL.",
           "resposta": "E",
-          "comentario": "SOAP/WSDL não fazem parte do REST. APIs REST usam em geral HTTP com JSON ou outro formato de representação."
+          "comentario": "SOAP e WSDL pertencem à abordagem de web services orientada a operações e contrato formal, não ao REST. Numa API RESTful, recursos são identificados por URIs e manipulados por métodos, geralmente sobre HTTP."
         },
         {
           "n": 3,
           "texto": "Na restrição stateless, cada requisição deve conter todas as informações necessárias para ser compreendida e processada pelo servidor, sem depender de contexto de sessão armazenado nele.",
           "resposta": "C",
-          "comentario": "É a definição de stateless: a requisição é autossuficiente, sem contexto de sessão guardado no servidor."
+          "comentario": "É a definição de stateless: cada requisição carrega credenciais, parâmetros e contexto necessários ao processamento. O servidor pode guardar dados do recurso, mas não a sessão de navegação entre requisições sucessivas do cliente."
         },
         {
           "n": 4,
           "texto": "A restrição stateless é compatível com o envio de um token de autenticação em cada requisição, pois a credencial acompanha a própria requisição.",
           "resposta": "C",
-          "comentario": "Token enviado em cada requisição é justamente o modo stateless de autenticar; o que se proíbe é o servidor guardar a sessão entre requisições."
+          "comentario": "O token acompanha cada requisição, portanto não exige sessão armazenada no servidor. A pegadinha é confundir autenticação com estado de sessão: stateless proíbe o servidor lembrar do cliente, não o cliente se identificar sempre."
         },
         {
           "n": 5,
           "texto": "A restrição cliente–servidor exige que cliente e servidor sejam implementados na mesma linguagem e evoluam sempre de forma conjunta, na mesma versão.",
           "resposta": "E",
-          "comentario": "Cliente–servidor separa responsabilidades para permitir evolução independente, inclusive em linguagens e versões distintas."
+          "comentario": "Cliente–servidor separa responsabilidades justamente para evolução independente: linguagens, plataformas e versões podem diferir. O contrato da interface é o ponto de acoplamento, não a implementação interna nem o calendário de releases."
         },
         {
           "n": 6,
           "texto": "A restrição de cache do REST obriga que toda resposta do servidor seja armazenada em cache compartilhado, inclusive respostas com dados pessoais sensíveis.",
           "resposta": "E",
-          "comentario": "A restrição exige indicar a cacheabilidade da resposta, não armazenar tudo. Dados sensíveis podem usar `no-store` e cache privado."
+          "comentario": "A restrição de cache exige que a resposta indique se pode ser armazenada e por quanto tempo, não que tudo seja guardado. Dados sensíveis podem usar `no-store` ou cache privado, conforme o risco."
         },
         {
           "n": 7,
           "texto": "No sistema em camadas, proxies, gateways e redes de distribuição de conteúdo podem intermediar a comunicação sem que o cliente precise saber se está falando diretamente com o servidor final.",
           "resposta": "C",
-          "comentario": "É o sistema em camadas: intermediários podem existir de forma transparente ao cliente."
+          "comentario": "É o sistema em camadas: proxies, gateways, balanceadores e CDNs podem intermediar sem o cliente saber quem é o servidor final. Isso favorece cache, segurança e escalabilidade, ao custo de alguma latência adicional."
         },
         {
           "n": 8,
           "texto": "Código sob demanda é uma restrição obrigatória do REST, sem a qual nenhuma arquitetura pode ser considerada RESTful.",
           "resposta": "E",
-          "comentario": "Código sob demanda é a única restrição opcional do REST."
+          "comentario": "Código sob demanda é a única restrição opcional do REST, como applets ou scripts enviados ao cliente. Sem ela, a arquitetura continua RESTful; as demais restrições é que caracterizam o estilo de Fielding."
         },
         {
           "n": 9,
           "texto": "A interface uniforme inclui a identificação de recursos, a manipulação de recursos por meio de representações e mensagens autodescritivas.",
           "resposta": "C",
-          "comentario": "São elementos da interface uniforme, que inclui ainda o HATEOAS."
+          "comentario": "São elementos da interface uniforme, ao lado do HATEOAS: identificar recursos, manipulá-los por representações e enviar mensagens autodescritivas. A pegadinha comum é omitir o HATEOAS, justamente o elemento mais cobrado e menos implementado."
         },
         {
           "n": 10,
           "texto": "O REST não impõe o uso de JSON como formato de representação, embora esse seja o formato mais comum nas APIs atuais sobre HTTP.",
           "resposta": "C",
-          "comentario": "JSON é convenção dominante, não exigência; XML e outros formatos podem representar recursos."
+          "comentario": "JSON domina por convenção e praticidade, mas o REST não o impõe: XML, HTML ou outros formatos podem representar o mesmo recurso. Quem decide é a negociação de conteúdo entre cliente e servidor."
         },
         {
           "n": 11,
           "texto": "A ausência de estado de sessão no servidor dificulta a escalabilidade horizontal, pois impede que qualquer servidor do conjunto atenda a uma requisição.",
           "resposta": "E",
-          "comentario": "É o contrário: sem sessão no servidor, qualquer instância atende qualquer requisição, o que facilita escalar horizontalmente."
+          "comentario": "É o contrário: sem sessão no servidor, qualquer instância atende qualquer requisição, facilitando balanceamento e escala horizontal. Sessão em memória prenderia o cliente a um nó e complicaria failover e distribuição de carga."
         },
         {
           "n": 12,
           "texto": "Em uma arquitetura RESTful, o servidor deve manter em memória a sessão de navegação de cada cliente entre requisições sucessivas, a fim de interpretar requisições incompletas.",
           "resposta": "E",
-          "comentario": "Manter sessão de navegação no servidor viola o stateless; o estado da aplicação fica no cliente e o do recurso, no servidor."
+          "comentario": "Manter sessão de navegação no servidor viola o stateless e cria acoplamento entre requisições. Regra prática: estado da aplicação fica no cliente; estado do recurso, persistido, fica no servidor e é acessado pela URI."
         },
         {
           "n": 13,
           "texto": "No modelo de maturidade de Richardson, o nível 3 corresponde ao uso de hipermídia para orientar as transições de estado da aplicação (HATEOAS).",
           "resposta": "C",
-          "comentario": "Nível 3 de Richardson é o HATEOAS, com hipermídia orientando as transições."
+          "comentario": "No modelo de Richardson, o nível 3 é o HATEOAS: a resposta traz links que indicam as transições possíveis. Pegadinha: usar verbos e status corretos, sem hipermídia, caracteriza apenas o nível 2."
         },
         {
           "n": 14,
           "texto": "Uma API que expõe um único endpoint e usa HTTP apenas como transporte para chamadas de procedimentos remotos já atinge, por isso, o nível mais alto de maturidade REST.",
           "resposta": "E",
-          "comentario": "Isso é o nível 0 (HTTP como túnel RPC), o mais baixo, e não o mais alto."
+          "comentario": "Um único endpoint com HTTP como túnel para chamadas remotas é o nível 0 de Richardson, o mais baixo. Subir de nível exige recursos identificados, métodos usados semanticamente e, por fim, hipermídia."
         },
         {
           "n": 15,
           "texto": "As restrições do REST buscam, entre outros objetivos, escalabilidade, simplicidade e evolução independente entre cliente e servidor.",
           "resposta": "C",
-          "comentario": "Escalabilidade, simplicidade, visibilidade e evolução independente são objetivos centrais das restrições."
+          "comentario": "As restrições miram escalabilidade, simplicidade, visibilidade, portabilidade e evolução independente entre cliente e servidor. Não são burocracia formal: cada uma troca algum desempenho ou conveniência imediata por desacoplamento e longevidade da interface."
         }
       ]
     },
@@ -107,61 +107,61 @@
           "n": 16,
           "texto": "Em uma API REST, a URI identifica um recurso, e o método HTTP expressa a operação que se deseja realizar sobre esse recurso.",
           "resposta": "C",
-          "comentario": "URI nomeia o recurso; método HTTP expressa a operação (ler, criar, substituir, remover)."
+          "comentario": "URI nomeia o recurso, como substantivo; o método HTTP expressa a operação: GET lê, POST cria, PUT substitui, DELETE remove. Separar identificação de ação é o coração da interface uniforme do REST."
         },
         {
           "n": 17,
           "texto": "É boa prática nomear URIs com verbos que descrevem a ação, como `/obterUsuario` e `/excluirPedido`, dispensando o uso semântico dos métodos HTTP.",
           "resposta": "E",
-          "comentario": "Boa prática é substantivo na URI e verbo no método: `GET /usuarios/42`, `DELETE /pedidos/7`."
+          "comentario": "Boa prática é substantivo na URI e verbo no método: `GET /usuarios/42` e `DELETE /pedidos/7`. Verbos no caminho, como `/excluirPedido`, duplicam o método, proliferam endpoints e quebram a uniformidade da interface."
         },
         {
           "n": 18,
           "texto": "A representação de um recurso é o próprio recurso, de modo que um mesmo recurso não pode possuir representações diferentes em formatos distintos.",
           "resposta": "E",
-          "comentario": "Recurso é a entidade identificada; representação é seu estado num formato. O mesmo recurso pode ter representação em JSON e em XML."
+          "comentario": "Recurso é a entidade conceitual identificada pela URI; representação é seu estado num formato e instante específicos. O mesmo recurso pode ser representado em JSON, XML ou HTML, conforme negociação de conteúdo."
         },
         {
           "n": 19,
           "texto": "A URI `/usuarios/42/excluir`, acessada por GET, é a forma recomendada de remoção de um usuário em uma API RESTful.",
           "resposta": "E",
-          "comentario": "GET é seguro e não deve excluir; o correto é `DELETE /usuarios/42`."
+          "comentario": "GET é método seguro e não deve excluir nada; a forma correta é `DELETE /usuarios/42`. Exclusão por GET é perigosa porque caches, pré-buscas e crawlers podem disparar o link sem intenção do usuário."
         },
         {
           "n": 20,
           "texto": "Filtros, ordenação e paginação de uma coleção são adequadamente expressos na query string, como em `GET /produtos?categoria=livros&ordenar=-preco`.",
           "resposta": "C",
-          "comentario": "Query string é o lugar de filtro, ordenação, busca e paginação sobre a coleção."
+          "comentario": "Query string é o lugar de filtro, ordenação, busca e paginação sobre a coleção, pois são critérios de seleção, não identidade. O caminho identifica o recurso; os parâmetros refinam qual subconjunto será retornado."
         },
         {
           "n": 21,
           "texto": "O caminho de uma URI é insensível a maiúsculas e minúsculas, de modo que `/Usuarios` e `/usuarios` identificam necessariamente o mesmo recurso.",
           "resposta": "E",
-          "comentario": "O caminho da URI é sensível a maiúsculas/minúsculas; `/Usuarios` e `/usuarios` podem ser recursos distintos."
+          "comentario": "O caminho da URI é sensível a maiúsculas e minúsculas, então `/Usuarios` e `/usuarios` podem ser recursos distintos. Pegadinha: o host é insensível a caixa, mas o path, em regra, não é."
         },
         {
           "n": 22,
           "texto": "A URI `/usuarios/42/pedidos` pode identificar a coleção de pedidos subordinada ao usuário 42, enquanto `/pedidos/7` identifica um pedido específico.",
           "resposta": "C",
-          "comentario": "Subcoleção subordinada e recurso individual são formas usuais e corretas de modelar URIs."
+          "comentario": "Subcoleção subordinada, como pedidos de um usuário, e recurso individual, como um pedido específico, são modelagens usuais e corretas. O cuidado é não aninhar demais: hierarquia profunda dificulta reuso e leitura da URI."
         },
         {
           "n": 23,
           "texto": "O uso de identificadores sequenciais em URIs não viola, por si só, o estilo REST, devendo o acesso indevido a recursos alheios ser impedido por autorização verificada no servidor.",
           "resposta": "C",
-          "comentario": "ID sequencial não viola REST; o risco de enumeração se enfrenta com autorização no servidor a cada acesso, não com obscuridade."
+          "comentario": "ID sequencial não viola o REST; o risco é enumeração de recursos alheios. A defesa correta é autorização verificada no servidor a cada acesso, nunca obscuridade do identificador nem confiança no cliente."
         },
         {
           "n": 24,
           "texto": "O uso de sublinhado (underscore) como separador de palavras é obrigatório nas URIs de APIs REST, sendo o hífen proibido por especificação.",
           "resposta": "E",
-          "comentario": "Não há obrigatoriedade de sublinhado; a convenção recomendada é minúsculas com hífen separando palavras."
+          "comentario": "Não há obrigatoriedade de sublinhado nem proibição de hífen: a convenção recomendada é minúsculas com hífen separando palavras, por legibilidade e SEO. Pegadinha de prova: transformar convenção de estilo em regra de especificação."
         },
         {
           "n": 25,
           "texto": "Toda URI de uma API REST deve terminar com a extensão do formato retornado, como `.json`, pois sem ela o servidor não pode selecionar a representação.",
           "resposta": "E",
-          "comentario": "Extensão é opcional; a seleção do formato se faz por content negotiation (Accept/Content-Type)."
+          "comentario": "Extensão como `.json` é opcional e até desaconselhada por acoplar formato à identidade do recurso. A seleção da representação se faz por negociação de conteúdo, com Accept na requisição e Content-Type na resposta."
         }
       ]
     },
@@ -172,121 +172,121 @@
           "n": 26,
           "texto": "O método GET é seguro e idempotente, devendo ser utilizado para leitura de recursos sem alteração do estado do servidor.",
           "resposta": "C",
-          "comentario": "GET é seguro (não altera estado) e idempotente, próprio para leitura."
+          "comentario": "GET é seguro, pois não altera o estado do servidor, e idempotente, pois repetir a leitura produz o mesmo efeito. Por isso pode ser armazenado em cache, pré-buscado e repetido automaticamente sem risco."
         },
         {
           "n": 27,
           "texto": "O método POST é idempotente por definição, de modo que repetir a mesma requisição de criação nunca gera recursos duplicados.",
           "resposta": "E",
-          "comentario": "POST não é idempotente em geral: repetir a criação pode gerar duplicados, salvo desenho com chave de idempotência."
+          "comentario": "POST não é idempotente em geral: repetir a criação pode gerar duplicados, como dois pagamentos. A exceção é desenho explícito com chave de idempotência, que permite ao servidor reconhecer e deduplicar a repetição."
         },
         {
           "n": 28,
           "texto": "O método PUT, ao substituir integralmente a representação de um recurso, é idempotente: repeti-lo com o mesmo conteúdo produz o mesmo estado final.",
           "resposta": "C",
-          "comentario": "Substituir pela mesma representação repetidas vezes leva ao mesmo estado final: PUT é idempotente."
+          "comentario": "PUT substitui a representação inteira; repeti-lo com o mesmo conteúdo leva sempre ao mesmo estado final. É essa igualdade de efeito, e não de resposta, que define a idempotência do método."
         },
         {
           "n": 29,
           "texto": "O método PATCH é sempre idempotente, independentemente do tipo de alteração parcial que a requisição descreva.",
           "resposta": "E",
-          "comentario": "PATCH não tem idempotência garantida; depende da operação (ex.: \"incrementar em 10\" não é idempotente)."
+          "comentario": "PATCH não tem idempotência garantida, porque depende da operação descrita: definir um campo é idempotente, mas incrementar um saldo em dez, a cada repetição, não é. A banca cobra essa dependência do conteúdo."
         },
         {
           "n": 30,
           "texto": "O método DELETE é idempotente quanto ao efeito sobre o estado, ainda que uma segunda exclusão do mesmo recurso possa responder 404.",
           "resposta": "C",
-          "comentario": "Idempotência trata do efeito no estado (recurso removido), não de respostas idênticas; o 2º DELETE pode dar 404."
+          "comentario": "Idempotência trata do efeito sobre o estado, não de respostas idênticas: o recurso já removido continua removido. Assim, o segundo DELETE pode responder 404 sem que isso viole a idempotência do método."
         },
         {
           "n": 31,
           "texto": "O método HEAD é semelhante ao GET, mas a resposta não contém corpo, apenas cabeçalhos.",
           "resposta": "C",
-          "comentario": "HEAD retorna os cabeçalhos de um GET equivalente, sem corpo."
+          "comentario": "HEAD retorna os mesmos cabeçalhos de um GET equivalente, mas sem corpo. Serve para verificar existência, tamanho ou data de modificação sem baixar a representação, economizando banda em checagens e validações."
         },
         {
           "n": 32,
           "texto": "O método OPTIONS é o método adequado para criar um novo recurso em uma coleção, retornando 201 e o cabeçalho Location.",
           "resposta": "E",
-          "comentario": "OPTIONS descobre opções/métodos (e serve ao preflight CORS); quem cria em coleção é o POST."
+          "comentario": "OPTIONS descobre opções e métodos permitidos no recurso e atende ao preflight do CORS. Quem cria recurso subordinado numa coleção é o POST, respondendo 201 com Location apontando para a URI criada."
         },
         {
           "n": 33,
           "texto": "É aceitável que uma requisição GET produza efeitos de escrita relevantes, como excluir um registro, desde que a resposta seja 200.",
           "resposta": "E",
-          "comentario": "GET seguro não pode produzir escrita relevante; exclusão via GET pode ser disparada por cache, pré-busca ou crawler."
+          "comentario": "GET seguro não pode produzir escrita relevante, ainda que responda 200. Exclusão via GET pode ser disparada por cache, pré-busca do navegador ou crawler, causando perda de dados sem intenção do usuário."
         },
         {
           "n": 34,
           "texto": "Um POST bem-sucedido sobre uma coleção, como `POST /usuarios`, pode criar um novo recurso subordinado e retornar 201 com o cabeçalho Location indicando a URI criada.",
           "resposta": "C",
-          "comentario": "POST em coleção cria subordinado; 201 Created com Location é a resposta adequada."
+          "comentario": "POST sobre a coleção cria recurso subordinado, com URI definida pelo servidor. A resposta adequada é 201 Created, acompanhada de Location com a URI do novo recurso e, opcionalmente, sua representação no corpo."
         },
         {
           "n": 35,
           "texto": "O método PUT pode tanto substituir um recurso existente quanto criá-lo, quando o cliente já conhece a URI na qual o recurso deve existir.",
           "resposta": "C",
-          "comentario": "Com URI conhecida do cliente, PUT cria se não existir e substitui se existir."
+          "comentario": "Quando o cliente já conhece a URI, PUT cria o recurso se ele não existir e o substitui se existir. Difere do POST em coleção, em que o servidor escolhe o identificador do recurso criado."
         },
         {
           "n": 36,
           "texto": "Métodos seguros, como GET, HEAD e OPTIONS, não devem alterar o estado do servidor, admitindo-se apenas efeitos incidentais como registro em log.",
           "resposta": "C",
-          "comentario": "Segurança significa não alterar o estado do servidor, admitidos efeitos incidentais como logs."
+          "comentario": "Método seguro significa não alterar o estado do servidor de forma relevante para o cliente. Efeitos incidentais, como logs, métricas e contadores internos, são admitidos e não descaracterizam GET, HEAD ou OPTIONS."
         },
         {
           "n": 37,
           "texto": "Um método é idempotente quando todas as respostas às repetições da requisição são byte a byte idênticas entre si.",
           "resposta": "E",
-          "comentario": "Idempotência é mesmo efeito no estado, não respostas idênticas; status e corpo podem variar entre repetições."
+          "comentario": "Idempotência é mesmo efeito pretendido sobre o estado, não respostas byte a byte idênticas. Status e corpo podem variar entre repetições, como no DELETE que primeiro responde 204 e depois, 404."
         },
         {
           "n": 38,
           "texto": "Segundo a semântica do HTTP, um método seguro pode não ser idempotente, pois segurança e idempotência são propriedades independentes sem relação entre si.",
           "resposta": "E",
-          "comentario": "Todo método seguro é idempotente segundo a semântica do HTTP; a relação existe, só não vale o inverso."
+          "comentario": "Todo método seguro é idempotente segundo a semântica do HTTP, pois não alterar estado implica repetir sem efeito adicional. A relação existe; o que não vale é o inverso, pois DELETE é idempotente sem ser seguro."
         },
         {
           "n": 39,
           "texto": "O método DELETE é um método seguro, pois sua finalidade é apenas remover um recurso previamente identificado.",
           "resposta": "E",
-          "comentario": "DELETE altera o estado (remove), logo não é seguro; é idempotente, mas não seguro."
+          "comentario": "DELETE altera o estado ao remover o recurso, logo não é método seguro. Pegadinha clássica: ele é idempotente, porque repetir mantém o recurso removido, mas segurança e idempotência são propriedades distintas."
         },
         {
           "n": 40,
           "texto": "O método PATCH destina-se a atualizações parciais de um recurso, alterando apenas os campos ou trechos indicados na requisição.",
           "resposta": "C",
-          "comentario": "PATCH é o método de atualização parcial do recurso."
+          "comentario": "PATCH é o método de atualização parcial: altera apenas campos ou trechos indicados, preservando o restante do recurso. Contraste com PUT, que substitui a representação inteira pelo conteúdo enviado na requisição."
         },
         {
           "n": 41,
           "texto": "Um POST passa a ser um método seguro quando o corpo da requisição está em JSON e a comunicação ocorre sobre HTTPS.",
           "resposta": "E",
-          "comentario": "Formato do corpo e TLS não mudam a semântica do método; POST continua não seguro e não idempotente por natureza."
+          "comentario": "Formato do corpo e uso de TLS não mudam a semântica do método: POST continua não seguro e não idempotente por natureza. HTTPS protege o transporte, mas não transforma criação em leitura inofensiva."
         },
         {
           "n": 42,
           "texto": "Por definição, o PUT altera apenas os campos enviados no corpo, preservando automaticamente todos os demais campos do recurso.",
           "resposta": "E",
-          "comentario": "PUT é substituição completa; alterar só campos enviados preservando o resto é comportamento de PATCH."
+          "comentario": "PUT é substituição completa da representação; campos omitidos não são preservados automaticamente. Alterar só os campos enviados, mantendo os demais, é comportamento de PATCH — inversão muito explorada em questões de métodos HTTP."
         },
         {
           "n": 43,
           "texto": "O uso de uma chave de idempotência enviada pelo cliente pode permitir ao servidor deduplicar repetições de um POST crítico, como a criação de um pagamento.",
           "resposta": "C",
-          "comentario": "A chave de idempotência permite ao servidor reconhecer repetições do mesmo POST e não duplicar o efeito."
+          "comentario": "A chave de idempotência, gerada pelo cliente para uma operação crítica, permite ao servidor reconhecer repetições do mesmo POST e devolver o resultado original. Assim, retry de rede não duplica pagamento nem pedido."
         },
         {
           "n": 44,
           "texto": "Repetir um PUT com a mesma representação, em caso de falha de rede, não cria múltiplos recursos nem altera o estado além do pretendido na primeira execução.",
           "resposta": "C",
-          "comentario": "Por ser idempotente, o retry de PUT com a mesma representação é seguro quanto ao estado final."
+          "comentario": "Por ser idempotente, repetir PUT com a mesma representação após falha de rede é seguro quanto ao estado final. Não surgem recursos duplicados nem alterações além da substituição pretendida na primeira execução."
         },
         {
           "n": 45,
           "texto": "O método CONNECT é o método usual de atualização de recursos em APIs REST, substituindo PUT e PATCH em implementações modernas.",
           "resposta": "E",
-          "comentario": "CONNECT estabelece túnel (ex.: via proxy); atualização de recursos usa PUT/PATCH."
+          "comentario": "CONNECT estabelece túnel de comunicação, tipicamente via proxy para HTTPS, e não atualiza recursos. Atualização em APIs REST usa PUT, para substituição completa, ou PATCH, para alteração parcial do recurso identificado."
         }
       ]
     },
@@ -297,91 +297,91 @@
           "n": 46,
           "texto": "Os códigos de status da classe 2xx indicam sucesso no processamento da requisição.",
           "resposta": "C",
-          "comentario": "2xx é a classe de sucesso (200, 201, 202, 204 etc.)."
+          "comentario": "A classe 2xx indica sucesso: 200 OK, 201 Created, 202 Accepted e 204 No Content, entre outros. Pegadinha: sucesso não é só 200; escolher o código específico comunica melhor o resultado da operação."
         },
         {
           "n": 47,
           "texto": "O código 201 significa No Content e deve ser retornado sem corpo sempre que um recurso é excluído.",
           "resposta": "E",
-          "comentario": "201 é Created; No Content é o 204. Exclusão sem retorno costuma responder 204 (ou 200 com corpo)."
+          "comentario": "201 é Created, para recurso recém-criado; No Content é o 204. Exclusão bem-sucedida sem corpo costuma responder 204, ou 200 quando devolve alguma representação ou confirmação no corpo da resposta."
         },
         {
           "n": 48,
           "texto": "O código 204 indica sucesso sem conteúdo no corpo da resposta, sendo adequado, por exemplo, a um DELETE bem-sucedido sem retorno.",
           "resposta": "C",
-          "comentario": "204 é sucesso sem corpo, típico de DELETE e de atualizações sem retorno."
+          "comentario": "204 No Content é sucesso sem corpo, típico de DELETE e de atualizações que nada retornam. Não deve trazer payload; se há representação a devolver, o código adequado passa a ser 200 OK."
         },
         {
           "n": 49,
           "texto": "O código 301 indica redirecionamento permanente, enquanto códigos como 302 e 307 indicam redirecionamento temporário.",
           "resposta": "C",
-          "comentario": "301 é permanente; 302/307 são temporários (307 preservando método e corpo)."
+          "comentario": "301 indica redirecionamento permanente, atualizável em favoritos e índices; 302 e 307 são temporários. Detalhe cobrado: 307 preserva método e corpo na nova requisição, enquanto 302 historicamente permitia troca para GET."
         },
         {
           "n": 50,
           "texto": "O código 304, em resposta a uma requisição condicional, retorna a representação completa e atualizada do recurso para substituir a cópia em cache.",
           "resposta": "E",
-          "comentario": "304 Not Modified vai sem corpo e indica ao cliente reutilizar a cópia em cache."
+          "comentario": "304 Not Modified vai sem corpo: ele apenas autoriza o cliente a reutilizar a cópia em cache. Enviar a representação completa anularia justamente a economia de banda que a requisição condicional busca obter."
         },
         {
           "n": 51,
           "texto": "O código 401 deve ser usado quando o corpo da requisição contém JSON sintaticamente inválido, e o 400, quando falta autenticação.",
           "resposta": "E",
-          "comentario": "Invertido: JSON inválido é 400; falta de autenticação válida é 401."
+          "comentario": "Está invertido: JSON sintaticamente inválido é erro de requisição, 400 Bad Request; falta de autenticação válida é 401. Trocar os dois é pegadinha recorrente, porque ambos pertencem à classe de erro do cliente."
         },
         {
           "n": 52,
           "texto": "Em regra, 401 indica ausência de autenticação válida, ao passo que 403 indica que o servidor entendeu a requisição, mas se recusa a atendê-la, como no caso de usuário autenticado sem permissão.",
           "resposta": "C",
-          "comentario": "401 é \"não autenticado\" (apesar do nome Unauthorized); 403 é recusa, como falta de permissão."
+          "comentario": "401 significa não autenticado, apesar do nome histórico Unauthorized; 403 é recusa de atendimento, como usuário autenticado sem permissão. Regra prática: sem credencial válida, 401; credencial válida mas insuficiente, 403 Forbidden."
         },
         {
           "n": 53,
           "texto": "O código 404 pode ser utilizado não apenas para recurso inexistente, mas também para ocultar a existência de um recurso ao qual o solicitante não deve ter acesso.",
           "resposta": "C",
-          "comentario": "Retornar 404 para ocultar existência é prática aceita de segurança quando revelar o recurso seria indevido."
+          "comentario": "Retornar 404 para ocultar existência é prática aceita de segurança quando revelar o recurso vazaria informação indevida. Assim, quem não tem acesso nem confirma se o recurso existe, reduzindo enumeração e reconhecimento."
         },
         {
           "n": 54,
           "texto": "Ao responder 405 Method Not Allowed, o servidor está dispensado de informar quais métodos são permitidos no recurso.",
           "resposta": "E",
-          "comentario": "A resposta 405 deve incluir o cabeçalho Allow com os métodos permitidos no recurso."
+          "comentario": "A resposta 405 Method Not Allowed deve incluir o cabeçalho Allow listando os métodos permitidos naquele recurso. Sem essa informação, o cliente sabe que errou o método, mas não descobre qual seria aceito."
         },
         {
           "n": 55,
           "texto": "O código 409 é adequado a conflitos com o estado atual do recurso, enquanto o 422 é adequado a requisições sintaticamente válidas, mas semanticamente inválidas.",
           "resposta": "C",
-          "comentario": "409 trata conflito com o estado atual; 422, conteúdo sintaticamente válido mas semanticamente inválido."
+          "comentario": "409 Conflict trata choque com o estado atual do recurso, como edição concorrente; 422 indica conteúdo sintaticamente válido, mas semanticamente inválido, como regra de negócio violada. Distinguir sintaxe, semântica e conflito resolve a questão."
         },
         {
           "n": 56,
           "texto": "O código 429 é um erro da classe 5xx, pois indica falha interna do servidor ao processar a requisição.",
           "resposta": "E",
-          "comentario": "429 Too Many Requests pertence à classe 4xx (excesso de requisições do cliente), não à 5xx."
+          "comentario": "429 Too Many Requests pertence à classe 4xx, pois o excesso de requisições é comportamento do cliente, ainda que o limite seja do servidor. Pode vir acompanhado de Retry-After indicando quando tentar novamente."
         },
         {
           "n": 57,
           "texto": "Códigos da classe 5xx indicam erro do cliente, devendo ser corrigidos com a alteração dos dados enviados na requisição.",
           "resposta": "E",
-          "comentario": "5xx é erro do servidor; erro do cliente é a classe 4xx."
+          "comentario": "Classe 5xx é erro do servidor, como falha interna ou indisponibilidade; erro atribuível ao cliente é a classe 4xx. A pegadinha inverte as classes para testar se o candidato decorou apenas números isolados."
         },
         {
           "n": 58,
           "texto": "O código 503 indica indisponibilidade temporária do serviço, podendo ser acompanhado do cabeçalho Retry-After.",
           "resposta": "C",
-          "comentario": "503 é indisponibilidade temporária e pode indicar quando tentar de novo via Retry-After."
+          "comentario": "503 Service Unavailable indica indisponibilidade temporária, como manutenção ou sobrecarga, e pode trazer Retry-After com o tempo de espera. Diferencia-se do 500, que sinaliza erro interno sem promessa de retorno breve."
         },
         {
           "n": 59,
           "texto": "Códigos da classe 3xx representam erros do cliente e devem ser tratados como falha definitiva da requisição.",
           "resposta": "E",
-          "comentario": "3xx é redirecionamento (incluindo 304 de cache), não erro do cliente."
+          "comentario": "Classe 3xx é redirecionamento, incluindo o 304 de reaproveitamento de cache, e não erro do cliente. Tratar 3xx como falha definitiva quebraria fluxos legítimos de mudança de URI e validação condicional."
         },
         {
           "n": 60,
           "texto": "Na criação de um recurso, a resposta 201 pode trazer o cabeçalho Location com a URI do recurso recém-criado.",
           "resposta": "C",
-          "comentario": "Location com a URI do novo recurso acompanha adequadamente o 201 Created."
+          "comentario": "Na criação bem-sucedida, 201 Created acompanhado de Location com a URI do novo recurso é a resposta completa. O cliente aprende onde o recurso vive sem precisar adivinhar identificador nem consultar a coleção."
         }
       ]
     },
@@ -392,91 +392,91 @@
           "n": 61,
           "texto": "Por meio do cabeçalho Accept, o cliente declara quais formatos de representação aceita receber na resposta.",
           "resposta": "C",
-          "comentario": "Accept declara os formatos de resposta aceitos pelo cliente na negociação de conteúdo."
+          "comentario": "Accept declara os formatos de representação que o cliente aceita receber, permitindo negociação de conteúdo. O servidor escolhe uma variante compatível e a declara no Content-Type da resposta enviada ao cliente."
         },
         {
           "n": 62,
           "texto": "O cabeçalho Accept indica o formato do corpo que o cliente está enviando na requisição, enquanto Content-Type indica o formato que ele deseja receber.",
           "resposta": "E",
-          "comentario": "Está invertido: Accept é o que se quer receber; Content-Type é o formato do corpo enviado."
+          "comentario": "Está invertido: Accept expressa o que o cliente quer receber; Content-Type descreve o formato do corpo efetivamente enviado. Confundir os dois cabeçalhos é pegadinha clássica de negociação de conteúdo em APIs HTTP."
         },
         {
           "n": 63,
           "texto": "O formato JSON admite, por padrão, comentários e vírgula após o último elemento de objetos e listas.",
           "resposta": "E",
-          "comentario": "JSON padrão não admite comentários nem vírgula final; isso é extensão de alguns parsers, não do formato."
+          "comentario": "JSON padrão não admite comentários nem vírgula após o último elemento; isso é extensão tolerada por alguns parsers, não do formato. Em intercâmbio rigoroso, tais construções devem ser rejeitadas como sintaxe inválida."
         },
         {
           "n": 64,
           "texto": "O XML suporta atributos e namespaces e pode ser validado por esquemas como XSD, características ausentes no JSON padrão.",
           "resposta": "C",
-          "comentario": "Atributos, namespaces e validação por XSD são recursos do XML ausentes no JSON padrão."
+          "comentario": "Atributos, namespaces e validação por esquemas como XSD são recursos do XML ausentes no JSON padrão. Em compensação, JSON é mais simples e próximo das estruturas de dados das linguagens modernas."
         },
         {
           "n": 65,
           "texto": "O ETag é um validador associado à versão de uma representação, podendo ser forte ou fraco, este último prefixado por `W/`.",
           "resposta": "C",
-          "comentario": "ETag valida a versão da representação; o fraco é prefixado por `W/` e indica equivalência semântica."
+          "comentario": "ETag é validador da versão de uma representação, usado em requisições condicionais. O ETag fraco, prefixado por `W/`, indica equivalência semântica, não identidade byte a byte entre representações comparadas pelo cache."
         },
         {
           "n": 66,
           "texto": "A diretiva `no-cache` do Cache-Control proíbe qualquer armazenamento da resposta, ao passo que `no-store` apenas exige revalidação antes do reuso.",
           "resposta": "E",
-          "comentario": "Invertido: `no-cache` permite guardar exigindo revalidação; `no-store` proíbe armazenar."
+          "comentario": "Está invertido: `no-cache` permite armazenar, mas exige revalidação antes do reuso; `no-store` proíbe qualquer armazenamento. A semelhança dos nomes faz dessa troca uma das pegadinhas mais frequentes sobre Cache-Control."
         },
         {
           "n": 67,
           "texto": "As diretivas `public` e `private` do Cache-Control distinguem respostas que podem ser guardadas em cache compartilhado daquelas restritas ao cache do usuário.",
           "resposta": "C",
-          "comentario": "`public` admite cache compartilhado; `private` restringe ao cache do usuário/navegador."
+          "comentario": "`public` admite armazenamento em cache compartilhado, como CDN e proxy; `private` restringe ao cache do usuário, tipicamente o navegador. Respostas personalizadas ou sensíveis não devem ir para cache compartilhado sem cuidado."
         },
         {
           "n": 68,
           "texto": "Em uma requisição condicional com If-None-Match, se a representação não tiver mudado, o servidor pode responder 304 e o cliente reutiliza a cópia em cache.",
           "resposta": "C",
-          "comentario": "If-None-Match com ETag atual resulta em 304 e reuso da cópia em cache."
+          "comentario": "Com If-None-Match trazendo o ETag atual, o servidor responde 304 sem corpo e o cliente reutiliza a cópia em cache. Se a representação mudou, retorna 200 com o novo conteúdo e novo ETag."
         },
         {
           "n": 69,
           "texto": "No HATEOAS, o cliente deve conhecer previamente e montar manualmente todas as URIs de transição, pois as respostas não trazem links de navegação.",
           "resposta": "E",
-          "comentario": "No HATEOAS a resposta traz links das transições possíveis; o cliente segue a hipermídia em vez de montar URIs."
+          "comentario": "No HATEOAS, a resposta traz links das transições possíveis, e o cliente segue a hipermídia em vez de montar URIs manualmente. Assim, o servidor pode evoluir endereços sem quebrar clientes bem-comportados."
         },
         {
           "n": 70,
           "texto": "A ausência de HATEOAS impede tecnicamente o uso correto de métodos HTTP e de códigos de status em uma API.",
           "resposta": "E",
-          "comentario": "Sem HATEOAS a API fica no nível 2 de Richardson, mas métodos e status continuam utilizáveis corretamente."
+          "comentario": "Sem HATEOAS, a API fica no nível 2 de Richardson, mas métodos HTTP e códigos de status continuam plenamente utilizáveis. Ausência de hipermídia limita desacoplamento, não impede o uso correto do protocolo."
         },
         {
           "n": 71,
           "texto": "A paginação por cursor tende a ser mais estável que a paginação por deslocamento (offset) quando novos itens são inseridos na coleção entre a leitura de páginas.",
           "resposta": "C",
-          "comentario": "Cursor ancora a posição num item, evitando repetições/omissões causadas por inserções, problema típico do offset."
+          "comentario": "Cursor ancora a posição num item concreto, evitando repetições e omissões quando inserções deslocam a coleção entre páginas. É o problema típico do offset, que conta posições e sofre com mudanças concorrentes."
         },
         {
           "n": 72,
           "texto": "A paginação por offset é sempre mais eficiente que a por cursor, inclusive para deslocamentos muito grandes em coleções extensas.",
           "resposta": "E",
-          "comentario": "Offset grande tende a ser custoso (varre/descarta muitos registros); cursor/keyset costuma ser mais eficiente nesses casos."
+          "comentario": "Offset grande tende a ser custoso, pois o banco varre e descarta muitos registros até a página pedida. Cursor ou keyset, ancorado em chave indexada, costuma escalar melhor em coleções extensas."
         },
         {
           "n": 73,
           "texto": "No formato Problem Details, os membros type, title, status, detail e instance descrevem, respectivamente, o tipo do problema, um resumo, o código HTTP, a explicação da ocorrência e a URI da ocorrência específica.",
           "resposta": "C",
-          "comentario": "São os membros definidos pelo Problem Details (RFC 9457), com `application/problem+json`."
+          "comentario": "São os membros definidos pelo Problem Details, RFC 9457, servido como `application/problem+json`: tipo, resumo, status, detalhe da ocorrência e URI da instância. Padronizar erro facilita tratamento automático pelo cliente."
         },
         {
           "n": 74,
           "texto": "É boa prática retornar status 200 em caso de erro de validação, desde que o corpo da resposta contenha um campo indicando o erro ocorrido.",
           "resposta": "E",
-          "comentario": "Erro deve usar status próprio (ex.: 400/422); 200 com erro no corpo quebra semântica, cache e monitoramento."
+          "comentario": "Erro deve usar status próprio, como 400 ou 422; responder 200 com erro no corpo quebra semântica, cache, monitoramento e clientes genéricos. Status comunica a classe do resultado antes mesmo da leitura do payload."
         },
         {
           "n": 75,
           "texto": "Quando a resposta varia conforme cabeçalhos de negociação, o cabeçalho Vary ajuda caches a não entregarem uma variante inadequada a outro cliente.",
           "resposta": "C",
-          "comentario": "Vary informa ao cache quais cabeçalhos influenciam a variante da resposta."
+          "comentario": "Vary informa ao cache quais cabeçalhos da requisição influenciam a variante da resposta, como Accept ou Accept-Language. Sem ele, um cache poderia entregar a outro cliente formato ou idioma inadequado."
         }
       ]
     },
@@ -487,61 +487,61 @@
           "n": 76,
           "texto": "O uso de HTTPS protege a confidencialidade e a integridade dos dados em trânsito, mas não substitui a verificação de autorização de cada acesso no servidor.",
           "resposta": "C",
-          "comentario": "TLS protege o trânsito; autorização (inclusive contra acesso a recurso alheio) continua sendo verificada no servidor."
+          "comentario": "TLS protege confidencialidade e integridade em trânsito, mas não decide quem pode acessar o quê. Autorização, inclusive contra acesso a recurso alheio por enumeração de IDs, continua verificada no servidor a cada requisição."
         },
         {
           "n": 77,
           "texto": "Uma chave de API (API key), por si só, autentica com força o usuário final e comprova sua identidade para qualquer operação sensível.",
           "resposta": "E",
-          "comentario": "API key identifica a aplicação/cliente para quota e controle; não comprova, sozinha, a identidade do usuário final."
+          "comentario": "API key identifica a aplicação ou o cliente para quota, medição e controle de abuso; sozinha, não comprova identidade do usuário final. Para operação sensível, exigem-se autenticação de usuário e autorização adequadas."
         },
         {
           "n": 78,
           "texto": "O OAuth 2.0 é um framework de autorização delegada que permite acesso a recursos em nome do usuário, com escopos e consentimento, por meio de tokens de acesso.",
           "resposta": "C",
-          "comentario": "OAuth 2.0 é autorização delegada com escopos, consentimento e tokens de acesso."
+          "comentario": "OAuth 2.0 é framework de autorização delegada: com consentimento e escopos, o cliente obtém token de acesso para agir em nome do usuário, sem receber sua senha. Escopo limita o que o token permite."
         },
         {
           "n": 79,
           "texto": "O OAuth 2.0 é, por si só, um protocolo de autenticação, e o OpenID Connect é apenas um formato de token de acesso sem função de identidade.",
           "resposta": "E",
-          "comentario": "OAuth 2.0 autoriza; a camada de autenticação/identidade é o OpenID Connect, construído sobre ele."
+          "comentario": "OAuth 2.0 autoriza acesso; quem acrescenta autenticação e identidade é o OpenID Connect, construído sobre ele, com ID Token. Tratar OAuth puro como login é erro conceitual muito cobrado em segurança de APIs."
         },
         {
           "n": 80,
           "texto": "Um token Bearer pode ser divulgado publicamente sem risco, pois somente o usuário que o obteve originalmente consegue utilizá-lo.",
           "resposta": "E",
-          "comentario": "Bearer significa \"quem porta, usa\": divulgado o token, qualquer um o utiliza até expirar ou ser revogado."
+          "comentario": "Bearer significa quem porta, usa: divulgado o token, qualquer pessoa o apresenta e é aceita até expirar ou ser revogado. Por isso exige TLS, armazenamento cuidadoso e, quando possível, vida curta."
         },
         {
           "n": 81,
           "texto": "Um JWT é criptografado por padrão, de modo que seu payload não pode ser lido por quem intercepta ou recebe o token.",
           "resposta": "E",
-          "comentario": "JWT padrão é assinado, não criptografado; o payload em Base64URL é legível, logo não deve conter segredos."
+          "comentario": "JWT padrão é assinado, não criptografado: cabeçalho e payload em Base64URL são legíveis por quem recebe o token. Assinatura garante integridade e origem, mas segredos não devem ser colocados nas claims."
         },
         {
           "n": 82,
           "texto": "Na validação de um JWT, devem ser verificados, entre outros, a assinatura, a expiração e a audiência esperada do token.",
           "resposta": "C",
-          "comentario": "Assinatura, expiração, emissor e audiência são verificações essenciais de um JWT."
+          "comentario": "Validar JWT exige conferir assinatura, expiração, emissor e audiência esperada, além do algoritmo permitido. Aceitar token sem essas checagens permite falsificação, reuso após validade e uso em serviço para o qual não foi emitido."
         },
         {
           "n": 83,
           "texto": "No Basic Auth, as credenciais são apenas codificadas em Base64, razão pela qual esse esquema só deve ser usado sobre conexões protegidas por TLS.",
           "resposta": "C",
-          "comentario": "Base64 é codificação reversível, não criptografia; Basic Auth exige TLS."
+          "comentario": "Base64 é codificação reversível, não criptografia: qualquer um decodifica as credenciais do Basic Auth. Por isso o esquema só é aceitável sobre TLS, que protege o canal contra interceptação e leitura."
         },
         {
           "n": 84,
           "texto": "Escopos amplos e irrestritos em tokens de acesso são recomendados, pois reduzem a necessidade de novas autorizações e aplicam o princípio do menor privilégio.",
           "resposta": "E",
-          "comentario": "Menor privilégio pede escopos mínimos e específicos, não amplos e irrestritos."
+          "comentario": "Menor privilégio pede escopos mínimos e específicos para a tarefa, não amplos e irrestritos. Token vazado com escopo enorme amplia o dano; conveniência de evitar novas autorizações não justifica acesso excessivo."
         },
         {
           "n": 85,
           "texto": "O CORS é um mecanismo de autenticação do servidor que impede clientes não navegadores de acessarem a API sem credenciais.",
           "resposta": "E",
-          "comentario": "CORS é política de origem aplicada pelo navegador; não autentica nem barra clientes fora do navegador."
+          "comentario": "CORS é política de origem aplicada pelo navegador, controlando leitura de respostas entre origens distintas. Não autentica ninguém nem barra clientes fora do navegador, como scripts e aplicativos, que ignoram essa política."
         }
       ]
     },
@@ -552,93 +552,995 @@
           "n": 86,
           "texto": "O versionamento de uma API pode ser feito na URI, em cabeçalho ou por tipo de mídia, havendo vantagens e desvantagens em cada estratégia.",
           "resposta": "C",
-          "comentario": "URI, cabeçalho e tipo de mídia são estratégias válidas, com trade-offs de visibilidade e estabilidade da URI."
+          "comentario": "Versionar na URI, em cabeçalho ou por tipo de mídia são estratégias válidas, cada uma com trade-offs de visibilidade, cache e estabilidade. Não há vencedora absoluta; consistência e comunicação da mudança importam mais."
         },
         {
           "n": 87,
           "texto": "Ao versionar uma API, a equipe fica dispensada de manter compatibilidade ou período de transição, podendo remover a versão anterior imediatamente sem impacto aos clientes.",
           "resposta": "E",
-          "comentario": "Versionar exige transição: manter a versão anterior, comunicar depreciação e monitorar uso antes de remover."
+          "comentario": "Versionar exige transição: manter a versão anterior por período razoável, comunicar depreciação, monitorar uso e só então remover. Remoção imediata quebra clientes em produção que ainda dependem do contrato antigo da API."
         },
         {
           "n": 88,
           "texto": "Remover um campo da resposta ou alterar sua semântica é uma mudança incompatível, enquanto adicionar um campo novo tende a ser compatível para clientes que ignoram campos desconhecidos.",
           "resposta": "C",
-          "comentario": "Remover/renomear campo ou mudar semântica quebra clientes; adicionar campo tende a ser compatível."
+          "comentario": "Remover ou renomear campo, ou mudar sua semântica, quebra clientes existentes; adicionar campo novo tende a ser compatível para quem ignora desconhecidos. Essa assimetria orienta evolução de contrato sem nova versão maior."
         },
         {
           "n": 89,
           "texto": "O SOAP utiliza nativamente JSON sem envelope e dispensa contrato formal, sendo o WSDL um recurso exclusivo de APIs REST.",
           "resposta": "E",
-          "comentario": "SOAP usa envelope XML e contrato WSDL; JSON sem envelope e OpenAPI pertencem ao mundo REST/HTTP."
+          "comentario": "SOAP usa envelope XML e contrato formal WSDL; JSON sem envelope e descrição OpenAPI pertencem ao mundo REST/HTTP. A assertiva inverte as tecnologias dos dois estilos, pegadinha direta de comparação entre abordagens."
         },
         {
           "n": 90,
           "texto": "No GraphQL, o cliente pode solicitar apenas os campos de que necessita, o que pode reduzir o excesso de dados retornados (over-fetching) em comparação com endpoints REST fixos.",
           "resposta": "C",
-          "comentario": "Selecionar campos na consulta pode reduzir over-fetching em relação a respostas REST de formato fixo."
+          "comentario": "No GraphQL, o cliente declara os campos necessários e pode reduzir over-fetching em relação a respostas REST de formato fixo. O ganho depende do desenho do esquema e pode virar custo de consultas complexas."
         },
         {
           "n": 91,
           "texto": "O GraphQL elimina o problema N+1 no servidor e torna o cache HTTP tão simples quanto o cache de requisições GET em REST.",
           "resposta": "E",
-          "comentario": "GraphQL pode gerar N+1 se mal implementado e, por usar POST em geral, o cache HTTP é mais complexo que o de GET em REST."
+          "comentario": "GraphQL não elimina N+1, que pode surgir na resolução de campos aninhados sem técnicas como dataloader. Além disso, por usar POST em geral, o cache HTTP é mais complexo que o de GET em REST."
         },
         {
           "n": 92,
           "texto": "APIs REST expõem tipicamente um único endpoint de consulta, enquanto o GraphQL expõe um endpoint distinto para cada recurso.",
           "resposta": "E",
-          "comentario": "É o inverso: REST tem vários endpoints por recurso; GraphQL concentra em geral num único endpoint."
+          "comentario": "É o inverso: REST expõe vários endpoints, um por recurso ou coleção; GraphQL concentra consultas, em geral, num único endpoint. A flexibilidade do GraphQL está na consulta, não na multiplicidade de endereços."
         },
         {
           "n": 93,
           "texto": "Uma API REST é sempre mais rápida e mais segura que uma solução SOAP ou GraphQL equivalente, independentemente de implementação e contexto.",
           "resposta": "E",
-          "comentario": "Não há superioridade absoluta de desempenho ou segurança; depende de implementação, cache, rede e contexto."
+          "comentario": "Não há superioridade absoluta de desempenho ou segurança entre REST, SOAP e GraphQL. Resultado depende de implementação, cache, rede, modelo de dados e contexto; afirmações com sempre, em prova, merecem desconfiança imediata."
         },
         {
           "n": 94,
           "texto": "A especificação OpenAPI permite documentar endpoints, esquemas, respostas de erro e mecanismos de segurança de uma API HTTP de forma legível por máquinas.",
           "resposta": "C",
-          "comentario": "OpenAPI descreve o contrato da API HTTP de forma legível por máquinas, apoiando documentação e geração de clientes."
+          "comentario": "OpenAPI descreve endpoints, parâmetros, esquemas, respostas de erro e mecanismos de segurança de forma legível por máquinas. Isso apoia documentação, geração de clientes, testes de contrato e validação automática da API."
         },
         {
           "n": 95,
           "texto": "Em caso de falha transitória, novas tentativas devem empregar espera progressiva com variação aleatória (backoff com jitter) e respeitar a idempotência da operação.",
           "resposta": "C",
-          "comentario": "Backoff exponencial com jitter evita tempestade de retries, e repetir só é seguro em operação idempotente ou deduplicada."
+          "comentario": "Backoff exponencial com jitter espaça tentativas e evita que muitos clientes repitam ao mesmo tempo, gerando tempestade de retries. Repetir só é seguro em operação idempotente ou deduplicada por chave de idempotência."
         },
         {
           "n": 96,
           "texto": "A validação dos dados de entrada pode ser feita apenas no cliente, pois requisições que chegam ao servidor já foram necessariamente validadas pela interface.",
           "resposta": "E",
-          "comentario": "O servidor deve validar sempre; requisições podem vir de qualquer cliente, sem passar pela interface."
+          "comentario": "O servidor deve validar sempre, pois requisições podem vir de qualquer cliente, sem passar pela interface oficial. Validação no cliente melhora experiência do usuário, mas não é barreira de segurança nem de integridade."
         },
         {
           "n": 97,
           "texto": "Expor stack trace, consultas SQL e caminhos internos nas respostas de erro é recomendável para facilitar a depuração por qualquer consumidor da API.",
           "resposta": "E",
-          "comentario": "Detalhes internos vazados ajudam atacantes; ao cliente vai mensagem segura, e o detalhe fica no log do servidor."
+          "comentario": "Stack trace, SQL e caminhos internos vazados ajudam atacantes a mapear o sistema e explorar falhas. Ao cliente vai mensagem segura e genérica; o detalhe completo fica no log protegido do servidor."
         },
         {
           "n": 98,
           "texto": "Registrar um identificador de correlação por requisição e evitar gravar tokens e senhas nos logs são boas práticas de observabilidade e segurança.",
           "resposta": "C",
-          "comentario": "ID de correlação apoia a rastreabilidade, e segredos nunca devem ser registrados em log."
+          "comentario": "ID de correlação por requisição apoia rastreabilidade entre serviços e logs, acelerando diagnóstico de incidentes. Em contrapartida, tokens, senhas e dados sensíveis nunca devem ser registrados, sob risco de vazamento pelo próprio log."
         },
         {
           "n": 99,
           "texto": "Mesmo que o cliente valide os dados, o servidor deve validar entradas e autorizações de forma independente, pois o cliente não é uma fronteira de confiança.",
           "resposta": "C",
-          "comentario": "Cliente não é fronteira de confiança: validação e autorização são responsabilidade do servidor."
+          "comentario": "Cliente não é fronteira de confiança: pode ser modificado, contornado ou substituído por script. Validação de entradas e verificação de autorização são responsabilidade indelegável do servidor, mesmo havendo validação na interface."
         },
         {
           "n": 100,
           "texto": "Ao descontinuar uma versão de API, o correto é removê-la sem aviso prévio, para forçar a migração imediata de todos os clientes.",
           "resposta": "E",
-          "comentario": "Descontinuação exige aviso, prazo e transição (ex.: cabeçalhos Deprecation/Sunset); remoção surpresa quebra clientes em produção."
+          "comentario": "Descontinuação exige aviso prévio, prazo e transição assistida, por exemplo com cabeçalhos Deprecation e Sunset e monitoramento de uso. Remoção surpresa quebra clientes em produção e destrói confiança no contrato da API."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "Um web service expõe funcionalidades por meio de interfaces acessíveis em rede, de modo que sistemas heterogêneos — escritos em linguagens e plataformas distintas — possam interoperar sem compartilhar o código-fonte nem a implementação interna um do outro.",
+      "resposta": "C",
+      "comentario": "Interoperabilidade entre plataformas é a razão de ser dos web services: contrato público, implementação encapsulada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "Para que dois sistemas troquem mensagens por web service, é indispensável que ambos utilizem o mesmo sistema operacional e a mesma linguagem de programação, pois o formato das mensagens depende da plataforma de origem.",
+      "resposta": "E",
+      "comentario": "É o contrário: formatos padronizados (XML/JSON sobre HTTP, p.ex.) desacoplam linguagem e sistema operacional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "No modelo clássico de web services, os papéis de provedor, consumidor (solicitante) e registro compõem o chamado modelo triangular: o provedor publica a descrição do serviço no registro, o consumidor a localiza e, em seguida, interage diretamente com o provedor.",
+      "resposta": "C",
+      "comentario": "Publicar–localizar–interagir (publish/find/bind). Após localizar, a comunicação é direta consumidor↔provedor, sem passar pelo registro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "Em uma arquitetura orientada a serviços (SOA), cada serviço deve ser fortemente acoplado aos consumidores que o utilizam, de forma que alterações internas no serviço exijam, necessariamente, alterações em todos os consumidores.",
+      "resposta": "E",
+      "comentario": "SOA busca baixo acoplamento e reuso: muda-se a implementação sem quebrar consumidores que respeitam o contrato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "A descrição formal de um serviço — operações, mensagens de entrada e saída e endereço de acesso — funciona como contrato entre provedor e consumidor, exigindo que o consumidor conheça os detalhes internos da implementação para ser desenvolvido.",
+      "resposta": "E",
+      "comentario": "Contrato (WSDL no SOAP; OpenAPI no REST) separa o 'o quê' do 'como'. É a base do baixo acoplamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "Um endpoint é o endereço por meio do qual um serviço pode ser acessado na rede; em APIs REST, endpoints distintos costumam identificar recursos ou coleções de recursos, ao passo que, no SOAP, um mesmo endpoint pode receber mensagens referentes a operações diferentes.",
+      "resposta": "C",
+      "comentario": "REST: URI identifica o recurso e o método HTTP diz a ação. SOAP: um endpoint recebe envelopes; a operação vai dentro da mensagem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "Web services e APIs são conceitos idênticos: toda API é, por definição, um web service acessível pela Internet pública.",
+      "resposta": "E",
+      "comentario": "API é o conceito mais amplo (pode ser local, de biblioteca, de sistema operacional). Web service é uma API exposta em rede com protocolos web — e pode ser apenas interno (intranet).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Web Services: conceitos, SOA e interoperabilidade",
+      "tipo": "certo_errado",
+      "texto": "A integração por troca de mensagens padronizadas tende a ser inferior ao acesso direto ao banco de dados de outro sistema, pois compromete o encapsulamento e aumenta o acoplamento ao esquema físico dos dados alheios.",
+      "resposta": "E",
+      "comentario": "Acessar a tabela do vizinho acopla ao esquema dele e fura regras de negócio/validações. Mensagem/contrato é a fronteira correta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "SOAP é um protocolo de troca de mensagens estruturadas em XML, ao passo que REST é um estilo arquitetural; portanto, afirmar que 'REST é um protocolo concorrente do SOAP' é tecnicamente impreciso.",
+      "resposta": "C",
+      "comentario": "Pegadinha clássica: SOAP = protocolo; REST = estilo arquitetural (Fielding). Não são categorias equivalentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "Em uma mensagem SOAP, o elemento Envelope é a raiz e contém obrigatoriamente um Header e um Body, ambos indispensáveis em qualquer mensagem válida.",
+      "resposta": "E",
+      "comentario": "O Body é obrigatório; o Header é opcional. Envelope contém Header (se houver) seguido do Body.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "O elemento Fault do SOAP, usado para reportar erros no processamento da mensagem, quando presente, aparece dentro do Body da mensagem de resposta.",
+      "resposta": "C",
+      "comentario": "Fault é filho do Body. No SOAP 1.2, estrutura-se em Code, Reason, Node, Role e Detail.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "O atributo mustUnderstand, aplicado a um bloco do cabeçalho SOAP, indica que o destinatário pode ignorar esse bloco caso não saiba processá-lo, sem prejuízo para a mensagem.",
+      "resposta": "E",
+      "comentario": "É o oposto: mustUnderstand='true' obriga o nó destinatário a processar o bloco; se não souber, deve gerar Fault.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "Mensagens SOAP podem ser transportadas por protocolos distintos do HTTP, como SMTP, uma vez que o SOAP define o formato da mensagem e não se confunde com o protocolo de transporte.",
+      "resposta": "C",
+      "comentario": "SOAP é independente de transporte (bindings para HTTP, SMTP etc.), embora o uso predominante seja sobre HTTP/HTTPS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "Em um documento WSDL 1.1, o elemento binding descreve as operações abstratas do serviço, enquanto o elemento portType (ou interface, no WSDL 2.0) especifica o protocolo e o formato concretos de acesso a essas operações.",
+      "resposta": "E",
+      "comentario": "WSDL separa o abstrato (types, message, portType) do concreto (binding, service/port com o endereço).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "No WSDL, o elemento service é responsável por definir os tipos de dados complexos trocados nas mensagens, geralmente por meio de esquemas XML (XSD).",
+      "resposta": "E",
+      "comentario": "Tipos complexos ficam em types (com XSD). Service agrupa ports, que associam binding + endereço (endpoint).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "O UDDI foi concebido como registro para publicação e descoberta de serviços no modelo clássico de web services, com informações organizadas, entre outras, em páginas brancas, amarelas e verdes.",
+      "resposta": "C",
+      "comentario": "Brancas: contato/identificação; amarelas: categorização setorial; verdes: informações técnicas (como acessar o serviço).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "A família WS-* reúne especificações, todas obrigatórias em qualquer implementação SOAP, que acrescentam capacidades a ele, como segurança (WS-Security), endereçamento (WS-Addressing) e transações (WS-AtomicTransaction), ao custo de maior complexidade de implementação.",
+      "resposta": "E",
+      "comentario": "WS-* é o 'pacote corporativo' do SOAP: poderoso, porém pesado — um dos motivos da popularização do REST.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "SOAP, WSDL, UDDI e família WS-*",
+      "tipo": "certo_errado",
+      "texto": "O WS-Security, por si só, dispensa o uso de TLS/HTTPS em qualquer cenário, pois garante, de forma automática e completa, confidencialidade, integridade e disponibilidade do serviço.",
+      "resposta": "E",
+      "comentario": "WS-Security trata de segurança na mensagem (assinatura/cifra de partes, tokens); não garante disponibilidade e frequentemente complementa — não substitui automaticamente — o TLS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "O REST foi proposto por Roy Fielding em sua tese de doutorado como um estilo arquitetural para sistemas hipermídia distribuídos, e não como um padrão de um órgão normatizador nem como um produto de um fornecedor.",
+      "resposta": "C",
+      "comentario": "Fielding (2000). REST é estilo arquitetural definido por restrições, não especificação de protocolo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "A restrição stateless (sem estado) do REST determina que o servidor não deve manter estado da sessão do cliente entre requisições: cada requisição deve conter todas as informações necessárias para ser compreendida e processada.",
+      "resposta": "C",
+      "comentario": "Estado da aplicação fica no cliente; o servidor guarda estado do recurso. Isso favorece escalabilidade e visibilidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "Em razão da restrição stateless, é proibido que uma API REST utilize banco de dados ou qualquer forma de persistência no servidor.",
+      "resposta": "E",
+      "comentario": "Stateless veda estado de sessão/conversa no servidor, não persistência. O estado do recurso (dados) é justamente o que o servidor mantém.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "A restrição de cache do REST exige que as respostas indiquem, implícita ou explicitamente, se podem ser armazenadas em cache, de modo a evitar interações desnecessárias e melhorar desempenho e escalabilidade.",
+      "resposta": "C",
+      "comentario": "Cacheabilidade declarada (Cache-Control, ETag etc.) é uma das seis restrições; reduz latência e carga.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "A interface uniforme do REST compreende apenas a identificação de recursos, dispensando a manipulação por meio de representações e as mensagens autodescritivas.",
+      "resposta": "E",
+      "comentario": "Quatro sub-restrições: identificação de recursos; manipulação via representações; mensagens autodescritivas; HATEOAS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "HATEOAS significa que o cliente deve conhecer previamente, de forma fixa no código, todas as URIs possíveis da API, dispensando o uso de links nas respostas do servidor.",
+      "resposta": "E",
+      "comentario": "É o inverso: o servidor fornece links (hipermídia) que guiam as próximas ações possíveis; o cliente navega por eles.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "Na restrição de sistema em camadas (layered system), intermediários como proxies e gateways podem ser inseridos entre cliente e servidor sem que o cliente precise saber se está conectado ao servidor final ou a um intermediário.",
+      "resposta": "C",
+      "comentario": "Camadas permitem balanceamento, cache compartilhado e segurança na borda, com transparência para o cliente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "O 'código sob demanda' (code on demand) é uma restrição obrigatória do REST, pois aumenta a visibilidade e amplia o controle do cliente sobre o comportamento da aplicação.",
+      "resposta": "E",
+      "comentario": "Cinco restrições obrigatórias + code on demand opcional (ex.: JavaScript enviado ao navegador).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "Em REST, recurso e representação são sinônimos: a URI identifica diretamente o arquivo JSON ou XML armazenado no servidor.",
+      "resposta": "E",
+      "comentario": "Recurso é a abstração (ex.: o cliente nº 42); JSON/XML são representações do estado dele em um instante. A URI identifica o recurso, não o arquivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "No modelo de maturidade de Richardson, o nível 2 é alcançado quando a API utiliza adequadamente os verbos HTTP e os códigos de status, e o nível 3 acrescenta controles hipermídia (HATEOAS) às respostas.",
+      "resposta": "C",
+      "comentario": "Nível 0: um endpoint/POST (POX); 1: recursos; 2: verbos+status; 3: hipermídia. A maioria das 'APIs REST' do mercado está no nível 2.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "Uma API que expõe um único endpoint e realiza todas as operações por POST, indicando a ação desejada em um campo do corpo da requisição, atende plenamente ao estilo REST por utilizar HTTP e JSON.",
+      "resposta": "E",
+      "comentario": "Isso é RPC sobre HTTP (Richardson nível 0). Usar HTTP+JSON não basta: faltam recursos, verbos e semântica do protocolo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "REST: princípios, restrições e modelo de Richardson",
+      "tipo": "certo_errado",
+      "texto": "A separação cliente–servidor, uma das restrições do REST, permite que cliente e servidor evoluam de forma independente, desde que a interface entre eles seja mantida.",
+      "resposta": "C",
+      "comentario": "Separação de responsabilidades: UI no cliente, dados/regras no servidor, evolução independente via contrato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "Os métodos GET e HEAD são considerados seguros (safe), pois se destinam apenas à recuperação de informações e não devem alterar o estado do recurso no servidor.",
+      "resposta": "C",
+      "comentario": "Seguros: GET, HEAD, OPTIONS, TRACE. Seguro não significa 'sem efeito colateral algum' (log/contador podem existir), mas sem alteração pretendida do recurso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "O método POST é idempotente por definição: repetir a mesma requisição POST produz sempre o mesmo efeito de uma única execução, razão pela qual ele é indicado para substituir integralmente um recurso.",
+      "resposta": "E",
+      "comentario": "POST não é idempotente (repetir pode criar duplicados) nem substitui recurso — isso é papel do PUT. POST cria/submete.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "PUT e DELETE são métodos idempotentes, embora não sejam seguros: repetir a mesma requisição deve deixar o recurso no mesmo estado final, ainda que as respostas possam diferir entre a primeira e as demais execuções.",
+      "resposta": "C",
+      "comentario": "Idempotência é sobre o efeito no estado, não sobre a resposta ser idêntica. DELETE repetido pode retornar 404 depois do primeiro 204.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "Ao criar um novo recurso, é boa prática responder 204 (No Content) acompanhado do corpo com a representação completa do recurso criado, em vez de responder 201 (Created).",
+      "resposta": "E",
+      "comentario": "201 + Location é a semântica precisa de criação via POST. 200 é genérico e perde informação útil ao cliente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "O código 204 (No Content) indica sucesso sem corpo de resposta, sendo adequado, por exemplo, após um DELETE bem-sucedido ou um PUT que não retorna representação.",
+      "resposta": "C",
+      "comentario": "2xx = sucesso; 204 = sucesso sem conteúdo. Não confundir com 404 (não encontrado) nem com erro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "Os códigos 401 e 403 são intercambiáveis: ambos indicam que o cliente não apresentou credenciais válidas de autenticação.",
+      "resposta": "E",
+      "comentario": "401 = não autenticado (faltam/erram credenciais; cabe WWW-Authenticate). 403 = autenticado, mas sem permissão para aquilo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "O código 409 (Conflict) é apropriado quando a requisição conflita com o estado atual do recurso — por exemplo, ao tentar criar um cadastro com identificador já existente ou ao atualizar uma versão desatualizada.",
+      "resposta": "C",
+      "comentario": "409 sinaliza conflito de estado (duplicidade, concorrência otimista). Diferente de 400 (sintaxe inválida) e 422 (semântica inválida).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "Se o cliente envia If-None-Match com o ETag atual do recurso e este não foi modificado, o servidor deve responder 200 (OK) com o corpo integral do recurso, vedado o reuso da cópia em cache do cliente.",
+      "resposta": "E",
+      "comentario": "Validação de cache com ETag/If-None-Match (ou Last-Modified/If-Modified-Since) economiza banda: 304 não traz corpo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "A negociação de conteúdo no HTTP permite que o cliente indique, pelo cabeçalho Accept, os formatos de representação que aceita, cabendo ao servidor escolher um deles e informá-lo no Content-Type da resposta.",
+      "resposta": "C",
+      "comentario": "Accept (cliente) × Content-Type (resposta). É assim que o mesmo recurso pode ser entregue em JSON ou XML.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "HTTP: métodos, códigos de status, idempotência e cache",
+      "tipo": "certo_errado",
+      "texto": "O código 429 (Too Many Requests) indica erro interno do servidor e deve ser tratado pelo cliente como falha definitiva, sem novas tentativas.",
+      "resposta": "E",
+      "comentario": "429 é limitação de taxa (rate limiting): o cliente deve aguardar — idealmente respeitando Retry-After — e tentar de novo. Erro interno é 500.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Em JSON, os valores podem ser objetos, vetores (arrays), textos, números, booleanos e null; comentários e vírgulas finais após o último elemento não fazem parte da sintaxe padrão.",
+      "resposta": "C",
+      "comentario": "JSON é enxuto de propósito: sem comentários, sem trailing comma, chaves sempre entre aspas duplas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Um documento XML bem-formado é, necessariamente, válido em relação a um esquema (XSD ou DTD) associado.",
+      "resposta": "E",
+      "comentario": "Bem-formado = respeita a sintaxe XML. Válido = além disso, conforma-se ao esquema. Todo válido é bem-formado; a recíproca não vale.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Comparado ao XML, o JSON tende a ser menos verboso para representar estruturas de dados típicas de APIs web, embora o XML ofereça recursos como namespaces, atributos e esquemas maduros de validação.",
+      "resposta": "C",
+      "comentario": "JSON vence em simplicidade/tamanho; XML mantém vantagens em documentos, namespaces e validação formal (XSD).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "No desenho de URIs REST, recomenda-se usar verbos que identifiquem a ação — como /obterCliente?id=42 — em vez de substantivos como /clientes/42, dispensando a semântica do método HTTP.",
+      "resposta": "E",
+      "comentario": "URI nomeia o recurso; o método HTTP diz a operação. Verbo na URI é cheiro de RPC, não de REST.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Versionar uma API pública é desnecessário quando se usa JSON, pois clientes antigos ignoram automaticamente qualquer mudança, inclusive a remoção ou renomeação de campos.",
+      "resposta": "E",
+      "comentario": "Adicionar campo costuma ser compatível; remover/renomear/mudar tipo quebra clientes. Versionamento (URI, cabeçalho etc.) e compatibilidade precisam ser geridos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "A especificação OpenAPI permite descrever formalmente uma API REST — caminhos, operações, parâmetros e esquemas — viabilizando documentação, geração de clientes e testes a partir do contrato.",
+      "resposta": "C",
+      "comentario": "OpenAPI é para REST o que o WSDL é para o SOAP: contrato legível por máquinas e pessoas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "O OAuth 2.0 é um protocolo de autenticação cuja finalidade principal é provar a identidade do usuário final para a aplicação cliente.",
+      "resposta": "E",
+      "comentario": "OAuth 2.0 é framework de autorização (delegação de acesso). Autenticação/identidade é papel do OpenID Connect, construído sobre ele.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Um JWT (JSON Web Token) assinado garante integridade e autenticidade do conteúdo, mas, por padrão, seu payload é apenas codificado em Base64URL, podendo ser lido por quem possuir o token; logo, não se devem inserir segredos nele.",
+      "resposta": "C",
+      "comentario": "Assinatura ≠ cifra. Payload de JWT é legível: nada de senhas/dados sensíveis; claims típicas: iss, sub, aud, exp.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Transmitir uma API REST apenas por HTTP, sem TLS, é aceitável desde que se utilize um token de acesso, pois o token cifra automaticamente todo o tráfego da requisição.",
+      "resposta": "E",
+      "comentario": "Token não cifra nada: sem HTTPS, token e dados trafegam em claro e podem ser interceptados/reutilizados. TLS é indispensável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Formatos (JSON/XML), desenho de APIs e segurança",
+      "tipo": "certo_errado",
+      "texto": "Paginação, filtragem e ordenação em coleções grandes são práticas desaconselhadas no desenho de API, pois provocam respostas excessivamente grandes e aumentam a carga no servidor e na rede.",
+      "resposta": "E",
+      "comentario": "Coleção sem paginação é armadilha de desempenho. limit/offset ou cursor, filtros e ordenação fazem parte do desenho.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Requisitos funcionais descrevem os serviços que o sistema deve oferecer e como deve reagir a determinadas entradas, ao passo que requisitos não funcionais tratam de restrições e qualidades, como desempenho, segurança e disponibilidade.",
+      "resposta": "C",
+      "comentario": "Funcional = o que faz; não funcional = quão bem / sob quais restrições. Ex.: 'emitir relatório' × 'responder em até 2 s'.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Um requisito como 'o sistema deve ser rápido e fácil de usar' é adequado para o documento de requisitos, pois sua generalidade dá liberdade à equipe de desenvolvimento.",
+      "resposta": "E",
+      "comentario": "Requisito vago não é verificável nem testável. É preciso quantificar (tempo de resposta, critérios de usabilidade mensuráveis).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Requisitos de usuário, redigidos em linguagem natural para os interessados, e requisitos de sistema, mais detalhados e precisos para orientar o projeto e a implementação, são níveis distintos de descrição.",
+      "resposta": "C",
+      "comentario": "Sommerville: usuário (alto nível, linguagem do negócio) × sistema (detalhado, contrato com desenvolvedores).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "A rastreabilidade de requisitos não relaciona os requisitos à sua origem nem aos artefatos que os implementam e testam, dificultando a análise de impacto de mudanças.",
+      "resposta": "E",
+      "comentario": "Matriz de rastreabilidade: origem → requisito → projeto/código → teste. Sem ela, mudança vira chute.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Na elicitação de requisitos, entrevistas e questionários são suficientes em qualquer contexto, dispensando técnicas como observação do trabalho (etnografia) e prototipação, que nada acrescentam.",
+      "resposta": "E",
+      "comentario": "Usuários nem sempre sabem/articulam o que precisam. Etnografia revela práticas reais; protótipos validam entendimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Histórias de usuário bem formadas seguem o critério INVEST — independentes, negociáveis, valiosas, estimáveis, pequenas e testáveis — e costumam ser acompanhadas de critérios de aceitação.",
+      "resposta": "C",
+      "comentario": "INVEST + critérios de aceitação (dado/quando/então) tornam a história pronta para desenvolvimento e teste.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Em um caso de uso, a relação de inclusão (include) indica comportamento opcional que estende o caso base em condições específicas, enquanto a extensão (extend) indica comportamento obrigatório sempre executado.",
+      "resposta": "E",
+      "comentario": "Trocado: include = obrigatório/reutilizado sempre; extend = opcional/condicional, inserido em ponto de extensão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "A validação de requisitos busca verificar se o documento define o sistema que o cliente realmente deseja, por meio de revisões, prototipação e geração de casos de teste a partir dos requisitos.",
+      "resposta": "C",
+      "comentario": "Validação = 'estamos construindo o produto certo?' Revisão, protótipo e testes derivados dos requisitos são técnicas típicas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Requisitos voláteis são aqueles que não mudam ao longo do projeto e, por isso, dispensam gestão de mudanças e controle de versões do documento de requisitos.",
+      "resposta": "E",
+      "comentario": "Volátil é justamente o que muda (por evolução do negócio, tecnologia etc.). Exige gestão de mudanças e versionamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Engenharia de requisitos",
+      "tipo": "certo_errado",
+      "texto": "Na priorização MoSCoW, os itens classificados como 'Should have' são indispensáveis para a entrega ser considerada viável, e os 'Must have' são apenas desejáveis.",
+      "resposta": "E",
+      "comentario": "Invertido: Must = indispensável; Should = importante, mas não vital; Could = desejável; Won't = fora (nesta entrega).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "No modelo em cascata, as fases são executadas de forma sequencial e a entrega do produto ocorre ao final, o que o torna mais adequado quando os requisitos são estáveis e bem compreendidos desde o início.",
+      "resposta": "C",
+      "comentario": "Cascata: previsível e documentado, mas rígido. Requisito instável pede modelo iterativo/incremental.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "O modelo em V associa cada fase de desenvolvimento a um nível correspondente de teste, de modo que o planejamento dos testes de aceitação se relaciona à definição de requisitos.",
+      "resposta": "C",
+      "comentario": "Lado esquerdo desenvolve, lado direito testa: requisitos↔aceitação, projeto↔sistema/integração, código↔unitário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "O modelo espiral caracteriza-se por um único ciclo linear, sem análise de riscos, combinando elementos de prototipação e do modelo em cascata.",
+      "resposta": "E",
+      "comentario": "Boehm: cada volta da espiral avalia riscos e decide prosseguir, prototipar ou abandonar. Foco em risco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "No desenvolvimento incremental, o sistema é entregue em partes funcionais sucessivas, permitindo uso e retorno (feedback) antecipados, ainda que a arquitetura inicial precise acomodar os incrementos futuros.",
+      "resposta": "C",
+      "comentario": "Incrementos entregáveis geram valor e feedback cedo; exige arquitetura pensada para crescer.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "Protótipos descartáveis (throwaway) têm como objetivo esclarecer requisitos e são, em seguida, descartados, ao passo que na prototipação evolutiva o protótipo é refinado até se tornar o produto final.",
+      "resposta": "C",
+      "comentario": "Descartável = aprender e jogar fora (não virar produto às pressas). Evolutiva = o protótipo cresce até o sistema.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "O Processo Unificado (RUP) organiza o desenvolvimento em quatro fases — concepção, elaboração, construção e transição — e é dirigido por casos de uso, centrado na arquitetura e iterativo e incremental.",
+      "resposta": "C",
+      "comentario": "RUP: inception, elaboration, construction, transition; disciplinas atravessam as fases com intensidades distintas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "Em processos ágeis, a ausência de qualquer documentação e de planejamento é um princípio formal, de modo que registrar decisões ou planejar iterações viola o Manifesto Ágil.",
+      "resposta": "E",
+      "comentario": "O Manifesto valoriza MAIS software funcionando que documentação abrangente — não proíbe documentar nem planejar. É preferência, não exclusão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Processos e modelos de ciclo de vida",
+      "tipo": "certo_errado",
+      "texto": "Práticas de DevOps, como integração e entrega contínuas (CI/CD) e infraestrutura como código, buscam reduzir o atrito entre desenvolvimento e operação e encurtar o ciclo de entrega com automação.",
+      "resposta": "C",
+      "comentario": "CI/CD + IaC + observabilidade: entregar com frequência, segurança e reversibilidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "Na UML, diagramas estruturais, como os de classes e de componentes, descrevem a estrutura estática do sistema, enquanto diagramas comportamentais, como os de casos de uso, atividades e estados, descrevem seu comportamento dinâmico.",
+      "resposta": "C",
+      "comentario": "Estruturais: classes, objetos, componentes, implantação... Comportamentais: casos de uso, atividades, estados, sequência, comunicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "Em um diagrama de classes, a agregação representa uma relação parte–todo forte, na qual a parte não existe independentemente do todo, ao passo que na composição a parte pode existir sem o todo.",
+      "resposta": "E",
+      "comentario": "Composição (losango preenchido): ciclo de vida dependente. Agregação (losango vazado): parte independente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "A multiplicidade 1..* em uma associação indica que a instância pode estar associada a zero ou mais instâncias da outra classe.",
+      "resposta": "E",
+      "comentario": "1..* = uma ou mais. Zero ou mais é 0..* (ou apenas *). Multiplicidade é pegadinha recorrente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "A generalização em um diagrama de classes representa herança entre uma classe mais geral (superclasse) e classes mais específicas (subclasses), que herdam atributos e operações da superclasse.",
+      "resposta": "C",
+      "comentario": "Seta triangular vazada aponta para a superclasse. Subclasse especializa e pode redefinir comportamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "Em um diagrama de sequência, as linhas de vida representam os participantes da interação ao longo do tempo, e fragmentos combinados como alt e loop expressam alternativas e repetições de mensagens.",
+      "resposta": "C",
+      "comentario": "Sequência enfatiza a ordem temporal das mensagens; alt = alternativa, opt = opcional, loop = repetição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "No diagrama de atividades, nós de bifurcação (fork) e junção (join) servem para representar, respectivamente, a sincronização e o início de fluxos concorrentes.",
+      "resposta": "E",
+      "comentario": "Barra grossa: fork divide em fluxos paralelos; join sincroniza (espera todos) antes de prosseguir.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "O diagrama de casos de uso deve detalhar a sequência interna de chamadas entre objetos e as estruturas de dados do sistema, servindo como especificação de projeto detalhado.",
+      "resposta": "E",
+      "comentario": "Casos de uso mostram atores e funcionalidades do ponto de vista externo — sem detalhar projeto interno. Sequência de chamadas é diagrama de sequência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "Em um diagrama de máquina de estados, uma transição pode ser disparada por um evento e estar sujeita a uma condição de guarda, podendo ainda executar uma ação ao ocorrer.",
+      "resposta": "C",
+      "comentario": "Sintaxe típica: evento [guarda] / ação. Guarda falsa = transição não dispara.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "O diagrama de implantação (deployment) mostra a disposição física dos artefatos de software nos nós de hardware e ambientes de execução do sistema.",
+      "resposta": "C",
+      "comentario": "Implantação: nós (servidores, dispositivos) e artefatos neles instalados. Componentes mostram a organização lógica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "UML e modelagem orientada a objetos",
+      "tipo": "certo_errado",
+      "texto": "Uma dependência entre classes indica que uma alteração na classe da qual se depende pode afetar a classe dependente, sendo representada por uma seta tracejada.",
+      "resposta": "C",
+      "comentario": "Dependência (tracejada): uso temporário, ex.: parâmetro de método. Associação (contínua) é relação estrutural mais forte.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "Verificação e validação não são sinônimos: verificação pergunta se o produto foi construído corretamente em relação às especificações, e validação, se foi construído o produto certo para as necessidades do usuário.",
+      "resposta": "C",
+      "comentario": "Verificação = 'construímos certo?'; validação = 'construímos o certo?'. Trocar os dois é erro clássico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "Testes de unidade verificam os menores componentes testáveis isoladamente, testes de integração verificam a interação entre componentes e testes de sistema avaliam o sistema completo em relação aos requisitos.",
+      "resposta": "C",
+      "comentario": "Níveis clássicos: unidade → integração → sistema → aceitação. Cada nível tem foco e responsáveis típicos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "O teste de aceitação alfa é realizado pelos usuários finais em seu próprio ambiente de produção, enquanto o teste beta é realizado nas instalações do desenvolvedor, sob sua observação.",
+      "resposta": "E",
+      "comentario": "Invertido: alfa = no ambiente do desenvolvedor (com usuários convidados); beta = no ambiente real dos usuários.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "Testes de regressão têm por objetivo verificar se alterações recentes — correções ou novas funcionalidades — não quebraram comportamentos que antes funcionavam.",
+      "resposta": "C",
+      "comentario": "Regressão protege o que já funcionava. Automação é aliada natural, pois o conjunto é reexecutado a cada mudança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "No particionamento em classes de equivalência, os dados de entrada são divididos em classes que devem ser tratadas da mesma forma pelo programa, sendo necessário testar exaustivamente todos os valores de cada classe; a análise de valor-limite complementa essa técnica testando as fronteiras das classes.",
+      "resposta": "E",
+      "comentario": "Caixa-preta: equivalência reduz o espaço de testes; valor-limite ataca as bordas, onde os defeitos se concentram.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "A cobertura de comandos (statement coverage) de 100% garante que todos os caminhos possíveis do programa foram exercitados e que o software está livre de defeitos.",
+      "resposta": "E",
+      "comentario": "100% de comandos não implica 100% de desvios nem de caminhos — e teste algum prova ausência de defeitos (Dijkstra).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "A complexidade ciclomática de um grafo de fluxo de controle pode ser calculada por V(G) = E − N + 2, em que E é o número de arestas e N, o número de nós, indicando um limite superior para o número de caminhos independentes.",
+      "resposta": "C",
+      "comentario": "McCabe: V(G) = E − N + 2P (P = componentes conexos; em geral, 1). Também = nº de decisões + 1.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "No desenvolvimento guiado por testes (TDD), o ciclo consiste em escrever primeiro um teste que falha (vermelho), implementar o mínimo para fazê-lo passar (verde) e, então, refatorar o código mantendo os testes aprovados.",
+      "resposta": "C",
+      "comentario": "Red–green–refactor. O teste vem antes do código de produção e guia o desenho da solução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "Dublês de teste como mocks e stubs são intercambiáveis em qualquer situação, pois ambos servem exclusivamente para verificar o número de chamadas realizadas pelo código testado.",
+      "resposta": "E",
+      "comentario": "Stub fornece respostas prontas (verificação de estado/resultado); mock verifica interações/chamadas (verificação de comportamento). Papéis distintos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Testes de software",
+      "tipo": "certo_errado",
+      "texto": "Testes de carga e de estresse são idênticos: ambos consistem em submeter o sistema a condições muito além da capacidade prevista até que ele falhe.",
+      "resposta": "E",
+      "comentario": "Carga = comportamento sob carga esperada/prevista. Estresse = além do limite, para ver como degrada e se recupera.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "No Scrum, o Product Owner é responsável por maximizar o valor do produto e gerenciar o Product Backlog, enquanto o Scrum Master atua como líder servidor, ajudando o time e a organização a adotar o framework e removendo impedimentos.",
+      "resposta": "C",
+      "comentario": "PO = valor e backlog (o quê/prioridade). SM = eficácia do processo e remoção de impedimentos. Developers = construir o incremento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "A Sprint do Scrum tem duração fixa de, no máximo, um mês, e seu objetivo (Sprint Goal) não deve ser alterado de forma a comprometer o propósito da Sprint durante sua execução.",
+      "resposta": "C",
+      "comentario": "Timebox ≤ 1 mês, duração consistente. Mudanças que ameacem o Sprint Goal são negociadas com o PO.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "A Daily Scrum é uma reunião de status para o gerente cobrar o andamento de cada desenvolvedor, com duração livre conforme a necessidade de detalhamento técnico das tarefas.",
+      "resposta": "E",
+      "comentario": "Daily é do time, para inspecionar o progresso rumo ao Sprint Goal e adaptar o plano: 15 minutos, sem caráter de cobrança gerencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "Os artefatos do Scrum — Product Backlog, Sprint Backlog e Incremento — possuem compromissos associados: respectivamente, a Meta da Sprint (Sprint Goal), a Definição de Pronto (Definition of Done) e a Meta do Produto (Product Goal).",
+      "resposta": "E",
+      "comentario": "Guia do Scrum 2020: Product Backlog↔Product Goal, Sprint Backlog↔Sprint Goal, Incremento↔Definition of Done. A ordem do item está trocada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "No Kanban, o trabalho é empurrado para as etapas seguintes assim que concluído, sem limites de trabalho em andamento, para maximizar a utilização de cada pessoa.",
+      "resposta": "E",
+      "comentario": "Kanban é sistema puxado (pull) com limites de WIP por etapa: terminar antes de começar, limitando filas e tempo de ciclo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "Práticas do Extreme Programming (XP), como programação em pares, integração contínua, refatoração e testes automatizados, buscam responder a mudanças de requisitos com qualidade e feedback rápido.",
+      "resposta": "C",
+      "comentario": "XP: pair programming, TDD, CI, refactoring, propriedade coletiva do código, entregas pequenas e frequentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Métodos ágeis, Scrum, Kanban e XP",
+      "tipo": "certo_errado",
+      "texto": "Uma história de usuário estimada em pontos de história (story points) expressa diretamente o número de horas que a tarefa levará, devendo ser convertida à razão de um ponto por hora.",
+      "resposta": "E",
+      "comentario": "Story points medem tamanho/esforço relativo (complexidade, incerteza), não horas. Velocidade do time é que relaciona pontos ao tempo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Qualidade, manutenção e melhoria de processo",
+      "tipo": "certo_errado",
+      "texto": "Na manutenção de software, a manutenção corretiva corrige defeitos, a adaptativa ajusta o software a mudanças de ambiente, a perfectiva melhora desempenho ou acrescenta funcionalidades e a preventiva busca evitar problemas futuros.",
+      "resposta": "C",
+      "comentario": "Quatro tipos clássicos (Swanson + preventiva). Perfectiva/evolutiva costuma consumir a maior fatia do esforço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Qualidade, manutenção e melhoria de processo",
+      "tipo": "certo_errado",
+      "texto": "Alta coesão dentro dos módulos e baixo acoplamento entre eles são características desejáveis de projeto, pois facilitam compreensão, teste, reuso e manutenção.",
+      "resposta": "C",
+      "comentario": "Coesão alta + acoplamento baixo = módulo focado e independente. É critério central de bom desenho modular.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Qualidade, manutenção e melhoria de processo",
+      "tipo": "certo_errado",
+      "texto": "Dívida técnica refere-se exclusivamente a valores financeiros devidos a fornecedores de ferramentas de desenvolvimento, sem relação com decisões de projeto ou qualidade do código.",
+      "resposta": "E",
+      "comentario": "Dívida técnica é metáfora para atalhos de projeto/código que geram 'juros' em manutenção futura — não é dívida financeira.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Qualidade, manutenção e melhoria de processo",
+      "tipo": "certo_errado",
+      "texto": "Nos níveis de maturidade do CMMI (representação por estágios), o nível 2 (Gerenciado) precede o nível 3 (Definido), no qual os processos são padronizados em toda a organização e adaptados aos projetos.",
+      "resposta": "C",
+      "comentario": "CMMI estágios: 1 Inicial, 2 Gerenciado, 3 Definido, 4 Gerenciado Quantitativamente, 5 Otimização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Qualidade, manutenção e melhoria de processo",
+      "tipo": "certo_errado",
+      "texto": "Revisões de código e análise estática automatizada são técnicas de garantia da qualidade que podem detectar defeitos antes da execução do programa, complementando — e não substituindo — os testes dinâmicos.",
+      "resposta": "C",
+      "comentario": "Inspeção/revisão e análise estática acham defeitos cedo e baratos; testes executam o software. São complementares.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

@@ -640,5 +640,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Um compilador traduz o programa-fonte escrito em linguagem de alto nível para código objeto ou de máquina antes da execução, de modo que erros de sintaxe tendem a ser detectados ainda na fase de compilação.",
+      "resposta": "C",
+      "comentario": "Compilação é tradução prévia; análise léxica, sintática e semântica ocorrem antes de o programa rodar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "O montador (assembler) converte instruções em linguagem de montagem (assembly) para código de máquina, havendo, em geral, correspondência próxima de um para um entre mnemônicos e instruções da arquitetura.",
+      "resposta": "C",
+      "comentario": "Assembly é representação simbólica das instruções da ISA; o montador gera o código objeto correspondente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Por gerar um arquivo executável independente ao final da tradução, o interpretador dispensa qualquer tradução durante a execução do programa interpretado.",
+      "resposta": "E",
+      "comentario": "O interpretador traduz/executa instrução a instrução em tempo de execução; quem gera executável prévio é o compilador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Cabe ao ligador (linker), e não ao carregador (loader), alocar o programa executável na memória principal e transferir o controle para sua primeira instrução.",
+      "resposta": "E",
+      "comentario": "O ligador combina módulos objeto e bibliotecas gerando o executável; carregar na memória e iniciar a execução é papel do loader/SO.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Na ligação estática, o código das bibliotecas é incorporado ao executável, o que tende a aumentar seu tamanho; na ligação dinâmica, o compartilhamento ocorre por meio de bibliotecas como DLLs no Windows e arquivos .so no Linux.",
+      "resposta": "C",
+      "comentario": "Estática incorpora; dinâmica referencia a biblioteca compartilhada, carregada em tempo de execução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Um programa em linguagem de máquina gerado para determinada arquitetura de processador pode ser executado nativamente, sem tradução ou emulação, em qualquer outra arquitetura, pois o código de máquina é universal.",
+      "resposta": "E",
+      "comentario": "Código de máquina depende do conjunto de instruções (ISA) da arquitetura; portabilidade exige recompilação, emulação ou camada intermediária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Em plataformas como a JVM, o código-fonte é compilado para bytecode, cuja execução por máquina virtual — frequentemente com compilação JIT dos trechos mais usados — favorece a portabilidade entre sistemas.",
+      "resposta": "C",
+      "comentario": "Bytecode + VM abstrai a arquitetura; o JIT compila trechos quentes para código nativo durante a execução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "A única fase de um compilador é a análise léxica, responsável por gerar diretamente o código de máquina final sem análises sintática e semântica intermediárias.",
+      "resposta": "E",
+      "comentario": "Há análises léxica, sintática e semântica, geração de código intermediário, otimização e geração de código final.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "O pré-processador de linguagens como C atua antes da compilação propriamente dita, expandindo macros e incorporando arquivos de cabeçalho indicados por diretivas como #include.",
+      "resposta": "C",
+      "comentario": "Pré-processamento antecede a compilação: macros, inclusões e compilação condicional são resolvidos nessa etapa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "1 — Tradutores e execução",
+      "tipo": "certo_errado",
+      "texto": "Relocação é o processo pelo qual o compilador otimiza laços do programa-fonte, não tendo relação com o ajuste de endereços de módulos combinados pelo ligador.",
+      "resposta": "E",
+      "comentario": "Relocação ajusta endereços/referências quando módulos são combinados e carregados; não é otimização de laços.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "O núcleo (kernel) do sistema operacional executa em modo privilegiado, enquanto aplicações comuns rodam em modo usuário, sem acesso direto a instruções privilegiadas e a todo o espaço de memória.",
+      "resposta": "C",
+      "comentario": "Separação modo kernel/modo usuário protege o sistema; aplicações pedem serviços via chamadas de sistema.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Uma chamada de sistema (system call) é a interface pela qual um processo em modo usuário solicita um serviço ao kernel, como ler um arquivo ou criar outro processo.",
+      "resposta": "C",
+      "comentario": "A syscall provoca transição controlada para o modo kernel (trap), que executa o serviço e retorna.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Em um sistema operacional de microkernel, todos os drivers de dispositivo e sistemas de arquivos executam obrigatoriamente dentro do núcleo, em modo privilegiado.",
+      "resposta": "E",
+      "comentario": "No microkernel, apenas funções mínimas ficam no núcleo; drivers e serviços tendem a rodar em modo usuário, como processos servidores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Threads de um mesmo processo compartilham o espaço de endereçamento e os recursos do processo, mas possuem, cada uma, sua própria pilha e seu próprio contexto de registradores.",
+      "resposta": "C",
+      "comentario": "Compartilham código, dados e arquivos abertos; pilha e registradores são por thread.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Cada thread possui espaço de endereçamento virtual totalmente isolado, razão pela qual a comunicação entre threads de um mesmo processo exige necessariamente troca de mensagens pelo kernel.",
+      "resposta": "E",
+      "comentario": "Threads compartilham o mesmo espaço de endereçamento; comunicam-se por memória compartilhada, com necessidade de sincronização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Um processo que aguarda a conclusão de uma operação de entrada/saída encontra-se no estado bloqueado (ou de espera), e não no estado pronto para execução.",
+      "resposta": "C",
+      "comentario": "Pronto = aguarda apenas CPU; bloqueado = aguarda evento, como o fim de uma E/S.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "No escalonamento preemptivo, o processo em execução decide voluntariamente o momento de ceder a CPU, sem intervenção do temporizador do sistema operacional.",
+      "resposta": "E",
+      "comentario": "Na preempção, o SO retira a CPU do processo (ex.: fim do quantum, via timer); ceder voluntariamente caracteriza o não preemptivo/cooperativo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "O algoritmo SJF (shortest job first), quando os tempos de execução são conhecidos, tende a minimizar o tempo médio de espera, embora possa causar inanição (starvation) de processos longos.",
+      "resposta": "C",
+      "comentario": "SJF é ótimo para espera média com tempos conhecidos, mas processos longos podem esperar indefinidamente com chegada contínua de curtos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Reduzir indefinidamente o quantum do round-robin aumenta o desempenho do sistema, pois as trocas de contexto não impõem custo algum de processamento.",
+      "resposta": "E",
+      "comentario": "Quantum muito pequeno gera overhead excessivo de troca de contexto; quantum muito grande degenera em FCFS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Para que ocorra deadlock, são necessárias, simultaneamente, exclusão mútua, posse e espera, ausência de preempção e espera circular.",
+      "resposta": "C",
+      "comentario": "São as quatro condições de Coffman; eliminar qualquer uma delas previne o deadlock.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "O deadlock somente pode ocorrer em sistemas que utilizam paginação, sendo impossível em sistemas sem memória virtual.",
+      "resposta": "E",
+      "comentario": "Deadlock é problema de alocação de recursos em geral (impressoras, arquivos, semáforos), independente de paginação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Mutexes e semáforos são mecanismos de sincronização empregados para proteger regiões críticas e evitar condições de corrida no acesso a recursos compartilhados.",
+      "resposta": "C",
+      "comentario": "Garantem exclusão mútua/coordenação, evitando resultados dependentes da ordem de execução das threads.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Em uma condição de corrida, o resultado do processamento é sempre o mesmo, independentemente da ordem em que as threads acessam o recurso compartilhado.",
+      "resposta": "E",
+      "comentario": "Race condition é justamente o resultado variar conforme a ordem/timing dos acessos concorrentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Na paginação, o espaço de endereçamento virtual é dividido em páginas de tamanho fixo, mapeadas para quadros (frames) da memória física por meio de tabelas de páginas.",
+      "resposta": "C",
+      "comentario": "Páginas (virtuais) e quadros (físicos) têm o mesmo tamanho fixo; a tabela de páginas faz a tradução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "A TLB (translation lookaside buffer) armazena cópias completas das páginas de dados mais acessadas, funcionando como uma memória cache de dados do processo.",
+      "resposta": "E",
+      "comentario": "A TLB guarda traduções de endereços (página → quadro), não o conteúdo das páginas; cache de dados é outra estrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "A paginação pode gerar fragmentação interna, ao passo que a segmentação, com segmentos de tamanhos variáveis, é mais sujeita à fragmentação externa.",
+      "resposta": "C",
+      "comentario": "Página parcialmente usada desperdiça espaço interno; segmentos variáveis deixam buracos externos entre alocações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "No algoritmo LRU de substituição de páginas, a página escolhida para sair da memória é aquela utilizada mais recentemente.",
+      "resposta": "E",
+      "comentario": "LRU remove a menos recentemente usada (least recently used), apostando que ela demorará a ser reutilizada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Quando o conjunto de trabalho (working set) dos processos excede a memória física disponível, pode ocorrer thrashing, com o sistema gastando mais tempo paginando do que executando trabalho útil.",
+      "resposta": "C",
+      "comentario": "Faltas de página constantes e swap intenso derrubam o desempenho: é o thrashing.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "A segmentação reflete a visão lógica do programador, dividindo o programa em segmentos como código, dados e pilha, cada um com tamanho próprio.",
+      "resposta": "C",
+      "comentario": "Segmentos têm significado lógico e tamanhos variáveis, diferentemente das páginas de tamanho fixo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Um page fault ocorre quando o processo acessa uma página que não está residente na memória física, cabendo ao sistema operacional carregá-la do armazenamento secundário.",
+      "resposta": "C",
+      "comentario": "A falta de página gera interrupção/trap; o SO busca a página no disco (ou a cria) e retoma o processo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Com DMA (direct memory access), o controlador transfere blocos de dados entre dispositivo e memória sem exigir que a CPU copie byte a byte, sendo esta avisada, em geral, por interrupção ao término.",
+      "resposta": "C",
+      "comentario": "DMA libera a CPU da transferência; a conclusão é sinalizada por interrupção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "A técnica de polling (espera ocupada) é sempre mais eficiente que o uso de interrupções, pois nunca desperdiça ciclos de CPU verificando o estado do dispositivo.",
+      "resposta": "E",
+      "comentario": "Polling desperdiça CPU em verificações repetidas; interrupções permitem executar outro trabalho enquanto se aguarda o dispositivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "O spooling permite enfileirar trabalhos, como os de impressão, em armazenamento intermediário, de modo que o processo solicitante não precise aguardar a conclusão física da operação.",
+      "resposta": "C",
+      "comentario": "SPOOL (simultaneous peripheral operations on-line) desacopla processo e dispositivo lento por meio de fila em disco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Drivers de dispositivo são, por definição, aplicativos comuns de modo usuário, sem qualquer relação com o kernel ou com o controle de hardware.",
+      "resposta": "E",
+      "comentario": "Drivers controlam o hardware e, em arquiteturas comuns (Windows/Linux), executam total ou parcialmente em modo kernel.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "2 — Sistemas operacionais: conceitos, memória, processos e E/S",
+      "tipo": "certo_errado",
+      "texto": "Algoritmos de escalonamento de disco como o SCAN, que move a cabeça de leitura/gravação em um sentido atendendo requisições como um elevador, buscam reduzir o tempo de busca (seek).",
+      "resposta": "C",
+      "comentario": "SCAN/C-SCAN e SSTF reduzem deslocamento da cabeça em discos magnéticos, diminuindo o seek médio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "No FAT32, a tabela de alocação registra o encadeamento dos clusters de cada arquivo, e o tamanho máximo de um arquivo é de aproximadamente 4 GB (4 GiB menos 1 byte).",
+      "resposta": "C",
+      "comentario": "FAT encadeia clusters; o limite clássico de arquivo do FAT32 é 4 GiB − 1 byte.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O FAT32 oferece, nativamente, journaling e listas de controle de acesso (ACLs) por usuário, equivalentes às do NTFS.",
+      "resposta": "E",
+      "comentario": "FAT32 não tem journaling nem ACLs/permissões por usuário; essas são características do NTFS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O exFAT foi projetado para mídias flash removíveis, suporta arquivos maiores que 4 GB e, assim como o FAT32, não implementa journaling.",
+      "resposta": "C",
+      "comentario": "exFAT remove o limite de 4 GB do FAT32 para pendrives/cartões, sem journaling nem ACLs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Assim como o FAT32, o NTFS limita cada arquivo a, no máximo, 4 GB, razão pela qual não é recomendado para armazenar imagens de disco ou vídeos longos.",
+      "resposta": "E",
+      "comentario": "NTFS suporta arquivos de até 16 TB (ou mais, conforme cluster/versão); o limite de 4 GB é do FAT32.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "No NTFS, a Master File Table (MFT) concentra os metadados dos arquivos, e o sistema oferece recursos como ACLs, compressão e criptografia de arquivos (EFS).",
+      "resposta": "C",
+      "comentario": "MFT é o coração do NTFS; ACLs, compressão transparente e EFS são recursos nativos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O journaling do NTFS garante que o conteúdo dos dados do usuário jamais seja perdido ou corrompido em uma queda de energia, dispensando qualquer backup.",
+      "resposta": "E",
+      "comentario": "O journaling protege sobretudo a consistência dos metadados/estrutura; não substitui backup nem garante os dados do usuário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O EXT4 utiliza journaling e extents — descrições de sequências contíguas de blocos —, o que melhora o desempenho e reduz a fragmentação em arquivos grandes.",
+      "resposta": "C",
+      "comentario": "Extents substituem o mapeamento bloco a bloco do ext3, com ganhos para arquivos grandes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "No sistema de arquivos EXT, o nome do arquivo é armazenado dentro do seu inode, juntamente com permissões, tamanho e ponteiros para os blocos de dados.",
+      "resposta": "E",
+      "comentario": "O inode guarda metadados e ponteiros, mas não o nome; o diretório mapeia nome → número do inode.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Um hard link é uma entrada de diretório adicional que aponta para o mesmo inode do arquivo original, não podendo, em regra, referenciar arquivos de outro sistema de arquivos.",
+      "resposta": "C",
+      "comentario": "Hard links compartilham o inode (mesmo arquivo); por isso não cruzam sistemas de arquivos nem, em regra, apontam para diretórios.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Ao se excluir o arquivo original, um link simbólico (symlink) para ele continua funcionando normalmente, pois compartilha o mesmo inode do alvo.",
+      "resposta": "E",
+      "comentario": "Symlink guarda o caminho do alvo, com inode próprio; removido o alvo, o link fica quebrado (dangling).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O XFS é um sistema de arquivos de 64 bits com journaling de metadados e alocação atrasada (delayed allocation), indicado para arquivos grandes e operações paralelas de E/S.",
+      "resposta": "C",
+      "comentario": "XFS destaca-se em arquivos grandes e paralelismo, com journaling e delayed allocation.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Um volume XFS pode ser reduzido (shrink) com a mesma facilidade com que é expandido, usando-se a ferramenta xfs_growfs para ambas as operações.",
+      "resposta": "E",
+      "comentario": "XFS só cresce (xfs_growfs); redução de volume XFS não é suportada — pegadinha clássica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O Btrfs emprega copy-on-write (CoW) e oferece snapshots, subvolumes e checksums de dados e metadados para detecção de corrupção.",
+      "resposta": "C",
+      "comentario": "CoW, snapshots, subvolumes e checksums são marcas do Btrfs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Ao criar um snapshot no Btrfs, o sistema realiza imediatamente uma cópia física completa de todos os dados, ocupando o dobro do espaço em disco.",
+      "resposta": "E",
+      "comentario": "Snapshot CoW compartilha blocos com o original; só blocos alterados depois ocupam espaço novo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "NFS e SMB/CIFS são protocolos de sistemas de arquivos em rede: o primeiro, tradicional no mundo Unix/Linux; o segundo, associado ao compartilhamento de arquivos do Windows.",
+      "resposta": "C",
+      "comentario": "NFS (Unix/Linux) e SMB/CIFS (Windows) permitem montar/acessar arquivos remotos como se fossem locais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O NFS é um sistema de arquivos local com journaling, projetado para substituir o EXT4 no disco interno de servidores Linux.",
+      "resposta": "E",
+      "comentario": "NFS é sistema de arquivos distribuído/em rede, não um FS local de disco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "A área de swap funciona como extensão da memória virtual em disco, permitindo manter processos cujas páginas não cabem na RAM, embora com desempenho muito inferior ao da memória principal.",
+      "resposta": "C",
+      "comentario": "Swap/paginação em disco viabiliza memória virtual maior que a RAM, ao custo de lentidão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "É regra absoluta e obrigatória em qualquer instalação Linux que a área de swap tenha exatamente o dobro do tamanho da memória RAM.",
+      "resposta": "E",
+      "comentario": "É apenas uma recomendação histórica; o dimensionamento depende de RAM, hibernação e carga — sem regra absoluta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "Sistemas de arquivos estruturados em log (LFS) escrevem as modificações de forma sequencial em um log, buscando otimizar escritas e simplificar a recuperação após falhas.",
+      "resposta": "C",
+      "comentario": "LFS transforma escritas aleatórias em sequenciais no log, com recuperação a partir dele.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "3 — Sistemas de arquivos",
+      "tipo": "certo_errado",
+      "texto": "O exFAT é uma evolução do NTFS que mantém ACLs, journaling e criptografia EFS, sendo por isso o formato padrão da partição do sistema no Windows.",
+      "resposta": "E",
+      "comentario": "exFAT deriva da família FAT, sem ACLs/journaling/EFS; a partição do sistema Windows usa NTFS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O Windows NT adota arquitetura híbrida, com kernel, camada de abstração de hardware (HAL) e componentes executivos, admitindo drivers que executam em modo kernel.",
+      "resposta": "C",
+      "comentario": "Arquitetura NT: HAL, kernel, Executive e subsistemas; drivers KMDF/WDM rodam em modo kernel.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O Registro do Windows é um único arquivo de texto simples, editável em qualquer editor, no qual todas as configurações do sistema são gravadas em linhas de chave e valor.",
+      "resposta": "E",
+      "comentario": "O Registro é uma base hierárquica binária, dividida em hives (HKLM, HKCU etc.), editada com ferramentas como o regedit.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "Serviços do Windows podem ser configurados com inicialização automática, manual ou desativada, sendo gerenciáveis por ferramentas como o services.msc.",
+      "resposta": "C",
+      "comentario": "Tipos de inicialização de serviço: automático, manual e desativado (além de variações com atraso/gatilho).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "A conta SYSTEM (LocalSystem) e a conta de um usuário administrador local são exatamente a mesma identidade, com os mesmos privilégios e o mesmo perfil.",
+      "resposta": "E",
+      "comentario": "SYSTEM é identidade própria do SO, com privilégios ainda mais amplos localmente que os de um administrador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O Controle de Conta de Usuário (UAC) faz com que mesmo administradores executem, por padrão, com token filtrado, exigindo elevação consentida para tarefas administrativas.",
+      "resposta": "C",
+      "comentario": "UAC separa o token padrão do elevado; a elevação pede consentimento/credenciais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O BitLocker criptografa apenas a pasta pessoal do usuário, deixando o restante do volume — incluindo arquivos do sistema — necessariamente em texto claro.",
+      "resposta": "E",
+      "comentario": "BitLocker é criptografia de volume inteiro (disco/partição), não apenas da pasta do usuário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "Em acesso pela rede a uma pasta compartilhada no Windows, valem tanto as permissões de compartilhamento quanto as permissões NTFS, prevalecendo a mais restritiva; no acesso local, aplicam-se as permissões NTFS.",
+      "resposta": "C",
+      "comentario": "Rede: combinação compartilhamento + NTFS, vale a mais restritiva. Local: só NTFS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "Permissões NTFS herdadas da pasta pai jamais podem ser removidas ou alteradas em uma subpasta, pois a herança é obrigatória e irreversível.",
+      "resposta": "E",
+      "comentario": "A herança pode ser desativada, convertendo ou removendo as permissões herdadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "No PowerShell, o pipeline transporta objetos estruturados entre comandos, e não apenas texto, o que permite filtrar propriedades com cmdlets como Where-Object e Select-Object.",
+      "resposta": "C",
+      "comentario": "Diferente do shell clássico baseado em texto, o PowerShell passa objetos .NET pelo pipeline.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O comando ipconfig /flushdns renova o endereço IP obtido via DHCP, enquanto ipconfig /renew apenas limpa o cache de resolução de nomes.",
+      "resposta": "E",
+      "comentario": "Invertido: /flushdns limpa o cache DNS; /renew renova a concessão DHCP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O Gerenciador de Tarefas do Windows, acessível por Ctrl+Shift+Esc, permite visualizar processos e seus PIDs e encerrar tarefas que não respondem.",
+      "resposta": "C",
+      "comentario": "Ctrl+Shift+Esc abre direto o Gerenciador de Tarefas; a guia Detalhes mostra PIDs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O comando sfc /scannow formata a partição do sistema e reinstala o Windows, devendo ser usado apenas quando se deseja apagar todos os dados do disco.",
+      "resposta": "E",
+      "comentario": "SFC verifica e repara arquivos protegidos do sistema; não formata nem apaga dados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "A variável de ambiente PATH lista os diretórios pesquisados pelo sistema ao executar um comando sem caminho completo, e alterações feitas com o comando set valem apenas para a sessão atual do prompt.",
+      "resposta": "C",
+      "comentario": "PATH orienta a busca de executáveis; set é por sessão (persistência exige setx ou configurações do sistema).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O comando dir /s lista somente os arquivos do diretório atual, sem incluir o conteúdo das subpastas.",
+      "resposta": "E",
+      "comentario": "A opção /s torna a listagem recursiva, incluindo subdiretórios.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "4 — Windows",
+      "tipo": "certo_errado",
+      "texto": "O Visualizador de Eventos (Event Viewer) centraliza logs como Aplicativo, Sistema e Segurança, úteis para auditoria e diagnóstico de falhas e acessos.",
+      "resposta": "C",
+      "comentario": "Logs Application/System/Security registram eventos de aplicações, do SO e de auditoria de segurança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O Linux possui kernel monolítico modular: embora o núcleo seja um só, funcionalidades podem ser carregadas como módulos, e o espaço de usuário é composto, em grande parte, por ferramentas do projeto GNU.",
+      "resposta": "C",
+      "comentario": "Monolítico com módulos carregáveis (drivers etc.); GNU/Linux = kernel Linux + userland GNU.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "No Linux, o usuário root possui UID 1000, enquanto o primeiro usuário comum criado na instalação recebe UID 0.",
+      "resposta": "E",
+      "comentario": "Invertido: root é UID 0; usuários comuns começam tipicamente em 1000.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Após o comando chmod 640 relatorio.txt, as permissões do arquivo passam a ser rw-r-----, isto é, leitura e escrita para o dono e somente leitura para o grupo.",
+      "resposta": "C",
+      "comentario": "6=rw-, 4=r--, 0=---; logo, -rw-r----- (conferido em terminal).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O comando chmod +x script.sh remove a permissão de execução do arquivo para todos os usuários.",
+      "resposta": "E",
+      "comentario": "+x adiciona execução; remover seria chmod -x.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Em uma listagem ls -l, um link simbólico é identificado pela letra l no início da linha de permissões, e um hard link compartilha o mesmo inode do arquivo original.",
+      "resposta": "C",
+      "comentario": "Symlink aparece como lrwxrwxrwx; hard link é outro nome para o mesmo inode.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Por padrão, o comando rm solicita confirmação interativa antes de excluir cada arquivo, mesmo sem a opção -i e sem aliases configurados.",
+      "resposta": "E",
+      "comentario": "rm exclui sem perguntar por padrão; confirmação exige -i (ou alias). Cuidado com rm -rf.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Se o arquivo f.txt contém as linhas “alpha”, “beta” e “alpha”, o comando grep -c alpha f.txt exibe o número 2, pois conta as linhas que correspondem ao padrão.",
+      "resposta": "C",
+      "comentario": "grep -c conta linhas correspondentes: duas linhas contêm “alpha” (conferido em terminal).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "No shell, o operador | redireciona a saída de um comando para um arquivo, enquanto o operador >> conecta a saída de um comando à entrada de outro.",
+      "resposta": "E",
+      "comentario": "Invertido: | é o pipe entre comandos; >> acrescenta a saída ao fim de um arquivo (> sobrescreve).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Em muitas distribuições atuais, o systemd é o processo de PID 1, responsável por iniciar serviços, gerenciáveis com systemctl, com logs consultáveis pelo journalctl.",
+      "resposta": "C",
+      "comentario": "systemd como init (PID 1); systemctl gerencia unidades e journalctl lê o journal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Pelo padrão FHS, o diretório /etc guarda os binários essenciais dos usuários, enquanto /bin concentra os arquivos de configuração do sistema.",
+      "resposta": "E",
+      "comentario": "Invertido: /etc = configurações; /bin (ou /usr/bin) = binários/comandos essenciais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O diretório /proc é um sistema de arquivos virtual que expõe informações do kernel e dos processos, e /var/log concentra arquivos de registro do sistema.",
+      "resposta": "C",
+      "comentario": "/proc não está em disco: reflete estado do kernel/processos. Logs ficam em /var/log.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Um processo zumbi continua executando e consumindo CPU, podendo ser eliminado diretamente com kill -9 enviado ao seu PID.",
+      "resposta": "E",
+      "comentario": "Zumbi já terminou: resta só a entrada na tabela até o pai ler seu status (wait). kill -9 não o remove.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O sinal SIGTERM (15) solicita o encerramento gracioso de um processo, que pode tratá-lo, ao passo que SIGKILL (9) e SIGSTOP não podem ser capturados nem ignorados.",
+      "resposta": "C",
+      "comentario": "TERM é tratável; KILL e STOP são impostos pelo kernel, sem captura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Quanto maior o valor de nice de um processo, maior a sua prioridade de escalonamento; assim, nice igual a 19 é a prioridade máxima possível.",
+      "resposta": "E",
+      "comentario": "Invertido: nice maior = mais “gentil” = menor prioridade; -20 é a maior prioridade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Em distribuições baseadas em Debian, o apt gerencia pacotes .deb resolvendo dependências sobre o dpkg; em distribuições da família Red Hat, usam-se pacotes .rpm com ferramentas como o dnf.",
+      "resposta": "C",
+      "comentario": "Debian/Ubuntu: dpkg + apt (.deb). RHEL/Fedora: rpm + dnf/yum (.rpm).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Ao executar um comando com sudo, o usuário torna-se root de forma permanente na sessão, sem autenticação, prazo de validade das credenciais ou registro da operação.",
+      "resposta": "E",
+      "comentario": "sudo eleva pontualmente, com autenticação, cache temporário de credenciais e registro em log.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Para um diretório, a permissão de execução (x) permite atravessá-lo e acessar seus arquivos, a de leitura (r) permite listar seu conteúdo e a de escrita (w), criar ou remover entradas.",
+      "resposta": "C",
+      "comentario": "Em diretórios: r=listar, w=criar/remover entradas, x=atravessar/acessar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O dono de um arquivo sempre consegue lê-lo, ainda que suas permissões estejam definidas como 000, pois a propriedade dispensa os bits de permissão.",
+      "resposta": "E",
+      "comentario": "Sem bit de leitura, nem o dono lê (pode apenas alterar as permissões); quem ignora os bits é o root.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "Na autenticação SSH por chaves, a chave pública é instalada no servidor, tipicamente em ~/.ssh/authorized_keys, enquanto a chave privada permanece apenas com o cliente e não deve ser compartilhada.",
+      "resposta": "C",
+      "comentario": "Pública no servidor (authorized_keys); privada é segredo do cliente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "5 — Linux",
+      "tipo": "certo_errado",
+      "texto": "O comando df exibe a quantidade de memória RAM livre, enquanto o comando free mostra o espaço livre nos sistemas de arquivos montados.",
+      "resposta": "E",
+      "comentario": "Invertido: df = espaço em disco dos sistemas de arquivos; free = memória RAM/swap.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "O Android é construído sobre o kernel Linux, executa aplicativos em ambiente isolado (sandbox) com UID próprio e utiliza o Android Runtime (ART) para executar o código dos apps.",
+      "resposta": "C",
+      "comentario": "Kernel Linux, sandbox por aplicativo (UID próprio) e ART com compilação AOT/JIT.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "No Android, todos os aplicativos instalados compartilham o mesmo UID e podem acessar livremente os dados privados uns dos outros, sem necessidade de permissões.",
+      "resposta": "E",
+      "comentario": "Cada app tem UID e área privada próprios; acesso a dados/recursos exige permissões e mecanismos controlados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "O iOS é baseado no Darwin, com kernel XNU de arquitetura híbrida, e impõe sandbox aos aplicativos, distribuídos, em regra, pela App Store após revisão e assinatura.",
+      "resposta": "C",
+      "comentario": "iOS: Darwin/XNU, sandbox, assinatura de código e distribuição controlada pela App Store.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Por padrão, o iOS permite a instalação irrestrita de aplicativos de qualquer fonte (sideloading), da mesma forma que o Android permite instalar APKs fora da loja oficial.",
+      "resposta": "E",
+      "comentario": "iOS restringe a instalação à App Store (com exceções regulatórias recentes e limitadas); Android admite APKs externos com autorização do usuário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Permissões sensíveis, como localização e câmera, são solicitadas em tempo de execução no Android moderno e podem ser revogadas pelo usuário nas configurações do aplicativo.",
+      "resposta": "C",
+      "comentario": "Permissões perigosas são runtime e revogáveis; o app deve funcionar degradando recursos negados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Realizar root no Android ou jailbreak no iOS reforça o modelo de segurança oficial dos sistemas, mantendo integralmente as garantias de sandbox e de integridade.",
+      "resposta": "E",
+      "comentario": "Root/jailbreak remove proteções do modelo oficial, ampliando a superfície de ataque e quebrando garantias de integridade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "A fragmentação de versões tende a ser maior no Android, pois atualizações dependem de fabricantes e operadoras, enquanto a Apple controla hardware e software do iPhone e distribui o iOS diretamente.",
+      "resposta": "C",
+      "comentario": "Ecossistema Android fragmentado entre fabricantes; Apple integra hardware/software e atualiza diretamente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Aplicativos Android podem ser instalados sem qualquer assinatura digital, pois o sistema não verifica a identidade do desenvolvedor nem a integridade do pacote APK.",
+      "resposta": "E",
+      "comentario": "Todo APK precisa ser assinado; a assinatura identifica o desenvolvedor e garante integridade/atualizações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Recursos como o Secure Enclave, no iOS, e ambientes de execução confiável (TEE/StrongBox), no Android, protegem chaves criptográficas e dados biométricos em hardware isolado do processador principal.",
+      "resposta": "C",
+      "comentario": "Enclave/TEE isolam chaves e biometria; o SO principal não acessa diretamente esses segredos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "6 — Android e iOS",
+      "tipo": "certo_errado",
+      "texto": "Aplicativos móveis em segundo plano executam livremente, sem qualquer restrição do sistema operacional, da mesma forma que processos em um sistema desktop tradicional.",
+      "resposta": "E",
+      "comentario": "Android e iOS restringem fortemente background (Doze, suspensão de apps) para economizar bateria e recursos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

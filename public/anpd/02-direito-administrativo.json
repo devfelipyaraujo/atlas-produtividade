@@ -12,73 +12,73 @@
           "n": 1,
           "texto": "A desconcentração distribui competências entre órgãos da mesma pessoa jurídica, sem criar nova pessoa, e pressupõe relação de hierarquia.",
           "resposta": "C",
-          "comentario": "Desconcentração é distribuição interna entre órgãos, com subordinação hierárquica."
+          "comentario": "Desconcentração é repartição interna de competências entre órgãos da mesma pessoa jurídica, sem criar entidade nova. Por isso há hierarquia e subordinação; não confunda com descentralização, que envolve outra pessoa jurídica ou particular."
         },
         {
           "n": 2,
           "texto": "As autarquias federais são criadas por decreto do Presidente da República, cabendo à lei apenas autorizar sua instituição.",
           "resposta": "E",
-          "comentario": "Autarquia é criada por lei específica (CF, art. 37, XIX); a lei autoriza a instituição de fundação pública, empresa pública e sociedade de economia mista."
+          "comentario": "Autarquia nasce diretamente de lei específica, conforme o art. 37, XIX, da CF. A pegadinha inverte: lei apenas autoriza a instituição de fundação pública, empresa pública e sociedade de economia mista, criadas depois por registro."
         },
         {
           "n": 3,
           "texto": "Entre uma autarquia e o ente que a criou existe relação de hierarquia, de modo que o ministro pode revogar, por conveniência, qualquer ato do dirigente autárquico.",
           "resposta": "E",
-          "comentario": "Há vinculação e controle finalístico (tutela), não hierarquia nem subordinação; a autarquia tem autonomia administrativa nos limites da lei."
+          "comentario": "Entre autarquia e ente criador há vinculação e controle finalístico ou tutela, não hierarquia. O ministro fiscaliza o cumprimento das finalidades legais, mas não revoga por conveniência qualquer ato do dirigente autárquico."
         },
         {
           "n": 4,
           "texto": "A empresa pública tem capital exclusivamente público e pode adotar qualquer forma societária admitida em direito, ao passo que a sociedade de economia mista, com capital público e privado sob controle estatal, reveste a forma de sociedade anônima.",
           "resposta": "C",
-          "comentario": "É a distinção clássica entre empresa pública e sociedade de economia mista."
+          "comentario": "Empresa pública tem capital exclusivamente público e forma societária livre; sociedade de economia mista combina capital público e privado, sob controle estatal, sempre como sociedade anônima. A banca costuma trocar capital ou forma societária."
         },
         {
           "n": 5,
           "texto": "Os órgãos públicos, por serem centros de competência, possuem personalidade jurídica própria e patrimônio distinto do ente a que pertencem.",
           "resposta": "E",
-          "comentario": "Órgão não tem personalidade jurídica; quem a tem é o ente ou a entidade da administração indireta."
+          "comentario": "Órgão é centro de competência sem personalidade jurídica nem patrimônio próprio. Quem responde e detém bens é a pessoa jurídica a que pertence; personalidade só existe no ente político ou na entidade da indireta."
         },
         {
           "n": 6,
           "texto": "Na descentralização por delegação, transfere-se ao particular apenas a execução do serviço, por prazo determinado, permanecendo a titularidade com o Poder Público.",
           "resposta": "C",
-          "comentario": "Na delegação transfere-se a execução; na outorga, titularidade e execução a entidade da indireta."
+          "comentario": "Na descentralização por delegação, o Poder Público transfere só a execução, por prazo determinado, mantendo a titularidade do serviço. Difere da outorga, em que titularidade e execução passam a entidade da administração indireta."
         },
         {
           "n": 7,
           "texto": "As organizações sociais integram a administração pública indireta, ao lado das autarquias e das fundações públicas.",
           "resposta": "E",
-          "comentario": "Organizações sociais são entidades privadas do terceiro setor, parceiras do Estado; não integram a administração indireta."
+          "comentario": "Organização social é pessoa privada do terceiro setor, qualificada para parceria mediante contrato de gestão. Não integra a administração indireta; a pegadinha é tratá-la como autarquia ou fundação pública pelo fomento estatal recebido."
         },
         {
           "n": 8,
           "texto": "A fundação pública pode ter personalidade de direito público ou de direito privado, conforme dispuser a lei que autorizar sua instituição.",
           "resposta": "C",
-          "comentario": "A natureza da fundação pública depende da lei instituidora; a de direito público assemelha-se à autarquia."
+          "comentario": "Fundação pública pode ter personalidade de direito público ou de direito privado, conforme a lei que autoriza sua instituição. Se for de direito público, aproxima-se da autarquia; a natureza não decorre só do nome fundação."
         },
         {
           "n": 9,
           "texto": "Agências reguladoras federais são autarquias de natureza especial, dotadas de maior autonomia e dirigentes com mandato fixo, sem que isso as exclua do controle judicial e do controle externo.",
           "resposta": "C",
-          "comentario": "Autonomia reforçada não significa independência absoluta nem imunidade a controles."
+          "comentario": "Agência reguladora é autarquia de natureza especial, com maior autonomia e dirigentes com mandato fixo e estabilidade reforçada. Isso não afasta controle judicial nem controle externo pelo Legislativo e Tribunal de Contas."
         },
         {
           "n": 10,
           "texto": "O consórcio público com personalidade jurídica de direito público constitui associação pública e integra a administração indireta dos entes consorciados.",
           "resposta": "C",
-          "comentario": "É o regime da Lei nº 11.107/2005 para o consórcio público de direito público."
+          "comentario": "Consórcio público com personalidade de direito público é associação pública, nos termos da Lei nº 11.107/2005, e integra a administração indireta dos entes consorciados. Se for de direito privado, segue regime distinto."
         },
         {
           "n": 11,
           "texto": "A criação de cada subsidiária de empresa estatal exige, em qualquer hipótese, lei específica e individualizada para aquela subsidiária.",
           "resposta": "E",
-          "comentario": "Segundo o STF, basta autorização legislativa genérica na lei de criação da matriz para a instituição de subsidiárias."
+          "comentario": "O STF admite autorização legislativa genérica, na lei de criação da estatal matriz, para instituir subsidiárias. Exigir lei específica e individualizada para cada subsidiária é a pegadinha; a autorização prévia continua indispensável."
         },
         {
           "n": 12,
           "texto": "Pela teoria do órgão, a atuação do agente público, no exercício de suas funções, é imputada ao órgão e, em última análise, à pessoa jurídica a que ele pertence.",
           "resposta": "C",
-          "comentario": "É a imputação volitiva característica da teoria do órgão."
+          "comentario": "Pela teoria do órgão, a vontade do agente no exercício da função é imputada ao órgão e à pessoa jurídica correspondente. É a imputação volitiva: juridicamente, quem atua é o próprio ente estatal."
         }
       ]
     },
@@ -89,73 +89,73 @@
           "n": 13,
           "texto": "São elementos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
           "resposta": "C",
-          "comentario": "É a estrutura clássica CO-FI-FO-MO-OB."
+          "comentario": "Os elementos clássicos são competência, finalidade, forma, motivo e objeto, o mnemônico CO-FI-FO-MO-OB. Vício em qualquer deles pode invalidar o ato, ressalvada convalidação apenas nos casos legalmente sanáveis de competência ou forma."
         },
         {
           "n": 14,
           "texto": "A licença é ato administrativo discricionário e precário, podendo ser negada por conveniência mesmo quando o interessado preenche todos os requisitos legais.",
           "resposta": "E",
-          "comentario": "Licença é ato vinculado: preenchidos os requisitos, há direito subjetivo à sua obtenção. Discricionária e precária é, em regra, a autorização."
+          "comentario": "Licença é ato vinculado: preenchidos os requisitos legais, o interessado tem direito subjetivo à concessão. Discricionário e precário é, em regra, a autorização; a banca troca os dois atos administrativos negociais."
         },
         {
           "n": 15,
           "texto": "A presunção de legitimidade do ato administrativo é absoluta, de modo que o administrado não pode produzir prova em contrário.",
           "resposta": "E",
-          "comentario": "A presunção é relativa (juris tantum); admite prova em contrário, apenas invertendo o ônus probatório."
+          "comentario": "A presunção de legitimidade é relativa, juris tantum: o ato vale e produz efeitos até prova contrária, mas admite impugnação. O efeito prático é inverter o ônus probatório, não impedir defesa do administrado."
         },
         {
           "n": 16,
           "texto": "Pela teoria dos motivos determinantes, se a Administração declara os motivos do ato, fica vinculada a eles, sendo inválido o ato se os motivos forem falsos ou inexistentes.",
           "resposta": "C",
-          "comentario": "Os motivos declarados vinculam a Administração e permitem o controle de validade."
+          "comentario": "Pela teoria dos motivos determinantes, os motivos declarados vinculam a Administração, mesmo em ato discricionário. Se forem falsos ou inexistentes, o ato é inválido; motivação não é enfeite, permite controle de validade."
         },
         {
           "n": 17,
           "texto": "Em razão da autoexecutoriedade, a Administração pode cobrar diretamente, sem processo judicial, o valor de multa administrativa não paga pelo infrator.",
           "resposta": "E",
-          "comentario": "A cobrança de multa, em regra, exige execução fiscal; a autoexecutoriedade não está presente em todos os atos."
+          "comentario": "Autoexecutoriedade não existe em todos os atos: a cobrança de multa não paga exige, em regra, inscrição e execução fiscal judicial. A Administração pode impor a sanção, mas não expropriar diretamente o valor."
         },
         {
           "n": 18,
           "texto": "A revogação de ato administrativo válido, por conveniência e oportunidade, pode ser feita pela Administração ou pelo Poder Judiciário, com efeitos retroativos à data do ato revogado.",
           "resposta": "E",
-          "comentario": "Revogação é privativa da Administração e produz efeitos prospectivos (ex nunc); o Judiciário anula atos ilegais."
+          "comentario": "Revogação, por conveniência e oportunidade, é privativa da Administração e produz efeitos ex nunc, prospectivos. Judiciário não revoga por mérito; ele anula ato ilegal, em regra com efeitos retroativos, ex tunc."
         },
         {
           "n": 19,
           "texto": "A Administração pode anular seus próprios atos quando eivados de vício de legalidade e revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
           "resposta": "C",
-          "comentario": "É a autotutela consagrada nas Súmulas 346 e 473 do STF."
+          "comentario": "É a autotutela das Súmulas 346 e 473 do STF: anula-se ato ilegal e revoga-se ato válido inconveniente ou inoportuno. Devem ser respeitados direitos adquiridos e, na anulação, o prazo decadencial aplicável."
         },
         {
           "n": 20,
           "texto": "O ato administrativo perfeito é necessariamente válido, pois a perfeição pressupõe conformidade com o ordenamento jurídico.",
           "resposta": "E",
-          "comentario": "Perfeição diz respeito à formação do ato; um ato perfeito pode ser inválido e, ainda assim, produzir efeitos pela presunção de legitimidade."
+          "comentario": "Perfeição é conclusão do ciclo de formação do ato, não conformidade com a lei. Ato perfeito pode ser inválido e ainda produzir efeitos, protegido pela presunção de legitimidade, até ser anulado."
         },
         {
           "n": 21,
           "texto": "O ato composto resulta da conjugação de um ato principal com um ato acessório, como a aprovação ou a homologação.",
           "resposta": "C",
-          "comentario": "No ato composto há ato principal e ato acessório; no complexo, manifestações de órgãos distintos formam vontade única."
+          "comentario": "Ato composto reúne ato principal e ato acessório, como aprovação ou homologação, de que depende sua exequibilidade. Não confunda com ato complexo, em que órgãos distintos manifestam vontade única e indissociável."
         },
         {
           "n": 22,
           "texto": "O parecer de órgão consultivo vincula sempre a autoridade decisória, que não pode decidir em sentido contrário.",
           "resposta": "E",
-          "comentario": "Parecer é, em regra, opinativo e não vinculante, salvo hipótese legal de parecer vinculante."
+          "comentario": "Parecer consultivo é, em regra, opinativo e não vincula a autoridade decisória. Só vincula quando a lei expressamente prevê parecer vinculante; mesmo assim, divergência costuma exigir motivação e responsabilidade de quem decide."
         },
         {
           "n": 23,
           "texto": "A discricionariedade administrativa afasta qualquer controle judicial sobre o ato, inclusive quanto à competência, à finalidade e aos motivos.",
           "resposta": "E",
-          "comentario": "O Judiciário controla a legalidade do ato discricionário, seus limites, motivos e finalidade; não substitui apenas o juízo de conveniência."
+          "comentario": "Discricionariedade não é imunidade: o Judiciário controla competência, finalidade, forma, motivos, proporcionalidade e limites legais do ato. O que não pode é substituir o juízo administrativo de conveniência dentro da margem legal."
         },
         {
           "n": 24,
           "texto": "É admissível a convalidação de ato com vício de finalidade, desde que não haja prejuízo a terceiros.",
           "resposta": "E",
-          "comentario": "Convalidação alcança vícios sanáveis de competência (salvo exclusiva) e de forma (salvo essencial); não sana desvio de finalidade, vício de motivo ou objeto ilícito."
+          "comentario": "Convalidação só sana vícios de competência não exclusiva e de forma não essencial, sem lesão ao interesse público ou prejuízo a terceiros. Desvio de finalidade, motivo falso e objeto ilícito são insanáveis."
         }
       ]
     },
@@ -166,67 +166,67 @@
           "n": 25,
           "texto": "O poder de polícia permite à Administração limitar e condicionar o exercício de direitos e atividades privadas em benefício do interesse público, como ocorre na fiscalização e na interdição de estabelecimento irregular.",
           "resposta": "C",
-          "comentario": "É a definição clássica de poder de polícia administrativa."
+          "comentario": "Poder de polícia é a prerrogativa de limitar e condicionar direitos e atividades privadas em benefício do interesse público, fiscalizando e sancionando. Exemplo típico: interdição de estabelecimento irregular que oferece risco coletivo."
         },
         {
           "n": 26,
           "texto": "O poder disciplinar autoriza a Administração a punir qualquer particular que descumpra norma de ordem pública, ainda que sem vínculo especial com o Estado.",
           "resposta": "E",
-          "comentario": "Poder disciplinar pressupõe vínculo especial (servidor, contratado, aluno de escola pública); perante o público em geral atua o poder de polícia."
+          "comentario": "Poder disciplinar pressupõe vínculo especial com o Estado, como servidor, contratado ou aluno de escola pública. Perante particular sem esse vínculo, por infração a norma geral, atua o poder de polícia administrativa."
         },
         {
           "n": 27,
           "texto": "O poder regulamentar autoriza o chefe do Poder Executivo a criar, por decreto, obrigações novas para os particulares ainda que inexistente lei que as preveja.",
           "resposta": "E",
-          "comentario": "Decreto regulamentar complementa a lei e não inova originariamente; o decreto autônomo do art. 84, VI, da CF tem objeto restrito à organização administrativa e cargos vagos."
+          "comentario": "Decreto regulamentar apenas complementa a lei, sem criar obrigações novas originárias para particulares, em respeito à legalidade. O decreto autônomo do art. 84, VI, da CF tem objeto restrito, não poder normativo geral."
         },
         {
           "n": 28,
           "texto": "No exercício do poder hierárquico, a autoridade superior pode ordenar, coordenar, controlar e corrigir a atuação dos subordinados, bem como delegar e avocar competências nos limites legais.",
           "resposta": "C",
-          "comentario": "São prerrogativas típicas da hierarquia administrativa."
+          "comentario": "Do poder hierárquico decorrem ordenar, coordenar, controlar, corrigir e punir subordinados, além de delegar e avocar competências nos limites legais. Hierarquia existe dentro da mesma pessoa jurídica, não sobre entidade autárquica."
         },
         {
           "n": 29,
           "texto": "A polícia administrativa incide predominantemente sobre atividades e bens, com caráter preventivo ou repressivo, enquanto a polícia judiciária atua na apuração de infrações penais.",
           "resposta": "C",
-          "comentario": "É a distinção entre polícia administrativa e polícia judiciária."
+          "comentario": "Polícia administrativa incide sobre atividades, bens e direitos, com atuação preventiva ou repressiva, como fiscalização sanitária. Polícia judiciária apura infrações penais e auxilia a persecução criminal; trocar os objetos é a pegadinha."
         },
         {
           "n": 30,
           "texto": "Configura abuso de poder tanto o excesso de poder, quando o agente atua fora de sua competência, quanto o desvio de finalidade, quando busca fim diverso do previsto em lei.",
           "resposta": "C",
-          "comentario": "Excesso de poder e desvio de finalidade são as duas modalidades de abuso de poder."
+          "comentario": "Abuso de poder tem duas modalidades: excesso de poder, atuação fora da competência, e desvio de finalidade, busca de fim diverso do previsto em lei. Ambos tornam o ato ilegal e anulável."
         },
         {
           "n": 31,
           "texto": "O poder de polícia é sempre discricionário, não existindo hipótese em que seu exercício seja vinculado.",
           "resposta": "E",
-          "comentario": "Há atos de polícia vinculados, como a licença, que deve ser concedida se preenchidos os requisitos legais."
+          "comentario": "Poder de polícia pode ser vinculado ou discricionário, conforme a lei. A licença é exemplo vinculado: cumpridos os requisitos, deve ser concedida; já autorizações e fiscalizações costumam envolver margem de conveniência."
         },
         {
           "n": 32,
           "texto": "A Administração pode, livremente, delegar a empresa privada comum, sem vínculo com o serviço público, o poder de aplicar sanções de polícia com coerção estatal.",
           "resposta": "E",
-          "comentario": "Atos de coerção e sanção do poder de polícia não são livremente delegáveis a particular comum; a admissão pelo STF é restrita e condicionada, voltada a entidade da indireta prestadora exclusiva de serviço público."
+          "comentario": "Sanção e coerção de polícia são indelegáveis a empresa privada comum sem vínculo com serviço público. O STF admite delegação restrita e condicionada a entidade da indireta prestadora exclusiva, não delegação livre."
         },
         {
           "n": 33,
           "texto": "O poder disciplinar pode alcançar contratado da Administração que descumpra deveres assumidos no contrato, observados o contraditório e a ampla defesa.",
           "resposta": "C",
-          "comentario": "Contratado tem vínculo especial com a Administração, sujeito a sanções contratuais/disciplinares com devido processo."
+          "comentario": "Contratado possui vínculo especial com a Administração e pode sofrer sanções por descumprir deveres contratuais, no exercício do poder disciplinar em sentido amplo. Exigem-se processo, contraditório e ampla defesa antes da punição."
         },
         {
           "n": 34,
           "texto": "O decreto autônomo previsto na Constituição pode dispor sobre organização e funcionamento da administração federal, desde que não implique aumento de despesa nem criação ou extinção de órgãos públicos.",
           "resposta": "C",
-          "comentario": "É a hipótese do art. 84, VI, da CF, que também alcança a extinção de funções ou cargos vagos."
+          "comentario": "É o decreto autônomo do art. 84, VI, da CF: organização e funcionamento da administração federal, sem aumento de despesa nem criação ou extinção de órgãos. Também alcança extinção de funções ou cargos vagos."
         },
         {
           "n": 35,
           "texto": "Pela autotutela, a Administração pode anular, a qualquer tempo e sem limite temporal, ato ilegal de que decorram efeitos favoráveis ao destinatário, ainda que de boa-fé e decorridos mais de cinco anos.",
           "resposta": "E",
-          "comentario": "A Lei nº 9.784/1999, art. 54, prevê decadência de 5 anos para anular atos com efeitos favoráveis, salvo má-fé."
+          "comentario": "Autotutela não é ilimitada no tempo: o art. 54 da Lei nº 9.784/1999 fixa decadência de cinco anos para anular ato com efeitos favoráveis ao destinatário de boa-fé, salvo má-fé comprovada."
         }
       ]
     },
@@ -237,67 +237,67 @@
           "n": 36,
           "texto": "A Lei nº 9.784/1999 estabelece normas básicas do processo administrativo no âmbito da Administração Federal direta e indireta, aplicando-se subsidiariamente aos processos regidos por lei específica.",
           "resposta": "C",
-          "comentario": "Arts. 1º e 69 da Lei nº 9.784/1999."
+          "comentario": "A Lei nº 9.784/1999 traz normas básicas do processo administrativo federal, direto e indireto, conforme seu art. 1º. Pelo art. 69, aplica-se subsidiariamente a processos regidos por lei específica, sem revogá-la."
         },
         {
           "n": 37,
           "texto": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo é de quinze dias, contados da ciência ou da divulgação oficial da decisão.",
           "resposta": "E",
-          "comentario": "O prazo é de 10 dias (art. 59); 30 dias é o prazo, em regra, para decidir o recurso."
+          "comentario": "O prazo geral de recurso administrativo é de dez dias, pelo art. 59 da Lei nº 9.784/1999. Quinze dias é a pegadinha; trinta dias é, em regra, o prazo para decidir o recurso."
         },
         {
           "n": 38,
           "texto": "Concluída a instrução do processo administrativo, a Administração tem até trinta dias para decidir, prorrogáveis por igual período mediante motivação expressa.",
           "resposta": "C",
-          "comentario": "Art. 49 da Lei nº 9.784/1999."
+          "comentario": "Concluída a instrução, a Administração tem até trinta dias para decidir, prorrogáveis por igual período mediante motivação expressa, conforme o art. 49. Não confunda com prazo de recurso, que é de dez dias."
         },
         {
           "n": 39,
           "texto": "O recurso administrativo tem, como regra geral na Lei nº 9.784/1999, efeito suspensivo automático sobre a decisão recorrida.",
           "resposta": "E",
-          "comentario": "A regra é a ausência de efeito suspensivo (art. 61), salvo disposição legal ou atribuição pela autoridade diante de risco de prejuízo de difícil reparação."
+          "comentario": "Recurso administrativo, em regra, não tem efeito suspensivo automático, conforme o art. 61 da Lei nº 9.784/1999. A suspensão depende de lei específica ou de concessão pela autoridade diante de risco relevante."
         },
         {
           "n": 40,
           "texto": "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou da autoridade.",
           "resposta": "C",
-          "comentario": "São as vedações do art. 13 da Lei nº 9.784/1999."
+          "comentario": "O art. 13 veda delegar edição de atos normativos, decisão de recursos administrativos e matérias de competência exclusiva. São limites expressos à delegação; fora deles, delegar é possível com publicação do ato."
         },
         {
           "n": 41,
           "texto": "Os prazos em dias previstos na Lei nº 9.784/1999 contam-se, como regra, apenas em dias úteis, suspendendo-se nos fins de semana e feriados.",
           "resposta": "E",
-          "comentario": "Os prazos em dias são contínuos (art. 66, §2º), salvo disposição específica; o vencimento em dia sem expediente prorroga-se ao dia útil seguinte."
+          "comentario": "Na Lei nº 9.784/1999, prazos em dias são contínuos, inclusive fins de semana e feriados, pelo art. 66, § 2º. Só o vencimento em dia sem expediente prorroga-se ao primeiro dia útil seguinte."
         },
         {
           "n": 42,
           "texto": "Está impedido de atuar no processo administrativo o servidor cujo cônjuge ou parente até o terceiro grau seja interessado na matéria.",
           "resposta": "C",
-          "comentario": "É hipótese de impedimento do art. 18 da Lei nº 9.784/1999."
+          "comentario": "É impedido servidor cujo cônjuge, companheiro ou parente até terceiro grau seja interessado na matéria, conforme o art. 18. Impedimento é objetivo e deve ser comunicado; suspeição envolve motivos subjetivos de parcialidade."
         },
         {
           "n": 43,
           "texto": "A avocação de competência de órgão hierarquicamente inferior pode ser feita em caráter permanente e sem necessidade de justificativa, por decorrer do poder hierárquico.",
           "resposta": "E",
-          "comentario": "Avocação é temporária e exige motivos relevantes devidamente justificados (art. 15)."
+          "comentario": "Avocação é excepcional, temporária e exige motivos relevantes devidamente justificados, conforme o art. 15. Não pode ser permanente nem dispensar justificativa, apesar de decorrer da hierarquia; competência exclusiva também não se avoca."
         },
         {
           "n": 44,
           "texto": "Encerrada a instrução, o interessado tem direito de se manifestar no prazo de até dez dias, salvo outro prazo fixado em lei.",
           "resposta": "C",
-          "comentario": "Art. 44 da Lei nº 9.784/1999."
+          "comentario": "Encerrada a instrução, o interessado pode manifestar-se em até dez dias, salvo outro prazo legal, conforme o art. 44. É garantia de contraditório antes da decisão, não prazo recursal posterior a ela."
         },
         {
           "n": 45,
           "texto": "No julgamento do recurso administrativo, a autoridade pode agravar a situação do recorrente sem prévia cientificação para apresentação de alegações.",
           "resposta": "E",
-          "comentario": "A reformatio in pejus exige prévia cientificação do recorrente para formular alegações (art. 64, parágrafo único)."
+          "comentario": "A autoridade pode agravar a situação do recorrente, mas a reformatio in pejus exige prévia cientificação para alegações, pelo art. 64, parágrafo único. Sem essa oportunidade, a decisão agravante viola o contraditório."
         },
         {
           "n": 46,
           "texto": "A revisão de processo administrativo de que resulte sanção pode ocorrer a qualquer tempo, a pedido ou de ofício, diante de fatos novos, mas não pode agravar a sanção.",
           "resposta": "C",
-          "comentario": "Art. 65 da Lei nº 9.784/1999."
+          "comentario": "A revisão de processo sancionador pode ocorrer a qualquer tempo, de ofício ou a pedido, diante de fatos novos ou circunstâncias relevantes, conforme o art. 65. Regra expressa: nunca agrava a sanção."
         }
       ]
     },
@@ -308,73 +308,73 @@
           "n": 47,
           "texto": "Na Lei nº 8.112/1990, a posse deve ocorrer em até trinta dias da publicação do ato de provimento e o exercício, em até quinze dias contados da posse.",
           "resposta": "C",
-          "comentario": "Arts. 13, §1º, e 15, §1º; sem posse o ato é tornado sem efeito e sem exercício há exoneração."
+          "comentario": "Posse em até trinta dias da publicação do provimento e exercício em até quinze dias da posse, arts. 13, § 1º, e 15, § 1º, da Lei nº 8.112/1990. Trocar os prazos é clássico."
         },
         {
           "n": 48,
           "texto": "O servidor nomeado para cargo efetivo em virtude de concurso público adquire estabilidade após dois anos de efetivo exercício, conforme a Constituição vigente.",
           "resposta": "E",
-          "comentario": "A CF, art. 41, com a EC nº 19/1998, exige 3 anos de efetivo exercício, além de avaliação especial de desempenho."
+          "comentario": "Após a EC nº 19/1998, o art. 41 da CF exige três anos de efetivo exercício para estabilidade de servidor efetivo concursado. Dois anos era a regra anterior; exige-se ainda avaliação especial de desempenho."
         },
         {
           "n": 49,
           "texto": "A remoção de servidor de uma unidade para outra do mesmo quadro não é forma de provimento de cargo público.",
           "resposta": "C",
-          "comentario": "Provimento (art. 8º) compreende nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução; remoção é deslocamento."
+          "comentario": "Remoção é deslocamento do servidor entre unidades do mesmo quadro, sem mudança de cargo, por isso não é provimento. Provimento, art. 8º, inclui nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
         },
         {
           "n": 50,
           "texto": "A multa é uma das penalidades disciplinares autônomas previstas no art. 127 da Lei nº 8.112/1990.",
           "resposta": "E",
-          "comentario": "As penalidades são advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade e destituições; a multa é apenas forma de conversão da suspensão."
+          "comentario": "Multa não é penalidade autônoma do art. 127: as sanções são advertência, suspensão, demissão, cassação e destituições. Multa é apenas conversão facultativa da suspensão, com desconto proporcional da remuneração do servidor."
         },
         {
           "n": 51,
           "texto": "A penalidade de suspensão não pode exceder noventa dias, ressalvada a hipótese de recusa injustificada a inspeção médica, punida com suspensão de até quinze dias.",
           "resposta": "C",
-          "comentario": "Art. 130 da Lei nº 8.112/1990."
+          "comentario": "Suspensão tem teto geral de noventa dias, conforme o art. 130 da Lei nº 8.112/1990. A exceção é recusa injustificada a inspeção médica, punida com suspensão de até quinze dias, cessando com o exame."
         },
         {
           "n": 52,
           "texto": "A exoneração de servidor ocupante de cargo efetivo é penalidade disciplinar aplicável nos casos de falta grave.",
           "resposta": "E",
-          "comentario": "Exoneração não é penalidade; a penalidade expulsória é a demissão."
+          "comentario": "Exoneração não é penalidade disciplinar: é vacância sem caráter punitivo, a pedido ou de ofício nas hipóteses legais. A penalidade expulsória por falta grave é a demissão, após processo administrativo disciplinar."
         },
         {
           "n": 53,
           "texto": "Configura abandono de cargo a ausência intencional do servidor por mais de trinta dias consecutivos, e inassiduidade habitual a falta injustificada por sessenta dias interpolados em período de doze meses.",
           "resposta": "C",
-          "comentario": "Arts. 138 e 139 da Lei nº 8.112/1990, ambos hipóteses de demissão."
+          "comentario": "Abandono de cargo é ausência intencional por mais de trinta dias consecutivos; inassiduidade habitual, sessenta dias interpolados em doze meses, arts. 138 e 139. Ambas são hipóteses de demissão do servidor."
         },
         {
           "n": 54,
           "texto": "A ação disciplinar prescreve em dois anos quanto à penalidade de advertência e em cento e oitenta dias quanto à de suspensão.",
           "resposta": "E",
-          "comentario": "Está invertido: advertência prescreve em 180 dias e suspensão em 2 anos; demissão e equiparadas, em 5 anos (art. 142)."
+          "comentario": "Os prazos estão invertidos: advertência prescreve em cento e oitenta dias e suspensão em dois anos, pelo art. 142. Demissão, cassação e destituição prescrevem em cinco anos; memorize a escala crescente."
         },
         {
           "n": 55,
           "texto": "É permitida a acumulação remunerada de dois cargos de professor, desde que haja compatibilidade de horários e seja respeitado o teto constitucional.",
           "resposta": "C",
-          "comentario": "É uma das exceções do art. 37, XVI, da CF, ao lado de professor com técnico/científico e dois cargos de saúde regulamentados."
+          "comentario": "Dois cargos de professor são exceção expressa do art. 37, XVI, da CF, exigindo compatibilidade de horários e respeito ao teto. Também cabem professor com técnico ou científico e dois cargos de saúde regulamentados."
         },
         {
           "n": 56,
           "texto": "A comissão de processo administrativo disciplinar pode ser composta por servidores temporários, desde que tenham conhecimento da matéria apurada.",
           "resposta": "E",
-          "comentario": "A comissão é composta por três servidores estáveis (art. 149)."
+          "comentario": "Comissão de processo administrativo disciplinar é composta por três servidores estáveis, conforme o art. 149 da Lei nº 8.112/1990. Servidor temporário não pode integrá-la, ainda que conheça tecnicamente a matéria apurada."
         },
         {
           "n": 57,
           "texto": "Da sindicância pode resultar arquivamento, aplicação de advertência ou suspensão de até trinta dias, ou instauração de processo administrativo disciplinar.",
           "resposta": "C",
-          "comentario": "Art. 145 da Lei nº 8.112/1990; sindicância tem prazo de até 30 dias, prorrogável por igual período."
+          "comentario": "Da sindicância pode resultar arquivamento, advertência, suspensão de até trinta dias ou instauração de PAD, conforme o art. 145. Seu prazo é de até trinta dias, prorrogável por igual período uma vez."
         },
         {
           "n": 58,
           "texto": "Qualquer absolvição do servidor na esfera penal afasta automaticamente sua responsabilidade administrativa pelos mesmos fatos.",
           "resposta": "E",
-          "comentario": "As instâncias são independentes; só afasta a responsabilidade administrativa a absolvição penal que negue a existência do fato ou a autoria (art. 126)."
+          "comentario": "Instâncias penal e administrativa são independentes, como regra. Só a absolvição penal que negue existência do fato ou autoria afasta a responsabilidade administrativa, pelo art. 126; insuficiência de provas não afasta automaticamente."
         }
       ]
     },
@@ -385,79 +385,79 @@
           "n": 59,
           "texto": "São modalidades de licitação na Lei nº 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo, vedadas a criação de outras e a combinação entre elas.",
           "resposta": "C",
-          "comentario": "Art. 28 da Lei nº 14.133/2021."
+          "comentario": "As modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo, rol do art. 28 da Lei nº 14.133/2021. É vedado criar outras modalidades ou combiná-las; convite e tomada de preços desapareceram."
         },
         {
           "n": 60,
           "texto": "O convite e a tomada de preços permanecem como modalidades utilizáveis para contratações de menor valor na Lei nº 14.133/2021.",
           "resposta": "E",
-          "comentario": "Convite e tomada de preços foram extintos pela Lei nº 14.133/2021."
+          "comentario": "Convite e tomada de preços foram extintos pela Lei nº 14.133/2021, que revogou o regime anterior. Para menor valor, usam-se dispensa, pregão ou concorrência conforme o objeto; não ressuscite modalidades da Lei nº 8.666/1993."
         },
         {
           "n": 61,
           "texto": "O pregão é obrigatório para aquisição de bens e serviços comuns e é julgado pelo critério de menor preço ou de maior desconto.",
           "resposta": "C",
-          "comentario": "Definição do art. 6º, XLI, da Lei nº 14.133/2021."
+          "comentario": "Pregão é obrigatório para bens e serviços comuns, padronizáveis por especificações usuais de mercado, art. 6º, XLI. Julga-se por menor preço ou maior desconto; técnica e preço não é critério do pregão."
         },
         {
           "n": 62,
           "texto": "É cabível pregão para contratação de serviço técnico especializado de natureza predominantemente intelectual e para obra especial de engenharia.",
           "resposta": "E",
-          "comentario": "O pregão é vedado nessas hipóteses; destina-se a bens e serviços comuns."
+          "comentario": "Pregão é vedado para serviço técnico especializado predominantemente intelectual e obra especial de engenharia, justamente por não serem comuns. Nessas hipóteses cabem concorrência ou diálogo competitivo, conforme complexidade e critério de julgamento."
         },
         {
           "n": 63,
           "texto": "O leilão destina-se à alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos, pelo critério do maior lance, sem fase de habilitação.",
           "resposta": "C",
-          "comentario": "Arts. 6º, XL, e 31 da Lei nº 14.133/2021."
+          "comentario": "Leilão aliena bens imóveis ou móveis inservíveis ou legalmente apreendidos, pelo maior lance, conforme arts. 6º, XL, e 31. Não há fase de habilitação; a pegadinha é importar exigência de outras modalidades."
         },
         {
           "n": 64,
           "texto": "Na Lei nº 14.133/2021, as hipóteses de dispensa de licitação são meramente exemplificativas, enquanto as de inexigibilidade formam rol taxativo.",
           "resposta": "E",
-          "comentario": "É o inverso: dispensa tem rol taxativo (art. 75); inexigibilidade decorre da inviabilidade de competição, com rol exemplificativo (art. 74)."
+          "comentario": "Está invertido: dispensa tem hipóteses taxativas no art. 75; inexigibilidade decorre da inviabilidade de competição, com rol exemplificativo no art. 74. Se competição é inviável, não se força enquadramento em dispensa."
         },
         {
           "n": 65,
           "texto": "É inexigível a licitação para contratação de serviço técnico especializado de natureza predominantemente intelectual com profissional de notória especialização, vedada essa hipótese para serviços de publicidade e divulgação.",
           "resposta": "C",
-          "comentario": "Art. 74, III, da Lei nº 14.133/2021."
+          "comentario": "É inexigível serviço técnico especializado predominantemente intelectual com profissional de notória especialização, art. 74, III. A própria lei veda usar essa hipótese para publicidade e divulgação, que exige licitação própria adequada."
         },
         {
           "n": 66,
           "texto": "Na Lei nº 14.133/2021, a fase de habilitação precede sempre a de julgamento, examinando-se os documentos de todos os licitantes antes das propostas.",
           "resposta": "E",
-          "comentario": "A regra é julgamento antes da habilitação, examinada, em regra, apenas quanto ao melhor classificado (art. 17)."
+          "comentario": "Na Lei nº 14.133/2021, a regra inverteu: julgamento das propostas antes da habilitação, examinada em regra só do melhor classificado, art. 17. Habilitar todos antes era a lógica antiga da Lei nº 8.666/1993."
         },
         {
           "n": 67,
           "texto": "O prazo mínimo entre a divulgação do edital e a apresentação de propostas para aquisição de bens pelo critério de menor preço é de oito dias úteis.",
           "resposta": "C",
-          "comentario": "Art. 55, I, a, da Lei nº 14.133/2021."
+          "comentario": "Para aquisição de bens por menor preço ou maior desconto, o prazo mínimo é de oito dias úteis entre divulgação do edital e propostas, art. 55, I, a. Prazos variam por objeto e critério."
         },
         {
           "n": 68,
           "texto": "A impugnação ao edital e o pedido de esclarecimento devem ser apresentados até cinco dias úteis antes da data de abertura do certame.",
           "resposta": "E",
-          "comentario": "O prazo é de até 3 dias úteis antes da abertura (art. 164)."
+          "comentario": "Impugnação ao edital e pedido de esclarecimento devem ser apresentados até três dias úteis antes da abertura, pelo art. 164. Cinco dias úteis era prazo associado ao regime anterior; a banca atualiza o número."
         },
         {
           "n": 69,
           "texto": "O diálogo competitivo é indicado para contratações complexas em que a Administração não consegue definir previamente, com precisão suficiente, a solução técnica adequada.",
           "resposta": "C",
-          "comentario": "Art. 32 da Lei nº 14.133/2021, com fase de diálogo seguida de propostas."
+          "comentario": "Diálogo competitivo serve a contratações complexas em que a Administração não define previamente, com precisão suficiente, a solução técnica, art. 32. Há fase de diálogo com licitantes e depois apresentação de propostas finais."
         },
         {
           "n": 70,
           "texto": "O concurso, como modalidade de licitação, destina-se à escolha de trabalho técnico, científico ou artístico, julgada pelo critério do maior lance.",
           "resposta": "E",
-          "comentario": "O critério do concurso é melhor técnica ou conteúdo artístico, com prêmio ou remuneração; maior lance é critério do leilão."
+          "comentario": "Concurso escolhe trabalho técnico, científico ou artístico por melhor técnica ou conteúdo artístico, mediante prêmio ou remuneração. Maior lance é critério do leilão; a pegadinha troca o critério entre modalidades especiais."
         },
         {
           "n": 71,
           "texto": "O prazo para interposição de recurso contra o julgamento das propostas, na Lei nº 14.133/2021, é de três dias úteis contados da intimação ou da lavratura da ata.",
           "resposta": "C",
-          "comentario": "Art. 165 da Lei nº 14.133/2021."
+          "comentario": "Recurso contra julgamento das propostas tem prazo de três dias úteis da intimação ou lavratura da ata, art. 165 da Lei nº 14.133/2021. Não confunda com dez dias do recurso administrativo geral."
         }
       ]
     },
@@ -468,67 +468,67 @@
           "n": 72,
           "texto": "Constituem prerrogativas da Administração nos contratos administrativos, entre outras, a modificação e a rescisão unilaterais, a fiscalização da execução e a aplicação de sanções ao contratado.",
           "resposta": "C",
-          "comentario": "São as cláusulas exorbitantes do art. 104 da Lei nº 14.133/2021."
+          "comentario": "São cláusulas exorbitantes do art. 104: modificação e extinção unilaterais, fiscalização, aplicação de sanções e ocupação provisória em hipóteses legais. Decorrem da supremacia do interesse público, mas exigem devido processo quando restritivas."
         },
         {
           "n": 73,
           "texto": "A Administração pode alterar unilateralmente o contrato administrativo em qualquer extensão quantitativa, desde que apresente justificativa de interesse público.",
           "resposta": "E",
-          "comentario": "Acréscimos e supressões unilaterais limitam-se, em regra, a 25% do valor inicial atualizado; em reforma, acréscimo até 50%."
+          "comentario": "Alteração unilateral quantitativa tem limite: em regra vinte e cinco por cento do valor inicial atualizado. Em reforma de edifício ou equipamento, acréscimo pode chegar a cinquenta por cento; justificativa não elimina teto."
         },
         {
           "n": 74,
           "texto": "Nos contratos de obras, serviços e compras, o contratado é obrigado a aceitar acréscimos ou supressões de até vinte e cinco por cento do valor inicial atualizado do contrato.",
           "resposta": "C",
-          "comentario": "Art. 125 da Lei nº 14.133/2021."
+          "comentario": "O contratado deve aceitar acréscimos ou supressões de até vinte e cinco por cento do valor inicial atualizado, art. 125. Acima disso, alteração exige acordo; supressões consensuais podem superar o limite legal."
         },
         {
           "n": 75,
           "texto": "Os contratos de serviços e fornecimentos contínuos podem ser celebrados, desde o início e sem prorrogação, com prazo de dez anos.",
           "resposta": "E",
-          "comentario": "O prazo inicial é de até 5 anos, prorrogável até 10 anos com justificativa e preço vantajoso (arts. 106 e 107)."
+          "comentario": "Serviços e fornecimentos contínuos começam com prazo de até cinco anos, prorrogável até dez, arts. 106 e 107. Exigem justificativa, vantagem de preço e previsão orçamentária; dez anos diretos é a pegadinha."
         },
         {
           "n": 76,
           "texto": "Fatos imprevisíveis que onerem excessivamente a execução contratual, como fato do príncipe e caso fortuito, podem ensejar o restabelecimento do equilíbrio econômico-financeiro do contrato.",
           "resposta": "C",
-          "comentario": "Álea extraordinária gera direito ao reequilíbrio; álea ordinária é risco do contratado."
+          "comentario": "Fato do príncipe, caso fortuito e força maior integram a álea extraordinária e podem gerar reequilíbrio econômico-financeiro. Já risco ordinário e previsível da atividade é suportado pelo contratado, sem recomposição automática."
         },
         {
           "n": 77,
           "texto": "A garantia exigida nos contratos administrativos pode alcançar, como regra geral, até vinte por cento do valor inicial do contrato.",
           "resposta": "E",
-          "comentario": "A regra é até 5%, podendo chegar a 10% quando a complexidade e os riscos justificarem (art. 98)."
+          "comentario": "Garantia contratual é, em regra, de até cinco por cento do valor inicial, podendo chegar a dez por cento nas hipóteses legais de maior complexidade e risco, art. 98. Vinte por cento extrapola o teto."
         },
         {
           "n": 78,
           "texto": "A rescisão unilateral do contrato pela Administração dispensa processo administrativo e contraditório, por decorrer de prerrogativa exorbitante.",
           "resposta": "E",
-          "comentario": "A extinção unilateral exige processo administrativo com contraditório e ampla defesa (art. 137)."
+          "comentario": "Extinção unilateral é prerrogativa exorbitante, mas exige processo administrativo com contraditório e ampla defesa, art. 137. Prerrogativa não significa dispensa de devido processo, motivação e apuração dos fatos que fundamentam a rescisão."
         },
         {
           "n": 79,
           "texto": "A declaração de inidoneidade para licitar ou contratar produz efeitos apenas no âmbito do ente federativo que aplicou a sanção.",
           "resposta": "E",
-          "comentario": "A inidoneidade abrange todos os entes federativos; o impedimento é que se limita ao ente que aplicou."
+          "comentario": "Declaração de inidoneidade impede licitar e contratar com todos os entes federativos, por sua gravidade. Quem se limita ao ente que aplicou a sanção é o impedimento; a banca inverte os alcances."
         },
         {
           "n": 80,
           "texto": "O impedimento de licitar e contratar tem prazo máximo de três anos, e a declaração de inidoneidade, prazo mínimo de três e máximo de seis anos.",
           "resposta": "C",
-          "comentario": "Arts. 156, III e IV, da Lei nº 14.133/2021."
+          "comentario": "Impedimento de licitar e contratar dura no máximo três anos; inidoneidade, de três a seis anos, art. 156, III e IV. A escala acompanha a gravidade: inidoneidade é a sanção mais severa."
         },
         {
           "n": 81,
           "texto": "É livre a subcontratação total do objeto do contrato administrativo, independentemente de previsão no edital ou de autorização da Administração.",
           "resposta": "E",
-          "comentario": "Admite-se subcontratação parcial, nos limites admitidos pela Administração e previstos no edital/contrato; a total descaracteriza o intuito personae."
+          "comentario": "Subcontratação só é admitida parcialmente, nos limites previstos no edital e no contrato e autorizados pela Administração. Subcontratação total descaracteriza o intuito personae da contratação e equivale a ceder o objeto licitado."
         },
         {
           "n": 82,
           "texto": "A divulgação do contrato administrativo no Portal Nacional de Contratações Públicas é condição indispensável para sua eficácia.",
           "resposta": "C",
-          "comentario": "Art. 94 da Lei nº 14.133/2021."
+          "comentario": "Divulgação do contrato no Portal Nacional de Contratações Públicas é condição indispensável de eficácia, art. 94 da Lei nº 14.133/2021. Sem PNCP, o contrato não produz efeitos, ainda que assinado pelas partes."
         }
       ]
     },
@@ -539,55 +539,55 @@
           "n": 83,
           "texto": "O controle interno é exercido pela própria Administração sobre seus atos e agentes, enquanto o controle externo é realizado por órgãos estranhos à estrutura controlada, como o Poder Legislativo com auxílio do Tribunal de Contas.",
           "resposta": "C",
-          "comentario": "Distinção básica entre controle interno e externo."
+          "comentario": "Controle interno é exercido pela própria Administração sobre atos e agentes; controle externo, por órgãos estranhos à estrutura controlada. Exemplo central: Legislativo auxiliado pelo Tribunal de Contas, além do controle judicial."
         },
         {
           "n": 84,
           "texto": "O Tribunal de Contas da União integra o Poder Judiciário e julga as contas do Presidente da República.",
           "resposta": "E",
-          "comentario": "O TCU é órgão de controle externo, não integra o Judiciário, e apenas emite parecer prévio sobre as contas do Presidente, julgadas pelo Congresso Nacional."
+          "comentario": "TCU não integra o Poder Judiciário: é órgão de controle externo que auxilia o Congresso Nacional. Sobre contas do Presidente, emite parecer prévio; quem julga é o Congresso, art. 49, IX, da CF."
         },
         {
           "n": 85,
           "texto": "Cabe ao Tribunal de Contas julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos.",
           "resposta": "C",
-          "comentario": "Art. 71, II, da CF."
+          "comentario": "Cabe ao Tribunal de Contas julgar contas de administradores e responsáveis por dinheiros, bens e valores públicos, art. 71, II, da CF. Não confunda com contas do Presidente, apenas apreciadas mediante parecer prévio."
         },
         {
           "n": 86,
           "texto": "No controle judicial do ato administrativo discricionário, o juiz pode revogar o ato por considerá-lo inconveniente, substituindo o juízo de mérito da Administração.",
           "resposta": "E",
-          "comentario": "O Judiciário controla a legalidade/juridicidade; revogação por conveniência é privativa da Administração."
+          "comentario": "Judiciário controla legalidade e juridicidade do ato discricionário, inclusive motivos e finalidade, mas não revoga por inconveniência. Revogação por mérito é privativa da Administração; juiz não substitui administrador dentro da margem legal."
         },
         {
           "n": 87,
           "texto": "Em regra, o administrado não precisa esgotar a via administrativa para provocar o controle judicial de ato que lesione ou ameace seu direito.",
           "resposta": "C",
-          "comentario": "Vige a jurisdição una e a inafastabilidade do controle judicial (art. 5º, XXXV, CF), com exceções constitucionais pontuais."
+          "comentario": "Vige jurisdição una e inafastabilidade do controle judicial, art. 5º, XXXV, da CF: não é preciso esgotar via administrativa. Exceções pontuais, como justiça desportiva e habeas data, são constitucionais e específicas."
         },
         {
           "n": 88,
           "texto": "Após a Lei nº 14.230/2021, a improbidade administrativa pode ser configurada por conduta culposa do agente, especialmente no dano ao erário.",
           "resposta": "E",
-          "comentario": "A improbidade exige dolo; a modalidade culposa foi afastada pela Lei nº 14.230/2021."
+          "comentario": "Após a Lei nº 14.230/2021, improbidade exige dolo específico; a modalidade culposa, inclusive no dano ao erário, foi afastada. Erro grosseiro ou culpa grave, sem dolo, não configuram improbidade administrativa atual."
         },
         {
           "n": 89,
           "texto": "A ação de improbidade administrativa prescreve em oito anos contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
           "resposta": "C",
-          "comentario": "Art. 23 da Lei nº 8.429/1992, com a redação da Lei nº 14.230/2021."
+          "comentario": "A ação de improbidade prescreve em oito anos da ocorrência do fato ou, em infração permanente, da cessação da permanência, art. 23 da Lei nº 8.429/1992. É prazo único após a reforma de 2021."
         },
         {
           "n": 90,
           "texto": "O Congresso Nacional não pode sustar atos normativos do Poder Executivo, ainda que exorbitem do poder regulamentar, por se tratar de matéria privativa do Executivo.",
           "resposta": "E",
-          "comentario": "O art. 49, V, da CF atribui ao Congresso sustar atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites da delegação legislativa."
+          "comentario": "O Congresso pode sustar atos normativos do Executivo que exorbitem poder regulamentar ou limites de delegação legislativa, art. 49, V, da CF. É controle político expresso, não invasão de competência privativa presidencial."
         },
         {
           "n": 91,
           "texto": "As decisões do Tribunal de Contas de que resulte imputação de débito ou multa têm eficácia de título executivo.",
           "resposta": "C",
-          "comentario": "Art. 71, §3º, da CF."
+          "comentario": "Decisão do Tribunal de Contas que imputa débito ou multa tem eficácia de título executivo, art. 71, § 3º, da CF. Permite execução direta do valor, sem novo processo de conhecimento sobre o débito."
         }
       ]
     },
@@ -598,57 +598,959 @@
           "n": 92,
           "texto": "A responsabilidade civil das pessoas jurídicas de direito público pelos danos que seus agentes, nessa qualidade, causarem a terceiros é, em regra, objetiva, fundada na teoria do risco administrativo.",
           "resposta": "C",
-          "comentario": "CF, art. 37, §6º; basta conduta, dano e nexo causal."
+          "comentario": "Responsabilidade do Estado é objetiva, pela teoria do risco administrativo, art. 37, § 6º, da CF. Bastam conduta do agente nessa qualidade, dano e nexo causal; não se exige prova de culpa estatal."
         },
         {
           "n": 93,
           "texto": "Para ser indenizada pelo Estado, a vítima deve comprovar dolo ou culpa do agente público causador do dano.",
           "resposta": "E",
-          "comentario": "Dolo ou culpa só são exigidos na ação de regresso contra o agente; perante a vítima a responsabilidade é objetiva."
+          "comentario": "Perante a vítima, não se comprova dolo ou culpa do agente, porque a responsabilidade estatal é objetiva. Dolo ou culpa só importam depois, na ação de regresso do Estado contra o agente causador."
         },
         {
           "n": 94,
           "texto": "A culpa exclusiva da vítima, o caso fortuito e o fato exclusivo de terceiro podem excluir a responsabilidade civil do Estado, por romperem o nexo causal.",
           "resposta": "C",
-          "comentario": "São excludentes admitidas na teoria do risco administrativo; culpa concorrente apenas reduz a indenização."
+          "comentario": "Culpa exclusiva da vítima, caso fortuito e fato exclusivo de terceiro rompem o nexo causal e excluem a responsabilidade. Se houver culpa concorrente da vítima, não exclui: apenas reduz proporcionalmente a indenização."
         },
         {
           "n": 95,
           "texto": "O ordenamento brasileiro adotou, como regra geral, a teoria do risco integral, que não admite qualquer excludente de responsabilidade estatal.",
           "resposta": "E",
-          "comentario": "A regra é o risco administrativo, que admite excludentes; risco integral é exceção em hipóteses específicas."
+          "comentario": "A regra brasileira é risco administrativo, que admite excludentes por rompimento do nexo causal. Risco integral, sem excludentes, é exceção em hipóteses específicas, como dano nuclear e certas atividades legalmente previstas."
         },
         {
           "n": 96,
           "texto": "Assegura-se ao Estado o direito de regresso contra o agente responsável pelo dano, nos casos de dolo ou culpa.",
           "resposta": "C",
-          "comentario": "Parte final do art. 37, §6º, da CF."
+          "comentario": "O art. 37, § 6º, da CF assegura regresso contra o agente responsável quando houver dolo ou culpa. Perante o terceiro a responsabilidade é objetiva; subjetiva é apenas a relação interna de regresso."
         },
         {
           "n": 97,
           "texto": "A pessoa jurídica de direito privado prestadora de serviço público responde objetivamente apenas perante os usuários do serviço, e subjetivamente perante terceiros não usuários.",
           "resposta": "E",
-          "comentario": "Segundo o STF, a responsabilidade objetiva da prestadora alcança também terceiros não usuários."
+          "comentario": "Prestadora privada de serviço público responde objetivamente também perante terceiros não usuários, conforme entendimento do STF. Limitar a objetividade aos usuários é a pegadinha; basta dano causado na prestação do serviço público."
         },
         {
           "n": 98,
           "texto": "Na omissão estatal genérica, a doutrina e a jurisprudência predominantes exigem a demonstração de culpa do serviço, como seu não funcionamento, mau funcionamento ou funcionamento tardio.",
           "resposta": "C",
-          "comentario": "É a culpa do serviço (faute du service); omissões específicas, com dever especial de garantia, aproximam-se da responsabilidade objetiva."
+          "comentario": "Na omissão genérica, exige-se culpa do serviço: não funcionou, funcionou mal ou tardiamente, a faute du service. Em omissão específica, com dever especial de garantia, a responsabilidade aproxima-se da objetiva."
         },
         {
           "n": 99,
           "texto": "Empresa estatal exploradora de atividade econômica, sem prestação de serviço público, responde objetivamente por todos os danos causados a terceiros, nos termos do art. 37, §6º, da Constituição.",
           "resposta": "E",
-          "comentario": "O §6º alcança pessoas de direito público e privadas prestadoras de serviços públicos; estatal exploradora de atividade econômica responde, em regra, pelo regime privado, subjetivamente."
+          "comentario": "O art. 37, § 6º, alcança pessoas públicas e privadas prestadoras de serviço público. Estatal exploradora de atividade econômica, sem serviço público, responde em regra pelo regime privado, de forma subjetiva."
         },
         {
           "n": 100,
           "texto": "O Estado deve indenizar o condenado por erro judiciário, bem como aquele que ficar preso além do tempo fixado na sentença.",
           "resposta": "C",
-          "comentario": "Art. 5º, LXXV, da CF."
+          "comentario": "O Estado indeniza condenado por erro judiciário e quem ficar preso além do tempo fixado na sentença, art. 5º, LXXV, da CF. É hipótese expressa de responsabilidade estatal por ato jurisdicional danoso."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Cap. 1 — Conceito e fontes",
+      "tipo": "certo_errado",
+      "texto": "O direito administrativo é ramo do direito público que disciplina a organização e o funcionamento da Administração Pública, a atuação de seus agentes e a gestão de bens e interesses públicos, não estando reunido em um código único.",
+      "resposta": "C",
+      "comentario": "Conceito clássico: ramo do direito público, sem codificação única; suas normas estão na CF e em leis esparsas (8.112, 9.784, 8.429, 12.527 etc.).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Cap. 1 — Estado e governo",
+      "tipo": "certo_errado",
+      "texto": "Considere que, após eleições, um novo grupo político assuma a chefia do Poder Executivo federal, com mudança completa de ministros e de programa de governo. Nessa situação, houve a extinção do Estado brasileiro e a criação de um novo Estado.",
+      "resposta": "E",
+      "comentario": "Pegadinha Estado × governo: governo é elemento/órgão de direção política, transitório; sua troca não extingue o Estado (povo, território e soberania permanecem).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Cap. 1 — Administração Pública: sentidos",
+      "tipo": "certo_errado",
+      "texto": "Em sentido subjetivo, formal ou orgânico, Administração Pública designa a própria atividade administrativa exercida pelo Estado; em sentido objetivo, material ou funcional, designa o conjunto de órgãos, entidades e agentes que exercem essa atividade.",
+      "resposta": "E",
+      "comentario": "Troca de conceitos: subjetivo/formal/orgânico = quem exerce (órgãos, entidades, agentes); objetivo/material/funcional = o que se exerce (a atividade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Cap. 1 — Função administrativa",
+      "tipo": "certo_errado",
+      "texto": "Embora a função administrativa seja típica do Poder Executivo, ela também é exercida, atipicamente, pelos Poderes Legislativo e Judiciário, como ocorre na gestão de seus servidores e na realização de licitações para suas próprias necessidades.",
+      "resposta": "C",
+      "comentario": "Separação de poderes com funções típicas e atípicas: Legislativo e Judiciário administram sua estrutura interna, submetendo-se ao regime jurídico-administrativo nesses atos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Cap. 1 — Regime jurídico-administrativo",
+      "tipo": "certo_errado",
+      "texto": "O regime jurídico-administrativo caracteriza-se pela coexistência de prerrogativas conferidas à Administração, fundadas na supremacia do interesse público, e de sujeições e limites impostos a ela, decorrentes, entre outros, da indisponibilidade do interesse público.",
+      "resposta": "C",
+      "comentario": "É o binômio prerrogativas × sujeições: a Administração tem poderes especiais, mas só pode agir nos limites da lei e da finalidade pública.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Cap. 1 — Fontes",
+      "tipo": "certo_errado",
+      "texto": "A doutrina e os costumes contra legem são fontes primárias do direito administrativo e, por isso, vinculam a Administração da mesma forma que a lei, podendo afastar a aplicação de norma legal expressa.",
+      "resposta": "E",
+      "comentario": "A lei (e a CF) é a fonte primária; doutrina, jurisprudência e costumes são fontes secundárias/indiretas. Costume contra legem não afasta lei expressa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Cap. 2 — Princípios expressos",
+      "tipo": "certo_errado",
+      "texto": "Legalidade, impessoalidade, moralidade, publicidade e eficiência são princípios expressos da Administração Pública previstos no caput do art. 37 da Constituição Federal.",
+      "resposta": "C",
+      "comentario": "O famoso LIMPE do art. 37, caput, da CF. Eficiência foi incluída pela EC 19/1998.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Cap. 2 — Legalidade",
+      "tipo": "certo_errado",
+      "texto": "No âmbito administrativo, o princípio da legalidade autoriza o agente público a praticar qualquer ato que não seja expressamente proibido por lei, à semelhança do que ocorre com o particular, protegido pelo art. 5º, II, da Constituição Federal.",
+      "resposta": "E",
+      "comentario": "Inversão clássica: o particular pode fazer tudo o que a lei não proíbe; a Administração só pode fazer o que a lei autoriza ou determina.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Cap. 2 — Eficiência",
+      "tipo": "certo_errado",
+      "texto": "O princípio da eficiência, por visar à obtenção de resultados, autoriza a Administração a afastar exigências legais formais sempre que elas retardem a entrega de um serviço público considerado urgente pelo gestor.",
+      "resposta": "E",
+      "comentario": "Eficiência não derroga a legalidade. Resultado a qualquer custo, sem base legal, viola o regime jurídico-administrativo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Cap. 2 — Impessoalidade",
+      "tipo": "certo_errado",
+      "texto": "A vedação de que a publicidade de atos, programas, obras e serviços públicos contenha nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades decorre do princípio da impessoalidade, previsto no art. 37, § 1º, da Constituição Federal.",
+      "resposta": "C",
+      "comentario": "Art. 37, § 1º, CF: publicidade oficial deve ter caráter educativo, informativo ou de orientação social, sem promoção pessoal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Cap. 2 — Moralidade",
+      "tipo": "certo_errado",
+      "texto": "Um ato administrativo formalmente conforme à lei pode, ainda assim, violar o princípio da moralidade administrativa se for praticado com desonestidade, má-fé ou desvio de finalidade.",
+      "resposta": "C",
+      "comentario": "Moralidade não se confunde com mera legalidade formal: exige probidade, boa-fé e lealdade. Ato 'legal na forma' pode ser imoral e inválido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Cap. 2 — Publicidade",
+      "tipo": "certo_errado",
+      "texto": "Pelo princípio da publicidade, todo ato administrativo, inclusive aquele cujo sigilo seja imprescindível à segurança da sociedade e do Estado, deve ser divulgado integralmente, sem qualquer exceção.",
+      "resposta": "E",
+      "comentario": "Publicidade é a regra, mas há exceções constitucionais: sigilo imprescindível à segurança (art. 5º, XXXIII) e intimidade/vida privada (art. 5º, X).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Cap. 2 — Supremacia do interesse público",
+      "tipo": "certo_errado",
+      "texto": "A supremacia do interesse público sobre o privado fundamenta prerrogativas como a desapropriação e a autoexecutoriedade de certos atos, mas não é um poder ilimitado, devendo ser exercida com respeito aos direitos fundamentais e à proporcionalidade.",
+      "resposta": "C",
+      "comentario": "Prerrogativa não é arbítrio: supremacia convive com direitos fundamentais, legalidade e proporcionalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Cap. 2 — Autotutela",
+      "tipo": "certo_errado",
+      "texto": "No exercício da autotutela, a Administração deve revogar os atos ilegais que praticou e anular os atos válidos que se tornaram inconvenientes ou inoportunos, sem necessidade de recorrer ao Poder Judiciário.",
+      "resposta": "E",
+      "comentario": "Troca anulação × revogação (Súmula 473 do STF): anula-se ato ilegal; revoga-se ato válido, mas inconveniente/inoportuno, respeitados os direitos adquiridos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Cap. 2 — Razoabilidade e proporcionalidade",
+      "tipo": "certo_errado",
+      "texto": "Os princípios implícitos da razoabilidade e da proporcionalidade vedam restrições e sanções administrativas excessivas em relação ao fim perseguido, exigindo adequação, necessidade e proporcionalidade em sentido estrito.",
+      "resposta": "C",
+      "comentario": "Princípios implícitos, expressos também no art. 2º da Lei 9.784/1999; funcionam como controle do excesso e do arbítrio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Cap. 2 — Segurança jurídica",
+      "tipo": "certo_errado",
+      "texto": "Em nome da legalidade estrita, a Administração pode anular, a qualquer tempo e sem limite temporal, ato administrativo favorável ao administrado que tenha sido praticado de boa-fé pelo beneficiário.",
+      "resposta": "E",
+      "comentario": "Segurança jurídica e proteção da confiança: o direito de anular ato favorável decai em 5 anos, salvo má-fé (art. 54 da Lei 9.784/1999).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Cap. 3 — Desconcentração",
+      "tipo": "certo_errado",
+      "texto": "A criação, dentro de um mesmo ministério, de secretarias e departamentos com competências próprias, sem a criação de nova pessoa jurídica, caracteriza desconcentração administrativa.",
+      "resposta": "C",
+      "comentario": "Desconcentração = distribuição interna de competências entre órgãos da mesma pessoa jurídica, com hierarquia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Cap. 3 — Descentralização",
+      "tipo": "certo_errado",
+      "texto": "Na descentralização por colaboração, também chamada de delegação, transfere-se por lei a titularidade do serviço público a entidade da administração indireta; já na descentralização por serviços, ou outorga, transfere-se apenas a execução a particular, mediante contrato.",
+      "resposta": "E",
+      "comentario": "Troca outorga × delegação: outorga (por serviços) transfere titularidade e execução, por lei, à indireta; delegação (por colaboração) transfere só a execução, por contrato/ato, ao particular.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Cap. 3 — Órgãos públicos",
+      "tipo": "certo_errado",
+      "texto": "Órgãos públicos não possuem personalidade jurídica própria, de modo que sua atuação é imputada à pessoa jurídica a que pertencem, embora, excepcionalmente, alguns órgãos possam defender judicialmente suas prerrogativas institucionais.",
+      "resposta": "C",
+      "comentario": "Teoria da imputação: órgão é centro de competência, sem personalidade; a exceção é a capacidade processual para defender prerrogativas próprias.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Cap. 3 — Classificação dos órgãos",
+      "tipo": "certo_errado",
+      "texto": "Quanto à posição estatal, os órgãos classificam-se em simples e compostos; quanto à estrutura, classificam-se em independentes, autônomos, superiores e subalternos.",
+      "resposta": "E",
+      "comentario": "Troca de critérios: simples/compostos = estrutura; independentes/autônomos/superiores/subalternos = posição estatal; singulares/colegiados = atuação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Cap. 3 — Administração direta e indireta",
+      "tipo": "certo_errado",
+      "texto": "A administração indireta federal é composta por autarquias, fundações públicas, empresas públicas e sociedades de economia mista, cuja criação ou autorização de criação depende de lei específica, nos termos do art. 37, XIX, da Constituição Federal.",
+      "resposta": "C",
+      "comentario": "Art. 37, XIX, CF, e Decreto-Lei 200/1967: autarquia/fundação de direito público criadas por lei; as demais, autorizadas por lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Cap. 3 — Autarquias",
+      "tipo": "certo_errado",
+      "texto": "As autarquias são pessoas jurídicas de direito privado criadas mediante autorização legislativa e posterior registro de seus atos constitutivos, destinadas à exploração de atividade econômica pelo Estado.",
+      "resposta": "E",
+      "comentario": "Autarquia é pessoa jurídica de direito público, criada diretamente por lei, para atividades típicas do Estado. Autorização + registro é o modelo das entidades de direito privado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Cap. 3 — Agências reguladoras",
+      "tipo": "certo_errado",
+      "texto": "As agências reguladoras são autarquias em regime especial, dotadas de autonomia reforçada e de dirigentes com mandato fixo, características destinadas a reduzir a interferência política conjuntural na regulação.",
+      "resposta": "C",
+      "comentario": "Regime especial (Lei 13.848/2019): autonomia decisória, mandato fixo dos dirigentes e estabilidade reforçada. É o modelo da ANPD e das demais agências.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Cap. 3 — Fundações públicas",
+      "tipo": "certo_errado",
+      "texto": "Toda fundação pública é pessoa jurídica de direito privado, ainda que instituída para desempenhar atividade típica de Estado e mantida integralmente com recursos públicos.",
+      "resposta": "E",
+      "comentario": "Há fundações públicas de direito público (autarquias fundacionais, criadas por lei) e de direito privado (autorizadas por lei, com registro).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Cap. 3 — Empresas públicas e SEM",
+      "tipo": "certo_errado",
+      "texto": "A empresa pública possui capital exclusivamente público e pode revestir qualquer forma jurídica admitida em direito, ao passo que a sociedade de economia mista possui capital público e privado, com controle acionário estatal, e deve adotar a forma de sociedade anônima.",
+      "resposta": "C",
+      "comentario": "Diferença clássica do Decreto-Lei 200/1967: EP = capital 100% público, forma livre; SEM = capital misto, controle estatal, forma obrigatória de S.A.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Cap. 3 — Empresas estatais",
+      "tipo": "certo_errado",
+      "texto": "Por serem pessoas jurídicas de direito privado, as empresas públicas e as sociedades de economia mista estão integralmente fora do alcance dos princípios do art. 37 da Constituição Federal, não se submetendo a concurso público, licitação ou controle pelo tribunal de contas.",
+      "resposta": "E",
+      "comentario": "Personalidade privada não afasta o regime público parcial: submetem-se aos princípios do art. 37, a concurso, à Lei 13.303/2016 (licitações) e ao controle externo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Cap. 3 — Tutela administrativa",
+      "tipo": "certo_errado",
+      "texto": "A relação entre a administração direta e as entidades da administração indireta é de tutela ou controle finalístico, e não de hierarquia ou subordinação, razão pela qual, em regra, o ministério supervisor não pode rever o mérito dos atos da entidade supervisionada.",
+      "resposta": "C",
+      "comentario": "Não há hierarquia entre direta e indireta; há supervisão ministerial/tutela, limitada ao controle de finalidade previsto em lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Cap. 3 — Consórcios públicos",
+      "tipo": "certo_errado",
+      "texto": "O consórcio público, disciplinado pela Lei 11.107/2005, não possui personalidade jurídica própria, funcionando apenas como instrumento de cooperação entre os entes consorciados.",
+      "resposta": "E",
+      "comentario": "O consórcio público adquire personalidade jurídica: de direito público (associação pública, autarquia interfederativa) ou de direito privado sem fins lucrativos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Cap. 4 — Poder vinculado e discricionário",
+      "tipo": "certo_errado",
+      "texto": "No ato vinculado, a lei define todos os elementos e pressupostos de sua prática, sem margem de escolha para o agente; no ato discricionário, a lei confere margem de conveniência e oportunidade, dentro dos limites legais.",
+      "resposta": "C",
+      "comentario": "Vinculação = sem margem; discricionariedade = margem legal de escolha (mérito administrativo), nunca liberdade ilimitada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Cap. 4 — Controle da discricionariedade",
+      "tipo": "certo_errado",
+      "texto": "Por envolver juízo de conveniência e oportunidade, o ato discricionário é imune a qualquer controle pelo Poder Judiciário, inclusive quanto à sua legalidade, finalidade e razoabilidade.",
+      "resposta": "E",
+      "comentario": "O Judiciário não substitui o mérito legítimo, mas controla legalidade, competência, finalidade, motivos e razoabilidade/proporcionalidade do ato discricionário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Cap. 4 — Poder hierárquico",
+      "tipo": "certo_errado",
+      "texto": "Do poder hierárquico decorrem, entre outras, as faculdades de ordenar, fiscalizar, delegar e avocar competências e de rever atos de subordinados, ressalvadas as competências atribuídas com exclusividade a determinado órgão ou agente.",
+      "resposta": "C",
+      "comentario": "Hierarquia organiza internamente a Administração; competência exclusiva não pode ser avocada nem delegada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Cap. 4 — Poder disciplinar",
+      "tipo": "certo_errado",
+      "texto": "O poder disciplinar permite à Administração punir qualquer particular que pratique conduta contrária ao interesse público, ainda que ele não possua qualquer vínculo jurídico com a Administração.",
+      "resposta": "E",
+      "comentario": "Poder disciplinar alcança servidores e particulares com vínculo específico (contrato, concessão). Particular sem vínculo é alcançado pelo poder de polícia, não pelo disciplinar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Cap. 4 — Poder regulamentar",
+      "tipo": "certo_errado",
+      "texto": "O decreto regulamentar destina-se a dar fiel execução à lei, não podendo criar direitos ou obrigações primários não previstos nela, ressalvadas as hipóteses constitucionais de decreto autônomo, como a organização da Administração federal sem aumento de despesa nem criação ou extinção de órgãos públicos.",
+      "resposta": "C",
+      "comentario": "Art. 84, IV e VI, CF: regulamento de execução não inova na ordem jurídica; decreto autônomo é exceção taxativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Cap. 4 — Poder de polícia: atributos",
+      "tipo": "certo_errado",
+      "texto": "Todos os atos decorrentes do poder de polícia são autoexecutórios, inclusive a cobrança forçada de multa administrativa, que pode ser executada diretamente pela Administração sobre o patrimônio do infrator, sem intervenção judicial.",
+      "resposta": "E",
+      "comentario": "Autoexecutoriedade não é absoluta: a multa, por exemplo, não é cobrada coercitivamente pela própria Administração; sua execução forçada depende do Judiciário (execução fiscal).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Cap. 4 — Polícia administrativa × judiciária",
+      "tipo": "certo_errado",
+      "texto": "A polícia administrativa incide, em regra, sobre bens, direitos e atividades, com atuação preventiva e repressiva de fiscalização, ao passo que a polícia judiciária atua na investigação de infrações penais e na apuração de sua autoria.",
+      "resposta": "C",
+      "comentario": "Distinção clássica: polícia administrativa fiscaliza atividades/bens; polícia judiciária investiga crimes e pessoas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Cap. 4 — Delegação do poder de polícia",
+      "tipo": "certo_errado",
+      "texto": "É válida a delegação integral do poder de polícia, inclusive de seu núcleo decisório e sancionatório, a empresa privada com fins lucrativos contratada pela Administração.",
+      "resposta": "E",
+      "comentario": "Atos materiais e preparatórios podem ser executados por particulares, mas o núcleo do poder de polícia (decisão e sanção) é indelegável a particular com fins lucrativos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Cap. 4 — Abuso de poder",
+      "tipo": "certo_errado",
+      "texto": "Configura excesso de poder a atuação do agente além dos limites de sua competência, e desvio de poder a atuação com finalidade diversa daquela prevista em lei ou do interesse público.",
+      "resposta": "C",
+      "comentario": "Excesso = vício de competência; desvio de finalidade = vício de finalidade. Ambos são espécies de abuso de poder e tornam o ato ilegal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Cap. 4 — Dever de prestar contas",
+      "tipo": "certo_errado",
+      "texto": "O dever constitucional de prestar contas alcança apenas os ordenadores de despesa, não se estendendo a pessoas físicas ou jurídicas que utilizem, arrecadem, guardem, gerenciem ou administrem dinheiros, bens e valores públicos.",
+      "resposta": "E",
+      "comentario": "Art. 70, parágrafo único, CF: prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre recursos públicos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Cap. 5 — Elementos do ato administrativo",
+      "tipo": "certo_errado",
+      "texto": "Competência, finalidade, forma, motivo e objeto são os elementos ou requisitos do ato administrativo, sendo que, mesmo nos atos discricionários, a competência e a finalidade são, em regra, elementos vinculados.",
+      "resposta": "C",
+      "comentario": "Mnemônico CO-FI-FO-MO-OB. A discricionariedade costuma residir no motivo e/ou no objeto; competência e finalidade permanecem vinculadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Cap. 5 — Atributos",
+      "tipo": "certo_errado",
+      "texto": "A presunção de legitimidade dos atos administrativos é absoluta, razão pela qual o ato, ainda que manifestamente ilegal, não pode ter seus efeitos suspensos pelo Poder Judiciário antes do julgamento definitivo de sua validade.",
+      "resposta": "E",
+      "comentario": "A presunção é relativa (juris tantum): admite prova em contrário e suspensão judicial dos efeitos do ato ilegal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Cap. 5 — Motivo e motivação",
+      "tipo": "certo_errado",
+      "texto": "Pela teoria dos motivos determinantes, quando a Administração indica os motivos de fato e de direito de um ato, a validade desse ato fica vinculada à existência e à veracidade dos motivos apontados.",
+      "resposta": "C",
+      "comentario": "Motivo é o pressuposto fático-jurídico; motivação é sua exposição. Indicados os motivos, eles determinam a validade do ato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Cap. 5 — Convalidação",
+      "tipo": "certo_errado",
+      "texto": "Qualquer vício do ato administrativo pode ser convalidado pela Administração, inclusive vício de motivo e de objeto, desde que o ato já tenha produzido efeitos perante terceiros.",
+      "resposta": "E",
+      "comentario": "Em regra, só se convalidam vícios de competência (não exclusiva) e de forma (não essencial). Vícios de motivo, objeto e finalidade não são convalidáveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Cap. 5 — Classificação dos atos",
+      "tipo": "certo_errado",
+      "texto": "Ato administrativo complexo é aquele que resulta da manifestação de vontade de dois ou mais órgãos para a formação de um único ato, ao passo que ato composto é aquele formado por um ato principal e um ato acessório que o aprova ou ratifica.",
+      "resposta": "C",
+      "comentario": "Complexo = vontades que se fundem em ato único; composto = ato principal + ato acessório de aprovação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Cap. 5 — Licença × autorização",
+      "tipo": "certo_errado",
+      "texto": "A licença é ato discricionário e precário, revogável a qualquer tempo por conveniência da Administração, enquanto a autorização é ato vinculado e definitivo, que gera direito subjetivo ao particular que preenche os requisitos legais.",
+      "resposta": "E",
+      "comentario": "Troca licença × autorização: licença é vinculada e definitiva (preenchidos os requisitos, deve ser concedida); autorização é discricionária e precária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Cap. 5 — Espécies de atos",
+      "tipo": "certo_errado",
+      "texto": "Certidões, atestados e pareceres são, em regra, atos administrativos enunciativos, por se limitarem a declarar situação existente ou a manifestar opinião, sem criar, por si sós, direitos ou obrigações.",
+      "resposta": "C",
+      "comentario": "Atos enunciativos declaram/opinam; não têm conteúdo decisório próprio, em regra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Cap. 5 — Parecer",
+      "tipo": "certo_errado",
+      "texto": "O parecer emitido por órgão consultivo vincula sempre a autoridade competente para decidir, que fica impedida de adotar solução diversa da recomendada, ainda que de forma fundamentada.",
+      "resposta": "E",
+      "comentario": "Parecer é, em regra, opinativo e não vinculante; só vincula quando a lei expressamente o prevê (parecer vinculante).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Cap. 5 — Anulação × revogação",
+      "tipo": "certo_errado",
+      "texto": "A anulação do ato ilegal pode ser feita pela Administração ou pelo Poder Judiciário e produz, em regra, efeitos retroativos à data de sua prática, ao passo que a revogação do ato válido, por inconveniência ou inoportunidade, só pode ser feita pela própria Administração e produz efeitos prospectivos.",
+      "resposta": "C",
+      "comentario": "Anulação: ilegalidade, Administração ou Judiciário, ex tunc (ressalvada a boa-fé). Revogação: mérito, só Administração, ex nunc.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Cap. 5 — Limites à revogação",
+      "tipo": "certo_errado",
+      "texto": "Considere que um particular tenha obtido licença para construir após preencher todos os requisitos legais e já tenha iniciado a obra. Nessa situação, a Administração pode revogar a licença, a qualquer tempo, por simples mudança de entendimento sobre a conveniência da construção.",
+      "resposta": "E",
+      "comentario": "Não se revoga ato vinculado que gerou direito adquirido, nem ato já exaurido. Licença regularmente concedida não é revogável por conveniência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Cap. 5 — Convalidação: efeitos",
+      "tipo": "certo_errado",
+      "texto": "A convalidação de ato administrativo com vício sanável de competência ou de forma produz efeitos retroativos à data do ato original, desde que não acarrete lesão ao interesse público nem prejuízo a terceiros.",
+      "resposta": "C",
+      "comentario": "Art. 55 da Lei 9.784/1999: convalidação com efeitos ex tunc, se o defeito for sanável e não houver lesão ao interesse público ou prejuízo a terceiros.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Cap. 5 — Extinção dos atos",
+      "tipo": "certo_errado",
+      "texto": "Ocorre cassação do ato administrativo quando lei superveniente torna incompatível a situação anteriormente permitida, e caducidade quando o beneficiário descumpre as condições impostas para a manutenção do ato.",
+      "resposta": "E",
+      "comentario": "Troca cassação × caducidade: cassação = descumprimento de condições pelo beneficiário; caducidade = lei nova incompatível com a situação permitida.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Cap. 6 — Cargo público e requisitos",
+      "tipo": "certo_errado",
+      "texto": "Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional, criado por lei, com denominação própria e vencimento pago pelos cofres públicos, sendo requisitos básicos para investidura, entre outros, a nacionalidade brasileira, o gozo dos direitos políticos, a idade mínima de dezoito anos e a aptidão física e mental.",
+      "resposta": "C",
+      "comentario": "Arts. 3º e 5º da Lei 8.112/1990. Estrangeiros podem prover cargos na forma da lei (art. 5º, § 3º; CF, art. 37, I).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Cap. 6 — Provimento",
+      "tipo": "certo_errado",
+      "texto": "São formas de provimento de cargo público, previstas na Lei 8.112/1990, a nomeação, a promoção, a readaptação, a reversão, o aproveitamento, a reintegração, a recondução, a ascensão e a transferência.",
+      "resposta": "E",
+      "comentario": "Ascensão e transferência foram revogadas e são inconstitucionais (Súmula Vinculante 43). As demais estão no art. 8º da Lei 8.112/1990.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Cap. 6 — Posse e exercício",
+      "tipo": "certo_errado",
+      "texto": "A posse em cargo público deve ocorrer no prazo de trinta dias contados da publicação do ato de nomeação, e o exercício, no prazo de quinze dias contados da posse, sob pena, respectivamente, de o ato de nomeação ser tornado sem efeito e de exoneração do servidor.",
+      "resposta": "C",
+      "comentario": "Arts. 13, § 1º, 15, § 1º, e 34, parágrafo único, da Lei 8.112/1990. A posse pode ocorrer por procuração específica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Cap. 6 — Estágio probatório e estabilidade",
+      "tipo": "certo_errado",
+      "texto": "O servidor nomeado para cargo de provimento efetivo adquire estabilidade após dois anos de efetivo exercício, independentemente de avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "resposta": "E",
+      "comentario": "São três anos de efetivo exercício, com avaliação especial de desempenho por comissão (CF, art. 41, caput e § 4º). O estágio probatório acompanha esse período.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Cap. 6 — Vacância",
+      "tipo": "certo_errado",
+      "texto": "A vacância do cargo público decorre, entre outras hipóteses, de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento, não constituindo a exoneração, por si só, penalidade disciplinar.",
+      "resposta": "C",
+      "comentario": "Art. 33 da Lei 8.112/1990. Exoneração não é sanção; demissão é penalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Cap. 6 — Reintegração × recondução",
+      "tipo": "certo_errado",
+      "texto": "A recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão administrativa ou judicial, sua demissão, com ressarcimento de todas as vantagens.",
+      "resposta": "E",
+      "comentario": "Troca reintegração × recondução: a descrição é da reintegração (art. 28). Recondução (art. 29) ocorre por inabilitação em estágio probatório ou reintegração do ocupante anterior.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Cap. 6 — Remoção e redistribuição",
+      "tipo": "certo_errado",
+      "texto": "A remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, ao passo que a redistribuição é o deslocamento do cargo, ocupado ou vago, para outro órgão ou entidade do mesmo Poder.",
+      "resposta": "C",
+      "comentario": "Arts. 36 e 37 da Lei 8.112/1990: remoção desloca a pessoa no mesmo quadro; redistribuição desloca o cargo para outro órgão/entidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Cap. 6 — Vencimento e remuneração",
+      "tipo": "certo_errado",
+      "texto": "Remuneração é a retribuição pecuniária pelo exercício do cargo público, correspondente ao vencimento básico acrescido das vantagens pecuniárias permanentes, ao passo que as indenizações, como diárias e ajuda de custo, não se incorporam à remuneração nem são computadas para o teto remuneratório.",
+      "resposta": "C",
+      "comentario": "Arts. 40 e 41 da Lei 8.112/1990; parcelas indenizatórias não se computam para o teto (CF, art. 37, § 11).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Cap. 6 — Férias",
+      "tipo": "certo_errado",
+      "texto": "O servidor faz jus a trinta dias de férias, que podem ser acumulados até o máximo de dois períodos, no caso de necessidade do serviço, e parcelados em até três etapas, sendo-lhe pago, por ocasião das férias, adicional correspondente a um terço da remuneração.",
+      "resposta": "C",
+      "comentario": "Arts. 77 e 78 da Lei 8.112/1990: 30 dias, acumulação até 2 períodos, parcelamento em até 3 etapas e adicional de 1/3.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Cap. 6 — Licenças",
+      "tipo": "certo_errado",
+      "texto": "A licença para tratar de interesses particulares, por até três anos consecutivos, é direito subjetivo do servidor estável, devendo ser concedida com remuneração integral sempre que requerida.",
+      "resposta": "E",
+      "comentario": "Art. 91 da Lei 8.112/1990: licença discricionária (a critério da Administração), sem remuneração, por até 3 anos, vedada durante o estágio probatório.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Cap. 6 — Penalidades",
+      "tipo": "certo_errado",
+      "texto": "São penalidades disciplinares previstas na Lei 8.112/1990 a advertência, a suspensão de até noventa dias, a demissão, a cassação de aposentadoria ou disponibilidade e a destituição de cargo em comissão, podendo a suspensão ser convertida em multa, na base de cinquenta por cento por dia de vencimento ou remuneração, quando houver conveniência para o serviço.",
+      "resposta": "C",
+      "comentario": "Arts. 127 e 130, § 2º, da Lei 8.112/1990.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Cap. 6 — Demissão: abandono e inassiduidade",
+      "tipo": "certo_errado",
+      "texto": "Configura abandono de cargo a ausência intencional do servidor ao serviço por mais de sessenta dias consecutivos, e inassiduidade habitual a falta ao serviço, sem causa justificada, por trinta dias interpolados durante o período de doze meses.",
+      "resposta": "E",
+      "comentario": "Prazos trocados (art. 138): abandono = mais de 30 dias consecutivos; inassiduidade habitual = 60 dias interpolados em 12 meses. Ambos ensejam demissão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Cap. 6 — PAD",
+      "tipo": "certo_errado",
+      "texto": "O processo administrativo disciplinar é conduzido por comissão composta de três servidores estáveis, deve ser concluído em sessenta dias, prorrogáveis por igual período, e admite o afastamento preventivo do servidor, sem prejuízo da remuneração, por até sessenta dias, prorrogáveis por igual período.",
+      "resposta": "C",
+      "comentario": "Arts. 149, 152 e 147 da Lei 8.112/1990. A sindicância tem prazo de 30 dias, prorrogáveis por mais 30.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Cap. 6 — Prescrição disciplinar",
+      "tipo": "certo_errado",
+      "texto": "A ação disciplinar prescreve em cinco anos quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; em dois anos, quanto à suspensão; e em cento e oitenta dias, quanto à advertência, contados os prazos da data em que o fato se tornou conhecido.",
+      "resposta": "C",
+      "comentario": "Art. 142 da Lei 8.112/1990. A instauração de sindicância ou PAD interrompe a prescrição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Cap. 7 — Espécies de controle",
+      "tipo": "certo_errado",
+      "texto": "O controle da Administração Pública pode ser classificado, quanto ao órgão que o exerce, em administrativo, legislativo e judicial, e, quanto ao momento, em prévio, concomitante e posterior.",
+      "resposta": "C",
+      "comentario": "Classificações clássicas: pelo órgão (administrativo, legislativo, judicial) e pelo momento (prévio, concomitante, posterior).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Cap. 7 — Recurso hierárquico",
+      "tipo": "certo_errado",
+      "texto": "O recurso hierárquico impróprio é aquele dirigido à autoridade hierarquicamente superior dentro da mesma pessoa jurídica, ao passo que o recurso hierárquico próprio é dirigido a órgão de pessoa jurídica diversa daquela que praticou o ato recorrido.",
+      "resposta": "E",
+      "comentario": "Troca próprio × impróprio: próprio = dentro da mesma pessoa jurídica, seguindo a hierarquia; impróprio = para pessoa jurídica diversa, só se houver previsão legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Cap. 7 — Controle legislativo",
+      "tipo": "certo_errado",
+      "texto": "Compete ao Congresso Nacional sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa, bem como julgar anualmente as contas prestadas pelo Presidente da República.",
+      "resposta": "C",
+      "comentario": "Art. 49, V e IX, da CF. O TCU apenas aprecia as contas do Presidente mediante parecer prévio; quem julga é o Congresso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Cap. 7 — TCU",
+      "tipo": "certo_errado",
+      "texto": "Compete ao Tribunal de Contas da União julgar as contas do Presidente da República e anular diretamente contratos administrativos que considere ilegais, independentemente de comunicação ao Congresso Nacional.",
+      "resposta": "E",
+      "comentario": "TCU emite parecer prévio sobre as contas do Presidente (quem julga é o Congresso) e, quanto a contratos, a sustação cabe ao Congresso; só se este não deliberar em 90 dias o TCU decidirá (CF, art. 71, § 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Cap. 7 — Controle judicial",
+      "tipo": "certo_errado",
+      "texto": "O controle judicial da Administração incide sobre a legalidade dos atos administrativos, não cabendo ao Poder Judiciário substituir o juízo de conveniência e oportunidade legitimamente exercido pelo administrador em ato discricionário.",
+      "resposta": "C",
+      "comentario": "Judiciário controla legalidade (inclusive finalidade, motivos e proporcionalidade), mas não revoga ato por mérito.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Cap. 7 — Mandado de segurança",
+      "tipo": "certo_errado",
+      "texto": "O mandado de segurança, cabível contra lei em tese, deve ser impetrado no prazo decadencial de cento e oitenta dias contados da ciência do ato impugnado.",
+      "resposta": "E",
+      "comentario": "Dois erros: MS não cabe contra lei em tese (Súmula 266 do STF) e o prazo decadencial é de 120 dias (art. 23 da Lei 12.016/2009).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Cap. 7 — Ação popular",
+      "tipo": "certo_errado",
+      "texto": "Qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor isento de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
+      "resposta": "C",
+      "comentario": "CF, art. 5º, LXXIII, e Lei 4.717/1965. Legitimidade é do cidadão (eleitor), não de qualquer pessoa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Cap. 7 — Controle judicial de ofício",
+      "tipo": "certo_errado",
+      "texto": "O Poder Judiciário pode, de ofício e a qualquer tempo, rever atos administrativos que considere inconvenientes, ainda que legais, substituindo a decisão do administrador pela que reputar mais adequada ao interesse público.",
+      "resposta": "E",
+      "comentario": "Controle judicial é provocado, não de ofício, e incide sobre a legalidade, não sobre o mérito do ato discricionário legítimo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Cap. 8 — Dolo na improbidade",
+      "tipo": "certo_errado",
+      "texto": "Após a reforma promovida pela Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, entendido como a vontade livre e consciente de alcançar o resultado ilícito, não bastando a mera voluntariedade do agente nem a culpa, ainda que grave.",
+      "resposta": "C",
+      "comentario": "Art. 1º, §§ 1º a 3º, da Lei 8.429/1992, com a Lei 14.230/2021: fim da modalidade culposa, inclusive no prejuízo ao erário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Cap. 8 — Rol dos arts. 9º, 10 e 11",
+      "tipo": "certo_errado",
+      "texto": "Os róis de condutas dos arts. 9º, 10 e 11 da Lei 8.429/1992 são todos meramente exemplificativos, de modo que conduta não listada que viole princípio da Administração Pública também configura improbidade por violação de princípios.",
+      "resposta": "E",
+      "comentario": "Arts. 9º e 10 têm rol exemplificativo; o art. 11, após a Lei 14.230/2021, tem rol taxativo: só é improbidade a conduta expressamente listada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Cap. 8 — Enriquecimento ilícito",
+      "tipo": "certo_errado",
+      "texto": "O ato de improbidade por enriquecimento ilícito, previsto no art. 9º da Lei 8.429/1992, caracteriza-se pela obtenção de vantagem patrimonial indevida em razão do exercício do cargo, não exigindo, para sua configuração, a ocorrência de dano ao erário.",
+      "resposta": "C",
+      "comentario": "Art. 9º exige vantagem indevida do agente (ou de terceiro, em alguns incisos), não prejuízo aos cofres públicos. É a espécie mais grave.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Cap. 8 — Prejuízo ao erário",
+      "tipo": "certo_errado",
+      "texto": "Para a configuração do ato de improbidade por prejuízo ao erário, é suficiente a conduta culposa do agente que gere dano presumido ao patrimônio público, dispensada a comprovação de perda patrimonial efetiva.",
+      "resposta": "E",
+      "comentario": "Art. 10 exige dolo e perda patrimonial efetiva e comprovada. Culpa e dano presumido não configuram improbidade após a Lei 14.230/2021.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Cap. 8 — Violação de princípios: sanções",
+      "tipo": "certo_errado",
+      "texto": "O agente condenado por ato de improbidade que viola princípios da Administração Pública, nos termos do art. 11 da Lei 8.429/1992, não está sujeito à perda da função pública nem à suspensão dos direitos políticos, podendo sofrer multa civil de até vinte e quatro vezes o valor de sua remuneração e proibição de contratar com o poder público por até quatro anos.",
+      "resposta": "C",
+      "comentario": "Art. 12, III, da LIA: é a única espécie sem perda da função e sem suspensão de direitos políticos; multa até 24× a remuneração e proibição até 4 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Cap. 8 — Sanções: arts. 9º e 10",
+      "tipo": "certo_errado",
+      "texto": "No enriquecimento ilícito, a suspensão dos direitos políticos pode chegar a doze anos e a proibição de contratar com o poder público, a doze anos; já no prejuízo ao erário, esses prazos máximos são de quatorze anos.",
+      "resposta": "E",
+      "comentario": "Prazos trocados (art. 12, I e II): enriquecimento ilícito = até 14 anos; prejuízo ao erário = até 12 anos, tanto para suspensão quanto para proibição de contratar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Cap. 8 — Sujeitos ativo e passivo",
+      "tipo": "certo_errado",
+      "texto": "Além do agente público em sentido amplo, o particular que induza ou concorra dolosamente para a prática do ato de improbidade, ou dele se beneficie, também se sujeita às sanções da Lei 8.429/1992, no que couber.",
+      "resposta": "C",
+      "comentario": "Art. 3º da LIA: particular responde se induzir, concorrer dolosamente ou se beneficiar do ato ímprobo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Cap. 8 — Legitimidade para a ação",
+      "tipo": "certo_errado",
+      "texto": "A ação de improbidade administrativa é de legitimidade exclusiva do Ministério Público, não podendo a pessoa jurídica lesada propô-la, conforme o texto da Lei 14.230/2021 mantido integralmente pelo Supremo Tribunal Federal.",
+      "resposta": "E",
+      "comentario": "O STF, nas ADIs 7156 e 7236, declarou inconstitucional a exclusividade: a legitimidade é concorrente entre Ministério Público e pessoa jurídica lesada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Cap. 8 — Prescrição",
+      "tipo": "certo_errado",
+      "texto": "As ações destinadas à aplicação das sanções da Lei 8.429/1992 prescrevem em oito anos contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência, sendo a prescrição intercorrente também de oito anos, com teto de vinte anos na soma dos intervalos entre interrupções.",
+      "resposta": "C",
+      "comentario": "Art. 23 da LIA; a intercorrente de 4 anos da Lei 14.230/2021 foi declarada inconstitucional pelo STF (ADI 7236), voltando a 8 anos, com teto de 20.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Cap. 8 — Declaração de bens",
+      "tipo": "certo_errado",
+      "texto": "O agente público que se recusar a apresentar a declaração de bens e valores, consistente em cópia da declaração de imposto de renda, ou que a apresentar falsa, estará sujeito à penalidade de suspensão, convertida em demissão apenas se não regularizar a situação no prazo fixado pela Administração.",
+      "resposta": "E",
+      "comentario": "Art. 13, § 3º, da LIA: recusa ou declaração falsa gera diretamente demissão, sem escadinha de suspensão prévia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Cap. 8 — ANPC",
+      "tipo": "certo_errado",
+      "texto": "O acordo de não persecução civil, previsto no art. 17-B da Lei 8.429/1992, exige, entre outros requisitos, o ressarcimento integral do dano e a reversão da vantagem indevida, depende de homologação judicial e, se descumprido, impede a celebração de novo acordo pelo prazo de cinco anos.",
+      "resposta": "C",
+      "comentario": "Art. 17-B da LIA. A oitiva prévia do tribunal de contas, exigida pela Lei 14.230/2021, foi afastada pelo STF (ADIs 7156/7236); mantém-se a oitiva do ente lesado quando o acordo é proposto pelo MP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Cap. 8 — Indisponibilidade de bens",
+      "tipo": "certo_errado",
+      "texto": "Decretada a indisponibilidade de bens na ação de improbidade, o bloqueio pode alcançar integralmente valores depositados em conta poupança, ainda que inferiores a quarenta salários mínimos, e o bem de família do réu, em qualquer hipótese.",
+      "resposta": "E",
+      "comentario": "Art. 16, §§ 13 e 14, da LIA: é vedada a indisponibilidade de até 40 salários mínimos em conta/poupança/aplicações e sobre bem de família, salvo se este for fruto de vantagem indevida.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Cap. 9 — Princípios da Lei 9.784",
+      "tipo": "certo_errado",
+      "texto": "A Lei 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública federal, consagra expressamente, entre outros, os princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+      "resposta": "C",
+      "comentario": "Art. 2º da Lei 9.784/1999. É lei federal, não nacional: estados e municípios têm suas próprias leis de processo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Cap. 9 — Impedimento e suspeição",
+      "tipo": "certo_errado",
+      "texto": "É impedido de atuar em processo administrativo o servidor que tenha interesse direto ou indireto na matéria ou que seja cônjuge, companheiro ou parente até o terceiro grau de algum dos interessados, podendo a suspeição ser arguida, entre outras hipóteses, em caso de amizade íntima ou inimizade notória com algum dos interessados ou com seus cônjuges e parentes até o terceiro grau.",
+      "resposta": "C",
+      "comentario": "Arts. 18 e 20 da Lei 9.784/1999: impedimento é vedação objetiva; suspeição pode ser arguida pela parte.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Cap. 9 — Direitos e deveres do administrado",
+      "tipo": "certo_errado",
+      "texto": "Nos processos administrativos, o administrado tem direito a ter ciência da tramitação, a vista dos autos e a formular alegações, sendo seu dever expor os fatos conforme a verdade e proceder com lealdade, urbanidade e boa-fé.",
+      "resposta": "C",
+      "comentario": "Arts. 3º e 4º da Lei 9.784/1999: direitos de informação e participação; deveres de verdade, lealdade e boa-fé.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Cap. 9 — Prazos",
+      "tipo": "certo_errado",
+      "texto": "Os prazos no processo administrativo federal contam-se em dias úteis, excluindo-se o dia do começo e incluindo-se o do vencimento, e a Administração tem o prazo de sessenta dias, improrrogável, para decidir após concluída a instrução.",
+      "resposta": "E",
+      "comentario": "Art. 66: prazos em dias corridos, salvo disposição em contrário. Art. 49: decisão em até 30 dias, prorrogável por igual período mediante motivação expressa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Cap. 9 — Motivação",
+      "tipo": "certo_errado",
+      "texto": "A Administração deve motivar, com indicação dos fatos e fundamentos jurídicos, os atos que neguem, limitem ou afetem direitos ou interesses, que imponham ou agravem deveres, encargos ou sanções e que decidam recursos administrativos, podendo a motivação consistir em declaração de concordância com fundamentos de pareceres anteriores, que serão parte integrante do ato.",
+      "resposta": "C",
+      "comentario": "Art. 50, I, II e V, e § 1º, da Lei 9.784/1999 (motivação aliunde).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Cap. 9 — Anulação, revogação e decadência",
+      "tipo": "certo_errado",
+      "texto": "O direito da Administração de anular atos administrativos de que decorram efeitos favoráveis para os destinatários decai em dez anos contados da data em que foram praticados, mesmo que comprovada má-fé do beneficiário.",
+      "resposta": "E",
+      "comentario": "Art. 54 da Lei 9.784/1999: decadência em 5 anos, salvo comprovada má-fé, hipótese em que não se aplica o prazo decadencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Cap. 9 — Recurso administrativo",
+      "tipo": "certo_errado",
+      "texto": "O recurso administrativo deve ser interposto no prazo de dez dias contados da ciência ou divulgação oficial da decisão recorrida, não tendo, em regra, efeito suspensivo, e a autoridade que proferiu a decisão pode reconsiderá-la no prazo de cinco dias ou encaminhar o recurso à autoridade superior.",
+      "resposta": "C",
+      "comentario": "Arts. 59, 61 e 56, § 1º, da Lei 9.784/1999. Efeito suspensivo só com previsão legal; tramitação por, no máximo, três instâncias, salvo lei diversa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Cap. 9 — Delegação e avocação",
+      "tipo": "certo_errado",
+      "texto": "A competência administrativa pode ser delegada mesmo quando se tratar de edição de atos normativos, de decisão de recursos administrativos ou de matérias de competência exclusiva do órgão ou autoridade, e a avocação de competência pode ocorrer de forma permanente, independentemente de justificativa.",
+      "resposta": "E",
+      "comentario": "Art. 13 da Lei 9.784/1999 veda delegar atos normativos, decisão de recursos e competência exclusiva. Avocação (art. 15) é temporária, excepcional e motivada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Cap. 10 — Diretrizes da LAI",
+      "tipo": "certo_errado",
+      "texto": "São diretrizes da Lei 12.527/2011 a publicidade como preceito geral e o sigilo como exceção, a divulgação de informações de interesse público independentemente de solicitações e o desenvolvimento do controle social da Administração Pública.",
+      "resposta": "C",
+      "comentario": "Art. 3º, I, II e V, da LAI. A divulgação independentemente de solicitação é a transparência ativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Cap. 10 — Abrangência da LAI",
+      "tipo": "certo_errado",
+      "texto": "As entidades privadas com fins lucrativos que recebam recursos públicos submetem-se integralmente à Lei 12.527/2011, devendo dar publicidade à totalidade de suas receitas e despesas, inclusive às de origem exclusivamente privada.",
+      "resposta": "E",
+      "comentario": "Art. 2º da LAI: alcança entidades privadas sem fins lucrativos que recebam recursos públicos, e apenas quanto à parcela pública recebida e sua destinação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Cap. 10 — Pedido de acesso",
+      "tipo": "certo_errado",
+      "texto": "O pedido de acesso à informação deve conter a identificação do requerente e a especificação da informação requerida, sendo vedadas exigências relativas aos motivos da solicitação; não sendo possível o acesso imediato, o órgão deve responder em até vinte dias, prazo prorrogável por mais dez dias mediante justificativa expressa da qual o requerente será cientificado.",
+      "resposta": "C",
+      "comentario": "Arts. 10, §§ 1º e 3º, e 11, §§ 1º e 2º, da LAI: 20 + 10 dias, sem exigência de motivação do pedido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Cap. 10 — Recurso na LAI",
+      "tipo": "certo_errado",
+      "texto": "Indeferido o pedido de acesso à informação, o requerente poderá interpor recurso no prazo de cinco dias à autoridade hierarquicamente superior, que deverá decidir em até dez dias.",
+      "resposta": "E",
+      "comentario": "Prazos trocados (art. 15 da LAI): recurso em 10 dias; decisão da autoridade superior em 5 dias.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Cap. 10 — Classificação e prazos de sigilo",
+      "tipo": "certo_errado",
+      "texto": "As informações classificadas como ultrassecretas, secretas e reservadas ficam submetidas a prazos máximos de sigilo de vinte e cinco, quinze e cinco anos, respectivamente, contados da data de sua produção, podendo a classificação ultrassecreta ser prorrogada uma única vez, por igual período, pela Comissão Mista de Reavaliação de Informações.",
+      "resposta": "C",
+      "comentario": "Art. 24, §§ 1º e 2º, da LAI: 25/15/5 anos da produção, prazos máximos; prorrogação única da ultrassecreta pela CMRI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Cap. 10 — Competência para classificar",
+      "tipo": "certo_errado",
+      "texto": "O titular de autarquia federal pode classificar informação como ultrassecreta, e o servidor ocupante de cargo de direção de nível DAS 101.5 pode classificar informações como secretas e ultrassecretas.",
+      "resposta": "E",
+      "comentario": "Art. 27 da LAI: ultrassecreta só por autoridades do topo (Presidente, Vice, Ministros, Comandantes, chefes de missão diplomática); titular de autarquia classifica até secreta; DAS 101.5 ou superior, apenas reservada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Cap. 10 — Informação pessoal",
+      "tipo": "certo_errado",
+      "texto": "As informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito aos agentes públicos legalmente autorizados e à pessoa a que se referem, pelo prazo máximo de cem anos a contar de sua produção, independentemente de classificação de sigilo.",
+      "resposta": "C",
+      "comentario": "Art. 31, § 1º, I, da LAI: até 100 anos da produção, regime próprio, distinto da classificação de sigilo do art. 24.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Cap. 10 — Lei 15.141/2025: Sistema S e conselhos",
+      "tipo": "certo_errado",
+      "texto": "Com a Lei 15.141/2025, os conselhos de fiscalização profissional passaram a divulgar as parcelas remuneratórias e indenizatórias de seus empregados apenas por faixas salariais, ao passo que os serviços sociais autônomos do Sistema S passaram a divulgá-las de forma nominal e individualizada.",
+      "resposta": "E",
+      "comentario": "Troca dos arts. 8º-A e 8º-B da LAI: no Sistema S, a lista de parcelas é por faixas salariais; nos conselhos de fiscalização profissional, a divulgação é nominal e individualizada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

@@ -13,62 +13,62 @@
           "texto": "Segundo o texto, a digitalização de serviços públicos eliminou a exclusão de quem não tem acesso estável à internet.",
           "pre": "Texto para os itens de 1 a 5: “A digitalização de serviços públicos reduziu filas, mas não eliminou a exclusão de quem não tem acesso estável à internet. Por isso, órgãos que fecham canais presenciais sem alternativa assistida transferem o custo da modernização para o cidadão mais vulnerável.”",
           "resposta": "E",
-          "comentario": "O texto afirma o contrário: a digitalização reduziu filas, mas não eliminou a exclusão de quem não tem acesso estável à internet."
+          "comentario": "O texto afirma o contrário: a digitalização reduziu filas, mas não eliminou a exclusão de quem não tem acesso estável à internet. Pegadinha típica: transformar a ressalva do autor em afirmação absoluta."
         },
         {
           "n": 2,
           "texto": "A tese do texto é que fechar canais presenciais sem alternativa assistida transfere o custo da modernização para o cidadão mais vulnerável.",
           "resposta": "C",
-          "comentario": "É a posição defendida no segundo período: fechar o presencial sem alternativa assistida transfere o custo ao mais vulnerável."
+          "comentario": "É a tese do segundo período: fechar canais presenciais sem alternativa assistida transfere o custo da modernização ao cidadão mais vulnerável. O item apenas parafraseia o texto, sem acrescentar ideia nova."
         },
         {
           "n": 3,
           "texto": "No texto, o conectivo “mas” estabelece oposição em relação à ideia de redução das filas.",
           "resposta": "C",
-          "comentario": "“Mas” quebra a expectativa criada pela redução das filas, introduzindo a limitação da digitalização."
+          "comentario": "O “mas” opõe a limitação à conquista anterior: houve redução de filas, porém persiste a exclusão digital. É conectivo adversativo, que quebra a expectativa criada pela primeira oração."
         },
         {
           "n": 4,
           "texto": "No texto, a expressão “Por isso” introduz a causa da redução das filas mencionada no período anterior.",
           "resposta": "E",
-          "comentario": "“Por isso” introduz conclusão/consequência, não a causa da redução das filas."
+          "comentario": "“Por isso” introduz conclusão ou consequência do que foi dito, não a causa da redução das filas. Pegadinha: confundir conectivo conclusivo com causal, troca frequente em itens de interpretação."
         },
         {
           "n": 5,
           "texto": "Infere-se do texto que o autor defende o fim da digitalização dos serviços públicos.",
           "resposta": "E",
-          "comentario": "O texto critica fechar canais sem alternativa; não defende o fim da digitalização. É extrapolação."
+          "comentario": "O autor critica fechar canais presenciais sem alternativa assistida, não a digitalização em si. Concluir que ele defende seu fim é extrapolação: inferência válida não vai além do que o texto sustenta."
         },
         {
           "n": 6,
           "texto": "A oração iniciada por “Embora” expressa concessão em relação à oração principal.",
           "pre": "Texto para os itens de 6 a 10: “Embora o relatório aponte queda nos incidentes, os dados abrangem apenas órgãos federais. Logo, não autorizam concluir que o mesmo ocorreu em estados e municípios.”",
           "resposta": "C",
-          "comentario": "“Embora” introduz concessão: admite-se a queda, sem que isso invalide a limitação dos dados."
+          "comentario": "“Embora” introduz oração concessiva: admite-se a queda nos incidentes, mas isso não invalida a limitação seguinte. Na concessão, o fato admitido não impede a realização do fato principal."
         },
         {
           "n": 7,
           "texto": "O advérbio “apenas” restringe a abrangência dos dados do relatório aos órgãos federais.",
           "resposta": "C",
-          "comentario": "“Apenas” restringe os dados aos órgãos federais, excluindo estados e municípios."
+          "comentario": "O advérbio “apenas” tem valor restritivo e limita a abrangência dos dados aos órgãos federais, excluindo estados e municípios. É justamente essa restrição que impede a generalização do resultado."
         },
         {
           "n": 8,
           "texto": "No texto, “Logo” introduz uma causa para a queda dos incidentes.",
           "resposta": "E",
-          "comentario": "“Logo” é conectivo conclusivo; introduz a conclusão de que não se pode generalizar."
+          "comentario": "“Logo” é conectivo conclusivo: introduz a conclusão de que os dados não autorizam generalizar. Pegadinha: ele não explica a causa da queda, mas a consequência lógica da limitação dos dados."
         },
         {
           "n": 9,
           "texto": "O texto autoriza generalizar a queda dos incidentes para estados e municípios.",
           "resposta": "E",
-          "comentario": "O texto nega expressamente essa generalização, pois os dados são só de órgãos federais."
+          "comentario": "O texto nega expressamente essa generalização, pois os dados abrangem apenas órgãos federais. Estender a conclusão a estados e municípios contraria a ressalva central do segundo período."
         },
         {
           "n": 10,
           "texto": "A reescrita “Apesar de o relatório apontar queda nos incidentes, os dados abrangem apenas órgãos federais” mantém o sentido do primeiro período do texto.",
           "resposta": "C",
-          "comentario": "“Apesar de” mantém o valor concessivo de “embora”, sem alterar o sentido."
+          "comentario": "“Apesar de” tem o mesmo valor concessivo de “embora”, e o infinitivo “apontar” substitui corretamente o subjuntivo. A reescrita mantém sentido, concessão e restrição dos dados federais."
         }
       ]
     },
@@ -79,49 +79,49 @@
           "n": 11,
           "texto": "Em um anúncio publicitário, a função da linguagem predominante é, em regra, a conativa, voltada para o receptor.",
           "resposta": "C",
-          "comentario": "A publicidade busca persuadir o receptor a agir; predomina a função conativa/apelativa."
+          "comentario": "Na publicidade, o foco é o receptor, que se busca persuadir a comprar ou agir: predomina a função conativa ou apelativa. Imperativos e vocativos são suas marcas típicas."
         },
         {
           "n": 12,
           "texto": "A pergunta “Alô, você está me ouvindo?”, dita para testar a ligação, exemplifica a função fática da linguagem.",
           "resposta": "C",
-          "comentario": "Testar/manter o canal de comunicação é a função fática."
+          "comentario": "Testar ou manter o canal de comunicação (“alô, está ouvindo?”) é a função fática. Pegadinha: não há informação nova nem apelo de compra; o objetivo é confirmar o contato."
         },
         {
           "n": 13,
           "texto": "Em um verbete de dicionário que define o significado de uma palavra, a função predominante é a poética.",
           "resposta": "E",
-          "comentario": "Definir palavras é falar do próprio código: função metalinguística, não poética."
+          "comentario": "Definir o significado de uma palavra é falar do próprio código linguístico: função metalinguística. A poética, por contraste, foca a forma da mensagem, como no poema e no slogan."
         },
         {
           "n": 14,
           "texto": "Um texto jornalístico informativo exerce exclusivamente a função referencial, sem qualquer outra função da linguagem.",
           "resposta": "E",
-          "comentario": "Há função predominante, não exclusiva; o texto jornalístico pode ter traços de outras funções."
+          "comentario": "As funções coexistem e uma apenas predomina; o jornalismo informativo é sobretudo referencial, mas pode ter traços emotivos ou conativos. Pegadinha: o advérbio “exclusivamente” torna o item falso."
         },
         {
           "n": 15,
           "texto": "Coesão é o sentido global do texto, e coerência é a ligação formal entre suas partes por pronomes e conectivos.",
           "resposta": "E",
-          "comentario": "Os conceitos estão trocados: coesão é a ligação formal; coerência é o sentido global."
+          "comentario": "Os conceitos estão trocados: coesão é a ligação formal entre partes do texto, por pronomes e conectivos; coerência é o sentido global, a compatibilidade lógica das ideias apresentadas."
         },
         {
           "n": 16,
           "texto": "A paródia de uma obra conhecida, com efeito crítico ou cômico, é uma forma de intertextualidade.",
           "resposta": "C",
-          "comentario": "A paródia dialoga com outra obra, subvertendo-a; é intertextualidade."
+          "comentario": "A paródia retoma uma obra conhecida subvertendo-a com efeito crítico ou cômico, dialogando com ela. Todo diálogo entre textos — citação, alusão, paródia — caracteriza intertextualidade."
         },
         {
           "n": 17,
           "texto": "Na função poética, o foco da comunicação é o emissor e a expressão de seus sentimentos.",
           "resposta": "E",
-          "comentario": "O foco no emissor é a função emotiva. A poética foca a própria mensagem."
+          "comentario": "O foco no emissor e em seus sentimentos é a função emotiva ou expressiva. Na função poética, o foco recai sobre a própria mensagem e sua elaboração formal."
         },
         {
           "n": 18,
           "texto": "O uso do imperativo e do vocativo é marca típica da função conativa.",
           "resposta": "C",
-          "comentario": "Imperativo e vocativo voltam-se ao receptor, marcas da função conativa."
+          "comentario": "Imperativo e vocativo dirigem-se diretamente ao receptor para influenciar seu comportamento, marcas clássicas da função conativa. É o padrão de ordens, pedidos, propagandas e campanhas publicitárias."
         }
       ]
     },
@@ -132,85 +132,85 @@
           "n": 19,
           "texto": "Em “Havia vagas para o curso”, o verbo “haver”, com sentido de existir, é impessoal e permanece na terceira pessoa do singular.",
           "resposta": "C",
-          "comentario": "“Haver” com sentido de existir é impessoal: “havia vagas”, sempre na 3ª pessoa do singular."
+          "comentario": "“Haver” com sentido de existir é impessoal: fica sempre na terceira pessoa do singular, como em “havia vagas”. Pegadinha: o plural “haviam vagas” é erro comum na fala informal."
         },
         {
           "n": 20,
           "texto": "A frase “Existia vagas para o curso” está correta quanto à concordância verbal.",
           "resposta": "E",
-          "comentario": "“Existir” não é impessoal e concorda com o sujeito: “existiam vagas”."
+          "comentario": "“Existir” não é impessoal e concorda com o sujeito “vagas”, que está no plural. O correto é “existiam vagas para o curso”, diferente do “haver” impessoal do item anterior."
         },
         {
           "n": 21,
           "texto": "Em “Ele tem medo de altura”, a expressão “de altura” é complemento nominal de “medo”.",
           "resposta": "C",
-          "comentario": "“De altura” completa o sentido do substantivo “medo”, que exige complemento: complemento nominal."
+          "comentario": "“De altura” completa o sentido do substantivo abstrato “medo”, que exige esse complemento para se realizar. Substantivo que pede complemento regido por preposição gera complemento nominal."
         },
         {
           "n": 22,
           "texto": "Em “Comprei uma casa de madeira”, a expressão “de madeira” é complemento nominal de “casa”.",
           "resposta": "E",
-          "comentario": "“De madeira” caracteriza a casa (matéria); é adjunto adnominal, não complemento nominal."
+          "comentario": "“De madeira” apenas caracteriza a casa, indicando a matéria, sem ser exigido pelo substantivo. É adjunto adnominal. Pegadinha: nem todo “de + substantivo” é complemento nominal; teste a exigência."
         },
         {
           "n": 23,
           "texto": "Em “Brasília, capital do país, recebe autoridades”, a expressão “capital do país” é aposto.",
           "resposta": "C",
-          "comentario": "“Capital do país” explica/especifica “Brasília”: aposto explicativo."
+          "comentario": "“Capital do país” explica e especifica quem é Brasília, podendo ser retirado sem prejuízo estrutural. É aposto explicativo, isolado por vírgulas, como em “o diretor, responsável pelo setor, assinou”."
         },
         {
           "n": 24,
           "texto": "O vocativo integra a estrutura sujeito-predicado da oração, funcionando como sujeito.",
           "resposta": "E",
-          "comentario": "O vocativo é termo isolado, fora da estrutura sujeito-predicado; serve para chamar o interlocutor."
+          "comentario": "O vocativo é termo isolado, fora da estrutura sujeito-predicado: serve apenas para chamar ou interpelar o interlocutor. Por isso vem separado por vírgula e nunca funciona como sujeito."
         },
         {
           "n": 25,
           "texto": "Em “Vendem-se casas”, o pronome “se” é apassivador, e o verbo concorda com “casas”.",
           "resposta": "C",
-          "comentario": "“Se” apassivador com verbo transitivo direto: “casas são vendidas”; o verbo concorda com o sujeito paciente."
+          "comentario": "Com verbo transitivo direto, o “se” é apassivador: “vendem-se casas” equivale a “casas são vendidas”. O verbo concorda com o sujeito paciente “casas”, daí o plural “vendem”."
         },
         {
           "n": 26,
           "texto": "Em “Precisa-se de ajuda”, o pronome “se” é apassivador, e “ajuda” é o sujeito da oração.",
           "resposta": "E",
-          "comentario": "Com verbo transitivo indireto, “se” é índice de indeterminação do sujeito e o verbo fica na 3ª singular; “de ajuda” é objeto indireto."
+          "comentario": "“Precisar” é transitivo indireto, logo o “se” é índice de indeterminação do sujeito e o verbo fica na terceira do singular. “De ajuda” é objeto indireto, não sujeito."
         },
         {
           "n": 27,
           "texto": "A construção “o servidor cujo o nome foi publicado” está correta na norma culta.",
           "resposta": "E",
-          "comentario": "“Cujo” indica posse e não admite artigo depois dele: “cujo nome foi publicado”."
+          "comentario": "“Cujo” já indica posse e funciona como determinante do substantivo seguinte, dispensando artigo. O correto é “o servidor cujo nome foi publicado”, sem “o” após o pronome relativo."
         },
         {
           "n": 28,
           "texto": "Na norma culta, o verbo “obedecer” é transitivo indireto e rege a preposição “a”, como em “obedecer à norma”.",
           "resposta": "C",
-          "comentario": "“Obedecer” rege “a”: obedecer à norma, obedecer-lhe."
+          "comentario": "Na norma culta, “obedecer” é transitivo indireto e rege a preposição “a”: obedecer à norma, obedecer-lhe. Pegadinha: na fala cotidiana ele aparece como direto, mas a prova cobra a regência clássica."
         },
         {
           "n": 29,
           "texto": "Na norma culta, a construção “A medida implica em custos adicionais”, com sentido de acarretar, é a regência recomendada.",
           "resposta": "E",
-          "comentario": "“Implicar” com sentido de acarretar é transitivo direto: “implica custos”, sem a preposição “em”."
+          "comentario": "“Implicar” com sentido de acarretar é transitivo direto e dispensa preposição: “a medida implica custos adicionais”. O “em” só aparece em outros sentidos, como “implicar-se em” (envolver-se)."
         },
         {
           "n": 30,
           "texto": "Em “Vossa Excelência decidiu o caso”, o verbo fica na terceira pessoa do singular.",
           "resposta": "C",
-          "comentario": "Pronomes de tratamento levam o verbo à terceira pessoa: “Vossa Excelência decidiu”."
+          "comentario": "Pronomes de tratamento como “Vossa Excelência” levam o verbo e os possessivos à terceira pessoa, apesar de se referirem ao interlocutor: “Vossa Excelência decidiu”, “seu despacho”."
         },
         {
           "n": 31,
           "texto": "A frase “É proibida entrada de animais”, sem artigo antes de “entrada”, está correta na norma culta.",
           "resposta": "E",
-          "comentario": "Sem artigo/determinante, a expressão é invariável: “É proibido entrada de animais”; com artigo, “É proibida a entrada”."
+          "comentario": "Sem artigo ou determinante, a expressão fica invariável: “é proibido entrada de animais”. Com artigo, concorda: “é proibida a entrada”. Pegadinha clássica de concordância com “é proibido/necessário”."
         },
         {
           "n": 32,
           "texto": "Em “Ele foi um dos que fizeram a prova”, o verbo no plural é a forma prestigiada na norma culta.",
           "resposta": "C",
-          "comentario": "Após “um dos que”, a forma prestigiada é o plural: “um dos que fizeram”."
+          "comentario": "Após “um dos que”, a norma prestigiada prefere o verbo no plural, concordando com o antecedente plural implícito: “ele foi um dos que fizeram a prova”. O singular é menos recomendado."
         }
       ]
     },
@@ -221,61 +221,61 @@
           "n": 33,
           "texto": "Em “Os servidores convocados para a reunião de ontem, chegaram cedo”, a vírgula está correta porque o sujeito é longo.",
           "resposta": "E",
-          "comentario": "Vírgula nunca separa sujeito de verbo, por mais longo que o sujeito seja."
+          "comentario": "Vírgula nunca separa sujeito de verbo, por mais longo que o sujeito seja. Em “os servidores convocados para a reunião de ontem chegaram cedo”, a vírgula antes de “chegaram” é erro."
         },
         {
           "n": 34,
           "texto": "A oração adjetiva explicativa é separada por vírgulas da oração principal.",
           "resposta": "C",
-          "comentario": "A adjetiva explicativa, que apenas comenta o antecedente, é isolada por vírgulas."
+          "comentario": "A adjetiva explicativa apenas comenta o antecedente, já identificado, e vem isolada por vírgulas: “os servidores, que foram convocados, chegaram”. Retirá-la não restringe nem altera a identificação do referente."
         },
         {
           "n": 35,
           "texto": "A oração adjetiva restritiva deve ser obrigatoriamente isolada por vírgulas.",
           "resposta": "E",
-          "comentario": "A adjetiva restritiva, que restringe o conjunto, não é separada por vírgulas."
+          "comentario": "A adjetiva restritiva restringe o conjunto do antecedente e não se separa por vírgulas: “os servidores que foram convocados chegaram”. Com vírgulas, ela viraria explicativa e mudaria o sentido."
         },
         {
           "n": 36,
           "texto": "Em “Ontem, ele chegou cedo”, a vírgula após o adjunto adverbial curto deslocado é facultativa.",
           "resposta": "C",
-          "comentario": "Adjunto adverbial curto deslocado admite vírgula facultativa: “Ontem ele chegou” ou “Ontem, ele chegou”."
+          "comentario": "Adjunto adverbial curto deslocado para o início admite vírgula facultativa: “ontem ele chegou cedo” ou “ontem, ele chegou cedo”. Se o adjunto for longo, a vírgula passa a ser recomendada."
         },
         {
           "n": 37,
           "texto": "O vocativo dispensa vírgula quando está no meio da frase, como em “Venha aqui Maria agora”.",
           "resposta": "E",
-          "comentario": "O vocativo é sempre isolado por vírgula(s): “Venha aqui, Maria, agora”."
+          "comentario": "O vocativo é sempre isolado por vírgula, esteja no início, no meio ou no fim da frase. O correto é “venha aqui, Maria, agora”, com duas vírgulas cercando o chamamento."
         },
         {
           "n": 38,
           "texto": "Em “Ele lê relatórios; ela, atas”, a vírgula marca a elipse do verbo “lê”.",
           "resposta": "C",
-          "comentario": "A vírgula marca a omissão (zeugma) do verbo “lê” na segunda oração."
+          "comentario": "A vírgula marca a elipse, ou zeugma, do verbo “lê” na segunda oração: “ele lê relatórios; ela, atas”. É uso legítimo: a vírgula substitui o verbo já expresso antes."
         },
         {
           "n": 39,
           "texto": "Os dois-pontos só podem ser usados para introduzir citação literal.",
           "resposta": "E",
-          "comentario": "Dois-pontos também introduzem enumeração, explicação e consequência anunciada, não só citação."
+          "comentario": "Dois-pontos também introduzem enumeração, explicação, esclarecimento e consequência anunciada, não apenas citação literal. Pegadinha: restringir seu uso a um único caso torna a afirmação falsa."
         },
         {
           "n": 40,
           "texto": "O ponto e vírgula pode separar o sujeito do verbo quando o sujeito é muito extenso.",
           "resposta": "E",
-          "comentario": "Nenhum sinal separa sujeito e verbo dessa forma; a extensão do sujeito não autoriza a separação."
+          "comentario": "Nenhum sinal de pontuação separa sujeito e verbo apenas porque o sujeito é extenso. O ponto e vírgula separa orações ou itens de enumeração complexa, jamais sujeito de predicado."
         },
         {
           "n": 41,
           "texto": "Em “O diretor, responsável pelo setor, assinou o documento”, as vírgulas isolam um aposto explicativo.",
           "resposta": "C",
-          "comentario": "“Responsável pelo setor” explica quem é o diretor: aposto explicativo entre vírgulas."
+          "comentario": "“Responsável pelo setor” explica quem é o diretor e está isolado por vírgulas: aposto explicativo. Sem as vírgulas, a leitura mudaria, como se houvesse mais de um diretor."
         },
         {
           "n": 42,
           "texto": "A oração subordinada adverbial anteposta à principal é, em geral, separada dela por vírgula.",
           "resposta": "C",
-          "comentario": "A adverbial anteposta é, em regra, separada da principal por vírgula."
+          "comentario": "A oração subordinada adverbial anteposta à principal é, em regra, separada dela por vírgula: “quando chegou, ele assinou”. A vírgula marca a fronteira entre a circunstância e o fato principal."
         }
       ]
     },
@@ -286,49 +286,49 @@
           "n": 43,
           "texto": "Na norma culta, o pronome “lhe” funciona, em regra, como objeto direto.",
           "resposta": "E",
-          "comentario": "“Lhe” é, em regra, objeto indireto; o objeto direto é representado por “o/a/os/as”."
+          "comentario": "“Lhe” funciona, em regra, como objeto indireto, substituindo “a ele/a ela”. O objeto direto é representado por “o, a, os, as”: “vi-o”, e não “vi-lhe”, na norma culta."
         },
         {
           "n": 44,
           "texto": "A construção “para eu fazer o relatório” está correta, pois “eu” é sujeito do infinitivo.",
           "resposta": "C",
-          "comentario": "Antes de infinitivo do qual é sujeito, usa-se o pronome reto: “para eu fazer”."
+          "comentario": "Antes de infinitivo do qual é sujeito, usa-se o pronome reto “eu”: “para eu fazer o relatório”. Pegadinha: “para mim fazer” é erro, pois “mim” não exerce função de sujeito."
         },
         {
           "n": 45,
           "texto": "A construção “entre eu e você” está correta na norma culta.",
           "resposta": "E",
-          "comentario": "Após preposição, usam-se pronomes oblíquos tônicos: “entre mim e você”."
+          "comentario": "Após preposição, usam-se pronomes oblíquos tônicos: “entre mim e você”. O pronome reto “eu” só aparece como sujeito, nunca regido diretamente por preposição como “entre”."
         },
         {
           "n": 46,
           "texto": "O pronome possessivo “seu” sempre identifica, sem ambiguidade, a quem pertence o objeto mencionado.",
           "resposta": "E",
-          "comentario": "“Seu” pode retomar a 2ª ou a 3ª pessoa; “dele/dela” é que desfaz a ambiguidade."
+          "comentario": "“Seu” pode referir-se à segunda ou à terceira pessoa, gerando ambiguidade: “ele pegou seu livro” — dele ou do interlocutor? Para desfazê-la, usam-se “dele”, “dela”, “de você”."
         },
         {
           "n": 47,
           "texto": "“Onde” indica o lugar em que se está, e “aonde” indica destino, com ideia de movimento.",
           "resposta": "C",
-          "comentario": "“Onde” indica lugar de permanência; “aonde”, destino com movimento: “aonde você vai?”."
+          "comentario": "“Onde” indica lugar de permanência, sem movimento: “onde você mora?”; “aonde” indica destino, com verbos de movimento: “aonde você vai?”. A troca entre ambos é pegadinha recorrente."
         },
         {
           "n": 48,
           "texto": "O pronome relativo “o qual” é proibido na norma culta para desfazer ambiguidade de antecedente.",
           "resposta": "E",
-          "comentario": "“O qual” (e flexões) é justamente recomendado para desfazer ambiguidade e após preposições longas."
+          "comentario": "“O qual” e suas flexões são justamente recomendados para desfazer ambiguidade de antecedente e após preposições longas, como “perante o qual”. Não há proibição alguma na norma culta."
         },
         {
           "n": 49,
           "texto": "O uso de “o mesmo” como pronome pessoal, como em “falei com o mesmo”, é recomendado pela norma culta.",
           "resposta": "E",
-          "comentario": "“O mesmo” como pronome pessoal é condenado pela norma culta; usa-se o pronome pessoal adequado."
+          "comentario": "“O mesmo” como pronome pessoal (“falei com o mesmo”) é condenado pela norma culta, típico de linguagem burocrática. Deve-se usar o pronome adequado: “falei com ele” ou repetir o nome."
         },
         {
           "n": 50,
           "texto": "Ao falar diretamente com uma autoridade, usa-se “Sua Excelência”; ao falar dela, usa-se “Vossa Excelência”.",
           "resposta": "E",
-          "comentario": "Está trocado: fala-se com a autoridade como “Vossa Excelência” e dela como “Sua Excelência”."
+          "comentario": "Está trocado: ao falar diretamente com a autoridade usa-se “Vossa Excelência”; ao falar dela, “Sua Excelência”. A mesma lógica vale para Vossa/Sua Senhoria e demais tratamentos cerimoniais."
         }
       ]
     },
@@ -339,37 +339,37 @@
           "n": 51,
           "texto": "Em “Ela estava meio cansada”, a palavra “meio” é advérbio e permanece invariável.",
           "resposta": "C",
-          "comentario": "“Meio” como advérbio de intensidade é invariável: “meio cansada”, “meio cansados”."
+          "comentario": "“Meio” como advérbio de intensidade é invariável: “meio cansada”, “meio cansados”. Só flexiona quando é adjetivo ou numeral, como em “meia garrafa” ou “meia-noite”, sentidos diferentes."
         },
         {
           "n": 52,
           "texto": "A palavra “mau” é advérbio e se opõe a “bem”.",
           "resposta": "E",
-          "comentario": "“Mau” é adjetivo (oposto de “bom”); o advérbio oposto de “bem” é “mal”."
+          "comentario": "“Mau” é adjetivo, oposto de “bom” (“mau aluno”); o advérbio oposto de “bem” é “mal” (“trabalha mal”). Pegadinha clássica: trocar “mau” e “mal” inverte a classe gramatical."
         },
         {
           "n": 53,
           "texto": "Em “muita gente” e “trabalha muito”, a palavra “muito” é, respectivamente, pronome/adjetivo e advérbio.",
           "resposta": "C",
-          "comentario": "Junto a nome, “muito” varia (muita gente); modificando verbo, é advérbio invariável (trabalha muito)."
+          "comentario": "Junto a substantivo, “muito” varia como pronome adjetivo: “muita gente”; modificando verbo, é advérbio invariável: “trabalha muito”. A classe depende da função que a palavra exerce na frase."
         },
         {
           "n": 54,
           "texto": "A expressão “mais melhor” é aceita na norma culta como comparativo de “bom”.",
           "resposta": "E",
-          "comentario": "O comparativo de “bom” já é “melhor”; “mais melhor” é incorreto na norma culta."
+          "comentario": "O comparativo de superioridade de “bom” já é “melhor”, forma sintética consagrada. “Mais melhor” é dupla marcação de comparativo, incorreta na norma culta, como “mais pior” e “mais maior”."
         },
         {
           "n": 55,
           "texto": "“Grande homem” e “homem grande” podem diferir de sentido, pois a posição do adjetivo altera a ênfase semântica.",
           "resposta": "C",
-          "comentario": "“Grande homem” sugere importância; “homem grande”, tamanho. A posição altera o sentido."
+          "comentario": "A posição do adjetivo altera o sentido: “grande homem” sugere importância ou mérito; “homem grande”, tamanho físico. É efeito semântico comum com “pobre”, “velho”, “simples” e outros adjetivos."
         },
         {
           "n": 56,
           "texto": "O advérbio flexiona-se em gênero para concordar com o substantivo mais próximo.",
           "resposta": "E",
-          "comentario": "O advérbio é, em regra, invariável e modifica verbo, adjetivo ou outro advérbio, não o substantivo."
+          "comentario": "O advérbio é, em regra, invariável e modifica verbo, adjetivo ou outro advérbio, não substantivo. Quem concorda em gênero e número com o substantivo é o adjetivo, não o advérbio."
         }
       ]
     },
@@ -380,61 +380,61 @@
           "n": 57,
           "texto": "Em “se ele vier” e “se ele vir”, as formas verbais correspondem, respectivamente, aos verbos “vir” e “ver”.",
           "resposta": "C",
-          "comentario": "Futuro do subjuntivo: “se ele vier” (vir) e “se ele vir” (ver)."
+          "comentario": "No futuro do subjuntivo, “vir” faz “se ele vier” e “ver” faz “se ele vir”. Pegadinha: as formas se parecem, mas cada uma pertence a um verbo diferente."
         },
         {
           "n": 58,
           "texto": "A correlação “Se ele viesse, eu iria” está correta para expressar hipótese.",
           "resposta": "C",
-          "comentario": "Pretérito imperfeito do subjuntivo na condição combina com futuro do pretérito na principal."
+          "comentario": "A correlação está correta: pretérito imperfeito do subjuntivo na condição (“se ele viesse”) combina com futuro do pretérito na principal (“eu iria”), expressando hipótese contrária ou improvável."
         },
         {
           "n": 59,
           "texto": "Em “quando ele poderá sair”, a forma verbal está correta para indicar futuro após “quando”.",
           "resposta": "E",
-          "comentario": "Após “quando” com ideia de futuro, usa-se o futuro do subjuntivo: “quando ele puder sair”."
+          "comentario": "Após “quando” com ideia de futuro, usa-se o futuro do subjuntivo: “quando ele puder sair”. O futuro do indicativo (“poderá”) não cabe nessa construção condicional-temporal da norma culta."
         },
         {
           "n": 60,
           "texto": "Nas construções “tinha ganhado” e “foi ganho”, prefere-se o particípio regular com “ter” e o irregular com “ser”.",
           "resposta": "C",
-          "comentario": "Com “ter/haver”, prefere-se o particípio regular (tinha ganhado); com “ser/estar”, o irregular (foi ganho)."
+          "comentario": "Nos particípios abundantes, prefere-se a forma regular com “ter/haver” (“tinha ganhado”) e a irregular com “ser/estar” (“foi ganho”). A mesma regra vale para “aceitado/aceito” e “pagado/pago”."
         },
         {
           "n": 61,
           "texto": "O pretérito imperfeito do indicativo indica, tipicamente, um fato pontual e concluído no passado, sem ideia de duração ou hábito.",
           "resposta": "E",
-          "comentario": "O imperfeito indica duração, hábito ou fato em curso no passado; fato pontual concluído é o pretérito perfeito."
+          "comentario": "O pretérito imperfeito indica duração, hábito ou fato em curso no passado (“ele estudava todos os dias”). Fato pontual e concluído é expresso pelo pretérito perfeito: “ele estudou ontem”."
         },
         {
           "n": 62,
           "texto": "A forma “ele interviu”, do verbo “intervir”, está correta na norma culta.",
           "resposta": "E",
-          "comentario": "“Intervir” segue “vir”: “ele interveio”, e não “interviu”."
+          "comentario": "“Intervir” conjuga-se como “vir”: “ele interveio”, “eles intervieram”. A forma “interviu” é erro por analogia com verbos regulares; o mesmo vale para “convir” (“conveio”) e “advir”."
         },
         {
           "n": 63,
           "texto": "Em “É hora de vocês saírem”, o infinitivo pessoal está empregado corretamente.",
           "resposta": "C",
-          "comentario": "Com sujeito próprio expresso (“vocês”), o infinitivo pessoal “saírem” está correto."
+          "comentario": "Com sujeito próprio expresso (“vocês”), o infinitivo pessoal flexionado está correto: “é hora de vocês saírem”. A flexão marca claramente quem pratica a ação do infinitivo."
         },
         {
           "n": 64,
           "texto": "O pretérito mais-que-perfeito indica fato anterior a outro fato passado.",
           "resposta": "C",
-          "comentario": "O mais-que-perfeito situa um fato passado anterior a outro também passado."
+          "comentario": "O pretérito mais-que-perfeito situa um fato passado anterior a outro também passado: “quando cheguei, ele já saíra”. Pode ser substituído pela forma composta “tinha saído”, mais comum na fala."
         },
         {
           "n": 65,
           "texto": "O imperativo negativo é formado com as formas do presente do indicativo.",
           "resposta": "E",
-          "comentario": "O imperativo negativo usa formas do presente do subjuntivo: “não faças”, “não faça”."
+          "comentario": "O imperativo negativo forma-se com o presente do subjuntivo: “não faças”, “não faça”, “não façamos”. Pegadinha: as formas do indicativo só aparecem no imperativo afirmativo de “tu” e “vós”."
         },
         {
           "n": 66,
           "texto": "A locução “ir + infinitivo”, como em “vou sair”, pode indicar futuro próximo ou intenção.",
           "resposta": "C",
-          "comentario": "“Ir + infinitivo” expressa futuro próximo ou intenção: “vou sair agora”."
+          "comentario": "A locução “ir + infinitivo” expressa futuro próximo, intenção ou certeza: “vou sair agora”, “vai chover”. É a forma mais comum de futuro na língua falada e escrita informal."
         }
       ]
     },
@@ -445,49 +445,49 @@
           "n": 67,
           "texto": "A metáfora é uma comparação implícita, enquanto a comparação ou símile explicita a relação, em geral com “como”.",
           "resposta": "C",
-          "comentario": "Na metáfora a comparação é implícita; no símile, explícita, geralmente com “como”."
+          "comentario": "Na metáfora, a comparação é implícita e direta (“ele é um leão”); no símile ou comparação, ela é explícita, geralmente com “como” (“forte como um leão”)."
         },
         {
           "n": 68,
           "texto": "A expressão “perna da mesa” exemplifica catacrese, metáfora cristalizada pelo uso.",
           "resposta": "C",
-          "comentario": "“Perna da mesa” é metáfora cristalizada pelo uso, ou seja, catacrese."
+          "comentario": "“Perna da mesa” é metáfora cristalizada pelo uso, que supre a falta de termo próprio: catacrese. Outros exemplos: “braço da cadeira”, “dente de alho”, “folha de papel”."
         },
         {
           "n": 69,
           "texto": "“Eminente” e “iminente” são sinônimos perfeitos e podem ser trocados em qualquer contexto.",
           "resposta": "E",
-          "comentario": "São parônimos: “eminente” é ilustre/elevado; “iminente” é o que está prestes a acontecer."
+          "comentario": "São parônimos, palavras parecidas com sentidos distintos: “eminente” é ilustre, elevado; “iminente” é o que está prestes a acontecer, como “risco iminente”. Trocá-los muda completamente o sentido."
         },
         {
           "n": 70,
           "texto": "Os sentidos de “manga” como fruta e como parte da roupa exemplificam polissemia de um mesmo vocábulo.",
           "resposta": "E",
-          "comentario": "São palavras distintas com a mesma forma (homonímia), não sentidos relacionados de um mesmo vocábulo."
+          "comentario": "“Manga” fruta e “manga” da roupa têm origens diferentes e sentidos sem relação: é homonímia, não polissemia. Na polissemia, os sentidos derivam de um mesmo núcleo, como “cabeça” do corpo e do prego."
         },
         {
           "n": 71,
           "texto": "“Cão” é hiperônimo de “animal”, pois seu sentido é mais genérico.",
           "resposta": "E",
-          "comentario": "“Animal” é o hiperônimo (genérico); “cão” é hipônimo (específico)."
+          "comentario": "Está invertido: “animal” é o hiperônimo, termo genérico; “cão” é hipônimo, termo específico incluído naquele conjunto. Hiperônimo abrange; hipônimo especifica, como “flor” e “rosa”, respectivamente."
         },
         {
           "n": 72,
           "texto": "Todo pleonasmo é vício de linguagem e deve ser eliminado em qualquer contexto.",
           "resposta": "E",
-          "comentario": "Há pleonasmo expressivo/estilístico, como “vi com meus próprios olhos”; só o vicioso é defeito."
+          "comentario": "Nem todo pleonasmo é vício: há o expressivo ou estilístico, como “vi com meus próprios olhos”, que reforça a ideia. Só o pleonasmo vicioso, redundância sem efeito, deve ser eliminado."
         },
         {
           "n": 73,
           "texto": "Denotação é o sentido figurado da palavra, e conotação é o seu sentido literal.",
           "resposta": "E",
-          "comentario": "Está trocado: denotação é o sentido literal; conotação, o figurado."
+          "comentario": "Está trocado: denotação é o sentido literal, de dicionário; conotação é o sentido figurado, dependente de contexto. “Coração” denota o órgão; conota sentimento, coragem ou centro de algo."
         },
         {
           "n": 74,
           "texto": "Dizer “ler Machado de Assis” para indicar a leitura da obra do autor exemplifica metonímia.",
           "resposta": "C",
-          "comentario": "Emprega-se o autor pela obra: relação de contiguidade típica da metonímia."
+          "comentario": "Empregar o autor pela obra (“ler Machado de Assis”) é metonímia, figura baseada em relação de contiguidade entre termos. Difere da metáfora, que se funda em semelhança entre os sentidos."
         }
       ]
     },
@@ -498,37 +498,37 @@
           "n": 75,
           "texto": "“Micro-ondas” leva hífen porque o prefixo termina em vogal igual à vogal inicial da palavra seguinte.",
           "resposta": "C",
-          "comentario": "Prefixo terminado em vogal igual à inicial da palavra seguinte exige hífen: micro-ondas, anti-inflamatório."
+          "comentario": "Prefixo terminado em vogal igual à vogal inicial da palavra seguinte exige hífen: “micro-ondas”, “anti-inflamatório”, “contra-ataque”. É regra do Acordo Ortográfico para evitar a fusão das vogais idênticas."
         },
         {
           "n": 76,
           "texto": "A palavra “autoescola” deve ser grafada obrigatoriamente com hífen: “auto-escola”.",
           "resposta": "E",
-          "comentario": "Com vogais diferentes, não há hífen: “autoescola”, “infraestrutura”."
+          "comentario": "Com vogais diferentes entre prefixo e palavra seguinte, não há hífen: “autoescola”, “infraestrutura”, “semiautomático”. Pegadinha: o hífen só volta quando as vogais são iguais ou há “h” inicial."
         },
         {
           "n": 77,
           "texto": "Em “não sei o porquê da demora”, “porquê” é substantivo e significa o motivo.",
           "resposta": "C",
-          "comentario": "Precedido de artigo, “porquê” é substantivo e significa o motivo."
+          "comentario": "Precedido de artigo, “porquê” é substantivo e significa o motivo: “não sei o porquê da demora”. Sem artigo, grafam-se “porque” (explicação), “por que” (pergunta) e “por quê” (fim de frase)."
         },
         {
           "n": 78,
           "texto": "A construção “há dois anos atrás” é a forma recomendada pela norma culta para indicar tempo passado.",
           "resposta": "E",
-          "comentario": "“Há” já indica passado; acrescentar “atrás” é redundância. Correto: “há dois anos”."
+          "comentario": "“Há” já indica tempo passado, de modo que acrescentar “atrás” é redundância viciosa. O correto é apenas “há dois anos” ou, alternativamente, “dois anos atrás”, sem combinar as duas formas."
         },
         {
           "n": 79,
           "texto": "“Senão” pode significar “caso contrário”, enquanto “se não” introduz condição seguida de negação.",
           "resposta": "C",
-          "comentario": "“Senão” vale “caso contrário/exceto”; “se não” é conjunção condicional + negação."
+          "comentario": "“Senão” junto vale “caso contrário” ou “exceto”: “estude, senão reprova”. “Se não”, separado, é conjunção condicional seguida de negação: “se não estudar, reprova”. A grafia muda o sentido."
         },
         {
           "n": 80,
           "texto": "“Viagem” é substantivo, e “viajem” é forma do verbo “viajar”.",
           "resposta": "C",
-          "comentario": "“Viagem” com “g” é o substantivo; “viajem” com “j” é forma verbal (que eles viajem)."
+          "comentario": "“Viagem” com “g” é o substantivo (“boa viagem”); “viajem” com “j” é forma do verbo viajar (“que eles viajem”). A mesma oposição ocorre em “ferrugem” e formas verbais em “-jem”."
         }
       ]
     },
@@ -539,31 +539,31 @@
           "n": 81,
           "texto": "“Criança” é substantivo sobrecomum, pois tem gênero fixo independentemente do sexo do referente.",
           "resposta": "C",
-          "comentario": "“Criança” mantém o gênero feminino qualquer que seja o sexo: substantivo sobrecomum."
+          "comentario": "“Criança” é substantivo sobrecomum: mantém o gênero feminino qualquer que seja o sexo do referente — “a criança”, menino ou menina. O mesmo ocorre com “vítima”, “testemunha” e “cônjuge” em certos usos."
         },
         {
           "n": 82,
           "texto": "Todos os substantivos terminados em “-ão” fazem o plural em “-ões”.",
           "resposta": "E",
-          "comentario": "Há plurais em “-ães” (pães) e “-ãos” (mãos), além de “-ões” (botões)."
+          "comentario": "Os substantivos em “-ão” têm três plurais possíveis: “-ões” (botões), “-ães” (pães, capitães) e “-ãos” (mãos, irmãos). Pegadinha: generalizar o “-ões” para todos gera formas inexistentes."
         },
         {
           "n": 83,
           "texto": "O plural de “guarda-chuva” é “guarda-chuva”, sem flexão de nenhum elemento.",
           "resposta": "E",
-          "comentario": "Flexiona-se o primeiro elemento: “guarda-chuvas”."
+          "comentario": "Nos compostos de verbo mais substantivo, flexiona-se o primeiro elemento: “guarda-chuvas”, “guarda-roupas”. O segundo elemento permanece invariável porque já está determinado pela relação com o verbo."
         },
         {
           "n": 84,
           "texto": "As desinências verbais podem indicar modo, tempo, número e pessoa.",
           "resposta": "C",
-          "comentario": "As desinências verbais marcam modo-tempo e número-pessoa."
+          "comentario": "As desinências verbais marcam modo e tempo (desinência modo-temporal) e número e pessoa (desinência número-pessoal), como em “cantávamos”. São elas que permitem identificar a flexão de cada forma verbal."
         },
         {
           "n": 85,
           "texto": "O diminutivo indica sempre tamanho menor, sem valor afetivo ou pejorativo.",
           "resposta": "E",
-          "comentario": "O diminutivo também expressa afetividade, ironia ou depreciação, como em “livrinho” ou “favorzinho”."
+          "comentario": "O diminutivo também expressa afetividade, ironia ou depreciação, não só tamanho: “livrinho” pode ser carinhoso, “favorzinho” pode soar irônico. O valor depende do contexto e da intenção do falante."
         }
       ]
     },
@@ -574,31 +574,31 @@
           "n": 86,
           "texto": "A palavra “ideia” não é acentuada porque o ditongo aberto “ei” em paroxítona não recebe acento após o Acordo Ortográfico.",
           "resposta": "C",
-          "comentario": "Ditongo aberto em paroxítona perdeu o acento: ideia, assembleia, heroico."
+          "comentario": "Ditongo aberto “ei” em paroxítona perdeu o acento com o Acordo Ortográfico: “ideia”, “assembleia”, “heroico”. Pegadinha: em oxítonas, o acento permanece, como em “papéis” e “anéis”."
         },
         {
           "n": 87,
           "texto": "A palavra “papéis” é acentuada por ser oxítona terminada em ditongo aberto “éi”.",
           "resposta": "C",
-          "comentario": "Oxítona terminada em ditongo aberto “éi” é acentuada: papéis, anéis."
+          "comentario": "Oxítona terminada em ditongo aberto “éi” é acentuada: “papéis”, “anéis”, “fiéis”. É o contraste com as paroxítonas como “ideia”, que perderam o acento na reforma ortográfica."
         },
         {
           "n": 88,
           "texto": "A palavra “saúde” recebe acento porque o “u” tônico forma hiato com a vogal anterior.",
           "resposta": "C",
-          "comentario": "O “u” tônico em hiato recebe acento: saúde, baú, país."
+          "comentario": "O “u” tônico que forma hiato com a vogal anterior recebe acento: “saúde”, “baú”, “país”. A regra marca que as vogais estão em sílabas diferentes, e não em ditongo."
         },
         {
           "n": 89,
           "texto": "“Pode” é forma do pretérito, e “pôde” é forma do presente do verbo “poder”.",
           "resposta": "E",
-          "comentario": "Está trocado: “pode” é presente; “pôde”, pretérito, com acento diferencial mantido."
+          "comentario": "Está trocado: “pode”, sem acento, é presente do indicativo; “pôde”, com circunflexo, é pretérito perfeito. É um dos poucos acentos diferenciais mantidos pelo Acordo Ortográfico vigente."
         },
         {
           "n": 90,
           "texto": "Apenas algumas proparoxítonas são acentuadas, conforme a terminação da palavra.",
           "resposta": "E",
-          "comentario": "Todas as proparoxítonas são acentuadas, qualquer que seja a terminação."
+          "comentario": "Todas as proparoxítonas são acentuadas, qualquer que seja a terminação: “médico”, “árvore”, “lâmpada”, “ônibus”. Pegadinha: não existe proparoxítona sem acento na ortografia oficial da língua portuguesa."
         }
       ]
     },
@@ -609,31 +609,31 @@
           "n": 91,
           "texto": "“Entristecer” é formada por derivação parassintética, com prefixo e sufixo acrescentados simultaneamente.",
           "resposta": "C",
-          "comentario": "“En-” e “-ecer” só funcionam juntos em “entristecer”: derivação parassintética."
+          "comentario": "Em “entristecer”, prefixo “en-” e sufixo “-ecer” só funcionam juntos, sem forma intermediária viável: derivação parassintética. O mesmo ocorre em “anoitecer”, “esfriar” e “enriquecer”, formações simultâneas."
         },
         {
           "n": 92,
           "texto": "“Aguardente” é formada por composição por justaposição, sem perda fonética dos elementos.",
           "resposta": "E",
-          "comentario": "Há perda/alteração fonética (água + ardente): composição por aglutinação."
+          "comentario": "“Aguardente” resulta de “água” mais “ardente” com perda e alteração de sons: composição por aglutinação. Na justaposição, os elementos se mantêm íntegros, como em “guarda-chuva” e “passatempo”."
         },
         {
           "n": 93,
           "texto": "“Guarda-chuva” é formada por composição por justaposição.",
           "resposta": "C",
-          "comentario": "Os elementos se juntam sem perda fonética: composição por justaposição."
+          "comentario": "Em “guarda-chuva”, os elementos “guarda” e “chuva” se juntam sem perda fonética, mantendo a integridade de ambos: composição por justaposição. Difere da aglutinação, em que há fusão sonora."
         },
         {
           "n": 94,
           "texto": "A palavra “luta”, derivada do verbo “lutar”, exemplifica derivação sufixal.",
           "resposta": "E",
-          "comentario": "“Luta” forma-se de “lutar” por derivação regressiva, com redução da forma verbal."
+          "comentario": "“Luta” forma-se do verbo “lutar” por redução da forma verbal, sem acréscimo de sufixo: derivação regressiva. Outros exemplos: “compra” de comprar, “pesca” de pescar, “choro” de chorar."
         },
         {
           "n": 95,
           "texto": "“Infelizmente” é formada por derivação parassintética, pois não existe a forma intermediária “infeliz”.",
           "resposta": "E",
-          "comentario": "Existe a forma intermediária “infeliz”; é derivação prefixal e sufixal, não parassintética."
+          "comentario": "Existe a forma intermediária “infeliz”, à qual se acrescenta “-mente”: é derivação prefixal e sufixal sucessiva, não parassintética. Na parassíntese, prefixo e sufixo entram ao mesmo tempo."
         }
       ]
     },
@@ -644,33 +644,935 @@
           "n": 96,
           "texto": "Em “chave”, o dígrafo “ch” representa um único fonema.",
           "resposta": "C",
-          "comentario": "O dígrafo “ch” corresponde a um só fonema em “chave”."
+          "comentario": "O dígrafo “ch” representa um único fonema em “chave”, embora seja grafado com duas letras. Pegadinha: número de letras nem sempre coincide com número de fonemas da palavra."
         },
         {
           "n": 97,
           "texto": "Em “hoje”, a letra “h” inicial representa um fonema aspirado.",
           "resposta": "E",
-          "comentario": "O “h” inicial não representa fonema em português; é apenas letra etimológica."
+          "comentario": "O “h” inicial não representa fonema em português; é letra etimológica, herdada da origem da palavra, como em “hoje”, “hora” e “homem”. Foneticamente, a palavra começa pela vogal."
         },
         {
           "n": 98,
           "texto": "Em “pai” há ditongo, e em “saída” há hiato entre “a” e “í”.",
           "resposta": "C",
-          "comentario": "“Pai” tem vogal e semivogal na mesma sílaba (ditongo); “sa-í-da” separa as vogais (hiato)."
+          "comentario": "Em “pai”, vogal e semivogal estão na mesma sílaba: ditongo. Em “saída”, as vogais se separam em sílabas distintas, “sa-í-da”: hiato, marcado inclusive pelo acento no “í”."
         },
         {
           "n": 99,
           "texto": "A semivogal pode ser o núcleo de uma sílaba, dispensando a vogal.",
           "resposta": "E",
-          "comentario": "Toda sílaba tem uma vogal como núcleo; a semivogal não exerce essa função."
+          "comentario": "Toda sílaba tem uma vogal como núcleo; a semivogal apenas acompanha a vogal no ditongo ou tritongo, sem formar sílaba sozinha. Sem vogal, não há sílaba em português."
         },
         {
           "n": 100,
           "texto": "A letra “x” representa sempre um único fonema em qualquer palavra da língua portuguesa.",
           "resposta": "E",
-          "comentario": "O “x” pode valer /ks/ (táxi), /z/ (exame), /s/ (próximo) ou /ʃ/ (xícara)."
+          "comentario": "O “x” representa fonemas variados conforme a palavra: /ks/ em “táxi”, /z/ em “exame”, /s/ em “próximo” e /ʃ/ em “xícara”. É letra polifônica, fonte clássica de pegadinhas."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Fonemas × letras",
+      "tipo": "certo_errado",
+      "texto": "A palavra “chuva” tem cinco letras e quatro fonemas.",
+      "resposta": "C",
+      "comentario": "O dígrafo ch representa um único fonema: ch-u-v-a = 4 fonemas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Fonemas × letras",
+      "tipo": "certo_errado",
+      "texto": "A palavra “táxi” tem mais letras do que fonemas.",
+      "resposta": "E",
+      "comentario": "São 4 letras e 5 fonemas: o x vale /ks/, dois fonemas. Aqui fonemas > letras.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Acentuação — ditongo aberto",
+      "tipo": "certo_errado",
+      "texto": "As grafias “assembleia” e “ideia”, sem acento, estão corretas segundo o Acordo Ortográfico vigente.",
+      "resposta": "C",
+      "comentario": "Ditongos abertos ei/oi em paroxítonas perderam o acento: ideia, assembleia, heroico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Acentuação — hiato oo/ee",
+      "tipo": "certo_errado",
+      "texto": "A forma verbal “lêem” mantém o acento circunflexo, por se tratar de hiato.",
+      "resposta": "E",
+      "comentario": "O circunflexo caiu nos hiatos oo/ee: leem, veem, voo, enjoo. Escreve-se “leem”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Hífen",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as grafias “micro-ondas” e “autoescola”.",
+      "resposta": "C",
+      "comentario": "Prefixo terminado na mesma vogal que inicia o segundo elemento leva hífen (micro-ondas); vogais diferentes, aglutina-se (autoescola).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Hífen",
+      "tipo": "certo_errado",
+      "texto": "A grafia “anti-racismo”, com hífen, é a forma correta segundo o Acordo Ortográfico.",
+      "resposta": "E",
+      "comentario": "Com prefixo terminado em vogal + r/s, dobra-se a consoante e não há hífen: antirracismo (como antissocial).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Acentos diferenciais",
+      "tipo": "certo_errado",
+      "texto": "Mantêm-se os acentos diferenciais em “pôde” (pretérito, em oposição a “pode”) e em “pôr” (verbo, em oposição à preposição “por”).",
+      "resposta": "C",
+      "comentario": "São dois dos acentos diferenciais preservados pelo Acordo, junto com “têm/vêm” (plural).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Cap. 1 — Ortografia oficial e fonologia — Acentuação do hiato",
+      "tipo": "certo_errado",
+      "texto": "“Juiz” e “raiz” não recebem acento porque o i tônico em hiato não forma sílaba sozinho, estando acompanhado do z.",
+      "resposta": "C",
+      "comentario": "Acentua-se i/u tônico em hiato quando forma sílaba sozinho ou com s (saúde, baú); em ju-iz/ra-iz, o i vem com z: sem acento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Colocação pronominal",
+      "tipo": "certo_errado",
+      "texto": "A reescrita de “Não me informaram o resultado” como “Não informaram-me o resultado” mantém a correção gramatical.",
+      "resposta": "E",
+      "comentario": "Palavra negativa atrai o pronome átono (próclise obrigatória): “Não me informaram”. Ênclise após “não” é erro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Colocação pronominal",
+      "tipo": "certo_errado",
+      "texto": "Está correta, quanto à colocação pronominal, a frase “Informar-lhe-ei o resultado amanhã”.",
+      "resposta": "C",
+      "comentario": "No futuro do presente sem palavra atrativa, usa-se a mesóclise: informar-lhe-ei (pronome no meio do verbo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Pronome relativo cujo",
+      "tipo": "certo_errado",
+      "texto": "Está correta a construção “O servidor cujo o relatório foi aprovado será promovido”.",
+      "resposta": "E",
+      "comentario": "“Cujo” já é relativo possessivo e dispensa artigo: “cujo relatório”. “Cujo o” é erro clássico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Pronomes pessoais",
+      "tipo": "certo_errado",
+      "texto": "De acordo com a norma culta, está correta a frase “O segredo ficou entre eu e você”.",
+      "resposta": "E",
+      "comentario": "Após preposição, usa-se pronome oblíquo tônico: “entre mim e você” (ou “entre mim e ti”).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Pronomes demonstrativos",
+      "tipo": "certo_errado",
+      "texto": "Em “Nesse ano, a agência ampliará o atendimento”, o demonstrativo “nesse” indica necessariamente o ano corrente, em que se fala.",
+      "resposta": "E",
+      "comentario": "Para o tempo presente usa-se “neste ano”; “nesse” retoma ano já mencionado ou próximo do interlocutor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Ordem do adjetivo",
+      "tipo": "certo_errado",
+      "texto": "A anteposição do adjetivo em “grande homem”, em vez de “homem grande”, altera o sentido da expressão: de tamanho físico para importância moral.",
+      "resposta": "C",
+      "comentario": "Adjetivo posposto tende ao sentido objetivo/literal; anteposto, ao subjetivo/figurado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Advérbio meio",
+      "tipo": "certo_errado",
+      "texto": "Está correta a frase “A servidora estava meia cansada após a fiscalização”.",
+      "resposta": "E",
+      "comentario": "“Meio” advérbio (= um pouco) é invariável: “meio cansada”. “Meia” só como adjetivo/numeral (meia entrada).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Artigo — substantivação",
+      "tipo": "certo_errado",
+      "texto": "Em “O olhar atento do auditor identificou a falha”, o artigo “o” substantiva o verbo “olhar”.",
+      "resposta": "C",
+      "comentario": "Artigo antes de palavra de outra classe a substantiva: o olhar, o porquê, o sim.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Pronome indefinido algum",
+      "tipo": "certo_errado",
+      "texto": "Em “Não foi encontrado documento algum”, o pronome “algum” posposto ao substantivo, em frase negativa, equivale a “nenhum”.",
+      "resposta": "C",
+      "comentario": "“Algum” após o nome em contexto negativo tem valor de “nenhum”. Anteposto (“algum documento”), é afirmativo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Cap. 2 — Classes de palavras e pronomes — Senão × se não",
+      "tipo": "certo_errado",
+      "texto": "Está correta a grafia em “Senão houver quórum, a reunião será adiada”.",
+      "resposta": "E",
+      "comentario": "É condição (se + não), grafia separada: “Se não houver quórum...”. “Senão” = caso contrário/exceto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunções concessivas",
+      "tipo": "certo_errado",
+      "texto": "Em “Embora o prazo fosse curto, a equipe concluiu a análise”, a conjunção “embora” introduz ideia de concessão e exige o verbo no subjuntivo.",
+      "resposta": "C",
+      "comentario": "Concessivas (embora, ainda que, mesmo que) pedem subjuntivo: “fosse”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunções causais",
+      "tipo": "certo_errado",
+      "texto": "A conjunção “porquanto”, em “O sistema foi suspenso, porquanto apresentava falhas”, tem valor conclusivo, equivalente a “portanto”.",
+      "resposta": "E",
+      "comentario": "“Porquanto” é causal/explicativa (= porque, visto que), não conclusiva. A pegadinha é a semelhança com “portanto”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunções adversativas",
+      "tipo": "certo_errado",
+      "texto": "A substituição de “contudo” por “todavia” em “O relatório é extenso; contudo, é claro” mantém o sentido e a correção.",
+      "resposta": "C",
+      "comentario": "Ambas são coordenativas adversativas sinônimas (mas, porém, contudo, todavia, entretanto).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Proporção × causa",
+      "tipo": "certo_errado",
+      "texto": "A locução “na medida em que” expressa proporção, sendo equivalente a “à medida que”.",
+      "resposta": "E",
+      "comentario": "“À medida que” = proporção; “na medida em que” = causa (= uma vez que). A banca troca as duas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunção desde que",
+      "tipo": "certo_errado",
+      "texto": "A locução “desde que” pode expressar condição ou tempo, conforme o contexto e o modo verbal empregado.",
+      "resposta": "C",
+      "comentario": "“Desde que estude, passará” (condição, subjuntivo); “Desde que chegou, trabalha” (tempo, indicativo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunção integrante",
+      "tipo": "certo_errado",
+      "texto": "A conjunção integrante “que” retoma um antecedente expresso na oração principal, como faz o pronome relativo.",
+      "resposta": "E",
+      "comentario": "Integrante não retoma antecedente: apenas introduz oração substantiva (substituível por “isso”). Quem retoma é o relativo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunções conclusivas",
+      "tipo": "certo_errado",
+      "texto": "Em “A norma foi publicada; logo, deve ser cumprida”, a substituição de “logo” por “porque” manteria o sentido original.",
+      "resposta": "E",
+      "comentario": "“Logo” é conclusiva (= portanto); “porque” é causal. Trocar inverte a relação lógica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Cap. 3 — Conectivos (conjunções) — Conjunção pois",
+      "tipo": "certo_errado",
+      "texto": "Em “Estude o edital, pois ele define o conteúdo da prova”, o “pois” anteposto ao verbo tem valor explicativo.",
+      "resposta": "C",
+      "comentario": "“Pois” antes do verbo = explicativo/causal; posposto ao verbo (“Ele define, pois, o conteúdo”), é conclusivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Futuro do subjuntivo",
+      "tipo": "certo_errado",
+      "texto": "Está correta a forma verbal em “Se ele vir o relatório, poderá aprová-lo”, em que “vir” é o futuro do subjuntivo do verbo “ver”.",
+      "resposta": "C",
+      "comentario": "Ver → se eu vir; vir (chegar) → se eu vier. A troca vir/vier é pegadinha clássica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Futuro do subjuntivo",
+      "tipo": "certo_errado",
+      "texto": "Está correta a forma verbal em “Quando eu por os documentos na mesa, avisarei a equipe”.",
+      "resposta": "E",
+      "comentario": "Pôr no futuro do subjuntivo é “puser”: “Quando eu puser os documentos...”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Imperativo negativo",
+      "tipo": "certo_errado",
+      "texto": "A frase “Não faças o cadastro sem conferir os dados” emprega corretamente o imperativo negativo de segunda pessoa.",
+      "resposta": "C",
+      "comentario": "Imperativo negativo forma-se com o presente do subjuntivo: não faças (tu), não faça (você).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Voz passiva sintética",
+      "tipo": "certo_errado",
+      "texto": "Em “Vendem-se apartamentos”, o termo “apartamentos” exerce a função de sujeito, e o “se” é partícula apassivadora.",
+      "resposta": "C",
+      "comentario": "VTD + se = passiva sintética; o verbo concorda com o sujeito paciente: vendem-se apartamentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Verbo haver impessoal",
+      "tipo": "certo_errado",
+      "texto": "Está correta, segundo a norma culta, a frase “Haviam muitos candidatos na sala de prova”.",
+      "resposta": "E",
+      "comentario": "“Haver” existencial é impessoal e fica na 3ª pessoa do singular: “Havia muitos candidatos”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Verbo fazer impessoal",
+      "tipo": "certo_errado",
+      "texto": "Está correta a frase “Fazem três anos que o órgão foi criado”.",
+      "resposta": "E",
+      "comentario": "“Fazer” indicando tempo decorrido é impessoal: “Faz três anos”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Particípio duplo",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as construções “tinha imprimido o documento” e “o documento foi impresso”.",
+      "resposta": "C",
+      "comentario": "Com ter/haver usa-se o particípio regular (imprimido); com ser/estar, o irregular (impresso).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Correlação verbal",
+      "tipo": "certo_errado",
+      "texto": "A frase “Se tivesse estudado mais, teria sido aprovado” apresenta correlação verbal inadequada entre a condição e a consequência.",
+      "resposta": "E",
+      "comentario": "A correlação está correta: pretérito mais-que-perfeito do subjuntivo (condição irreal passada) + futuro do pretérito composto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Verbos pronominais",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas ambas as construções: “Lembro-me do fato” e “Lembro o fato”.",
+      "resposta": "C",
+      "comentario": "Lembrar pronominal exige preposição de; lembrar não pronominal é VTD. O mesmo vale para esquecer(-se).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Cap. 4 — Verbos — tempos, modos e vozes — Modo subjuntivo",
+      "tipo": "certo_errado",
+      "texto": "Está correta a frase “Talvez ele vem à reunião de amanhã”.",
+      "resposta": "E",
+      "comentario": "“Talvez” anteposto exige subjuntivo: “Talvez ele venha”. Indicativo só com “talvez” posposto (“Ele vem, talvez”).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Sujeito indeterminado — se",
+      "tipo": "certo_errado",
+      "texto": "Em “Precisa-se de técnicos em segurança da informação”, o sujeito é indeterminado, e o “se” funciona como índice de indeterminação do sujeito.",
+      "resposta": "C",
+      "comentario": "Verbo transitivo indireto + se = indeterminação (verbo na 3ª do singular). Não há sujeito paciente como na passiva sintética.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Funções do que",
+      "tipo": "certo_errado",
+      "texto": "Em “O relatório que foi publicado ontem gerou debates”, o “que” é conjunção integrante.",
+      "resposta": "E",
+      "comentario": "Retoma o antecedente “relatório” e introduz oração adjetiva: é pronome relativo (função de sujeito de “foi publicado”).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Funções do se",
+      "tipo": "certo_errado",
+      "texto": "Em “Alugam-se salas comerciais”, o “se” é partícula apassivadora e “salas comerciais” é o sujeito.",
+      "resposta": "C",
+      "comentario": "VTD (alugar) + se = voz passiva sintética; o verbo concorda com o sujeito paciente plural.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Orações adjetivas",
+      "tipo": "certo_errado",
+      "texto": "As vírgulas em “Os servidores, que concluíram o curso, receberão certificado” indicam que todos os servidores concluíram o curso; sem as vírgulas, apenas parte deles.",
+      "resposta": "C",
+      "comentario": "Adjetiva explicativa (com vírgulas) generaliza; restritiva (sem vírgulas) seleciona um subconjunto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Objeto direto × indireto",
+      "tipo": "certo_errado",
+      "texto": "Em “Entreguei o relatório à diretora”, o termo “o relatório” exerce a função de objeto indireto.",
+      "resposta": "E",
+      "comentario": "“O relatório” é objeto direto (sem preposição); objeto indireto é “à diretora”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Complemento nominal × adjunto",
+      "tipo": "certo_errado",
+      "texto": "Em “A leitura do relatório levou duas horas”, o termo “do relatório” é adjunto adnominal.",
+      "resposta": "E",
+      "comentario": "“Relatório” é paciente da leitura (é lido): complemento nominal. Adjunto seria o agente/posse (“leitura da servidora”).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Agente da passiva",
+      "tipo": "certo_errado",
+      "texto": "Em “O sistema foi auditado pela equipe de segurança”, o termo “pela equipe de segurança” é o agente da passiva.",
+      "resposta": "C",
+      "comentario": "Na voz passiva analítica, quem pratica a ação, introduzido por por/pelo, é o agente da passiva.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Orações substantivas",
+      "tipo": "certo_errado",
+      "texto": "Em “Espero que o edital seja retificado”, a oração destacada pelo “que” é subordinada substantiva objetiva direta.",
+      "resposta": "C",
+      "comentario": "Completa o sentido de “espero” (espero isso), sem preposição: objetiva direta, introduzida por conjunção integrante.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Orações coordenadas",
+      "tipo": "certo_errado",
+      "texto": "Em “Estudou com método, logo foi aprovado”, a segunda oração é coordenada sindética adversativa.",
+      "resposta": "E",
+      "comentario": "“Logo” introduz conclusão: coordenada sindética conclusiva. Adversativas usam mas, porém, contudo etc.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Predicativo do objeto",
+      "tipo": "certo_errado",
+      "texto": "Em “Considero o relatório completo”, o termo “completo” é predicativo do objeto.",
+      "resposta": "C",
+      "comentario": "Caracteriza o objeto direto “o relatório” por meio do verbo “considerar”: predicativo do objeto (não adjunto, pois é termo da predicação).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Aposto",
+      "tipo": "certo_errado",
+      "texto": "Em “Brasília, capital do país, sediará o evento”, o termo “capital do país” exerce a função de vocativo.",
+      "resposta": "E",
+      "comentario": "É aposto explicativo (explica “Brasília”, entre vírgulas). Vocativo é chamamento do interlocutor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Cap. 5 — Estrutura morfossintática do período — Funções do como",
+      "tipo": "certo_errado",
+      "texto": "Em “Ele atua como especialista em proteção de dados”, o “como” é conjunção integrante.",
+      "resposta": "E",
+      "comentario": "“Como” tem valor comparativo (equivalente a “na qualidade de/tal qual”), não introduz oração substantiva.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Cap. 6 — Pontuação — Vírgula — sujeito e verbo",
+      "tipo": "certo_errado",
+      "texto": "A pontuação está adequada em “A equipe de fiscalização, concluiu a auditoria no prazo”.",
+      "resposta": "E",
+      "comentario": "Não se separa sujeito de verbo com uma única vírgula. Correto: sem vírgula após “fiscalização”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Cap. 6 — Pontuação — Vírgula — adjunto deslocado",
+      "tipo": "certo_errado",
+      "texto": "Em “Ontem, a equipe concluiu a auditoria”, a supressão da vírgula após “ontem” manteria a correção gramatical.",
+      "resposta": "C",
+      "comentario": "Adjunto adverbial curto deslocado: vírgula facultativa. Com adjunto longo, ela se torna recomendada/obrigatória.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Cap. 6 — Pontuação — Vírgula — vocativo",
+      "tipo": "certo_errado",
+      "texto": "O vocativo deve ser isolado por vírgula(s), como em “Servidores, atentem ao prazo de inscrição”.",
+      "resposta": "C",
+      "comentario": "Vocativo é termo de chamamento, sempre separado por vírgula do restante da oração.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Cap. 6 — Pontuação — Dois-pontos",
+      "tipo": "certo_errado",
+      "texto": "Os dois-pontos estão empregados corretamente em “O curso abrange três eixos: governança, segurança e privacidade”.",
+      "resposta": "C",
+      "comentario": "Dois-pontos introduzem enumeração, citação ou esclarecimento do que foi anunciado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Cap. 6 — Pontuação — Ponto e vírgula",
+      "tipo": "certo_errado",
+      "texto": "Entre orações coordenadas ligadas por conjunção, o uso do ponto e vírgula é obrigatório, ainda que as orações sejam curtas.",
+      "resposta": "E",
+      "comentario": "Ponto e vírgula é recurso de clareza para orações extensas ou com vírgulas internas; não é obrigatório entre coordenadas curtas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Cap. 6 — Pontuação — Travessão — intercalação",
+      "tipo": "certo_errado",
+      "texto": "Em “O prazo — já prorrogado uma vez — termina na sexta-feira”, os travessões que isolam a intercalação poderiam ser substituídos por vírgulas, mantida a correção.",
+      "resposta": "C",
+      "comentario": "Intercalações explicativas podem ser isoladas por travessões, parênteses ou vírgulas (sempre aos pares, no meio da frase).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Cap. 6 — Pontuação — Vírgula — adjetiva explicativa",
+      "tipo": "certo_errado",
+      "texto": "A supressão das vírgulas em “Os dados pessoais, que são protegidos por lei, exigem tratamento adequado” manteria inalterado o sentido da frase.",
+      "resposta": "E",
+      "comentario": "Sem vírgulas, a adjetiva vira restritiva: só parte dos dados seria protegida. O sentido muda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Cap. 6 — Pontuação — Aspas × itálico",
+      "tipo": "certo_errado",
+      "texto": "Segundo o Manual de Redação da Presidência da República, palavra estrangeira indispensável deve ser grafada entre aspas, sendo vedado o uso de itálico.",
+      "resposta": "E",
+      "comentario": "O Manual recomenda o itálico para estrangeirismo indispensável; aspas servem a citação, ironia ou destaque de sentido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Concordância — maioria de",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas ambas as concordâncias: “A maioria dos servidores aprovou a proposta” e “A maioria dos servidores aprovaram a proposta”.",
+      "resposta": "C",
+      "comentario": "Com expressões partitivas (a maioria de + plural), o verbo pode concordar com o núcleo singular ou com o termo plural (silepse).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Sujeito composto posposto",
+      "tipo": "certo_errado",
+      "texto": "Está incorreta a frase “Chegou o diretor e os assessores”, pois, com sujeito composto, o verbo deve ir obrigatoriamente ao plural.",
+      "resposta": "E",
+      "comentario": "Sujeito composto posposto ao verbo admite concordância com o núcleo mais próximo: “Chegou o diretor e os assessores” é aceita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — É proibido / é proibida",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as frases “É proibido entrada de pessoas não autorizadas” e “É proibida a entrada de pessoas não autorizadas”.",
+      "resposta": "C",
+      "comentario": "Sem artigo, a expressão fica invariável (sentido genérico); com artigo, concorda com o substantivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Anexo / em anexo",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as construções “Seguem anexas as planilhas” e “Seguem, em anexo, as planilhas”.",
+      "resposta": "C",
+      "comentario": "“Anexo” adjetivo concorda (anexas); a locução “em anexo” é invariável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Menos invariável",
+      "tipo": "certo_errado",
+      "texto": "Está correta, segundo a norma culta, a frase “Havia menas pessoas na audiência pública”.",
+      "resposta": "E",
+      "comentario": "“Menos” é invariável; “menas” não existe na norma padrão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Concordância — porcentagem",
+      "tipo": "certo_errado",
+      "texto": "Está incorreta a frase “30% dos candidatos foram aprovados”, pois o verbo deve concordar apenas com o numeral percentual.",
+      "resposta": "E",
+      "comentario": "Com porcentagem + especificador plural, admite-se concordância com o percentual ou com o especificador: foram aprovados está correta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Verbo ser — horas",
+      "tipo": "certo_errado",
+      "texto": "Está correta a frase “É três horas da tarde, horário da reunião”.",
+      "resposta": "E",
+      "comentario": "O verbo ser concorda com o numeral das horas: “São três horas”; singular só em “É uma hora / É meio-dia”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — Bastante",
+      "tipo": "certo_errado",
+      "texto": "A palavra “bastante” é sempre invariável, mesmo quando acompanha substantivo, como em “bastante candidatos”.",
+      "resposta": "E",
+      "comentario": "Como adjetivo (= muitos), varia: “bastantes candidatos”. Invariável é o advérbio: “estudou bastante”.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Cap. 7 — Concordância verbal e nominal — É necessário / é necessária",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as frases “É necessário paciência” e “É necessária a paciência”.",
+      "resposta": "C",
+      "comentario": "Mesma regra de “é proibido”: sem artigo/determinante, invariável; com artigo, concorda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência — assistir",
+      "tipo": "certo_errado",
+      "texto": "Está correta a regência em “O diretor assistiu à reunião do comitê”, com crase.",
+      "resposta": "C",
+      "comentario": "Assistir = presenciar é VTI (assistir a); com artigo feminino, ocorre crase: assistiu à reunião.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência — preferir",
+      "tipo": "certo_errado",
+      "texto": "Está correta a construção “Prefiro o trabalho presencial do que o remoto”.",
+      "resposta": "E",
+      "comentario": "Preferir é VTD + objeto indireto com “a”: “Prefiro o presencial ao remoto”. “Do que” e “mais” são redundâncias condenadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência — implicar",
+      "tipo": "certo_errado",
+      "texto": "Está correta a regência em “A falha implica em sanções ao controlador”, no sentido de acarretar.",
+      "resposta": "E",
+      "comentario": "Implicar = acarretar é VTD, sem preposição: “implica sanções”. “Implicar em” só no sentido de envolver-se/embirrar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência — obedecer/visar",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as regências em “Todos devem obedecer às normas” e “A política visa à proteção dos dados”.",
+      "resposta": "C",
+      "comentario": "Obedecer é VTI (a); visar = objetivar também é VTI (a), com crase diante de artigo feminino.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Crase proibida — pronome",
+      "tipo": "certo_errado",
+      "texto": "Está correto o emprego do acento grave em “Entreguei o documento à ela”.",
+      "resposta": "E",
+      "comentario": "Não há crase antes de pronome pessoal: “a ela” (preposição a + ela, sem artigo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Crase facultativa",
+      "tipo": "certo_errado",
+      "texto": "Em “Entreguei o ofício à Maria” e “Entreguei o ofício a Maria”, ambas as formas são aceitas pela norma culta.",
+      "resposta": "C",
+      "comentario": "Antes de nome próprio feminino, o artigo é facultativo; logo, a crase também é facultativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Crase — locuções",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as grafias “à medida que o prazo avança” e “a partir de segunda-feira”, quanto ao emprego do acento grave.",
+      "resposta": "C",
+      "comentario": "Locução conjuntiva feminina leva crase (à medida que); “a partir de” não leva, pois não há artigo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência nominal",
+      "tipo": "certo_errado",
+      "texto": "Estão corretas as regências nominais em “acesso aos dados pessoais” e “servidor apto a exercer a função”.",
+      "resposta": "C",
+      "comentario": "Acesso pede preposição a; apto pede a. Regência nominal segue o termo regente (substantivo/adjetivo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Regência — chegar",
+      "tipo": "certo_errado",
+      "texto": "Segundo a norma culta, está correta a frase “A comitiva chegou em Brasília pela manhã”.",
+      "resposta": "E",
+      "comentario": "Chegar/ir/vir de movimento pedem “a” (destino): “chegou a Brasília”. “Chegar em” é uso coloquial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Cap. 8 — Regência verbal e nominal e crase — Crase proibida — masculino",
+      "tipo": "certo_errado",
+      "texto": "Está correto o acento grave em “O pagamento será feito à prazo”.",
+      "resposta": "E",
+      "comentario": "Não há crase antes de palavra masculina: “a prazo” (como a pé, a cavalo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Coesão referencial",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: A proteção de dados pessoais deixou de ser tema restrito aos especialistas em tecnologia. Hoje, ela orienta decisões de empresas, órgãos públicos e cidadãos. Por isso, compreender seus princípios tornou-se condição para atuar com responsabilidade no ambiente digital.\n\nNo texto-base, o pronome “ela”, em “Hoje, ela orienta decisões...”, retoma “a proteção de dados pessoais”, configurando coesão referencial anafórica.",
+      "resposta": "C",
+      "comentario": "O pronome retoma termo já mencionado (anáfora), ligando as frases: coesão referencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Coesão sequencial",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: A proteção de dados pessoais deixou de ser tema restrito aos especialistas em tecnologia. Hoje, ela orienta decisões de empresas, órgãos públicos e cidadãos. Por isso, compreender seus princípios tornou-se condição para atuar com responsabilidade no ambiente digital.\n\nNo texto-base, a expressão “Por isso” estabelece relação de oposição entre as ideias apresentadas.",
+      "resposta": "E",
+      "comentario": "“Por isso” é conclusivo/consecutivo: apresenta a consequência do que foi dito, não oposição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Substituição coesiva",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: A proteção de dados pessoais deixou de ser tema restrito aos especialistas em tecnologia. Hoje, ela orienta decisões de empresas, órgãos públicos e cidadãos. Por isso, compreender seus princípios tornou-se condição para atuar com responsabilidade no ambiente digital.\n\nNo texto-base, a substituição de “seus princípios” por “os princípios da proteção de dados pessoais” manteria a referência e a correção do período.",
+      "resposta": "C",
+      "comentario": "“Seus” refere-se à proteção de dados; explicitá-lo mantém sentido e coesão, apenas com menos economia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Coerência / extrapolação",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: A proteção de dados pessoais deixou de ser tema restrito aos especialistas em tecnologia. Hoje, ela orienta decisões de empresas, órgãos públicos e cidadãos. Por isso, compreender seus princípios tornou-se condição para atuar com responsabilidade no ambiente digital.\n\nDepreende-se do texto-base que apenas especialistas em tecnologia devem compreender os princípios da proteção de dados.",
+      "resposta": "E",
+      "comentario": "O texto afirma o contrário: o tema deixou de ser restrito a especialistas e orienta empresas, órgãos e cidadãos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Polissemia",
+      "tipo": "certo_errado",
+      "texto": "A palavra “rede”, em “rede de computadores” e “rede de pesca”, exemplifica polissemia: um mesmo vocábulo com sentidos distintos conforme o contexto.",
+      "resposta": "C",
+      "comentario": "Polissemia é a multiplicidade de sentidos de uma palavra; o contexto seleciona o sentido adequado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Homonímia",
+      "tipo": "certo_errado",
+      "texto": "As palavras “cela” (compartimento) e “sela” (arreio) são sinônimas, pois têm a mesma pronúncia.",
+      "resposta": "E",
+      "comentario": "São homófonas heterográficas (mesmo som, grafia e sentido diferentes), não sinônimas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Coesão lexical",
+      "tipo": "certo_errado",
+      "texto": "A retomada de “ofício” por “documento”, em um texto, pode funcionar como mecanismo de coesão lexical, por se tratar de hiperônimo.",
+      "resposta": "C",
+      "comentario": "Hiperônimo (termo mais geral) retoma hipônimo sem repetir a palavra: coesão lexical/recorrencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Cap. 9 — Coesão textual e significação das palavras — Ambiguidade",
+      "tipo": "certo_errado",
+      "texto": "Em “O diretor informou ao servidor que ele seria transferido”, o pronome “ele” refere-se, sem ambiguidade, ao servidor.",
+      "resposta": "E",
+      "comentario": "“Ele” pode referir-se ao diretor ou ao servidor: há ambiguidade, defeito de clareza a evitar na redação oficial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Interpretação — tese",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: Digitalizar um serviço público não significa apenas transferir formulários para a tela. Quando o processo é redesenhado, o cidadão deixa de repetir informações que o Estado já possui, e a administração reduz custos e erros. Sem essa revisão, a tecnologia apenas acelera a burocracia.\n\nA tese defendida no texto-base é a de que digitalizar serviços exige redesenhar processos, e não apenas transferir formulários para o meio eletrônico.",
+      "resposta": "C",
+      "comentario": "É a ideia central: sem revisão do processo, a tecnologia só acelera a burocracia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Interpretação — extrapolação",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: Digitalizar um serviço público não significa apenas transferir formulários para a tela. Quando o processo é redesenhado, o cidadão deixa de repetir informações que o Estado já possui, e a administração reduz custos e erros. Sem essa revisão, a tecnologia apenas acelera a burocracia.\n\nSegundo o texto-base, a adoção de tecnologia sempre reduz a burocracia nos serviços públicos.",
+      "resposta": "E",
+      "comentario": "O texto condiciona o ganho ao redesenho; sem ele, a tecnologia “apenas acelera a burocracia”. O “sempre” extrapola.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Interpretação — inferência",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: Digitalizar um serviço público não significa apenas transferir formulários para a tela. Quando o processo é redesenhado, o cidadão deixa de repetir informações que o Estado já possui, e a administração reduz custos e erros. Sem essa revisão, a tecnologia apenas acelera a burocracia.\n\nDepreende-se do texto-base que exigir do cidadão informações já detidas pelo Estado é uma ineficiência que o redesenho de processos deve eliminar.",
+      "resposta": "C",
+      "comentario": "Inferência legítima: o cidadão “deixa de repetir informações que o Estado já possui” quando há redesenho.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Fato × opinião",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: Digitalizar um serviço público não significa apenas transferir formulários para a tela. Quando o processo é redesenhado, o cidadão deixa de repetir informações que o Estado já possui, e a administração reduz custos e erros. Sem essa revisão, a tecnologia apenas acelera a burocracia.\n\nA afirmação “a tecnologia apenas acelera a burocracia”, no texto-base, constitui dado factual mensurável, desprovido de juízo de valor.",
+      "resposta": "E",
+      "comentario": "É juízo valorativo/argumentativo do autor (o advérbio “apenas” marca a avaliação), não dado mensurável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Coesão no texto",
+      "tipo": "certo_errado",
+      "texto": "Texto-base: Digitalizar um serviço público não significa apenas transferir formulários para a tela. Quando o processo é redesenhado, o cidadão deixa de repetir informações que o Estado já possui, e a administração reduz custos e erros. Sem essa revisão, a tecnologia apenas acelera a burocracia.\n\nNo texto-base, a expressão “essa revisão” retoma a ideia de redesenho do processo mencionada anteriormente.",
+      "resposta": "C",
+      "comentario": "Demonstrativo + substantivo retoma anaforicamente o redesenho: mecanismo coesivo referencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Tipologia textual",
+      "tipo": "certo_errado",
+      "texto": "Um manual de instruções de instalação de software é predominantemente injuntivo, pois orienta o leitor a executar ações.",
+      "resposta": "C",
+      "comentario": "Texto injuntivo/instrucional prescreve procedimentos (imperativo, passo a passo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Tipo × gênero",
+      "tipo": "certo_errado",
+      "texto": "“Notícia” é um tipo textual, ao passo que “narração” é um gênero textual.",
+      "resposta": "E",
+      "comentario": "Inverteu: narração é tipo (estrutura); notícia é gênero (prática social com forma reconhecível).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Intertextualidade",
+      "tipo": "certo_errado",
+      "texto": "A paródia reproduz um texto anterior mantendo-lhe integralmente o sentido, ao passo que a paráfrase o subverte com intenção crítica ou cômica.",
+      "resposta": "E",
+      "comentario": "Trocou os conceitos: paráfrase reescreve mantendo o sentido; paródia imita subvertendo, com efeito crítico/cômico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Conotação × denotação",
+      "tipo": "certo_errado",
+      "texto": "Em “A equipe mergulhou nos dados do relatório”, o verbo “mergulhou” está empregado em sentido conotativo.",
+      "resposta": "C",
+      "comentario": "Sentido figurado (dedicou-se intensamente), não o literal de imergir em líquido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Cap. 10 — Compreensão, interpretação, tipos e gêneros textuais — Compreensão × interpretação",
+      "tipo": "certo_errado",
+      "texto": "A compreensão textual consiste em inferir informações implícitas, enquanto a interpretação se limita ao que está explicitamente escrito.",
+      "resposta": "E",
+      "comentario": "Inverteu: compreensão capta o explícito; interpretação infere o implícito (pressupostos, intenções).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — Atributos da redação oficial",
+      "tipo": "certo_errado",
+      "texto": "São atributos da redação oficial, segundo o Manual de Redação da Presidência da República: clareza, concisão, impessoalidade e subjetividade.",
+      "resposta": "E",
+      "comentario": "Subjetividade não é atributo; a lista inclui clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização e uso da norma padrão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — Padrão ofício",
+      "tipo": "certo_errado",
+      "texto": "O padrão ofício unificou os antigos expedientes aviso, ofício e memorando em uma única forma de comunicação, denominada ofício.",
+      "resposta": "C",
+      "comentario": "Desde a 2ª edição do Manual, usa-se “ofício” nas três hipóteses, inclusive entre unidades do mesmo órgão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — Fechos",
+      "tipo": "certo_errado",
+      "texto": "No padrão ofício, o fecho “Respeitosamente” é empregado para autoridades de hierarquia inferior, e “Atenciosamente”, para as de hierarquia superior.",
+      "resposta": "E",
+      "comentario": "Inverteu: Respeitosamente = hierarquia superior; Atenciosamente = mesma hierarquia, inferior ou demais casos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — Pronomes de tratamento",
+      "tipo": "certo_errado",
+      "texto": "Está correta a concordância em “Vossa Excelência determinou a abertura do processo”, pois os pronomes de tratamento levam o verbo para a terceira pessoa.",
+      "resposta": "C",
+      "comentario": "Embora se refiram ao interlocutor (2ª pessoa do discurso), tratamento concorda em 3ª pessoa: Vossa Excelência determinou.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — E-mail — valor documental",
+      "tipo": "certo_errado",
+      "texto": "Para ter valor documental como documento original, o e-mail oficial deve possuir certificação digital nos parâmetros da ICP-Brasil.",
+      "resposta": "C",
+      "comentario": "É a regra do Manual (MP nº 2.200-2/2001): certificação atesta identidade, integridade e validade jurídica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — E-mail — fecho",
+      "tipo": "certo_errado",
+      "texto": "Segundo o Manual, são recomendados como fecho de e-mail oficial as expressões “Att.” e “Abraços”, por conferirem cordialidade à mensagem.",
+      "resposta": "E",
+      "comentario": "O fecho padrão é “Atenciosamente”; “Att.”, “Abraços” e “Saudações” devem ser evitados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Cap. 11 — Redação oficial (Manual da Presidência da República) — Exposição de motivos × mensagem",
+      "tipo": "certo_errado",
+      "texto": "A exposição de motivos é dirigida por ministros ao Presidente da República, enquanto a mensagem é o expediente pelo qual o Presidente se comunica com o Congresso Nacional.",
+      "resposta": "C",
+      "comentario": "Exposição de motivos: ministro(s) → Presidente (propõe medida/ato). Mensagem: Presidente → Congresso (ex.: veto, projeto de lei).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

@@ -12,73 +12,73 @@
           "n": 1,
           "texto": "A disciplina do uso da internet no Brasil tem como fundamentos, entre outros, a liberdade de expressão, os direitos humanos, o desenvolvimento da personalidade e o exercício da cidadania em meios digitais.",
           "resposta": "C",
-          "comentario": "São fundamentos do art. 2º da Lei nº 12.965/2014, ao lado de pluralidade e diversidade, abertura e colaboração, livre iniciativa, livre concorrência, defesa do consumidor e finalidade social da rede."
+          "comentario": "São fundamentos do art. 2º da Lei nº 12.965/2014: liberdade de expressão, direitos humanos, desenvolvimento da personalidade e cidadania digital. Não confunda fundamentos do art. 2º com princípios do art. 3º."
         },
         {
           "n": 2,
           "texto": "São princípios do Marco Civil da Internet a proteção da privacidade, a proteção dos dados pessoais, na forma da lei, e a preservação e garantia da neutralidade de rede.",
           "resposta": "C",
-          "comentario": "Proteção da privacidade, proteção dos dados pessoais e neutralidade de rede são princípios expressos do art. 3º."
+          "comentario": "Privacidade, proteção de dados pessoais na forma da lei e neutralidade de rede são princípios expressos do art. 3º. A banca troca princípios com fundamentos do art. 2º e objetivos do art. 4º."
         },
         {
           "n": 3,
           "texto": "Entre os objetivos da disciplina do uso da internet não se inclui a promoção do direito de acesso à internet a todos, por se tratar de matéria reservada às políticas de telecomunicações.",
           "resposta": "E",
-          "comentario": "A promoção do direito de acesso à internet a todos é objetivo expresso do art. 4º, I, ao lado de acesso à informação e ao conhecimento, inovação e padrões tecnológicos abertos."
+          "comentario": "Promover direito de acesso à internet a todos é objetivo expresso do art. 4º, I, do Marco Civil. Também são objetivos acesso à informação, inovação e adesão a padrões tecnológicos abertos de interoperabilidade."
         },
         {
           "n": 4,
           "texto": "Registro de conexão é o conjunto de informações referentes à data e hora de início e de término de uma conexão à internet, sua duração e o endereço IP utilizado pelo terminal.",
           "resposta": "C",
-          "comentario": "É a definição de registro de conexão do art. 5º, V: data e hora de início e término, duração e IP utilizado pelo terminal."
+          "comentario": "Registro de conexão traz data e hora de início e término, duração e IP usado pelo terminal, definição do art. 5º, VI. É metadado de conexão, sem conteúdo de comunicações ou aplicações acessadas."
         },
         {
           "n": 5,
           "texto": "O registro de acesso a aplicações de internet abrange o conteúdo das mensagens trocadas pelo usuário na aplicação, de modo a permitir a reconstrução das comunicações realizadas.",
           "resposta": "E",
-          "comentario": "Registro de acesso é metadado: data e hora de uso de determinada aplicação a partir de determinado IP (art. 5º, VIII). Não contém o conteúdo das comunicações."
+          "comentario": "Registro de acesso a aplicações é metadado: data e hora de uso de determinada aplicação a partir de determinado IP, art. 5º, VIII. Não guarda conteúdo de mensagens nem reconstrói comunicações realizadas."
         },
         {
           "n": 6,
           "texto": "Para os efeitos do Marco Civil, aplicações de internet são apenas os serviços de comércio eletrônico acessados por meio de terminal conectado à rede.",
           "resposta": "E",
-          "comentario": "Aplicações de internet são o conjunto de funcionalidades acessíveis por terminal conectado à internet (art. 5º, VII), sem limitação a comércio eletrônico."
+          "comentario": "Aplicações de internet são funcionalidades acessíveis por terminal conectado à rede, definição ampla do art. 5º, VII. Não se limitam a comércio eletrônico; incluem redes sociais, mensageria, busca, vídeo e demais serviços online."
         },
         {
           "n": 7,
           "texto": "Endereço IP é o código atribuído a um terminal de uma rede para permitir sua identificação, definido segundo parâmetros internacionais.",
           "resposta": "C",
-          "comentario": "É a definição de endereço IP do art. 5º, III."
+          "comentario": "Endereço IP é código atribuído a terminal de rede para permitir sua identificação, segundo parâmetros internacionais, art. 5º, III. Identifica terminal e conexão, não necessariamente, sozinho, a pessoa física usuária."
         },
         {
           "n": 8,
           "texto": "O rol de princípios do Marco Civil é taxativo e exclui outros princípios previstos no ordenamento jurídico nacional ou em tratados internacionais de que o Brasil seja parte.",
           "resposta": "E",
-          "comentario": "O art. 3º, parágrafo único, dispõe que os princípios enunciados não excluem outros previstos no ordenamento nacional ou em tratados internacionais de que o Brasil seja parte."
+          "comentario": "O rol do art. 3º não é taxativo: seu parágrafo único preserva outros princípios do ordenamento nacional e de tratados internacionais dos quais o Brasil seja parte. Absoluto como exclui denuncia o erro."
         },
         {
           "n": 9,
           "texto": "Na interpretação do Marco Civil, devem ser levados em conta a natureza da internet, seus usos e costumes particulares e sua importância para a promoção do desenvolvimento humano, econômico, social e cultural.",
           "resposta": "C",
-          "comentario": "É a regra de interpretação do art. 6º do Marco Civil."
+          "comentario": "Na interpretação do Marco Civil consideram-se natureza da internet, usos e costumes particulares e importância para desenvolvimento humano, econômico, social e cultural, art. 6º. É regra interpretativa expressa, frequentemente cobrada literalmente."
         },
         {
           "n": 10,
           "texto": "Pluralidade e diversidade, abertura e colaboração e finalidade social da rede figuram entre os fundamentos da disciplina do uso da internet no Brasil.",
           "resposta": "C",
-          "comentario": "Pluralidade e diversidade, abertura e colaboração e finalidade social da rede são fundamentos do art. 2º."
+          "comentario": "Pluralidade e diversidade, abertura e colaboração e finalidade social da rede são fundamentos do art. 2º. A pegadinha é deslocá-los para princípios do art. 3º ou objetivos do art. 4º do Marco Civil."
         },
         {
           "n": 11,
           "texto": "A livre iniciativa, a livre concorrência e a defesa do consumidor foram afastadas dos fundamentos do Marco Civil por serem incompatíveis com a natureza participativa da rede.",
           "resposta": "E",
-          "comentario": "Livre iniciativa, livre concorrência e defesa do consumidor são fundamento expresso do art. 2º, V."
+          "comentario": "Livre iniciativa, livre concorrência e defesa do consumidor são fundamento expresso do art. 2º, V. Não foram afastados; apenas devem conviver com privacidade, neutralidade e demais princípios, sem prevalência automática sobre eles."
         },
         {
           "n": 12,
           "texto": "Considera-se administrador de sistema autônomo qualquer usuário doméstico que utilize um endereço IP dinâmico atribuído pelo seu provedor de conexão.",
           "resposta": "E",
-          "comentario": "Administrador de sistema autônomo é quem administra blocos de endereços IP e o respectivo sistema autônomo de roteamento, cadastrado no ente nacional responsável (art. 5º, IV); não é o usuário doméstico."
+          "comentario": "Administrador de sistema autônomo administra blocos de IP e sistema autônomo de roteamento, cadastrado no ente nacional responsável, art. 5º, IV. Usuário doméstico com IP dinâmico é apenas usuário da conexão contratada."
         }
       ]
     },
@@ -89,97 +89,97 @@
           "n": 13,
           "texto": "O acesso à internet é tratado pelo Marco Civil como serviço de utilidade pública, sem relação com o exercício da cidadania.",
           "resposta": "E",
-          "comentario": "O art. 7º abre afirmando que o acesso à internet é essencial ao exercício da cidadania."
+          "comentario": "O art. 7º afirma que acesso à internet é essencial ao exercício da cidadania, não mero serviço de utilidade pública desconectado dela. Essa frase inicial fundamenta todo o rol de direitos do usuário."
         },
         {
           "n": 14,
           "texto": "Ao usuário é assegurada a inviolabilidade da intimidade e da vida privada, com proteção e indenização por dano material ou moral decorrente de sua violação.",
           "resposta": "C",
-          "comentario": "Direito previsto no art. 7º, I, com indenização por dano material ou moral."
+          "comentario": "Inviolabilidade da intimidade e da vida privada, com indenização por dano material ou moral, é direito do art. 7º, I. A proteção alcança exposição indevida de dados, comunicações e vida privada online."
         },
         {
           "n": 15,
           "texto": "O usuário tem direito à não suspensão da conexão à internet, salvo por débito diretamente decorrente de sua utilização.",
           "resposta": "C",
-          "comentario": "Art. 7º, IV: não suspensão da conexão, salvo por débito diretamente decorrente de sua utilização."
+          "comentario": "Usuário tem direito à não suspensão da conexão, salvo débito diretamente decorrente de sua utilização, art. 7º, IV. Débito estranho ao serviço de internet não autoriza corte da conexão contratada pelo usuário."
         },
         {
           "n": 16,
           "texto": "O sigilo do fluxo das comunicações do usuário pela internet pode ser afastado por requisição de autoridade administrativa, independentemente de ordem judicial.",
           "resposta": "E",
-          "comentario": "O sigilo do fluxo das comunicações só pode ser afastado por ordem judicial, na forma da lei (art. 7º, II)."
+          "comentario": "Sigilo do fluxo das comunicações só pode ser afastado por ordem judicial, na forma da lei, art. 7º, II. Requisição administrativa não basta para interceptar ou acessar fluxo de comunicações do usuário."
         },
         {
           "n": 17,
           "texto": "O consentimento do usuário sobre coleta, uso, armazenamento e tratamento de dados pessoais deve ser expresso e ocorrer de forma destacada das demais cláusulas contratuais.",
           "resposta": "C",
-          "comentario": "Art. 7º, IX: consentimento expresso, de forma destacada das demais cláusulas contratuais."
+          "comentario": "Consentimento sobre coleta, uso, armazenamento e tratamento de dados deve ser expresso e destacado das demais cláusulas, art. 7º, IX. Cláusula escondida em termos genéricos não satisfaz a exigência de destaque legal."
         },
         {
           "n": 18,
           "texto": "Ao término da relação com determinada aplicação, o usuário pode exigir a exclusão definitiva de seus dados pessoais, ainda que exista hipótese legal de guarda obrigatória de registros que os alcance.",
           "resposta": "E",
-          "comentario": "A exclusão definitiva ao término da relação ressalva as hipóteses de guarda obrigatória de registros previstas na lei (art. 7º, X)."
+          "comentario": "Ao término da relação, usuário pode exigir exclusão definitiva dos dados, mas ressalvadas hipóteses legais de guarda obrigatória de registros, art. 7º, X. Exclusão não apaga registro que a lei manda conservar."
         },
         {
           "n": 19,
           "texto": "O provedor pode fornecer a terceiros os dados pessoais do usuário, inclusive registros de conexão e de acesso, independentemente de consentimento, desde que o fornecimento conste de sua política de uso.",
           "resposta": "E",
-          "comentario": "O fornecimento a terceiros exige consentimento livre, expresso e informado ou hipótese prevista em lei (art. 7º, VII); a política de uso, por si só, não autoriza."
+          "comentario": "Fornecer dados e registros a terceiros exige consentimento livre, expresso e informado ou hipótese legal, art. 7º, VII. Mera previsão em política de uso não substitui consentimento nem autorização prevista em lei."
         },
         {
           "n": 20,
           "texto": "O usuário tem direito a informações claras e completas sobre coleta, uso, armazenamento, tratamento e proteção de seus dados pessoais, que só podem ser utilizados para finalidades que justifiquem sua coleta e estejam especificadas nos contratos ou termos de uso.",
           "resposta": "C",
-          "comentario": "Art. 7º, VIII: informações claras e completas e uso apenas para finalidades que justifiquem a coleta e especificadas nos contratos ou termos de uso."
+          "comentario": "Usuário tem direito a informações claras e completas, e dados só podem servir a finalidades que justifiquem a coleta e estejam especificadas em contrato ou termos, art. 7º, VIII. Finalidade genérica não basta."
         },
         {
           "n": 21,
           "texto": "As normas de proteção e defesa do consumidor não se aplicam às relações de consumo realizadas na internet, regidas exclusivamente pelo Marco Civil.",
           "resposta": "E",
-          "comentario": "O art. 7º, XIII, assegura a aplicação das normas de defesa do consumidor nas relações de consumo realizadas na internet."
+          "comentario": "Normas de defesa do consumidor aplicam-se às relações de consumo na internet, art. 7º, XIII. Marco Civil não exclui o CDC; os regimes se complementam na proteção do usuário consumidor online."
         },
         {
           "n": 22,
           "texto": "São nulas de pleno direito as cláusulas contratuais que violem a inviolabilidade e o sigilo das comunicações privadas pela internet.",
           "resposta": "C",
-          "comentario": "Art. 8º, parágrafo único, I: nulidade de pleno direito dessas cláusulas."
+          "comentario": "São nulas de pleno direito cláusulas que violem inviolabilidade e sigilo das comunicações privadas pela internet, art. 8º, parágrafo único, I. Também são nulas as que, em adesão, não ofereçam foro brasileiro alternativo."
         },
         {
           "n": 23,
           "texto": "Constitui direito do usuário a manutenção da qualidade contratada da conexão à internet.",
           "resposta": "C",
-          "comentario": "Manutenção da qualidade contratada da conexão é direito do art. 7º, V."
+          "comentario": "Manutenção da qualidade contratada da conexão é direito expresso do art. 7º, V. Não se confunde com neutralidade: aqui protege-se desempenho prometido; lá, tratamento isonômico dos pacotes de dados transmitidos."
         },
         {
           "n": 24,
           "texto": "A acessibilidade, consideradas as características físico-motoras, perceptivas, sensoriais, intelectuais e mentais do usuário, não integra o rol de direitos assegurados pelo Marco Civil.",
           "resposta": "E",
-          "comentario": "A acessibilidade é direito expresso do art. 7º, XII."
+          "comentario": "Acessibilidade é direito expresso do art. 7º, XII, consideradas características físico-motoras, perceptivas, sensoriais, intelectuais e mentais do usuário. Negar sua presença no rol é troca simples de inclusão por exclusão."
         },
         {
           "n": 25,
           "texto": "O usuário tem direito à publicidade e à clareza das políticas de uso dos provedores de conexão e de aplicações de internet.",
           "resposta": "C",
-          "comentario": "Publicidade e clareza das políticas de uso: art. 7º, XI."
+          "comentario": "Publicidade e clareza das políticas de uso de provedores de conexão e aplicações são direito do art. 7º, XI. Política obscura ou inacessível viola transparência exigida, ainda que o serviço funcione tecnicamente."
         },
         {
           "n": 26,
           "texto": "A garantia do direito à privacidade e à liberdade de expressão nas comunicações é acessória ao direito de acesso à internet, não constituindo condição para o seu pleno exercício.",
           "resposta": "E",
-          "comentario": "O art. 8º dispõe que a garantia da privacidade e da liberdade de expressão nas comunicações é condição para o pleno exercício do direito de acesso à internet."
+          "comentario": "Privacidade e liberdade de expressão nas comunicações são condição para pleno exercício do direito de acesso à internet, art. 8º. Não são garantia acessória; sem elas, o acesso perde sua função cidadã."
         },
         {
           "n": 27,
           "texto": "O consentimento para o tratamento de dados pessoais pode ser presumido a partir da aceitação genérica dos termos de uso, ainda que a cláusula correspondente não se destaque das demais.",
           "resposta": "E",
-          "comentario": "O consentimento deve ser expresso e destacado das demais cláusulas (art. 7º, IX); não se presume da aceitação genérica dos termos."
+          "comentario": "Consentimento deve ser expresso e destacado das demais cláusulas, art. 7º, IX; não se presume da aceitação genérica dos termos. Aceite global sem destaque é exatamente a prática que a lei veda."
         },
         {
           "n": 28,
           "texto": "É direito do usuário o não fornecimento a terceiros de seus dados pessoais, inclusive registros de conexão e de acesso a aplicações, salvo mediante consentimento livre, expresso e informado ou nas hipóteses previstas em lei.",
           "resposta": "C",
-          "comentario": "É o direito do art. 7º, VII, incluídos os registros de conexão e de acesso."
+          "comentario": "É direito do art. 7º, VII, não fornecer dados pessoais e registros a terceiros, salvo consentimento livre, expresso e informado ou hipóteses legais. Registros de conexão e acesso estão expressamente incluídos nessa proteção."
         }
       ]
     },
@@ -190,61 +190,61 @@
           "n": 29,
           "texto": "O responsável pela transmissão, comutação ou roteamento de dados deve tratar de forma isonômica quaisquer pacotes, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
           "resposta": "C",
-          "comentario": "É o dever de tratamento isonômico dos pacotes previsto no art. 9º, caput."
+          "comentario": "Responsável por transmissão, comutação ou roteamento deve tratar pacotes isonomicamente, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação, art. 9º, caput. É o núcleo da neutralidade de rede no Marco Civil."
         },
         {
           "n": 30,
           "texto": "É permitido ao provedor de conexão degradar o tráfego de uma aplicação concorrente de serviço por ele próprio ofertado, desde que a prática seja informada aos usuários.",
           "resposta": "E",
-          "comentario": "Degradar aplicação concorrente é discriminação por aplicação/origem, vedada pelo art. 9º; informar os usuários não legitima a prática."
+          "comentario": "Degradar aplicação concorrente é discriminação por aplicação e origem, vedada pelo art. 9º. Informar usuários não legitima a prática; transparência é dever adicional nas hipóteses permitidas, não licença para discriminar tráfego."
         },
         {
           "n": 31,
           "texto": "A priorização de serviços de emergência é vedada pela regra da neutralidade de rede, que não admite qualquer discriminação ou degradação do tráfego.",
           "resposta": "E",
-          "comentario": "A priorização de serviços de emergência é uma das duas hipóteses admitidas de discriminação/degradação do tráfego (art. 9º, § 1º)."
+          "comentario": "Priorização de serviços de emergência é hipótese admitida de discriminação ou degradação do tráfego, art. 9º, § 1º, II. Neutralidade não é absoluta: admite requisitos técnicos indispensáveis e emergência, com proporcionalidade."
         },
         {
           "n": 32,
           "texto": "A discriminação ou a degradação do tráfego pode decorrer de requisitos técnicos indispensáveis à prestação adequada dos serviços e aplicações.",
           "resposta": "C",
-          "comentario": "Requisitos técnicos indispensáveis à prestação adequada dos serviços e aplicações são hipótese admitida (art. 9º, § 1º, I)."
+          "comentario": "Requisitos técnicos indispensáveis à prestação adequada de serviços e aplicações justificam discriminação ou degradação excepcional, art. 9º, § 1º, I. Conveniência comercial do provedor não é requisito técnico indispensável para discriminar."
         },
         {
           "n": 33,
           "texto": "As medidas de gerenciamento e mitigação de tráfego devem ser informadas previamente aos usuários, de modo transparente, claro e suficientemente descritivo.",
           "resposta": "C",
-          "comentario": "Art. 9º, § 2º, III: informação prévia, transparente, clara e suficientemente descritiva sobre as práticas de gerenciamento e mitigação de tráfego."
+          "comentario": "Gerenciamento e mitigação de tráfego devem ser informados previamente, de forma transparente, clara e suficientemente descritiva, art. 9º, § 2º, III. Informação posterior ou genérica não cumpre o dever legal de transparência."
         },
         {
           "n": 34,
           "texto": "Na provisão de conexão à internet, o provedor pode monitorar, filtrar e analisar o conteúdo dos pacotes de dados para fins comerciais, desde que não divulgue as informações obtidas.",
           "resposta": "E",
-          "comentario": "Na provisão de conexão é vedado monitorar, filtrar, analisar ou fiscalizar o conteúdo dos pacotes de dados, ressalvadas as hipóteses da lei (art. 9º, § 3º)."
+          "comentario": "Na provisão de conexão é vedado monitorar, filtrar, analisar ou fiscalizar conteúdo dos pacotes, ressalvadas hipóteses legais, art. 9º, § 3º. Finalidade comercial e sigilo interno não autorizam inspeção de conteúdo."
         },
         {
           "n": 35,
           "texto": "Nas hipóteses admitidas de discriminação ou degradação do tráfego, o responsável deve abster-se de causar dano aos usuários e agir com proporcionalidade, transparência e isonomia.",
           "resposta": "C",
-          "comentario": "Art. 9º, § 2º, I e II: abster-se de causar dano aos usuários e agir com proporcionalidade, transparência e isonomia."
+          "comentario": "Nas exceções à neutralidade, deve-se evitar dano aos usuários e agir com proporcionalidade, transparência e isonomia, art. 9º, § 2º, I e II. Exceção técnica não vira liberdade ampla de discriminar tráfego."
         },
         {
           "n": 36,
           "texto": "A neutralidade de rede impõe que todos os planos de acesso ofertados ao público tenham a mesma velocidade de conexão, vedadas ofertas com capacidades distintas.",
           "resposta": "E",
-          "comentario": "A neutralidade veda discriminação por conteúdo, origem, destino, serviço, terminal ou aplicação; não impõe velocidade única nem proíbe planos com capacidades contratadas distintas."
+          "comentario": "Neutralidade veda discriminar pacotes por conteúdo, origem, destino, serviço, terminal ou aplicação; não impõe velocidade única. Planos com capacidades contratadas distintas são lícitos, desde que o tráfego contratado seja tratado isonomicamente."
         },
         {
           "n": 37,
           "texto": "O provedor de conexão pode, mediante acordo comercial, privilegiar o tráfego de uma aplicação parceira em detrimento das demais, pois a liberdade dos modelos de negócios prevalece sobre a neutralidade.",
           "resposta": "E",
-          "comentario": "Privilegiar tráfego por acordo comercial viola a isonomia do art. 9º; a liberdade dos modelos de negócios é princípio que não pode conflitar com os demais, inclusive a neutralidade."
+          "comentario": "Privilegiar aplicação parceira por acordo comercial viola isonomia do art. 9º. Liberdade dos modelos de negócios, art. 3º, VIII, só vale se não conflitar com demais princípios, inclusive neutralidade de rede."
         },
         {
           "n": 38,
           "texto": "A neutralidade de rede é um dos princípios expressos do Marco Civil, e a liberdade dos modelos de negócios promovidos na internet deve respeitar os demais princípios da lei.",
           "resposta": "C",
-          "comentario": "Neutralidade é princípio do art. 3º, IV, e a liberdade dos modelos de negócios (art. 3º, VIII) vale desde que não conflite com os demais princípios."
+          "comentario": "Neutralidade é princípio do art. 3º, IV, e liberdade dos modelos de negócios, art. 3º, VIII, deve respeitar os demais princípios. A ressalva desde que não conflite é o ponto cobrado."
         }
       ]
     },
@@ -255,103 +255,103 @@
           "n": 39,
           "texto": "Os registros de conexão devem ser guardados pelo prazo de seis meses, e os registros de acesso a aplicações de internet, pelo prazo de um ano.",
           "resposta": "E",
-          "comentario": "Prazos invertidos: registros de conexão, 1 ano (art. 13); registros de acesso a aplicações, 6 meses (art. 15)."
+          "comentario": "Prazos estão invertidos: registros de conexão são guardados por um ano, art. 13; registros de acesso a aplicações, por seis meses, art. 15. Conexão dura mais que acesso: memorize nessa ordem."
         },
         {
           "n": 40,
           "texto": "Na provisão de conexão à internet, cabe ao administrador de sistema autônomo respectivo manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de um ano.",
           "resposta": "C",
-          "comentario": "É o dever do art. 13, caput, do administrador de sistema autônomo respectivo."
+          "comentario": "Administrador de sistema autônomo mantém registros de conexão sob sigilo, em ambiente controlado e de segurança, por um ano, art. 13, caput. É dever do provedor de conexão, não do usuário final."
         },
         {
           "n": 41,
           "texto": "Na provisão de conexão à internet, onerosa ou gratuita, é vedado guardar os registros de acesso a aplicações de internet.",
           "resposta": "C",
-          "comentario": "Vedação expressa do art. 14, valha a provisão onerosa ou gratuita."
+          "comentario": "Na provisão de conexão, onerosa ou gratuita, é vedado guardar registros de acesso a aplicações, art. 14. Quem fornece acesso à rede não pode registrar quais aplicações o usuário utilizou nela."
         },
         {
           "n": 42,
           "texto": "O administrador de sistema autônomo pode transferir a terceiros a responsabilidade pela guarda dos registros de conexão, desde que o terceiro ofereça ambiente controlado e de segurança equivalente.",
           "resposta": "E",
-          "comentario": "O art. 13, § 1º, veda transferir a terceiros a responsabilidade pela guarda dos registros de conexão."
+          "comentario": "O art. 13, § 1º, veda transferir a terceiros responsabilidade pela guarda dos registros de conexão. Ambiente equivalente do terceiro não afasta a vedação; a responsabilidade legal permanece do administrador de sistema autônomo."
         },
         {
           "n": 43,
           "texto": "A autoridade policial, a autoridade administrativa ou o Ministério Público pode requerer cautelarmente que os registros de conexão sejam guardados por prazo superior a um ano.",
           "resposta": "C",
-          "comentario": "Requerimento cautelar de guarda por prazo superior: art. 13, § 2º (e, para acesso, art. 15, § 2º)."
+          "comentario": "Autoridade policial, administrativa ou Ministério Público pode requerer cautelarmente guarda de registros por prazo superior ao legal, art. 13, § 2º. Para registros de acesso, a previsão correspondente está no art. 15, § 2º."
         },
         {
           "n": 44,
           "texto": "O requerimento cautelar de guarda por prazo superior autoriza a autoridade requerente a acessar diretamente os registros, dispensada a ordem judicial.",
           "resposta": "E",
-          "comentario": "A cautelar apenas prorroga a guarda; o acesso aos registros depende de ordem judicial, a ser requerida em 60 dias (art. 13, §§ 3º e 5º)."
+          "comentario": "Cautelar apenas prorroga a guarda dos registros; acesso continua dependendo de ordem judicial, art. 13, §§ 2º e 3º. Guardar por mais tempo não autoriza autoridade requerente a ler os registros."
         },
         {
           "n": 45,
           "texto": "Requerida cautelarmente a guarda de registros por prazo superior ao legal, a autoridade deve ingressar em juízo com o pedido de autorização judicial de acesso no prazo de trinta dias, contado do requerimento.",
           "resposta": "E",
-          "comentario": "O prazo para ingressar em juízo com o pedido de autorização judicial de acesso é de 60 dias, não 30 (arts. 13, § 3º, e 15, § 2º)."
+          "comentario": "Após requerer guarda cautelar, autoridade deve pedir autorização judicial de acesso em sessenta dias, arts. 13, § 3º, e 15, § 2º. Trinta dias é número trocado, pegadinha clássica de prazo."
         },
         {
           "n": 46,
           "texto": "Os dados cadastrais de qualificação pessoal, filiação e endereço podem ser requisitados pelas autoridades administrativas que detenham competência legal para a requisição, sem necessidade de ordem judicial.",
           "resposta": "C",
-          "comentario": "Art. 10, § 3º: dados cadastrais podem ser requisitados por autoridade administrativa com competência legal, sem ordem judicial."
+          "comentario": "Dados cadastrais podem ser requisitados por autoridade administrativa com competência legal, sem ordem judicial, art. 10, § 3º. A exceção é estreita e não alcança registros de conexão, acesso ou conteúdo privado."
         },
         {
           "n": 47,
           "texto": "Qualificação pessoal, filiação e endereço são os dados cadastrais cuja requisição por autoridade administrativa competente é admitida pelo Marco Civil sem ordem judicial.",
           "resposta": "C",
-          "comentario": "Qualificação pessoal, filiação e endereço são exatamente os dados cadastrais do art. 10, § 3º."
+          "comentario": "Qualificação pessoal, filiação e endereço são exatamente os dados cadastrais requisitáveis sem ordem judicial, art. 10, § 3º. IP, registros e conteúdo não são dados cadastrais para esse fim legal específico."
         },
         {
           "n": 48,
           "texto": "O conteúdo de comunicações privadas armazenadas pode ser disponibilizado pelo provedor mediante requisição fundamentada de autoridade administrativa, independentemente de ordem judicial.",
           "resposta": "E",
-          "comentario": "O conteúdo de comunicações privadas só pode ser disponibilizado mediante ordem judicial (art. 10, § 2º)."
+          "comentario": "Conteúdo de comunicações privadas armazenadas só pode ser disponibilizado mediante ordem judicial, art. 10, § 2º. Requisição administrativa fundamentada não basta; fundamento não substitui reserva de jurisdição prevista na lei."
         },
         {
           "n": 49,
           "texto": "O provedor de aplicações de internet constituído na forma de pessoa jurídica e que exerça essa atividade de forma organizada, profissionalmente e com fins econômicos deve manter os registros de acesso a aplicações, sob sigilo, em ambiente controlado e de segurança, pelo prazo de seis meses.",
           "resposta": "C",
-          "comentario": "É a hipótese de guarda obrigatória de registros de acesso do art. 15, caput: pessoa jurídica, atividade organizada, profissional e com fins econômicos, por 6 meses."
+          "comentario": "Provedor de aplicações pessoa jurídica, organizado, profissional e com fins econômicos guarda registros de acesso por seis meses, sob sigilo e segurança, art. 15, caput. Faltando esse enquadramento, não há guarda obrigatória automática."
         },
         {
           "n": 50,
           "texto": "Qualquer pessoa natural que mantenha uma página pessoal na internet está automaticamente obrigada, pela regra geral do Marco Civil, a guardar os registros de acesso à sua página pelo prazo de seis meses.",
           "resposta": "E",
-          "comentario": "A guarda obrigatória do art. 15, caput, alcança o provedor pessoa jurídica organizado, profissional e com fins econômicos; a página pessoal não se enquadra automaticamente."
+          "comentario": "Guarda obrigatória de seis meses alcança provedor pessoa jurídica organizado, profissional e com fins econômicos, art. 15, caput. Página pessoal de pessoa natural não se enquadra automaticamente nessa obrigação legal geral."
         },
         {
           "n": 51,
           "texto": "A guarda dos registros de acesso pode ser determinada por ordem judicial a provedor de aplicações que não se enquadre na hipótese de guarda obrigatória prevista em lei.",
           "resposta": "C",
-          "comentario": "O art. 15, § 1º, permite que ordem judicial determine a guarda por quem não se enquadra no caput."
+          "comentario": "Ordem judicial pode determinar guarda de registros de acesso por provedor fora da hipótese obrigatória do caput, art. 15, § 1º. Sem ordem, quem não se enquadra não tem dever geral de guardar."
         },
         {
           "n": 52,
           "texto": "O provedor de aplicações pode guardar registros de acesso a outras aplicações de internet sem o consentimento prévio do titular dos dados, desde que os registros sejam mantidos sob sigilo.",
           "resposta": "E",
-          "comentario": "É vedado guardar registros de acesso a outras aplicações sem consentimento prévio do titular (art. 16, I)."
+          "comentario": "É vedado ao provedor de aplicações guardar registros de acesso a outras aplicações sem consentimento prévio do titular, art. 16, I. Manter sob sigilo não legitima coleta de navegação em serviços alheios."
         },
         {
           "n": 53,
           "texto": "É lícito ao provedor de aplicações guardar dados pessoais em quantidade excessiva em relação à finalidade para a qual o usuário deu consentimento, se a guarda ocorrer em ambiente controlado e de segurança.",
           "resposta": "E",
-          "comentario": "É vedado guardar dados pessoais excessivos em relação à finalidade para a qual o usuário deu consentimento (art. 16, II)."
+          "comentario": "É vedado guardar dados pessoais excessivos em relação à finalidade consentida pelo usuário, art. 16, II. Ambiente seguro não corrige excesso de coleta; minimização e finalidade limitam o que pode ser retido."
         },
         {
           "n": 54,
           "texto": "O provedor de aplicações que optar por não guardar registros de acesso a aplicações de internet não será responsabilizado por danos decorrentes do uso desses serviços por terceiros.",
           "resposta": "C",
-          "comentario": "Art. 17: quem opta por não guardar registros de acesso não responde por danos decorrentes do uso dos serviços por terceiros."
+          "comentario": "Provedor que opta por não guardar registros de acesso, quando não obrigado, não responde por danos do uso dos serviços por terceiros, art. 17. A opção legal afasta essa responsabilidade específica."
         },
         {
           "n": 55,
           "texto": "A disponibilização dos registros de conexão ou de acesso, associados a dados pessoais ou a outras informações que possam contribuir para a identificação do usuário ou do terminal, depende, como regra, de ordem judicial.",
           "resposta": "C",
-          "comentario": "Art. 10, § 1º: a disponibilização dos registros, autônomos ou associados a dados que identifiquem usuário ou terminal, depende de ordem judicial, ressalvadas as hipóteses legais."
+          "comentario": "Disponibilizar registros de conexão ou acesso associados a dados que identifiquem usuário ou terminal depende, em regra, de ordem judicial, art. 10, § 1º. Exceção legal expressa é apenas dados cadastrais requisitáveis."
         }
       ]
     },
@@ -362,91 +362,91 @@
           "n": 56,
           "texto": "O provedor de conexão à internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
           "resposta": "C",
-          "comentario": "Art. 18: o provedor de conexão não responde civilmente por danos decorrentes de conteúdo gerado por terceiros."
+          "comentario": "Provedor de conexão não responde civilmente por danos de conteúdo gerado por terceiros, art. 18. Ele fornece acesso à rede; responsabilidade por conteúdo segue regra própria do provedor de aplicações, art. 19."
         },
         {
           "n": 57,
           "texto": "O provedor de aplicações de internet só pode ser responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros se, após ordem judicial específica, não tomar as providências para tornar indisponível o conteúdo apontado como infringente, no âmbito e nos limites técnicos do seu serviço e dentro do prazo assinalado.",
           "resposta": "C",
-          "comentario": "É a regra geral do art. 19, caput, incluídos os limites técnicos do serviço e o prazo assinalado."
+          "comentario": "Provedor de aplicações só responde se descumprir ordem judicial específica de tornar conteúdo indisponível, nos limites técnicos e prazo assinalados, art. 19, caput. Sem ordem descumprida, não há responsabilidade civil por terceiro."
         },
         {
           "n": 58,
           "texto": "Na regra geral de responsabilidade do provedor de aplicações, a notificação extrajudicial do ofendido é suficiente para gerar o dever de remoção do conteúdo, equiparando-se à ordem judicial.",
           "resposta": "E",
-          "comentario": "Na regra geral, o gatilho é a ordem judicial específica descumprida (art. 19); notificação extrajudicial só gera esse efeito na hipótese do art. 21."
+          "comentario": "Na regra geral, gatilho é ordem judicial específica descumprida, art. 19; notificação extrajudicial do ofendido não basta. Notificação só gera dever de remoção na hipótese íntima do art. 21 do Marco Civil."
         },
         {
           "n": 59,
           "texto": "A ordem judicial de remoção de conteúdo pode ser genérica, determinando a exclusão de todo conteúdo ofensivo ao autor, ainda que não identifique especificamente o material a ser tornado indisponível.",
           "resposta": "E",
-          "comentario": "A ordem deve identificar clara e especificamente o conteúdo, permitindo sua localização inequívoca, sob pena de nulidade (art. 19, § 1º)."
+          "comentario": "Ordem de remoção não pode ser genérica: deve identificar clara e especificamente o conteúdo infringente, permitindo localização inequívoca, sob pena de nulidade, art. 19, § 1º. Na prática, indica-se URL específica."
         },
         {
           "n": 60,
           "texto": "A ordem judicial que determina a indisponibilização de conteúdo deve conter, sob pena de nulidade, identificação clara e específica do conteúdo apontado como infringente, que permita a localização inequívoca do material.",
           "resposta": "C",
-          "comentario": "É o requisito do art. 19, § 1º, na prática atendido pela indicação da URL específica."
+          "comentario": "Identificação clara e específica do conteúdo, com localização inequívoca do material, é requisito da ordem judicial sob pena de nulidade, art. 19, § 1º. Sem isso, provedor não sabe o que remover."
         },
         {
           "n": 61,
           "texto": "Na hipótese de divulgação não autorizada de imagens com cenas de nudez de caráter privado, a responsabilização do provedor de aplicações depende sempre de prévia ordem judicial específica.",
           "resposta": "E",
-          "comentario": "No art. 21, o gatilho é a notificação do participante ou de seu representante legal, dispensada ordem judicial prévia."
+          "comentario": "Em nudez ou atos sexuais privados divulgados sem autorização, gatilho é notificação do participante ou representante legal, art. 21. Não se exige ordem judicial prévia; esperar juiz agravaria violação da intimidade."
         },
         {
           "n": 62,
           "texto": "O provedor de aplicações responde subsidiariamente pela violação da intimidade decorrente da divulgação, sem autorização, de materiais contendo cenas de nudez ou atos sexuais de caráter privado, se, após notificação do participante ou de seu representante legal, não promover, de forma diligente, a indisponibilização do conteúdo.",
           "resposta": "C",
-          "comentario": "Art. 21, caput: responsabilidade subsidiária se, após a notificação, o provedor não indisponibilizar o conteúdo de forma diligente."
+          "comentario": "Responsabilidade é subsidiária se, após notificação válida, provedor não indisponibilizar diligentemente material íntimo não autorizado, art. 21, caput. Inércia após notificação é o fato que gera dever de indenizar subsidiariamente."
         },
         {
           "n": 63,
           "texto": "A notificação que busca a indisponibilização de material violador da intimidade deve conter, sob pena de nulidade, elementos que permitam a identificação específica do material e a verificação da legitimidade para apresentação do pedido.",
           "resposta": "C",
-          "comentario": "Art. 21, parágrafo único: a notificação, sob pena de nulidade, deve identificar especificamente o material e permitir verificar a legitimidade do pedido."
+          "comentario": "Notificação do art. 21 deve, sob pena de nulidade, identificar especificamente o material e permitir verificar legitimidade do pedido, parágrafo único. Notificação vaga não obriga remoção nem gera responsabilidade do provedor."
         },
         {
           "n": 64,
           "texto": "Na hipótese de divulgação não autorizada de cenas de nudez privada, a responsabilidade do provedor de aplicações é solidária e objetiva, independendo de notificação ou de inércia na remoção do conteúdo.",
           "resposta": "E",
-          "comentario": "A responsabilidade do art. 21 é subsidiária e depende da inércia após notificação válida; não é solidária nem objetiva."
+          "comentario": "Responsabilidade do art. 21 é subsidiária e depende de inércia após notificação válida; não é solidária nem objetiva. Cumprida remoção diligente, provedor não responde pela divulgação feita por terceiro infrator."
         },
         {
           "n": 65,
           "texto": "Ainda que cumpra a ordem judicial específica dentro do prazo assinalado e nos limites técnicos do seu serviço, o provedor de aplicações responde pelos danos decorrentes do conteúdo gerado por terceiro.",
           "resposta": "E",
-          "comentario": "Cumprida a ordem no prazo e nos limites técnicos, não há responsabilização pela regra do art. 19."
+          "comentario": "Cumprida ordem judicial específica no prazo e nos limites técnicos, provedor não responde por conteúdo de terceiro, art. 19. Responsabilidade nasce do descumprimento da ordem, não da simples hospedagem do conteúdo alheio."
         },
         {
           "n": 66,
           "texto": "Se tiver informações de contato do usuário diretamente responsável pelo conteúdo, o provedor de aplicações deve comunicá-lo sobre os motivos e informações relativos à indisponibilidade do conteúdo, salvo expressa previsão legal ou determinação judicial em contrário.",
           "resposta": "C",
-          "comentario": "É o dever de comunicação ao usuário do art. 20, caput, com a ressalva de previsão legal ou determinação judicial em contrário."
+          "comentario": "Se tiver contato do usuário responsável, provedor deve comunicá-lo sobre motivos e informações da indisponibilidade, salvo lei ou ordem judicial contrária, art. 20, caput. É garantia de contraditório e ampla defesa posterior."
         },
         {
           "n": 67,
           "texto": "É vedado ao provedor de aplicações informar ao usuário responsável pelo conteúdo os motivos da indisponibilização, a fim de preservar o sigilo do procedimento de remoção.",
           "resposta": "E",
-          "comentario": "O art. 20 impõe, como regra, comunicar ao usuário os motivos da indisponibilidade, para permitir contraditório e ampla defesa."
+          "comentario": "Regra é comunicar ao usuário motivos da indisponibilidade, art. 20, para permitir contraditório e defesa. Sigilo do procedimento não é fundamento geral para omitir razões de quem teve conteúdo removido."
         },
         {
           "n": 68,
           "texto": "O juiz pode antecipar os efeitos da tutela no pedido de remoção de conteúdo quando houver prova inequívoca do fato, verossimilhança da alegação do autor e fundado receio de dano irreparável ou de difícil reparação.",
           "resposta": "C",
-          "comentario": "São os requisitos da antecipação de tutela do art. 19, § 4º."
+          "comentario": "Juiz pode antecipar tutela de remoção com prova inequívoca, verossimilhança da alegação e fundado receio de dano irreparável ou difícil reparação, art. 19, § 4º. São requisitos cumulativos da tutela antecipada."
         },
         {
           "n": 69,
           "texto": "As causas de ressarcimento por danos decorrentes de conteúdo disponibilizado na internet relacionado à violação da honra ou da reputação não podem ser apresentadas perante os juizados especiais.",
           "resposta": "E",
-          "comentario": "O art. 19, § 3º, admite expressamente a apresentação dessas causas perante os juizados especiais."
+          "comentario": "Causas de ressarcimento por violação de honra ou reputação na internet podem ir aos juizados especiais, art. 19, § 3º. A lei facilita acesso à Justiça, não o restringe nesse tema."
         },
         {
           "n": 70,
           "texto": "A regra que condiciona a responsabilidade do provedor de aplicações ao descumprimento de ordem judicial específica tem por finalidade assegurar a liberdade de expressão e impedir a censura.",
           "resposta": "C",
-          "comentario": "O art. 19, caput, declara essa finalidade: assegurar a liberdade de expressão e impedir a censura."
+          "comentario": "Condicionar responsabilidade à ordem judicial específica assegura liberdade de expressão e impede censura privada, finalidade declarada no art. 19, caput. Provedor não vira juiz prévio de todo conteúdo de terceiros hospedado."
         }
       ]
     },
@@ -457,49 +457,49 @@
           "n": 71,
           "texto": "O pedido judicial de fornecimento de registros de conexão ou de acesso dispensa a demonstração de indícios do ilícito e a indicação do período a que se referem os registros.",
           "resposta": "E",
-          "comentario": "O art. 22, parágrafo único, exige fundados indícios do ilícito, justificativa motivada da utilidade dos registros e indicação do período, sob pena de inadmissibilidade."
+          "comentario": "Pedido judicial de registros exige fundados indícios do ilícito, justificativa motivada de utilidade e indicação do período, art. 22, parágrafo único. Sem esses requisitos cumulativos, pedido é inadmissível e deve ser indeferido."
         },
         {
           "n": 72,
           "texto": "A parte interessada pode requerer ao juiz, com o propósito de formar conjunto probatório em processo judicial cível ou penal, em caráter incidental ou autônomo, que ordene ao responsável pela guarda o fornecimento de registros de conexão ou de acesso a aplicações.",
           "resposta": "C",
-          "comentario": "É a requisição judicial de registros do art. 22, caput, para formar conjunto probatório em processo cível ou penal, incidental ou autônomo."
+          "comentario": "Parte interessada pode requerer judicialmente registros para formar prova em processo cível ou penal, incidental ou autônomo, art. 22, caput. Não é acesso administrativo direto; passa necessariamente pelo juiz competente."
         },
         {
           "n": 73,
           "texto": "Para a admissibilidade do pedido judicial de registros, basta o atendimento a um dos requisitos legais, alternativamente: fundados indícios do ilícito, justificativa motivada da utilidade dos registros ou indicação do período.",
           "resposta": "E",
-          "comentario": "Os requisitos do art. 22, parágrafo único, são cumulativos, não alternativos."
+          "comentario": "Requisitos do art. 22, parágrafo único, são cumulativos, não alternativos: indícios fundados, utilidade motivada e período indicado. Atender só um deles não torna admissível pedido de fornecimento de registros sigilosos."
         },
         {
           "n": 74,
           "texto": "São requisitos cumulativos do pedido judicial de fornecimento de registros: fundados indícios da ocorrência do ilícito, justificativa motivada da utilidade dos registros para a investigação ou instrução probatória e indicação do período a que os registros se referem.",
           "resposta": "C",
-          "comentario": "São os três requisitos cumulativos de admissibilidade do art. 22, parágrafo único."
+          "comentario": "São três requisitos cumulativos: fundados indícios do ilícito, justificativa motivada da utilidade probatória e indicação do período dos registros, art. 22, parágrafo único. Memorize o trio; banca troca cumulativo por alternativo."
         },
         {
           "n": 75,
           "texto": "Ao deferir o fornecimento de registros, o juiz deve adotar providências para garantir o sigilo das informações e a preservação da intimidade, da vida privada, da honra e da imagem do usuário, podendo determinar segredo de justiça.",
           "resposta": "C",
-          "comentario": "Art. 23: o juiz deve garantir o sigilo e preservar intimidade, vida privada, honra e imagem, podendo determinar segredo de justiça."
+          "comentario": "Ao deferir registros, juiz deve garantir sigilo e preservar intimidade, vida privada, honra e imagem, podendo impor segredo de justiça, art. 23. Acesso probatório não autoriza exposição pública dos dados obtidos."
         },
         {
           "n": 76,
           "texto": "A multa prevista no Marco Civil para infrações relacionadas à guarda e à disponibilização de registros e dados pode alcançar vinte por cento do faturamento mundial do grupo econômico.",
           "resposta": "E",
-          "comentario": "A multa é de até 10% do faturamento do grupo econômico no Brasil no último exercício, excluídos os tributos (art. 12, II) — não 20% do faturamento mundial."
+          "comentario": "Multa é de até dez por cento do faturamento do grupo econômico no Brasil no último exercício, excluídos tributos, art. 12, II. Vinte por cento mundial mistura teto e base de cálculo errados."
         },
         {
           "n": 77,
           "texto": "As sanções do Marco Civil limitam-se à advertência e à multa, não abrangendo a suspensão temporária nem a proibição do exercício das atividades de coleta, armazenamento, guarda e tratamento de registros e dados.",
           "resposta": "E",
-          "comentario": "O art. 12 prevê também suspensão temporária (III) e proibição (IV) do exercício das atividades de coleta, armazenamento, guarda e tratamento de registros, dados pessoais ou comunicações."
+          "comentario": "Sanções do art. 12 vão além de advertência e multa: incluem suspensão temporária e proibição de atividades de coleta, armazenamento, guarda e tratamento de registros e dados. Omitir as mais graves torna item errado."
         },
         {
           "n": 78,
           "texto": "Entre as sanções previstas no Marco Civil estão a advertência, com prazo para medidas corretivas, e a multa de até dez por cento do faturamento do grupo econômico no Brasil no último exercício, excluídos os tributos.",
           "resposta": "C",
-          "comentario": "Advertência e multa de até 10% do faturamento do grupo no Brasil, excluídos os tributos, são sanções do art. 12, I e II."
+          "comentario": "Advertência com prazo corretivo e multa de até dez por cento do faturamento do grupo no Brasil, excluídos tributos, são sanções do art. 12, I e II. Base é nacional, não mundial."
         }
       ]
     },
@@ -510,135 +510,1037 @@
           "n": 79,
           "texto": "O Regulamento de Comunicação de Incidente de Segurança foi aprovado pela Resolução CD/ANPD nº 15, de 24 de abril de 2024, e detalha a comunicação prevista no art. 48 da LGPD.",
           "resposta": "C",
-          "comentario": "Resolução CD/ANPD nº 15, de 24 de abril de 2024, que aprova o regulamento e detalha a comunicação do art. 48 da LGPD."
+          "comentario": "Regulamento foi aprovado pela Resolução CD/ANPD nº 15, de 24 de abril de 2024, detalhando comunicação do art. 48 da LGPD. Guarde número e data: banca cobra identificação precisa da norma regulamentadora."
         },
         {
           "n": 80,
           "texto": "Todo incidente de segurança envolvendo dados pessoais deve ser comunicado à ANPD e aos titulares, ainda que não possa acarretar risco ou dano relevante a estes.",
           "resposta": "E",
-          "comentario": "Só se comunica o incidente que possa acarretar risco ou dano relevante aos titulares (art. 4º do regulamento; art. 48 da LGPD)."
+          "comentario": "Só se comunica incidente que possa acarretar risco ou dano relevante aos titulares, art. 4º do regulamento e art. 48 da LGPD. Incidente sem esse potencial é registrado internamente, não comunicado."
         },
         {
           "n": 81,
           "texto": "Incidente de segurança é qualquer evento adverso confirmado que viole a confidencialidade, a integridade, a disponibilidade ou a autenticidade de dados pessoais.",
           "resposta": "C",
-          "comentario": "É a definição do art. 3º, XII, do regulamento: evento adverso confirmado contra confidencialidade, integridade, disponibilidade ou autenticidade de dados pessoais."
+          "comentario": "Incidente de segurança é evento adverso confirmado que viole confidencialidade, integridade, disponibilidade ou autenticidade de dados pessoais, art. 3º, XII. Confirmação e afetação de dados pessoais são elementos indispensáveis da definição regulamentar."
         },
         {
           "n": 82,
           "texto": "A obrigação de comunicar o incidente de segurança que possa acarretar risco ou dano relevante aos titulares recai sobre o controlador dos dados pessoais.",
           "resposta": "C",
-          "comentario": "A obrigação de comunicar à ANPD e ao titular é do controlador (art. 4º do regulamento; art. 48 da LGPD)."
+          "comentario": "Obrigação de comunicar à ANPD e aos titulares recai sobre o controlador, art. 4º do regulamento e art. 48 da LGPD. Operador deve apoiar e informar controlador, mas não assume comunicação principal."
         },
         {
           "n": 83,
           "texto": "Uma mera suspeita de acesso indevido, ainda não confirmada e sem afetação de dados pessoais, já se enquadra, por si só, na definição de incidente de segurança do regulamento da ANPD.",
           "resposta": "E",
-          "comentario": "A definição exige evento adverso confirmado que viole dados pessoais; mera suspeita não confirmada não se enquadra por si só."
+          "comentario": "Mera suspeita não confirmada, sem afetação de dados pessoais, não é incidente de segurança pela definição regulamentar. Exige-se evento adverso confirmado contra confidencialidade, integridade, disponibilidade ou autenticidade de dados pessoais tratados."
         },
         {
           "n": 84,
           "texto": "Para caracterizar risco ou dano relevante, basta que o incidente envolva dados pessoais sensíveis, ainda que não possa afetar significativamente interesses e direitos fundamentais dos titulares.",
           "resposta": "E",
-          "comentario": "O teste do art. 5º é cumulativo: além de um dos critérios (como dados sensíveis), o incidente deve poder afetar significativamente interesses e direitos fundamentais dos titulares."
+          "comentario": "Teste é cumulativo: além de critério como dados sensíveis, incidente deve poder afetar significativamente interesses e direitos fundamentais, art. 5º. Critério isolado, sem afetação significativa potencial, não caracteriza risco ou dano relevante."
         },
         {
           "n": 85,
           "texto": "O incidente pode acarretar risco ou dano relevante quando puder afetar significativamente interesses e direitos fundamentais dos titulares e, cumulativamente, envolver pelo menos um dos critérios previstos no regulamento.",
           "resposta": "C",
-          "comentario": "É o teste cumulativo do art. 5º: afetação significativa de direitos fundamentais mais pelo menos um dos seis critérios."
+          "comentario": "Risco ou dano relevante exige afetação significativa potencial de direitos fundamentais mais pelo menos um dos seis critérios do art. 5º. São dois elementos cumulativos; faltando qualquer um, não há comunicação obrigatória."
         },
         {
           "n": 86,
           "texto": "Dados financeiros e dados de autenticação em sistemas não figuram entre os critérios que, combinados com a afetação significativa de direitos fundamentais, caracterizam o risco ou dano relevante.",
           "resposta": "E",
-          "comentario": "Dados financeiros e dados de autenticação em sistemas são critérios expressos do art. 5º, III e IV."
+          "comentario": "Dados financeiros e dados de autenticação em sistemas são critérios expressos do art. 5º, III e IV. Somam-se a sensíveis, vulneráveis, sigilo legal e larga escala, sempre combinados à afetação significativa."
         },
         {
           "n": 87,
           "texto": "A afetação significativa de interesses e direitos fundamentais pode ocorrer quando o incidente é capaz de impedir o exercício de direitos ou a utilização de um serviço, ou de ocasionar danos como fraudes financeiras e roubo de identidade.",
           "resposta": "C",
-          "comentario": "O art. 5º, § 1º, exemplifica a afetação significativa com impedimento ao exercício de direitos ou ao uso de serviço e danos como fraudes financeiras e roubo de identidade."
+          "comentario": "Afetação significativa inclui impedir exercício de direitos ou uso de serviço e causar fraudes financeiras, roubo de identidade e danos semelhantes, art. 5º, § 1º. É impacto concreto potencial sobre titular afetado."
         },
         {
           "n": 88,
           "texto": "A comunicação do incidente à ANPD deve ser realizada em até setenta e duas horas corridas, contadas da ocorrência do incidente.",
           "resposta": "E",
-          "comentario": "O prazo é de 3 dias úteis, contados do conhecimento de que o incidente afetou dados pessoais (art. 6º), não 72 horas corridas da ocorrência."
+          "comentario": "Prazo à ANPD é de três dias úteis do conhecimento de que incidente afetou dados pessoais, art. 6º. Setenta e duas horas corridas da ocorrência mistura modelo europeu e marco inicial errado."
         },
         {
           "n": 89,
           "texto": "A comunicação do incidente aos titulares deve ser realizada no prazo de dez dias úteis, contados do conhecimento de que o incidente afetou dados pessoais.",
           "resposta": "E",
-          "comentario": "Aos titulares, o prazo também é de 3 dias úteis do conhecimento de que o incidente afetou dados pessoais (art. 9º)."
+          "comentario": "Aos titulares, prazo também é de três dias úteis do conhecimento de que incidente afetou dados pessoais, art. 9º. Dez dias úteis não existe aqui; ANPD e titulares têm mesmo prazo regulamentar."
         },
         {
           "n": 90,
           "texto": "A comunicação do incidente à ANPD deve ser realizada pelo controlador no prazo de três dias úteis, contado do conhecimento de que o incidente afetou dados pessoais, ressalvado prazo diverso previsto em legislação específica.",
           "resposta": "C",
-          "comentario": "Art. 6º, caput e § 1º: 3 dias úteis do conhecimento, ressalvado prazo diverso em legislação específica."
+          "comentario": "Controlador comunica ANPD em três dias úteis do conhecimento da afetação de dados pessoais, ressalvado prazo diverso em legislação específica, art. 6º, caput e § 1º. Marco inicial é conhecimento qualificado."
         },
         {
           "n": 91,
           "texto": "A comunicação do incidente aos titulares deve ser realizada pelo controlador no prazo de três dias úteis, contado do conhecimento de que o incidente afetou dados pessoais.",
           "resposta": "C",
-          "comentario": "Art. 9º, caput: comunicação aos titulares em 3 dias úteis, contados do conhecimento de que o incidente afetou dados pessoais."
+          "comentario": "Comunicação aos titulares ocorre em três dias úteis do conhecimento de que incidente afetou dados pessoais, art. 9º, caput. Não conte da ocorrência técnica nem da conclusão completa da investigação interna."
         },
         {
           "n": 92,
           "texto": "Para os agentes de tratamento de pequeno porte, os prazos de comunicação do incidente à ANPD e aos titulares são reduzidos à metade.",
           "resposta": "E",
-          "comentario": "Para agentes de tratamento de pequeno porte, os prazos de comunicação são contados em dobro (arts. 6º, § 8º, e 9º, § 6º), não reduzidos à metade."
+          "comentario": "Agentes de tratamento de pequeno porte têm prazos contados em dobro, arts. 6º, § 8º, e 9º, § 6º. Reduzir à metade inverte benefício regulamentar concedido justamente pela menor estrutura disponível."
         },
         {
           "n": 93,
           "texto": "As informações prestadas na comunicação do incidente à ANPD podem ser complementadas, de forma fundamentada, no prazo de vinte dias úteis, contado da data da comunicação.",
           "resposta": "C",
-          "comentario": "Art. 6º, § 3º: complementação fundamentada em até 20 dias úteis da data da comunicação."
+          "comentario": "Informações à ANPD podem ser complementadas fundamentadamente em até vinte dias úteis da comunicação inicial, art. 6º, § 3º. Comunica-se com o disponível no prazo e completa-se depois, sem aguardar apuração total."
         },
         {
           "n": 94,
           "texto": "A comunicação do incidente à ANPD dispensa a indicação do número de titulares afetados, das medidas técnicas e de segurança adotadas e dos riscos relacionados ao incidente.",
           "resposta": "E",
-          "comentario": "A comunicação à ANPD deve conter, entre outros, número de titulares afetados, medidas técnicas e de segurança adotadas e riscos com possíveis impactos (art. 6º, § 2º)."
+          "comentario": "Comunicação à ANPD exige número de titulares afetados, medidas técnicas e de segurança, riscos e impactos possíveis, entre outros dados, art. 6º, § 2º. Omitir esses elementos esvazia função fiscalizatória da comunicação."
         },
         {
           "n": 95,
           "texto": "O controlador pode aguardar a conclusão completa da apuração interna do incidente para só então comunicá-lo à ANPD e aos titulares, ainda que já tenha transcorrido o prazo regulamentar.",
           "resposta": "E",
-          "comentario": "Comunica-se no prazo de 3 dias úteis com as informações disponíveis e complementa-se depois, de forma fundamentada, em 20 dias úteis; a demora, se houver, deve ser motivada na comunicação."
+          "comentario": "Não se aguarda conclusão completa da apuração: comunica-se em três dias úteis com informações disponíveis e complementa-se em vinte dias úteis fundamentadamente. Demora eventual deve ser motivada na própria comunicação enviada."
         },
         {
           "n": 96,
           "texto": "A comunicação ao titular deve ser feita em linguagem simples, clara e de fácil compreensão, de forma direta e individualizada sempre que possível, indicando contato para obtenção de mais informações, inclusive do encarregado.",
           "resposta": "C",
-          "comentario": "Art. 9º, §§ 1º e 2º: linguagem simples, clara e de fácil compreensão, comunicação direta e individualizada sempre que possível, com contato inclusive do encarregado."
+          "comentario": "Ao titular, linguagem simples, clara e compreensível, comunicação direta e individualizada sempre que possível e contato para informações, inclusive encarregado, art. 9º, §§ 1º e 2º. Juridiquês técnico viola dever regulamentar."
         },
         {
           "n": 97,
           "texto": "Se não for possível comunicar o incidente de forma direta e individualizada a cada titular, o controlador fica dispensado de qualquer comunicação aos titulares.",
           "resposta": "E",
-          "comentario": "Impossível a comunicação direta e individualizada, deve-se recorrer à comunicação indireta por meios de amplo acesso (art. 9º, § 3º); não há dispensa."
+          "comentario": "Impossível comunicação direta e individualizada, recorre-se à divulgação indireta por meios de amplo acesso, art. 9º, § 3º. Dificuldade de contato não dispensa comunicar titulares afetados pelo incidente de segurança relevante."
         },
         {
           "n": 98,
           "texto": "Quando a comunicação direta e individualizada ao titular não for possível, admite-se a divulgação por meios de amplo acesso, como sítio eletrônico, aplicativo, redes sociais e canais de atendimento, mantida por no mínimo três meses.",
           "resposta": "C",
-          "comentario": "Art. 9º, § 3º: divulgação indireta em sítio eletrônico, aplicativo, redes sociais e canais de atendimento, por no mínimo 3 meses."
+          "comentario": "Divulgação indireta usa sítio eletrônico, aplicativo, redes sociais e canais de atendimento, mantida por no mínimo três meses, art. 9º, § 3º. Prazo mínimo de exposição é detalhe numérico frequentemente cobrado."
         },
         {
           "n": 99,
           "texto": "O registro de incidentes deve abranger apenas os incidentes comunicados à ANPD e aos titulares, sendo dispensável o registro dos motivos da ausência de comunicação.",
           "resposta": "E",
-          "comentario": "O registro abrange todo incidente, inclusive o não comunicado, por no mínimo 5 anos, e deve conter os motivos da ausência de comunicação, quando for o caso (art. 10)."
+          "comentario": "Registro abrange todo incidente, comunicado ou não, por no mínimo cinco anos, com motivos da ausência de comunicação quando for o caso, art. 10. Registrar só comunicados impediria auditoria da decisão tomada."
         },
         {
           "n": 100,
           "texto": "O controlador está dispensado de declarar à ANPD que realizou a comunicação do incidente aos titulares e de indicar os meios de comunicação ou divulgação utilizados.",
           "resposta": "E",
-          "comentario": "O controlador deve juntar ao processo declaração de que comunicou os titulares, indicando os meios utilizados, em até 3 dias úteis contados do término do prazo de comunicação aos titulares (art. 9º, § 4º)."
+          "comentario": "Controlador declara à ANPD que comunicou titulares e indica meios utilizados, em até três dias úteis após término do prazo aos titulares, art. 9º, § 4º. Não há dispensa dessa comprovação posterior."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O Marco Civil da Internet (Lei nº 12.965/2014) estabelece princípios, garantias, direitos e deveres para o uso da Internet no Brasil.",
+      "resposta": "C",
+      "comentario": "Art. 1º do MCI. Pegadinha: a lei não é só de direitos do usuário — também impõe deveres a provedores e ao poder público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "A finalidade social da rede é princípio do uso da Internet previsto no art. 3º do Marco Civil, e não fundamento da disciplina do uso da Internet no Brasil.",
+      "resposta": "E",
+      "comentario": "Finalidade social da rede é fundamento (art. 2º, VI). Fundamentos (art. 2º) × princípios (art. 3º) × objetivos (art. 4º) é a troca clássica da banca.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Entre os objetivos da disciplina do uso da Internet no Brasil está a promoção do direito de acesso à Internet a todos, bem como do acesso à informação, ao conhecimento e à participação na vida cultural e na condução dos assuntos públicos.",
+      "resposta": "C",
+      "comentario": "Art. 4º, I e II, do MCI. Completam o rol: inovação/difusão de tecnologias e adesão a padrões abertos (art. 4º, III e IV).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Um dos objetivos do Marco Civil é a adesão a padrões tecnológicos proprietários e fechados, de modo a assegurar a comunicação, a acessibilidade e a interoperabilidade entre aplicações e bases de dados.",
+      "resposta": "E",
+      "comentario": "Art. 4º, IV: padrões tecnológicos ABERTOS. A banca troca apenas o adjetivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "São princípios do uso da Internet no Brasil, entre outros, a proteção da privacidade, a proteção dos dados pessoais, a preservação e garantia da neutralidade de rede e a responsabilização dos agentes de acordo com suas atividades.",
+      "resposta": "C",
+      "comentario": "Art. 3º, II, III, IV e VI, do MCI. Também são princípios: liberdade de expressão, estabilidade/segurança/funcionalidade da rede, natureza participativa e liberdade dos modelos de negócios.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "A liberdade dos modelos de negócios promovidos na Internet é princípio absoluto no Marco Civil, prevalecendo mesmo quando conflitar com os demais princípios estabelecidos na lei.",
+      "resposta": "E",
+      "comentario": "Art. 3º, VIII: a liberdade vale DESDE QUE não conflite com os demais princípios. Absoluto ('mesmo quando') é o sinal do erro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Para os efeitos do Marco Civil, Internet é o sistema constituído do conjunto de protocolos lógicos, estruturado em escala mundial para uso público e irrestrito, com a finalidade de possibilitar a comunicação de dados entre terminais por meio de diferentes redes.",
+      "resposta": "C",
+      "comentario": "Definição literal do art. 5º, I. Definições do art. 5º caem por troca de um elemento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Registro de conexão é o conjunto de informações referentes à data e hora de uso de uma determinada aplicação de Internet a partir de um determinado endereço IP.",
+      "resposta": "E",
+      "comentario": "Isso é registro de ACESSO A APLICAÇÕES (art. 5º, VIII). Registro de conexão (art. 5º, VI) traz data/hora de início e término da conexão, duração e IP do terminal. É a distinção que comanda os prazos de guarda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Aplicações de Internet são o conjunto de funcionalidades que podem ser acessadas por meio de um terminal conectado à Internet, e terminal é o computador ou qualquer dispositivo que se conecte à Internet.",
+      "resposta": "C",
+      "comentario": "Art. 5º, VII e II, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "O Marco Civil da Internet aplica-se apenas a provedores sediados no Brasil, não alcançando operações de coleta, armazenamento, guarda e tratamento de registros realizadas por pessoa jurídica sediada no exterior que oferte serviço ao público brasileiro.",
+      "resposta": "E",
+      "comentario": "Art. 11, caput e § 2º: basta um dos atos ocorrer em território nacional; e a regra alcança pessoa jurídica no exterior que oferte serviço ao público brasileiro ou tenha integrante do grupo com estabelecimento no Brasil.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Na interpretação do Marco Civil da Internet, devem ser levados em conta, além dos fundamentos, princípios e objetivos da lei, a natureza da Internet, seus usos e costumes particulares e sua importância para a promoção do desenvolvimento humano, econômico, social e cultural.",
+      "resposta": "C",
+      "comentario": "Art. 6º do MCI. Pegadinha comum: trocar 'usos e costumes' por 'legislação estrangeira' ou suprimir a natureza da Internet.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Tema 1 — Fundamentos, princípios, objetivos e definições (MCI, arts. 1º a 6º)",
+      "tipo": "certo_errado",
+      "texto": "Os princípios expressos no Marco Civil da Internet excluem outros princípios previstos no ordenamento jurídico nacional relacionados à matéria.",
+      "resposta": "E",
+      "comentario": "Art. 3º, parágrafo único: os princípios NÃO excluem outros previstos no ordenamento. Negação trocada é pegadinha recorrente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "É direito do usuário de Internet a inviolabilidade da intimidade e da vida privada, sua proteção e indenização pelo dano material ou moral decorrente de sua violação.",
+      "resposta": "C",
+      "comentario": "Art. 7º, I, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "O sigilo do fluxo das comunicações do usuário pela Internet pode ser afastado por requisição de autoridade administrativa competente, independentemente de ordem judicial.",
+      "resposta": "E",
+      "comentario": "Art. 7º, II e III: inviolabilidade e sigilo do fluxo e das comunicações privadas armazenadas só cedem por ORDEM JUDICIAL, na forma da lei. Autoridade administrativa acessa apenas dados cadastrais (art. 10, § 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "O usuário tem direito à não suspensão da conexão à Internet, salvo por débito diretamente decorrente de sua utilização.",
+      "resposta": "C",
+      "comentario": "Art. 7º, IV. A exceção é só o débito da própria conexão — não dívida de outro serviço do mesmo grupo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "A manutenção da qualidade contratada da conexão à Internet não é direito assegurado ao usuário pelo Marco Civil, podendo o provedor reduzir a velocidade contratada por conveniência operacional, sem aviso.",
+      "resposta": "E",
+      "comentario": "Art. 7º, V, assegura a manutenção da qualidade contratada. Some-se o dever de informações claras sobre práticas de gerenciamento de rede (art. 7º, VI, b).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "O usuário tem direito a informações claras e completas constantes dos contratos de prestação de serviços, com detalhamento sobre o regime de proteção aos registros de conexão e de acesso a aplicações e sobre práticas de gerenciamento da rede que possam afetar sua qualidade.",
+      "resposta": "C",
+      "comentario": "Art. 7º, VI, a e b, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "O provedor pode fornecer a terceiros os dados pessoais do usuário, inclusive registros de conexão e de acesso a aplicações, sem consentimento, desde que o fornecimento tenha finalidade comercial e esteja previsto em seus termos de uso.",
+      "resposta": "E",
+      "comentario": "Art. 7º, VII: não fornecimento a terceiros salvo consentimento livre, expresso e informado ou hipóteses previstas em lei. Termo de uso genérico não substitui o consentimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "O consentimento expresso do usuário sobre coleta, uso, armazenamento e tratamento de dados pessoais deve ocorrer de forma destacada das demais cláusulas contratuais.",
+      "resposta": "C",
+      "comentario": "Art. 7º, IX. E as informações sobre coleta/uso devem ser claras e completas, com finalidade que justifique a coleta (art. 7º, VIII).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "Ao término da relação entre as partes, o usuário pode exigir a exclusão definitiva dos dados pessoais que forneceu a determinada aplicação de Internet, inclusive daqueles cuja guarda é obrigatória por lei.",
+      "resposta": "E",
+      "comentario": "Art. 7º, X, ressalva as hipóteses de guarda obrigatória de registros do MCI e da lei de proteção de dados pessoais. Exclusão não apaga o que a lei manda guardar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "É direito do usuário a acessibilidade, consideradas as características físico-motoras, perceptivas, sensoriais, intelectuais e mentais do usuário, nos termos da lei, bem como a publicidade e clareza de eventuais políticas de uso dos provedores.",
+      "resposta": "C",
+      "comentario": "Art. 7º, XI e XII, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "As normas de proteção e defesa do consumidor não se aplicam às relações de consumo realizadas na Internet, regidas exclusivamente pelo Marco Civil.",
+      "resposta": "E",
+      "comentario": "Art. 7º, XIII: aplicam-se as normas de proteção e defesa do consumidor às relações de consumo na Internet. O MCI soma-se ao CDC, não o afasta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "São nulas de pleno direito as cláusulas contratuais que impliquem ofensa à inviolabilidade e ao sigilo das comunicações privadas pela Internet.",
+      "resposta": "C",
+      "comentario": "Art. 8º, parágrafo único, I. O art. 8º ainda declara garantia da privacidade e da liberdade de expressão condição para o pleno exercício do direito de acesso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Tema 2 — Direitos e garantias dos usuários e cláusulas nulas (MCI, arts. 7º e 8º)",
+      "tipo": "certo_errado",
+      "texto": "Cláusula contratual que, em contrato de adesão, não ofereça ao contratante alternativa de adoção do foro brasileiro para a solução de controvérsias decorrentes de serviços prestados no Brasil é válida, desde que redigida em destaque.",
+      "resposta": "E",
+      "comentario": "Art. 8º, parágrafo único, II: é NULA de pleno direito. Também é nula a cláusula que ofenda a privacidade/liberdade de expressão como condição de acesso a aplicação própria do provedor (inciso III).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "O responsável pela transmissão, comutação ou roteamento tem o dever de tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+      "resposta": "C",
+      "comentario": "Art. 9º, caput — a regra da neutralidade de rede. Memorize os cinco vetores vedados: conteúdo, origem/destino, serviço, terminal e aplicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "Provedor que oferece telefonia e banda larga pode privilegiar a qualidade das próprias ligações telefônicas, degradando serviços e aplicativos de chamadas de voz e vídeo de terceiros, em nome da livre iniciativa e da livre concorrência.",
+      "resposta": "E",
+      "comentario": "Viola a neutralidade (art. 9º, caput) e o dever de abster-se de condutas anticoncorrenciais (art. 9º, § 2º, IV). Livre iniciativa é fundamento, mas não autoriza discriminação de tráfego.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "A discriminação ou degradação do tráfego só pode decorrer de requisitos técnicos indispensáveis à prestação adequada dos serviços e aplicações ou de priorização de serviços de emergência, hipóteses regulamentadas por decreto do Presidente da República, ouvidos o CGI.br e a Anatel.",
+      "resposta": "C",
+      "comentario": "Art. 9º, § 1º, I e II. São as DUAS únicas exceções — e dependem de regulamentação por decreto, ouvidos CGI.br e Anatel.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "É exceção lícita à neutralidade de rede a priorização de tráfego de parceiros comerciais que paguem ao provedor por entrega mais rápida de seus conteúdos aos usuários.",
+      "resposta": "E",
+      "comentario": "Priorização paga ('fast lane' comercial) não está nas exceções do art. 9º, § 1º. Só requisitos técnicos indispensáveis e serviços de emergência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "Na hipótese de discriminação ou degradação do tráfego, o responsável deve abster-se de causar dano aos usuários, agir com proporcionalidade, transparência e isonomia e informar previamente, de modo transparente, claro e suficientemente descritivo, as práticas de gerenciamento e mitigação de tráfego adotadas, inclusive as relacionadas à segurança da rede.",
+      "resposta": "C",
+      "comentario": "Art. 9º, § 2º, I a III. A exceção à neutralidade vem acompanhada desses deveres.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "Na provisão de conexão à Internet, onerosa ou gratuita, bem como na transmissão, comutação ou roteamento, é permitido bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes de dados para fins de gerenciamento comercial da rede.",
+      "resposta": "E",
+      "comentario": "Art. 9º, § 3º: é VEDADO bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes. Gerenciamento de tráfego não é inspeção de conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "Ao discriminar ou degradar tráfego nas hipóteses legais, o responsável deve oferecer serviços em condições comerciais não discriminatórias e abster-se de praticar condutas anticoncorrenciais.",
+      "resposta": "C",
+      "comentario": "Art. 9º, § 2º, IV, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Tema 3 — Neutralidade de rede (MCI, art. 9º)",
+      "tipo": "certo_errado",
+      "texto": "A neutralidade de rede impede qualquer gerenciamento de tráfego pelo provedor, inclusive o decorrente de requisitos técnicos indispensáveis e o voltado à segurança da rede.",
+      "resposta": "E",
+      "comentario": "Absoluto falso: o art. 9º, § 1º, admite discriminação/degradação por requisitos técnicos indispensáveis e priorização de emergência, com os deveres do § 2º. Neutralidade é regra, não proibição total de gestão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "A guarda e a disponibilização dos registros de conexão e de acesso a aplicações de Internet, bem como de dados pessoais e do conteúdo de comunicações privadas, devem atender à preservação da intimidade, da vida privada, da honra e da imagem das partes direta ou indiretamente envolvidas.",
+      "resposta": "C",
+      "comentario": "Art. 10, caput, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "O provedor responsável pela guarda é obrigado a disponibilizar registros de conexão e de acesso a aplicações a autoridade policial que os requisite diretamente, sem ordem judicial, quando associados a dados que contribuam para a identificação do usuário.",
+      "resposta": "E",
+      "comentario": "Art. 10, § 1º: o provedor somente será obrigado a disponibilizar os registros mediante ORDEM JUDICIAL, autônomos ou associados a dados pessoais/identificação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "O conteúdo das comunicações privadas somente poderá ser disponibilizado mediante ordem judicial, nas hipóteses e na forma que a lei estabelecer.",
+      "resposta": "C",
+      "comentario": "Art. 10, § 2º. Conteúdo é o nível mais protegido: ordem judicial sempre.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "Dados cadastrais que informem qualificação pessoal, filiação e endereço também só podem ser acessados mediante ordem judicial, sendo vedado seu fornecimento a autoridades administrativas.",
+      "resposta": "E",
+      "comentario": "Art. 10, § 3º: autoridades administrativas que detenham competência legal podem requisitar dados cadastrais (qualificação pessoal, filiação e endereço), na forma da lei — sem ordem judicial. É a exceção que a banca mais cobra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "As medidas e os procedimentos de segurança e de sigilo devem ser informados pelo responsável pela provisão do serviço de forma clara e atender a padrões definidos em regulamento, respeitado seu direito de confidencialidade quanto a segredos empresariais.",
+      "resposta": "C",
+      "comentario": "Art. 10, § 4º, do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "Se o armazenamento dos registros ocorrer em servidor localizado no exterior, a operação de coleta e tratamento de dados de usuários no Brasil fica dispensada de respeitar a legislação brasileira e os direitos à privacidade e à proteção de dados pessoais.",
+      "resposta": "E",
+      "comentario": "Art. 11, caput: se pelo menos um dos atos (coleta, armazenamento, guarda, tratamento) ocorrer em território nacional, devem ser respeitados a legislação brasileira, a privacidade, a proteção de dados e o sigilo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "A regra de aplicação da legislação brasileira vale para os dados coletados em território nacional e para o conteúdo das comunicações, desde que pelo menos um dos terminais esteja localizado no Brasil.",
+      "resposta": "C",
+      "comentario": "Art. 11, § 1º. Um terminal no Brasil basta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "Pessoa jurídica sediada no exterior que oferte serviço ao público brasileiro está isenta de prestar informações que permitam verificar o cumprimento da legislação brasileira sobre coleta, guarda, armazenamento e tratamento de dados.",
+      "resposta": "E",
+      "comentario": "Art. 11, §§ 2º e 3º: aplica-se a lei brasileira e os provedores devem prestar, na forma da regulamentação, informações de verificação de cumprimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "Sem prejuízo de outras sanções cíveis, criminais ou administrativas, a infração às regras de proteção de registros e dados sujeita o provedor, isolada ou cumulativamente, a advertência, multa de até 10% do faturamento do grupo econômico no Brasil no último exercício, excluídos os tributos, suspensão temporária e proibição de exercício das atividades de coleta, armazenamento, guarda e tratamento de registros, dados pessoais ou comunicações.",
+      "resposta": "C",
+      "comentario": "Art. 12, I a IV. Detalhes que caem: 10% do faturamento do GRUPO no BRASIL, último exercício, EXCLUÍDOS os tributos, com proporcionalidade e condição econômica do infrator.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Tema 4 — Proteção aos registros, dados pessoais e comunicações privadas; territorialidade e sanções (MCI, arts. 10 a 12)",
+      "tipo": "certo_errado",
+      "texto": "A multa prevista no Marco Civil é de até 10% do faturamento mundial do provedor, incluídos os tributos, e, tratando-se de empresa estrangeira, sua filial ou estabelecimento no País não responde pelo pagamento.",
+      "resposta": "E",
+      "comentario": "Dois erros: base é o faturamento do grupo econômico NO BRASIL, excluídos tributos (art. 12, II); e filial/sucursal/escritório/estabelecimento no País respondem SOLIDARIAMENTE pela multa de empresa estrangeira (art. 12, § 1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "Na provisão de conexão à Internet, cabe ao administrador de sistema autônomo respectivo o dever de manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de 1 ano.",
+      "resposta": "C",
+      "comentario": "Art. 13, caput. Par que cai: conexão = 1 ano (art. 13); acesso a aplicações = 6 meses (art. 15).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "O provedor de aplicações de Internet constituído na forma de pessoa jurídica, que exerça essa atividade de forma organizada, profissionalmente e com fins econômicos, deve manter os respectivos registros de acesso a aplicações, sob sigilo, em ambiente controlado e de segurança, pelo prazo de 1 ano.",
+      "resposta": "E",
+      "comentario": "Prazo trocado: registros de acesso a aplicações são guardados por 6 MESES (art. 15, caput). 1 ano é o prazo dos registros de conexão (art. 13).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A responsabilidade pela manutenção dos registros de conexão não pode ser transferida a terceiros.",
+      "resposta": "C",
+      "comentario": "Art. 13, § 1º. Guarda é dever indelegável do administrador de sistema autônomo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A autoridade policial ou administrativa ou o Ministério Público pode requerer cautelarmente a guarda de registros de conexão por prazo superior a 1 ano e, no mesmo requerimento, obter acesso direto a esses registros, sem autorização judicial.",
+      "resposta": "E",
+      "comentario": "Art. 13, §§ 2º e 5º: pode requerer a GUARDA ampliada, mas a disponibilização/acesso exige autorização judicial prévia. Guardar mais ≠ acessar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "Requerida cautelarmente a guarda ampliada de registros de conexão, a autoridade requerente tem o prazo de 60 dias, contados do requerimento, para ingressar com o pedido de autorização judicial de acesso aos registros.",
+      "resposta": "C",
+      "comentario": "Art. 13, § 3º. O mesmo prazo de 60 dias vale para registros de acesso a aplicações (art. 15, § 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "O provedor responsável pela guarda deve comunicar ao usuário o requerimento de ampliação do prazo de guarda de seus registros de conexão, para que ele possa impugná-lo.",
+      "resposta": "E",
+      "comentario": "Art. 13, § 4º: o provedor deve manter SIGILO sobre o requerimento, que perde eficácia se o pedido judicial for indeferido ou não protocolado em 60 dias.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "Na provisão de conexão à Internet, onerosa ou gratuita, é vedado guardar os registros de acesso a aplicações de Internet.",
+      "resposta": "C",
+      "comentario": "Art. 14. Quem fornece conexão não guarda registro de acesso a aplicações — separação que protege a privacidade e é pegadinha clássica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A obrigação de guardar registros de acesso a aplicações por 6 meses alcança qualquer provedor de aplicações, inclusive pessoa física que mantenha aplicação sem fins econômicos e de forma não profissional.",
+      "resposta": "E",
+      "comentario": "Art. 15, caput, restringe o dever ao provedor constituído como pessoa jurídica, que exerça a atividade de forma organizada, profissionalmente e com fins econômicos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A autoridade policial ou administrativa ou o Ministério Público pode requerer cautelarmente que registros de acesso a aplicações sejam guardados por prazo superior a 6 meses, hipótese em que o requerente terá 60 dias para pedir autorização judicial de acesso, devendo o provedor manter sigilo sobre o requerimento.",
+      "resposta": "C",
+      "comentario": "Art. 15, §§ 2º a 4º — espelho do regime dos registros de conexão (art. 13, §§ 2º a 4º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "O provedor de aplicações pode guardar registros de acesso a outras aplicações de Internet sem o consentimento prévio do titular dos dados, para fins de perfilamento e publicidade direcionada.",
+      "resposta": "E",
+      "comentario": "Art. 16, I: é vedado guardar registros de acesso a OUTRAS aplicações sem que o titular tenha previamente consentido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "É vedado ao provedor de aplicações guardar dados pessoais excessivos em relação à finalidade para a qual foi dado consentimento pelo titular dos dados.",
+      "resposta": "C",
+      "comentario": "Art. 16, II. Excesso de dados em relação à finalidade é proibido — embrião do princípio da necessidade da LGPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A guarda de registros de conexão ou de acesso a aplicações implica, por si só, responsabilidade do provedor sobre danos decorrentes do uso desses serviços por terceiros.",
+      "resposta": "E",
+      "comentario": "Art. 17: a guarda NÃO implica responsabilidade por danos do uso por terceiros. Guardar registro não é responder pelo conteúdo/uso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "A parte interessada pode, com o propósito de formar conjunto probatório em processo judicial cível ou penal, em caráter incidental ou autônomo, requerer ao juiz que ordene ao responsável pela guarda o fornecimento de registros de conexão ou de acesso a aplicações de Internet.",
+      "resposta": "C",
+      "comentario": "Art. 22, caput. Requisição judicial de registros é instrumento probatório, cível ou penal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Tema 5 — Guarda de registros de conexão e de acesso a aplicações e requisição judicial (MCI, arts. 13 a 17 e 22 e 23)",
+      "tipo": "certo_errado",
+      "texto": "O requerimento judicial de fornecimento de registros dispensa fundados indícios da ocorrência do ilícito, justificativa motivada da utilidade dos registros e indicação do período a que se referem.",
+      "resposta": "E",
+      "comentario": "Art. 22, parágrafo único: sob pena de INADMISSIBILIDADE, o requerimento deve conter fundados indícios do ilícito, justificativa da utilidade para investigação/instrução e período dos registros. E o juiz deve garantir sigilo e preservação da intimidade (art. 23).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "O provedor de conexão à Internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+      "resposta": "C",
+      "comentario": "Art. 18. Provedor de CONEXÃO não responde por conteúdo de terceiro — quem pode responder, nas hipóteses legais e da tese do STF, é o provedor de APLICAÇÕES.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Pela redação legal originária do art. 19 do Marco Civil, o provedor de aplicações de Internet somente poderia ser responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros se, após ordem judicial específica, não tomasse as providências para, no âmbito e nos limites técnicos do seu serviço e dentro do prazo assinalado, tornar indisponível o conteúdo apontado como infringente.",
+      "resposta": "C",
+      "comentario": "Texto do art. 19, caput (regra legal originária, para assegurar liberdade de expressão e impedir censura). ATENÇÃO: essa regra geral foi declarada parcialmente inconstitucional pelo STF em jun/2025 — ver itens seguintes. A ordem judicial, quando cabível, deve identificar clara e especificamente o conteúdo, preferencialmente pela URL (art. 19, § 1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Após o julgamento do STF de junho de 2025 (Temas 987 e 533 da repercussão geral), permanece a exigência de ordem judicial específica como regra geral para a responsabilização civil de provedores de aplicações por qualquer crime ou ato ilícito decorrente de conteúdo de terceiros.",
+      "resposta": "E",
+      "comentario": "Entendimento atual: o STF declarou a inconstitucionalidade parcial e progressiva do art. 19. Para crime ou ato ilícito em geral, vale o regime do art. 21 (notificação), sem ordem judicial prévia. Ordem judicial segue exigida, em regra, para crime/ato ilícito contra a honra e para os serviços do item 67.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "O STF declarou o art. 19 do Marco Civil parcialmente inconstitucional por reconhecer estado de omissão parcial: a regra geral do dispositivo não confere proteção suficiente a bens jurídicos constitucionais de alta relevância, como a proteção de direitos fundamentais e a democracia.",
+      "resposta": "C",
+      "comentario": "Tese dos Temas 987/533 (RE 1.037.396 e RE 1.057.258), julgamento concluído em 26/6/2025, com redação final ajustada em embargos em jun/2026. Enquanto não houver nova lei, aplica-se a interpretação fixada na tese, ressalvada a legislação eleitoral/TSE.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Com a tese do STF sobre o art. 19, os provedores de aplicações passaram a responder objetivamente pelos danos de qualquer conteúdo de terceiro que hospedem, independentemente de notificação, culpa ou falha própria.",
+      "resposta": "E",
+      "comentario": "Tese, item 12: NÃO haverá responsabilidade objetiva. O provedor responde por sua omissão/falha (não remover após notificação, presunção de culpa, falha sistêmica), não pelo simples fato de hospedar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "No regime atual fixado pelo STF, em casos de crime ou atos ilícitos, o provedor de aplicações notificado que não remove o conteúdo de terceiro responde civilmente de forma solidária, nos termos do art. 21 do Marco Civil, salvo se demonstrada dúvida razoável quanto à ilicitude, após análise de diligência qualificada; a mesma regra vale para contas denunciadas como não autênticas.",
+      "resposta": "C",
+      "comentario": "Tese, itens 3 e 3.1 (redação final de jun/2026). Regra legal × entendimento atual: o art. 21 nasceu para conteúdo íntimo; o STF estendeu seu regime (notice and takedown) a crime/ato ilícito em geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Em hipóteses de crime ou ato ilícito civil contra a honra, a notificação extrajudicial basta para responsabilizar civilmente o provedor de aplicações que não remover o conteúdo, dispensada ordem judicial para fins de indenização.",
+      "resposta": "E",
+      "comentario": "Tese, item 3.2: contra a honra aplica-se o art. 19 — indenização só após descumprir ordem judicial. Nada impede, porém, a remoção voluntária por notificação extrajudicial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Em sucessivas replicações de fato ofensivo já reconhecido por decisão judicial, todos os provedores de redes sociais devem remover as publicações com conteúdos idênticos, independentemente de novas decisões judiciais, a partir de notificação judicial ou extrajudicial.",
+      "resposta": "C",
+      "comentario": "Tese, item 3.3. Conteúdo idêntico já julgado ilícito não exige novo processo para cada réplica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Há presunção absoluta de culpa do provedor em conteúdos ilícitos veiculados por anúncios e impulsionamentos pagos ou por mecanismos artificiais de disseminação inorgânica, de modo que nem a atuação diligente em tempo razoável o exclui de responsabilidade.",
+      "resposta": "E",
+      "comentario": "Tese, item 4: presunção RELATIVA de culpa; a responsabilização pode ocorrer independentemente de notificação, mas o provedor se exclui se comprovar atuação diligente e em tempo razoável para indisponibilizar o conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Para o rol taxativo de crimes graves definido pelo STF — como condutas antidemocráticas, terrorismo, induzimento a suicídio/automutilação, incitação à discriminação, crimes contra a mulher, crimes sexuais contra vulneráveis/pornografia infantil e tráfico de pessoas —, o provedor responde por falha sistêmica se não promover a indisponibilização imediata; conteúdo ilícito isolado, atomizado, não basta, por si só, para essa responsabilidade, incidindo então o regime do art. 21.",
+      "resposta": "C",
+      "comentario": "Tese, itens 5 a 5.4: dever de cuidado, falha sistêmica (não adotar medidas adequadas de prevenção/remoção conforme o estado da técnica) e insuficiência do conteúdo isolado. O rol é TAXATIVO.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "O novo regime de responsabilização fixado pelo STF afastou o art. 19 também para provedores de e-mail, de reuniões fechadas por vídeo ou voz e de mensageria privada, inclusive quanto às comunicações interpessoais resguardadas pelo sigilo das comunicações.",
+      "resposta": "E",
+      "comentario": "Tese, item 3.4 (redação final): o art. 19 CONTINUA aplicável a e-mail, reuniões fechadas e mensageria privada quanto às comunicações interpessoais sigilosas, e a provedores sem interferência no fluxo comunicativo/informacional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Provedores de aplicações que funcionem como marketplaces respondem civilmente de acordo com o Código de Defesa do Consumidor.",
+      "resposta": "C",
+      "comentario": "Tese, item 7. Marketplace não segue o regime geral do art. 19/21 para sua atividade de intermediação de consumo: aplica-se o CDC.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Diante de conteúdo íntimo de nudez ou atos sexuais de caráter privado divulgado sem autorização do participante, o provedor de aplicações só pode ser responsabilizado subsidiariamente se descumprir ordem judicial específica de remoção, sendo irrelevante a notificação do participante ou de seu representante legal.",
+      "resposta": "E",
+      "comentario": "Art. 21: basta notificação do participante ou representante legal; o provedor responde SUBSIDIARIAMENTE se, notificado, não promover de forma diligente a indisponibilização. A notificação deve conter elementos de identificação específica do material e verificação da legitimidade do pedido (parágrafo único).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Tema 6 — Responsabilidade por danos decorrentes de conteúdo gerado por terceiros (MCI, arts. 18 a 21) e tese do STF (Temas 987/533)",
+      "tipo": "certo_errado",
+      "texto": "Tornado indisponível conteúdo gerado por terceiro em decorrência de ordem judicial, o provedor deve comunicar ao usuário responsável os motivos e informações relativas à indisponibilização, que permitam o contraditório e a ampla defesa em juízo, salvo expressa previsão legal ou determinação judicial fundamentada em contrário; e, quando solicitado por esse usuário, o provedor que exerça a atividade profissionalmente e com fins econômicos substituirá o conteúdo indisponível pela motivação ou pela ordem judicial que fundamentou a indisponibilização.",
+      "resposta": "C",
+      "comentario": "Art. 20 e parágrafo único. Transparência da moderação: avisar o autor e, a pedido, exibir a motivação/ordem no lugar do conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "A atuação dos entes federativos no desenvolvimento da Internet no Brasil deve pautar-se, entre outras diretrizes, pelo estabelecimento de mecanismos de governança multiparticipativa, transparente, colaborativa e democrática, pela adoção preferencial de tecnologias, padrões e formatos abertos e livres e pela publicidade e disseminação de dados e informações públicos de forma aberta e estruturada.",
+      "resposta": "C",
+      "comentario": "Art. 24, I, V e VI. Outras diretrizes: interoperabilidade, otimização de infraestrutura, capacitação, cultura/cidadania e serviços públicos integrados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "As aplicações de Internet de entes do poder público devem buscar compatibilidade apenas com terminais e sistemas operacionais proprietários de maior difusão, sendo dispensáveis acessibilidade e facilidade de uso.",
+      "resposta": "E",
+      "comentario": "Art. 25, I, II e IV: compatibilidade com DIVERSOS terminais/sistemas, acessibilidade a todos os interessados e facilidade de uso, além de leitura humana/automatizada e participação social.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "A União, os Estados, o Distrito Federal e os Municípios devem promover o desenvolvimento da cultura digital e a educação para o uso seguro, consciente e responsável da Internet como ferramenta para o exercício da cidadania, a promoção da cultura e o desenvolvimento tecnológico.",
+      "resposta": "C",
+      "comentario": "Art. 26 do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "As iniciativas públicas de fomento à cultura digital e de promoção da Internet como ferramenta social não precisam promover inclusão digital nem reduzir desigualdades de acesso às tecnologias da informação e comunicação.",
+      "resposta": "E",
+      "comentario": "Art. 27, I a III: devem promover inclusão digital, buscar reduzir desigualdades (sobretudo regionais) e fomentar produção e circulação de conteúdo nacional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "O Estado deve, periodicamente, formular e fomentar estudos e pesquisas para o desenvolvimento da Internet no País, bem como fixar metas, estratégias, planos e cronogramas para esse desenvolvimento.",
+      "resposta": "C",
+      "comentario": "Art. 28 do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "O Marco Civil impõe aos provedores a instalação obrigatória, em todos os terminais dos usuários, de programa de controle parental de conteúdo impróprio a menores, independentemente da escolha do usuário.",
+      "resposta": "E",
+      "comentario": "Art. 29: o usuário tem a OPÇÃO de livre escolha do programa em seu terminal, respeitados os princípios do MCI e o ECA. Ao poder público, provedores e sociedade civil cabe promover educação e boas práticas de inclusão digital de crianças e adolescentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "A defesa dos interesses e dos direitos estabelecidos no Marco Civil da Internet pode ser exercida em juízo, individual ou coletivamente, na forma da lei.",
+      "resposta": "C",
+      "comentario": "Art. 30 do MCI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Tema 7 — Atuação do poder público e disposições finais (MCI, arts. 24 a 32)",
+      "tipo": "certo_errado",
+      "texto": "O Marco Civil da Internet entrou em vigor na data de sua publicação.",
+      "resposta": "E",
+      "comentario": "Art. 32: a lei entrou em vigor após decorridos 60 dias de sua publicação oficial (publicada em 24/4/2014, vigente desde 23/6/2014).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Para o Regulamento de Comunicação de Incidente de Segurança (Resolução CD/ANPD nº 15/2024), incidente de segurança é qualquer evento adverso confirmado, relacionado à violação das propriedades de confidencialidade, integridade, disponibilidade e autenticidade da segurança de dados pessoais.",
+      "resposta": "C",
+      "comentario": "Art. 3º, XII, do Regulamento anexo à Resolução 15/2024. Palavras-chave: evento adverso CONFIRMADO e dados PESSOAIS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Todo evento suspeito de segurança, ainda não confirmado, já configura incidente de segurança comunicável à ANPD e aos titulares, independentemente de poder acarretar risco ou dano relevante.",
+      "resposta": "E",
+      "comentario": "Dois erros: incidente exige evento CONFIRMADO (art. 3º, XII) e só se comunica o que possa acarretar RISCO OU DANO RELEVANTE (art. 4º; LGPD, art. 48).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "O controlador deve comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares.",
+      "resposta": "C",
+      "comentario": "Art. 4º do Regulamento, regulamentando o art. 48 da LGPD. Quem comunica é o CONTROLADOR — operador informa o controlador, não comunica à ANPD em seu lugar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Há risco ou dano relevante sempre que o incidente envolver um dos critérios do art. 5º do Regulamento, ainda que não possa afetar significativamente interesses e direitos fundamentais dos titulares.",
+      "resposta": "E",
+      "comentario": "Art. 5º exige CUMULATIVAMENTE: (i) poder afetar significativamente interesses/direitos fundamentais E (ii) envolver pelo menos um dos critérios listados. Um critério isolado não basta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Os critérios que, somados à afetação significativa de interesses e direitos fundamentais, caracterizam risco ou dano relevante incluem dados pessoais sensíveis, dados de crianças, adolescentes ou idosos, dados financeiros, dados de autenticação em sistemas, dados protegidos por sigilo legal, judicial ou profissional e dados em larga escala.",
+      "resposta": "C",
+      "comentario": "Art. 5º, I a VI — rol completo. Afetação significativa inclui impedir exercício de direitos/uso de serviço e danos como discriminação, fraude financeira e roubo de identidade (§ 1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Incidente com dados em larga escala é, por definição do Regulamento, aquele que atinge mais de mil titulares, número fixo a partir do qual a comunicação se torna obrigatória.",
+      "resposta": "E",
+      "comentario": "Art. 5º, § 2º: larga escala é número SIGNIFICATIVO de titulares, considerando volume de dados, duração, frequência e extensão geográfica — sem número fixo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação de incidente de segurança à ANPD deve ser realizada pelo controlador no prazo de três dias úteis, ressalvada a existência de prazo para comunicação previsto em legislação específica.",
+      "resposta": "C",
+      "comentario": "Art. 6º, caput. Prazo que mais cai: 3 dias ÚTEIS (não corridos, não 72 horas).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "O prazo de três dias úteis para comunicar o incidente à ANPD conta-se da data da ocorrência do ataque, ainda que o controlador só venha a saber depois que ele afetou dados pessoais.",
+      "resposta": "E",
+      "comentario": "Art. 6º, § 1º: conta-se do CONHECIMENTO pelo controlador de que o incidente afetou dados pessoais. A data do conhecimento é, inclusive, informação obrigatória da comunicação (§ 2º, VII).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "As informações da comunicação de incidente à ANPD podem ser complementadas, de maneira fundamentada, no prazo de vinte dias úteis, contados da data da comunicação.",
+      "resposta": "C",
+      "comentario": "Art. 6º, § 3º. Comunicação preliminar em 3 dias úteis + complementação fundamentada em 20 dias úteis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Agentes de tratamento de pequeno porte estão dispensados de comunicar incidentes de segurança à ANPD e aos titulares.",
+      "resposta": "E",
+      "comentario": "Não há dispensa: para pequeno porte os prazos são contados EM DOBRO — comunicação e complementação à ANPD (art. 6º, § 8º) e comunicação ao titular (art. 9º, § 6º), nos termos da Resolução CD/ANPD nº 2/2022.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação à ANPD deve conter, entre outras informações, a descrição da natureza e da categoria dos dados afetados, o número de titulares afetados — discriminando, quando aplicável, crianças, adolescentes e idosos —, as medidas técnicas e de segurança adotadas antes e após o incidente, os riscos e possíveis impactos, as medidas de reversão ou mitigação, a descrição do incidente com sua causa principal, quando identificável, e o total de titulares das atividades de tratamento afetadas.",
+      "resposta": "C",
+      "comentario": "Art. 6º, § 2º, I a XII (12 informações). Completam o rol: motivos da demora, datas de ocorrência e conhecimento, dados do encarregado/representante, identificação do controlador (e declaração de pequeno porte) e do operador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação de incidente à ANPD pode ser feita informalmente, por qualquer empregado do controlador, sem formulário eletrônico e sem comprovação de vínculo do encarregado ou de poderes de representação.",
+      "resposta": "E",
+      "comentario": "Art. 6º, §§ 4º a 6º: formulário eletrônico da ANPD; comunicação pelo encarregado com documento comprobatório de vínculo ou por representante com instrumento de representação, apresentados no mesmo prazo de 3 dias úteis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Cabe ao controlador solicitar à ANPD, de maneira fundamentada, o sigilo de informações protegidas por lei, como as relativas a segredo comercial ou industrial, e a ANPD pode, a qualquer tempo, solicitar informações adicionais, inclusive o registro das operações de tratamento, o relatório de impacto à proteção de dados pessoais (RIPD) e o relatório de tratamento do incidente.",
+      "resposta": "C",
+      "comentario": "Arts. 7º e 8º do Regulamento. Sigilo é pedido fundamentado, não automático; e a ANPD pode aprofundar a apuração a qualquer tempo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação ao titular, embora deva ocorrer em três dias úteis do conhecimento de que o incidente afetou dados pessoais, pode empregar linguagem técnica especializada e ser feita apenas no sítio eletrônico do controlador, mesmo quando os titulares afetados sejam identificáveis.",
+      "resposta": "E",
+      "comentario": "Art. 9º, caput e § 1º: linguagem SIMPLES e de fácil entendimento e forma DIRETA E INDIVIDUALIZADA se possível identificá-los (telefone, e-mail, mensagem, carta — § 2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Se a comunicação direta e individualizada ao titular for inviável ou não for possível identificar, parcial ou integralmente, os titulares afetados, o controlador deve comunicar o incidente pelos meios de divulgação disponíveis — como sítio eletrônico, aplicativos, mídias sociais e canais de atendimento — de modo a permitir conhecimento amplo, com direta e fácil visualização, pelo período mínimo de três meses.",
+      "resposta": "C",
+      "comentario": "Art. 9º, § 3º. Prazo que cai trocado: divulgação por no mínimo 3 MESES (não 3 dias).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "O controlador deve juntar ao processo de comunicação de incidente declaração de que realizou a comunicação aos titulares, com os meios utilizados, em até vinte dias úteis contados do término do prazo de comunicação ao titular.",
+      "resposta": "E",
+      "comentario": "Art. 9º, § 4º: declaração em até 3 DIAS ÚTEIS do término do prazo do caput. Vinte dias úteis é o prazo de complementação à ANPD (art. 6º, § 3º) — troca clássica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "O controlador deve manter o registro do incidente de segurança, inclusive daquele não comunicado à ANPD e aos titulares, pelo prazo mínimo de cinco anos contados da data do registro, contendo, no mínimo, data de conhecimento, descrição das circunstâncias, natureza e categoria dos dados, número de titulares afetados, avaliação de risco e possíveis danos, medidas de correção e mitigação, forma e conteúdo da comunicação, se houver, e motivos da ausência de comunicação, quando for o caso.",
+      "resposta": "C",
+      "comentario": "Art. 10, caput e § 1º. Registro é de TODOS os incidentes, comunicados ou não, por no mínimo 5 ANOS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "Agentes de tratamento de pequeno porte estão dispensados de manter o registro de incidentes de segurança não comunicados à ANPD.",
+      "resposta": "E",
+      "comentario": "O art. 10 não dispensa pequeno porte do registro; o benefício é só prazo em dobro para comunicar (arts. 6º, § 8º, e 9º, § 6º). A exceção do art. 10, § 2º, é para entidades do art. 23 da LGPD com tabela de temporalidade/guarda permanente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A ANPD pode apurar, de ofício, incidente de segurança que possa acarretar risco ou dano relevante não comunicado pelo controlador, requisitar informações e, constatada a ocorrência, determinar o envio da comunicação à Autoridade e aos titulares nos prazos dos arts. 6º e 9º, podendo ainda instaurar processo administrativo sancionador pelo descumprimento desses prazos.",
+      "resposta": "C",
+      "comentario": "Arts. 13, I, 16 e 17. Não comunicar não encerra o assunto: gera procedimento de apuração e pode gerar sanção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "A ampla divulgação do incidente em meios de comunicação, determinada pela ANPD às expensas da própria Autoridade, confunde-se com a sanção de publicização da infração prevista no art. 52, IV, da LGPD.",
+      "resposta": "E",
+      "comentario": "Art. 19, §§ 3º e 6º: ampla divulgação é às expensas do CONTROLADOR, quando a comunicação dele for insuficiente para alcançar parcela significativa dos titulares, e NÃO se confunde com a sanção de publicização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "No curso do processo de comunicação de incidente, a ANPD pode determinar ao controlador, com ou sem sua prévia manifestação, a adoção imediata de medidas preventivas para salvaguardar direitos dos titulares e prevenir, mitigar ou reverter efeitos do incidente, podendo fixar multa diária; as providências determinadas no procedimento de comunicação não constituem sanções, sendo equiparadas a medidas da atividade preventiva.",
+      "resposta": "C",
+      "comentario": "Arts. 15 e 22. Medida preventiva ≠ sanção — mas descumpri-la pode levar a processo sancionador (art. 21).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Tema 8 — Comunicação de incidente de segurança — Resolução CD/ANPD nº 15/2024 ★ (fora do capítulo ainda não liberado do curso)",
+      "tipo": "certo_errado",
+      "texto": "O processo de comunicação de incidente de segurança só é declarado extinto após o pagamento de multa pelo controlador, devendo prosseguir mesmo se constatado que o incidente não envolveu dados pessoais.",
+      "resposta": "E",
+      "comentario": "Art. 23: extinção, entre outras hipóteses, se não houver evidências suficientes, se não houver potencial de risco/dano relevante, se o incidente NÃO envolver dados pessoais, se tomadas as medidas de mitigação/reversão ou se feita a comunicação aos titulares com as providências pertinentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

@@ -635,5 +635,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "No teste de Turing, um interrogador interage por texto com um humano e com uma máquina sem saber qual é qual; o teste avalia a capacidade de a máquina exibir comportamento indistinguível do humano na conversa, e não prova, por si só, consciência ou inteligência geral.",
+      "resposta": "C",
+      "comentario": "Turing propôs um critério comportamental (jogo da imitação), não uma prova de consciência/AGI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Um agente racional é aquele que, para cada sequência de percepções recebida, escolhe a ação que maximiza sua medida de desempenho esperada, dado o conhecimento embutido e o adquirido.",
+      "resposta": "C",
+      "comentario": "Racionalidade em IA é definida em relação à medida de desempenho, às percepções e ao conhecimento do agente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Sistemas de IA fraca (estreita) são aqueles dotados de consciência e compreensão geral equivalentes às humanas, mas restritos por decisão de projeto a uma única tarefa.",
+      "resposta": "E",
+      "comentario": "IA fraca/estreita é especializada em tarefa(s) delimitada(s); consciência e generalidade humana são a hipótese da IA forte/geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Em um grafo cujas arestas têm custos muito diferentes, a busca em largura (BFS) garante encontrar o caminho de menor custo total, pois expande os nós por ordem crescente de custo acumulado.",
+      "resposta": "E",
+      "comentario": "BFS expande por profundidade e só garante ótimo com custos uniformes. Menor custo acumulado é a busca de custo uniforme (Dijkstra).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Na busca em árvore, o algoritmo A*, ao ordenar a fronteira por f(n)=g(n)+h(n) com heurística admissível — que nunca superestima o custo real até o objetivo —, encontra uma solução ótima.",
+      "resposta": "C",
+      "comentario": "g = custo já percorrido; h admissível não superestima. Em busca em árvore, isso garante otimalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Um sistema especialista clássico separa a base de conhecimento, com fatos e regras do domínio, do motor de inferência, que aplica essas regras para derivar conclusões.",
+      "resposta": "C",
+      "comentario": "É a arquitetura da IA simbólica: conhecimento declarativo + mecanismo de inferência (encadeamento para frente/trás).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "O agente reativo simples mantém um modelo interno completo do estado do mundo e o histórico de percepções, o que lhe permite lidar com observabilidade parcial.",
+      "resposta": "E",
+      "comentario": "Reativo simples age por regras condição–ação sobre a percepção atual, sem memória. Modelo interno é do agente baseado em modelo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Um modelo de crédito treinado com dados históricos enviesados pode discriminar um grupo protegido mesmo sem usar diretamente o atributo sensível, por meio de variáveis substitutas (proxies) correlacionadas a ele.",
+      "resposta": "C",
+      "comentario": "Remover o atributo não remove o viés: CEP, profissão etc. podem funcionar como proxies.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Para garantir equidade algorítmica, basta excluir dos dados de treinamento qualquer atributo protegido, como raça ou sexo, pois assim o modelo fica impossibilitado de produzir resultados discriminatórios.",
+      "resposta": "E",
+      "comentario": "Pegadinha clássica: proxies e viés histórico mantêm a discriminação. Equidade exige métricas, auditoria e desenho do problema.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "O Regulamento Europeu de IA (EU AI Act) adota abordagem baseada em risco: proíbe práticas de risco inaceitável e impõe obrigações reforçadas — gestão de risco, qualidade de dados, documentação, supervisão humana — aos sistemas de alto risco.",
+      "resposta": "C",
+      "comentario": "É a estrutura do AI Act: risco inaceitável (proibido), alto risco (obrigações), risco limitado (transparência) e mínimo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Pelo EU AI Act, chatbots de atendimento ao público são classificados como risco inaceitável e, portanto, proibidos em toda a União Europeia.",
+      "resposta": "E",
+      "comentario": "Chatbots são, em regra, risco limitado: exigem transparência (avisar que é IA), não proibição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "A LGPD assegura ao titular o direito de solicitar revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses, incluídas decisões de perfilamento.",
+      "resposta": "C",
+      "comentario": "É o art. 20 da LGPD — direito central para governança de IA no Brasil, fiscalizável pela ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Remover nome e CPF de uma base de dados garante, por si só, sua anonimização irreversível para fins da LGPD, ainda que restem combinações raras de atributos que permitam reidentificar pessoas.",
+      "resposta": "E",
+      "comentario": "Anonimização exige impossibilidade razoável de reidentificação; quase-identificadores combinados podem reverter a remoção direta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "A privacidade diferencial protege indivíduos ao adicionar ruído calibrado aos resultados de consultas ou ao treinamento, de modo a limitar o quanto a presença de uma única pessoa altera a saída.",
+      "resposta": "C",
+      "comentario": "O ruído calibrado (parâmetro épsilon) limita a inferência sobre qualquer indivíduo da base.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "No argumento do quarto chinês, Searle defende que manipular símbolos segundo regras formais é suficiente para compreender o significado das frases processadas.",
+      "resposta": "E",
+      "comentario": "É o contrário: Searle sustenta que sintaxe (regras) não gera semântica (compreensão).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Métodos como SHAP e LIME são técnicas de explicabilidade pós-hoc: explicam previsões de um modelo já treinado, tipicamente de forma local, sem torná-lo intrinsecamente interpretável.",
+      "resposta": "C",
+      "comentario": "Pós-hoc e locais: aproximam/atribuem contribuições por previsão; não abrem a caixa-preta por dentro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Se um modelo de caixa-preta atinge acurácia elevada em decisões de alto impacto sobre pessoas, dispensam-se auditoria, explicabilidade e supervisão humana, pois o desempenho estatístico supre essas exigências.",
+      "resposta": "E",
+      "comentario": "Alto impacto exige governança: auditoria, explicação, supervisão e contestabilidade — acurácia não substitui.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "O NIST AI Risk Management Framework organiza a gestão de riscos de IA nas funções Govern, Map, Measure e Manage (governar, mapear, medir e gerenciar).",
+      "resposta": "C",
+      "comentario": "São as quatro funções do AI RMF 1.0 do NIST.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "O aprendizado de máquina contém a inteligência artificial como subcampo, e o aprendizado profundo (deep learning) é o campo mais amplo dos três.",
+      "resposta": "E",
+      "comentario": "Hierarquia invertida: IA ⊃ aprendizado de máquina ⊃ deep learning.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Capítulo 1 — Fundamentos de IA, agentes, busca, filosofia, ética e regulação",
+      "tipo": "certo_errado",
+      "texto": "Na descrição PEAS de um agente, os atuadores são os componentes pelos quais o agente percebe o ambiente, e os sensores, aqueles pelos quais ele age sobre o ambiente.",
+      "resposta": "E",
+      "comentario": "Trocado: sensores percebem; atuadores agem. PEAS = Performance, Environment, Actuators, Sensors.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado supervisionado, classificação prediz um rótulo categórico e regressão prediz um valor numérico contínuo, ambos a partir de exemplos rotulados.",
+      "resposta": "C",
+      "comentario": "Mesma família (exemplos rotulados); muda o tipo da saída: classe × número.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado não supervisionado, o algoritmo recebe exemplos com rótulos de classe e aprende a agrupá-los de modo a reproduzir exatamente esses rótulos.",
+      "resposta": "E",
+      "comentario": "Não supervisionado não tem rótulos: descobre estrutura (clusters, associações, redução de dimensão).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Overfitting ocorre quando o modelo memoriza particularidades e ruído dos dados de treinamento, com bom desempenho no treino e desempenho degradado em dados novos.",
+      "resposta": "C",
+      "comentario": "Ajuste excessivo ao treino, má generalização. Combatido com regularização, mais dados, validação, poda etc.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Precisão é a razão entre verdadeiros positivos e todos os previstos como positivos, TP/(TP+FP), enquanto revocação (recall) é TP/(TP+FN), a fração dos positivos reais capturada.",
+      "resposta": "C",
+      "comentario": "Precisão penaliza falso alarme; recall penaliza omissão. Trocar os denominadores é pegadinha frequente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O F1-score é a média aritmética simples entre precisão e revocação, de modo que um valor muito baixo em uma delas é compensado linearmente pela outra.",
+      "resposta": "E",
+      "comentario": "F1 é média harmônica: pune fortemente o menor dos dois valores, sem compensação linear.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Na validação cruzada k-fold, os dados são divididos em k partes e o modelo é treinado k vezes, cada vez validando em uma parte distinta, o que estima melhor a generalização que uma única divisão treino/validação.",
+      "resposta": "C",
+      "comentario": "Cada parte serve uma vez de validação; a média estima o desempenho fora da amostra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Ajustar o normalizador (scaler) com todo o conjunto de dados antes de separar treino e teste é a prática recomendada, pois assim o teste já nasce na mesma escala do treino.",
+      "resposta": "E",
+      "comentario": "Isso é vazamento de dados (leakage): estatísticas do teste contaminam o treino. Ajusta-se só no treino e aplica-se ao teste.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "A floresta aleatória (random forest) combina, por votação ou média, muitas árvores treinadas em amostras bootstrap com subconjuntos aleatórios de atributos, reduzindo a variância de uma árvore isolada.",
+      "resposta": "C",
+      "comentario": "Bagging + aleatoriedade de atributos: ensemble paralelo que reduz variância.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Uma máquina de vetores de suporte (SVM) procura o hiperplano de margem mínima entre as classes, ficando o mais próximo possível dos exemplos de treinamento.",
+      "resposta": "E",
+      "comentario": "SVM maximiza a margem; os vetores de suporte são os exemplos mais próximos da fronteira.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O truque do kernel permite à SVM operar implicitamente em um espaço de características de maior dimensão, onde as classes podem ser linearmente separáveis, sem calcular explicitamente esse mapeamento.",
+      "resposta": "C",
+      "comentario": "Kernel calcula produtos internos no espaço transformado sem construí-lo — base das SVMs não lineares.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O kNN exige treinamento longo e custoso e predição quase gratuita, além de dispensar normalização das variáveis, pois usa apenas a ordem dos vizinhos.",
+      "resposta": "E",
+      "comentario": "Invertido: kNN é preguiçoso (lazy) — guarda os dados, predição é custosa e muito sensível à escala das variáveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "A regressão logística, apesar do nome, é usada para classificação: modela a probabilidade da classe por função sigmoide de uma combinação linear das variáveis.",
+      "resposta": "C",
+      "comentario": "Saída em [0,1] via sigmoide; fronteira de decisão linear nas variáveis (salvo transformações).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O classificador Naive Bayes pressupõe dependência total entre os atributos dada a classe, razão pela qual exige estimar a distribuição conjunta completa dos dados.",
+      "resposta": "E",
+      "comentario": "Pressupõe independência condicional dos atributos dada a classe — daí o 'naive' e sua simplicidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O k-means exige definir previamente o número k de clusters, alterna atribuição aos centroides e recálculo destes, e é sensível à escala das variáveis, a outliers e à inicialização.",
+      "resposta": "C",
+      "comentario": "Características clássicas do k-means; k-means++ e normalização mitigam inicialização e escala.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "O DBSCAN exige informar previamente o número de clusters e só encontra agrupamentos de formato aproximadamente esférico e tamanhos semelhantes.",
+      "resposta": "E",
+      "comentario": "DBSCAN é baseado em densidade: não pede k, encontra formas arbitrárias e marca ruído/outliers.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "A análise de componentes principais (PCA) é técnica não supervisionada que projeta os dados em componentes ortogonais ordenados pela variância explicada, permitindo reduzir dimensionalidade.",
+      "resposta": "C",
+      "comentario": "Componentes = direções de máxima variância, sem usar rótulos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Em um problema com 99% de exemplos da classe negativa, a acurácia é a métrica mais adequada para avaliar um detector da classe positiva rara.",
+      "resposta": "E",
+      "comentario": "Um modelo que sempre diz 'negativo' teria 99% de acurácia e recall zero. Use precisão, recall, F1, AUC-PR.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Na curva ROC, um classificador aleatório tem AUC próxima de 0,5 e um classificador perfeito, AUC igual a 1.",
+      "resposta": "C",
+      "comentario": "AUC mede separação entre classes ao variar o limiar; 0,5 = acaso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Ao reduzir o limiar de classificação de um modelo binário, tende-se a aumentar a precisão e a diminuir a revocação, pois menos casos são marcados como positivos.",
+      "resposta": "E",
+      "comentario": "Limiar menor marca mais positivos: recall tende a subir e precisão, a cair. A afirmação inverte os dois efeitos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Árvores de decisão são relativamente interpretáveis, e técnicas de poda (pruning) e limitação de profundidade ajudam a conter seu overfitting.",
+      "resposta": "C",
+      "comentario": "Regras legíveis; poda/profundidade mínima por folha controlam complexidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No gradient boosting, as árvores são treinadas em paralelo e de forma independente, cada uma em uma amostra bootstrap, e combinadas por votação majoritária.",
+      "resposta": "E",
+      "comentario": "Isso descreve bagging/random forest. Boosting é sequencial: cada árvore corrige erros das anteriores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado semi-supervisionado, combinam-se poucos exemplos rotulados com muitos não rotulados, aproveitando a estrutura destes últimos para melhorar o modelo.",
+      "resposta": "C",
+      "comentario": "Útil quando rotular é caro: a massa não rotulada informa a distribuição dos dados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado por reforço, um supervisor fornece o rótulo correto de cada ação, e o agente aprende apenas a reproduzir essas respostas, sem noção de recompensa acumulada.",
+      "resposta": "E",
+      "comentario": "Reforço aprende por tentativa e erro com recompensas, buscando maximizar retorno acumulado — sem rótulo da ação certa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "A regularização L1 (Lasso) tende a zerar coeficientes, promovendo esparsidade e seleção de variáveis, enquanto a L2 (Ridge) encolhe os coeficientes sem, em geral, anulá-los.",
+      "resposta": "C",
+      "comentario": "L1 gera modelo esparso; L2 distribui o encolhimento. Elastic Net combina ambas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Underfitting — modelo simples demais para capturar o padrão — é corrigido aumentando-se a regularização e reduzindo-se ainda mais a complexidade do modelo.",
+      "resposta": "E",
+      "comentario": "Underfitting pede mais capacidade/features e menos regularização; o remédio descrito agrava o problema.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "A especificidade, TN/(TN+FP), mede a fração dos casos realmente negativos corretamente identificados como negativos.",
+      "resposta": "C",
+      "comentario": "É o 'recall da classe negativa'; 1 − especificidade = taxa de falsos positivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado on-line (incremental), cada novo exemplo exige retreinar o modelo do zero sobre todo o histórico acumulado, pois atualizações incrementais são incompatíveis com esse paradigma.",
+      "resposta": "E",
+      "comentario": "É o contrário: aprendizado on-line atualiza incrementalmente, adaptando-se a fluxos e a concept drift sem retreino completo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Na aprendizagem por transferência, um modelo pré-treinado em tarefa ou domínio relacionado é reaproveitado e ajustado (fine-tuning) para a tarefa-alvo, reduzindo a necessidade de dados rotulados.",
+      "resposta": "C",
+      "comentario": "Reuso de representações aprendidas; central em visão e PLN modernos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "No aprendizado ativo, o algoritmo seleciona aleatoriamente quais exemplos serão rotulados pelo oráculo, pois a escolha informativa dos exemplos não traz ganho de desempenho.",
+      "resposta": "E",
+      "comentario": "Aprendizado ativo escolhe os exemplos mais informativos/incertos para rotular — é justamente o ganho do método.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Capítulo 2 — Aprendizado de máquina (supervisionado, não supervisionado, semi-supervisionado, reforço, métricas)",
+      "tipo": "certo_errado",
+      "texto": "Em cenários few-shot, o modelo deve aprender a tarefa a partir de poucos exemplos de suporte, em contraste com o treinamento supervisionado tradicional com grandes bases rotuladas.",
+      "resposta": "C",
+      "comentario": "Few-shot (e zero/one-shot) mede adaptação com pouquíssimos ou nenhum exemplo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Um perceptron de uma única camada, com ativação degrau, é capaz de representar qualquer função booleana, incluindo o XOR, desde que treinado por tempo suficiente.",
+      "resposta": "E",
+      "comentario": "Perceptron simples só separa linearmente; XOR exige camada oculta — limitação histórica de Minsky e Papert.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Em uma rede multicamadas (MLP), se todas as ativações fossem lineares, a rede inteira equivaleria a uma única transformação linear, por mais camadas que tivesse.",
+      "resposta": "C",
+      "comentario": "Composição de funções lineares é linear; a não linearidade das ativações é o que dá poder de representação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "O backpropagation calcula gradientes da função de perda em relação aos pesos aplicando repetidamente a regra da cadeia, da camada de saída para as anteriores.",
+      "resposta": "C",
+      "comentario": "Regra da cadeia em ordem reversa: base do treinamento de redes profundas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Aumentar indefinidamente a taxa de aprendizado (learning rate) sempre acelera a convergência do gradiente descendente, sem risco de oscilação ou divergência.",
+      "resposta": "E",
+      "comentario": "Taxa alta demais salta o mínimo, oscila e pode divergir; taxa baixa demais torna o treino lento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "A ativação ReLU mitiga o problema do gradiente evanescente em redes profundas em comparação com sigmoide e tanh, pois seu gradiente é 1 para entradas positivas.",
+      "resposta": "C",
+      "comentario": "Sigmoide/tanh saturam e encolhem gradientes; ReLU mantém fluxo para x>0 (risco: neurônios mortos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Em redes convolucionais, o pooling garante invariância completa a rotação, escala e translação, dispensando qualquer aumento de dados (data augmentation).",
+      "resposta": "E",
+      "comentario": "Pooling dá tolerância local a pequenas translações, não invariância completa a rotação/escala.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Camadas convolucionais exploram localidade e compartilhamento de pesos: o mesmo filtro é aplicado a diferentes regiões da imagem, detectando padrões como bordas onde quer que ocorram.",
+      "resposta": "C",
+      "comentario": "Localidade + pesos compartilhados = muito menos parâmetros que uma camada densa sobre pixels.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Redes recorrentes (RNN) processam todos os elementos da sequência em paralelo, sem estado interno, o que as torna naturalmente mais rápidas de treinar que transformers.",
+      "resposta": "E",
+      "comentario": "RNN é sequencial, com estado oculto passo a passo — o paralelismo é vantagem do transformer.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "As portas (gates) de entrada, esquecimento e saída da LSTM controlam o fluxo da célula de memória, mitigando o gradiente evanescente em sequências longas.",
+      "resposta": "C",
+      "comentario": "Forget/input/output gates regulam o que guardar, esquecer e expor da célula.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "A arquitetura transformer depende obrigatoriamente de recorrência e de convoluções para capturar dependências entre posições da sequência.",
+      "resposta": "E",
+      "comentario": "O transformer dispensa recorrência e convolução: usa apenas atenção e redes feed-forward.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Na autoatenção (self-attention), cada posição produz vetores de consulta (query), chave (key) e valor (value), e os pesos de atenção derivam da similaridade entre consultas e chaves.",
+      "resposta": "C",
+      "comentario": "Q·K define pesos; a saída é soma ponderada dos valores V. Multi-head roda várias atenções em paralelo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "O BERT é um modelo apenas decodificador (decoder-only), treinado de forma causal para prever o próximo token da esquerda para a direita.",
+      "resposta": "E",
+      "comentario": "BERT é encoder-only, bidirecional, treinado com tokens mascarados (MLM). Decoder causal é o estilo GPT.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Modelos estilo GPT são decodificadores autorregressivos: preveem o próximo token condicionados apenas aos tokens anteriores, com máscara causal na atenção.",
+      "resposta": "C",
+      "comentario": "Máscara impede olhar o futuro; geração token a token.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Em uma GAN, o gerador classifica amostras como reais ou falsas e o discriminador produz novas amostras tentando enganar o gerador.",
+      "resposta": "E",
+      "comentario": "Papéis trocados: gerador produz amostras; discriminador distingue reais de geradas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "O colapso de modo (mode collapse) em GANs ocorre quando o gerador passa a produzir pouca variedade de amostras, ignorando modos inteiros da distribuição real.",
+      "resposta": "C",
+      "comentario": "Gerador encontra poucos exemplos que enganam o discriminador e perde diversidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Um autoencoder variacional (VAE) codifica cada entrada em um único ponto determinístico do espaço latente, sem qualquer componente probabilístico ou termo de regularização.",
+      "resposta": "E",
+      "comentario": "VAE codifica distribuição (média e variância) e regulariza o latente (termo KL no ELBO) — ponto determinístico é o autoencoder clássico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Modelos de difusão aprendem a reverter um processo que adiciona ruído gradualmente aos dados: o processo direto corrompe a amostra e o reverso aprende a remover o ruído passo a passo.",
+      "resposta": "C",
+      "comentario": "Forward: dados → ruído; reverse aprendido: ruído → dados, gerando amostras novas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Por definição, modelos de difusão geram cada amostra em um único passo determinístico, dispensando qualquer processo iterativo de refinamento.",
+      "resposta": "E",
+      "comentario": "A geração clássica é iterativa (dezenas de passos de denoising); versões destiladas rápidas são exceção, não definição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Em um autoencoder, o gargalo (bottleneck) força uma representação comprimida da entrada, a partir da qual o decodificador tenta reconstruí-la.",
+      "resposta": "C",
+      "comentario": "Codificador comprime, decodificador reconstrói; o erro de reconstrução treina a representação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "O dropout deve permanecer ativo e desligando neurônios aleatoriamente também na inferência, exatamente como no treinamento, para que as previsões sejam estocásticas.",
+      "resposta": "E",
+      "comentario": "Na inferência o dropout é desligado (com reescala no treino ou na saída); previsão padrão é determinística.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "A normalização em lote (batch normalization) normaliza os pesos da rede para soma unitária ao final de cada época, sem atuar sobre as ativações das camadas.",
+      "resposta": "E",
+      "comentario": "Batch norm normaliza ativações ao longo do mini-lote durante o treino, estabilizando a otimização — não é restrição sobre pesos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Aumentar o número de parâmetros de uma rede sempre melhora sua generalização, dispensando dados adicionais, regularização ou validação.",
+      "resposta": "E",
+      "comentario": "Mais parâmetros sem dados/regularização tendem a overfitting; escala ajuda com dados e treino adequados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "No fine-tuning de um modelo pré-treinado, parte ou todos os seus pesos são ajustados com dados da tarefa específica, aproveitando representações já aprendidas.",
+      "resposta": "C",
+      "comentario": "É a aplicação prática da aprendizagem por transferência em deep learning.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Máquinas de Boltzmann restritas (RBM) são modelos supervisionados treinados com rótulos de classe para minimizar diretamente o erro de classificação.",
+      "resposta": "E",
+      "comentario": "RBM é modelo generativo não supervisionado, baseado em energia, com camadas visível e oculta sem conexões intra-camada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Modelos generativos aprendem a distribuição dos dados de treinamento para produzir amostras novas e plausíveis, em vez de apenas discriminar entre classes.",
+      "resposta": "C",
+      "comentario": "Generativo modela P(x) (ou P(x|condição)); discriminativo modela P(y|x).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Por definição, um sistema de IA generativa apenas recupera e copia trechos exatos de sua base de treinamento, sendo incapaz de produzir combinações novas.",
+      "resposta": "E",
+      "comentario": "Ele gera amostras novas da distribuição aprendida; memorização de trechos pode ocorrer, mas não é a definição.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Capítulo 3 — Redes neurais, deep learning e IA generativa (CNN, RNN, transformers, GAN, VAE, difusão)",
+      "tipo": "certo_errado",
+      "texto": "Modelos multimodais integram modalidades como texto, imagem e áudio em representações conjuntas, permitindo, por exemplo, responder perguntas sobre uma imagem.",
+      "resposta": "C",
+      "comentario": "Fusão/alinhamento de modalidades é a base dos modelos visão-linguagem atuais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Tokenizadores de subpalavra, como o BPE usado em LLMs, dividem palavras raras em pedaços frequentes, equilibrando tamanho do vocabulário e cobertura de termos novos.",
+      "resposta": "C",
+      "comentario": "Subpalavras evitam vocabulário gigante e o problema de palavras desconhecidas (OOV).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Stemming e lematização são sinônimos: ambos sempre devolvem a forma de dicionário válida da palavra, usando análise morfológica completa.",
+      "resposta": "E",
+      "comentario": "Stemming corta sufixos por regras e pode gerar radical inválido; lematização devolve o lema, forma de dicionário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "No TF-IDF, um termo frequente no documento mas raro no corpus recebe peso alto, pois é discriminativo daquele documento.",
+      "resposta": "C",
+      "comentario": "TF alto × IDF alto (raro no corpus) = termo característico do documento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "A representação bag-of-words preserva integralmente a ordem e a estrutura sintática das palavras, distinguindo frases que diferem apenas pela posição dos termos.",
+      "resposta": "E",
+      "comentario": "BoW descarta ordem: anagramas de palavras têm a mesma representação. N-gramas recuperam ordem local.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Embeddings de palavras posicionam termos em espaço vetorial de modo que palavras usadas em contextos semelhantes tendem a ficar próximas, capturando similaridade semântica.",
+      "resposta": "C",
+      "comentario": "Hipótese distribucional: contexto semelhante → vetores próximos (word2vec, GloVe, embeddings contextuais).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "A similaridade de cosseno entre embeddings mede apenas a magnitude dos vetores, ignorando a direção, razão pela qual vetores opostos são considerados idênticos.",
+      "resposta": "E",
+      "comentario": "Cosseno mede o ângulo (direção), ignorando magnitude; vetores opostos têm similaridade −1.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "LLMs são pré-treinados, em geral, com objetivo autorregressivo de prever o próximo token em grandes corpora de texto, aprendendo padrões estatísticos da linguagem.",
+      "resposta": "C",
+      "comentario": "Pré-treino em escala com next-token prediction é a base dos LLMs estilo GPT.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Ajustar a temperatura de amostragem para zero garante que as respostas de um LLM sejam factualmente verdadeiras.",
+      "resposta": "E",
+      "comentario": "Temperatura zero torna a saída mais determinística, não verdadeira: o modelo pode repetir um erro com confiança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Na geração aumentada por recuperação (RAG), trechos de uma base externa são recuperados e fornecidos ao LLM como contexto, o que fundamenta a resposta e reduz — sem eliminar — alucinações.",
+      "resposta": "C",
+      "comentario": "RAG ancora a geração em fontes recuperadas; ainda pode alucinar ou usar trecho inadequado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Para atualizar o conhecimento de um sistema RAG com um documento novo, é obrigatório retreinar os pesos do LLM a cada inclusão na base.",
+      "resposta": "E",
+      "comentario": "Basta indexar o documento (chunking + embeddings) na base vetorial; os pesos do LLM não mudam.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "O LoRA é técnica de ajuste eficiente (PEFT) que congela os pesos do modelo-base e treina pequenas matrizes de baixo posto inseridas nas camadas, reduzindo custo de fine-tuning.",
+      "resposta": "C",
+      "comentario": "Adaptadores de baixo posto: poucos parâmetros treináveis, base congelada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Fine-tuning e RAG são sinônimos: ambos atualizam os pesos do modelo com os documentos da organização.",
+      "resposta": "E",
+      "comentario": "Fine-tuning altera pesos; RAG injeta contexto recuperado sem tocar nos pesos. São complementares, não sinônimos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "No few-shot prompting, alguns exemplos da tarefa são incluídos no prompt para guiar o LLM, sem qualquer atualização de seus pesos.",
+      "resposta": "C",
+      "comentario": "Aprendizado em contexto: os exemplos vivem no prompt, não no treinamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "A técnica zero-shot exige a inclusão de muitos exemplos rotulados no prompt, pois sem eles o modelo não recebe instrução alguma.",
+      "resposta": "E",
+      "comentario": "Zero-shot é justamente sem exemplos: só a instrução da tarefa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "O RLHF usa avaliações e preferências humanas para ajustar o modelo, via modelo de recompensa e otimização por reforço, buscando respostas mais úteis e alinhadas.",
+      "resposta": "C",
+      "comentario": "Feedback humano → modelo de recompensa → PPO (ou variantes, como DPO) no pós-treino.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Todo LLM possui janela de contexto ilimitada, podendo processar documentos de qualquer tamanho em uma única chamada sem perda de informação.",
+      "resposta": "E",
+      "comentario": "Janela de contexto é finita e varia por modelo; excedê-la exige truncamento, resumo ou RAG.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Prompt injection é o ataque em que instruções maliciosas embutidas em dados externos — páginas, documentos, e-mails — tentam fazer o LLM ignorar as instruções originais.",
+      "resposta": "C",
+      "comentario": "O modelo confunde dado com instrução; é risco central de agentes e sistemas RAG.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Métricas como BLEU e ROUGE medem perfeitamente a factualidade e a coerência semântica de textos gerados, dispensando avaliação humana.",
+      "resposta": "E",
+      "comentario": "BLEU/ROUGE medem sobreposição de n-gramas com referência; não aferem verdade factual nem coerência profunda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Perplexidade menor em um conjunto de avaliação indica que o modelo atribui maior probabilidade ao texto real, ou seja, o prevê melhor.",
+      "resposta": "C",
+      "comentario": "Perplexidade é exponencial da entropia cruzada média: menor = melhor modelagem da linguagem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "O reconhecimento de entidades nomeadas (NER) tem por função exclusiva classificar o sentimento geral de um documento como positivo, neutro ou negativo.",
+      "resposta": "E",
+      "comentario": "NER identifica entidades (pessoas, organizações, locais, datas); sentimento é outra tarefa de PLN.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "A etiquetagem morfossintática (POS tagging) atribui a cada documento um único rótulo de tópico, sem analisar os tokens individuais da frase.",
+      "resposta": "E",
+      "comentario": "POS tagging classifica cada token por classe gramatical (substantivo, verbo...). Rótulo de tópico por documento é classificação/modelagem de tópicos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Remover stopwords melhora sempre qualquer tarefa de PLN, inclusive análise de sentimento e busca por frases exatas, nas quais palavras como 'não' são irrelevantes.",
+      "resposta": "E",
+      "comentario": "'Não' inverte sentimento e stopwords importam em frases exatas/LLMs; remoção é decisão dependente da tarefa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Capítulo 4 — PLN e LLMs (embeddings, RAG, fine-tuning, prompts, avaliação)",
+      "tipo": "certo_errado",
+      "texto": "Inserir dados pessoais de cidadãos em prompts de LLMs externos exige atenção à LGPD — base legal, finalidade, minimização e segurança —, pois o envio pode configurar tratamento e compartilhamento de dados.",
+      "resposta": "C",
+      "comentario": "Prompt com dado pessoal é tratamento; ANPD pode fiscalizar. Minimizar e anonimizar quando possível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

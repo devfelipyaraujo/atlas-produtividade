@@ -635,5 +635,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Conceitos",
+      "tipo": "certo_errado",
+      "texto": "Auditoria de conformidade e computação forense têm exatamente o mesmo objetivo e o mesmo método, de modo que um relatório de auditoria de controles substitui, sem qualquer adaptação, o exame pericial de vestígios de um incidente de vazamento.",
+      "resposta": "E",
+      "comentario": "Objetivos distintos: auditoria avalia conformidade/controles; forense preserva e examina vestígios para reconstruir o fato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Vestígio × evidência",
+      "tipo": "certo_errado",
+      "texto": "Um arquivo de log bruto coletado de um servidor já constitui, por si só, evidência conclusiva do fato investigado, dispensando correlação com outros registros, relógios e contexto.",
+      "resposta": "E",
+      "comentario": "Log bruto é vestígio; vira evidência útil após exame, correlação temporal e contextualização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Características do vestígio digital",
+      "tipo": "certo_errado",
+      "texto": "Vestígios digitais são estáveis e pouco voláteis, sua cópia sempre degrada o conteúdo como ocorre com cópias analógicas, e metadados e relógios do sistema são irrelevantes para sua interpretação.",
+      "resposta": "E",
+      "comentario": "É o oposto: são voláteis, copiáveis sem perda e dependentes de metadados/relógios.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Perito — CPP art. 159",
+      "tipo": "certo_errado",
+      "texto": "Segundo o CPP, o exame de corpo de delito e outras perícias são realizados, em regra, por perito oficial portador de diploma de curso superior; na falta de perito oficial, o exame pode ser feito por duas pessoas idôneas, com formação superior preferencialmente na área específica.",
+      "resposta": "C",
+      "comentario": "É a literalidade do art. 159, caput e §1º, do CPP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Perito não oficial",
+      "tipo": "certo_errado",
+      "texto": "Os peritos não oficiais, por não integrarem órgão oficial de perícia, estão dispensados de prestar compromisso de bem e fielmente desempenhar o encargo.",
+      "resposta": "E",
+      "comentario": "CPP, art. 159, §2º: peritos não oficiais prestam compromisso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Mandado — CPP art. 243",
+      "tipo": "certo_errado",
+      "texto": "O mandado de busca deve mencionar, com a maior precisão possível, a casa em que a diligência será realizada, o nome do respectivo proprietário ou morador, o motivo e os fins da diligência, sendo subscrito pelo escrivão e assinado pela autoridade.",
+      "resposta": "C",
+      "comentario": "Requisitos literais do art. 243 do CPP — pegadinha clássica de literalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Quesitos",
+      "tipo": "certo_errado",
+      "texto": "Se, durante o exame, o perito encontrar achado relevante diretamente relacionado ao objeto, mas não abrangido por nenhum quesito formulado, ele está proibido de mencioná-lo no laudo, ainda que a omissão distorça a conclusão.",
+      "resposta": "E",
+      "comentario": "Quesitos orientam, não proíbem relatar achado relevante conexo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Live forensics",
+      "tipo": "certo_errado",
+      "texto": "Em um servidor ligado, com volume criptografado montado e conexões ativas de exfiltração, a coleta em sistema vivo (live forensics) pode ser necessária para capturar memória RAM, processos, conexões e chaves em uso, ainda que essa coleta altere inevitavelmente parte do estado do sistema.",
+      "resposta": "C",
+      "comentario": "Live forensics captura voláteis/chaves; a alteração inevitável deve ser mínima e documentada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Post mortem",
+      "tipo": "certo_errado",
+      "texto": "Na análise post mortem de um disco desligado, é tecnicamente correto afirmar que o conteúdo da memória RAM volátil permanece integralmente disponível para coleta posterior, desde que o disco não tenha sido formatado.",
+      "resposta": "E",
+      "comentario": "RAM é volátil: desligado o equipamento, seu conteúdo se perde (ressalvas físicas excepcionais não são a regra).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Desligamento",
+      "tipo": "certo_errado",
+      "texto": "Diante de qualquer computador ligado encontrado em uma cena, a conduta forense correta e universal é desligá-lo imediatamente pelo sistema operacional, pois o desligamento normal sempre preserva melhor todas as evidências, inclusive as voláteis.",
+      "resposta": "E",
+      "comentario": "Não há regra universal: desligar destrói voláteis e pode disparar rotinas; a decisão é contextual e documentada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Ordem de volatilidade",
+      "tipo": "certo_errado",
+      "texto": "Pela ordem de volatilidade da RFC 3227, o conteúdo de discos e de mídias de arquivamento deve ser coletado antes de registradores, cache e memória RAM, por ser mais importante para a investigação.",
+      "resposta": "E",
+      "comentario": "Ordem invertida: coleta-se do mais volátil (registradores/cache, RAM) ao menos volátil (disco/arquivamento).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Ordem de volatilidade",
+      "tipo": "certo_errado",
+      "texto": "Na ordem de volatilidade, tabelas de roteamento, tabela ARP, tabela de processos e estatísticas de kernel situam-se, em regra, antes da coleta do conteúdo integral do disco rígido.",
+      "resposta": "C",
+      "comentario": "Dados de estado do sistema/rede são mais voláteis que o disco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Ordem de volatilidade",
+      "tipo": "certo_errado",
+      "texto": "Se um ransomware está ativamente cifrando arquivos e se propagando pela rede, o perito deve, antes de qualquer contenção, concluir a imagem forense completa de todos os discos, pois a ordem de volatilidade veda interromper o incidente.",
+      "resposta": "E",
+      "comentario": "Contenção pode preceder: isolar a rede para estancar dano/propagação é decisão legítima e documentada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "MAC times",
+      "tipo": "certo_errado",
+      "texto": "Em sistemas Linux, o tempo de alteração (change) dos MAC times corresponde sempre à data de criação do arquivo, podendo ser usado, sem ressalvas, como prova do momento em que o conteúdo foi criado.",
+      "resposta": "E",
+      "comentario": "Change é alteração de metadados do inode, não criação (birth time).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Linha do tempo",
+      "tipo": "certo_errado",
+      "texto": "Ao correlacionar logs de servidores em fusos horários distintos, é desnecessário normalizar horários ou considerar desvio de relógio, pois a ordem de chegada dos registros ao coletor central sempre reproduz a ordem real dos eventos.",
+      "resposta": "E",
+      "comentario": "Sem normalização de fuso e análise de clock skew, a timeline pode inverter eventos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Cadeia de custódia — conceito",
+      "tipo": "certo_errado",
+      "texto": "Nos termos do CPP, cadeia de custódia é o conjunto de procedimentos utilizados para manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e seu manuseio a partir do reconhecimento até o descarte.",
+      "resposta": "C",
+      "comentario": "Definição literal do art. 158-A do CPP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Cadeia de custódia — etapas",
+      "tipo": "certo_errado",
+      "texto": "São etapas da cadeia de custódia previstas no CPP, entre outras: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+      "resposta": "C",
+      "comentario": "São as dez etapas do art. 158-B do CPP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Cadeia de custódia — fixação",
+      "tipo": "certo_errado",
+      "texto": "A fixação do vestígio, na cadeia de custódia, consiste apenas em lacrar o recipiente de transporte, dispensando descrição detalhada, fotografias ou croqui, que são vedados por poderem expor a investigação.",
+      "resposta": "E",
+      "comentario": "Fixação é descrever detalhadamente como encontrado, podendo usar foto/filmagem/croqui (CPP, art. 158-B, III).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Cadeia de custódia — recipiente",
+      "tipo": "certo_errado",
+      "texto": "O recipiente de acondicionamento do vestígio deve ser individualizado, selado com lacre numerado e garantir a preservação das características do material, impedindo contaminação e vazamento.",
+      "resposta": "C",
+      "comentario": "Exigências do art. 158-D do CPP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Cadeia de custódia — efeitos",
+      "tipo": "certo_errado",
+      "texto": "Qualquer falha formal na documentação da cadeia de custódia acarreta, automaticamente e em todos os casos, a nulidade absoluta de toda a prova pericial, independentemente de prejuízo ou de avaliação judicial da confiabilidade do vestígio.",
+      "resposta": "E",
+      "comentario": "O CPP não prevê nulidade automática universal; a falha afeta confiabilidade/valoração, a ser avaliada no caso concreto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Portaria SENASP 82/2014",
+      "tipo": "certo_errado",
+      "texto": "A Portaria nº 82/2014 da SENASP estabelece diretrizes sobre os procedimentos a serem observados no tocante à cadeia de custódia de vestígios, servindo como referência procedimental anterior à disciplina detalhada dos arts. 158-A a 158-F do CPP.",
+      "resposta": "C",
+      "comentario": "Portaria 82/2014/SENASP antecede e referencia a cadeia de custódia; o Pacote Anticrime detalhou no CPP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Hash",
+      "tipo": "certo_errado",
+      "texto": "O hash SHA-256 de uma imagem forense criptografa seu conteúdo e, isoladamente, comprova quem criou cada arquivo e em que data ele foi realmente criado.",
+      "resposta": "E",
+      "comentario": "Hash verifica integridade; não cifra nem prova autoria/data.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Hash",
+      "tipo": "certo_errado",
+      "texto": "Se dois arquivos distintos apresentam o mesmo hash MD5, está matematicamente provado que seus conteúdos são idênticos, pois colisões de MD5 são impossíveis.",
+      "resposta": "E",
+      "comentario": "Colisões de MD5 são conhecidas e viáveis; por isso prefere-se SHA-256 em perícia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Write blocker",
+      "tipo": "certo_errado",
+      "texto": "O uso de bloqueador de escrita (write blocker), de hardware ou de software validado, entre a mídia original e a estação de exame tem por finalidade impedir comandos de escrita na mídia examinada, preservando-a durante leitura e aquisição.",
+      "resposta": "C",
+      "comentario": "Write blocker permite ler sem escrever no original.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Write blocker",
+      "tipo": "certo_errado",
+      "texto": "Um write blocker corretamente empregado impede também qualquer leitura da mídia original, razão pela qual a aquisição deve ser feita diretamente no disco, sem bloqueador, e só depois conferida por hash.",
+      "resposta": "E",
+      "comentario": "Ele bloqueia escrita, não leitura; adquirir sem proteção expõe o original a alterações do SO.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Imagem forense",
+      "tipo": "certo_errado",
+      "texto": "A imagem forense bit a bit captura somente os arquivos visíveis ao sistema operacional, excluindo espaços não alocados e slack space, razão pela qual equivale a uma simples cópia de arquivos.",
+      "resposta": "E",
+      "comentario": "Imagem bit a bit inclui unallocated e slack; cópia de arquivos, não.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Imagem × clone",
+      "tipo": "certo_errado",
+      "texto": "Imagem forense e clone são rigorosamente sinônimos: em ambos os casos o resultado é sempre um arquivo de imagem, nunca a replicação do conteúdo em outra mídia física.",
+      "resposta": "E",
+      "comentario": "Clone replica em outra mídia; imagem é arquivo (raw, E01 etc.) que representa a mídia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Formatos de imagem",
+      "tipo": "certo_errado",
+      "texto": "Formatos como E01/Ex01 podem armazenar metadados do caso e hashes de verificação internos, ao passo que a imagem raw é, em essência, a sequência bruta de bytes da mídia, sem essa estrutura de metadados.",
+      "resposta": "C",
+      "comentario": "E01/Ex01 têm metadados e CRC/hash internos; raw é fluxo bruto de bytes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Verificação da aquisição",
+      "tipo": "certo_errado",
+      "texto": "Concluída a aquisição de um disco, a conferência de hash é etapa dispensável, pois divergências entre origem e imagem nunca afetam a confiança na cópia de trabalho.",
+      "resposta": "E",
+      "comentario": "Verificação de integridade é controle essencial; divergência compromete a cópia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Etapas da forense",
+      "tipo": "certo_errado",
+      "texto": "Na sequência identificação, coleta, exame, análise e apresentação, o exame corresponde à interpretação dos achados à luz das hipóteses, enquanto a análise é o mero processamento técnico de buscas e filtragens nos dados coletados.",
+      "resposta": "E",
+      "comentario": "Trocados: exame é processamento técnico; análise é interpretação/correlação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Coleta física e de dados",
+      "tipo": "certo_errado",
+      "texto": "Fotografar conexões e cabos, registrar números de série e lacrar equipamentos são cuidados da coleta física que complementam a coleta de dados e ajudam a demonstrar o estado original da cena.",
+      "resposta": "C",
+      "comentario": "Documentação física sustenta cadeia de custódia e estado original.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "POP",
+      "tipo": "certo_errado",
+      "texto": "Um procedimento operacional padrão (POP) de perícia digital elimina a necessidade de juízo técnico: diante de situação atípica não prevista, o perito deve seguir o POP literalmente, ainda que isso destrua evidência relevante, e não deve registrar o ocorrido.",
+      "resposta": "E",
+      "comentario": "POP padroniza sem engessar; situação atípica exige juízo fundamentado e registro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Normas técnicas",
+      "tipo": "certo_errado",
+      "texto": "A norma ISO/IEC 27037 trata de diretrizes para identificação, coleta, aquisição e preservação de evidência digital.",
+      "resposta": "C",
+      "comentario": "É o escopo da ISO/IEC 27037.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "FaaS / nuvem",
+      "tipo": "certo_errado",
+      "texto": "Em nuvem, o provedor guarda logs e snapshots por prazo indeterminado e a coleta forense é idêntica à de um disco local apreendido, não havendo qualquer limitação de retenção ou de responsabilidade compartilhada a considerar.",
+      "resposta": "E",
+      "comentario": "Retenção é limitada/configurável e há responsabilidade compartilhada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Linux para perícia",
+      "tipo": "certo_errado",
+      "texto": "Em estação Linux de exame, montar uma imagem em modo somente leitura, com opções como ro e, conforme o caso, noexec, nosuid e nodev, reduz o risco de alteração e de execução acidental de conteúdo da evidência.",
+      "resposta": "C",
+      "comentario": "Montagem ro/noexec/nosuid/nodev é cautela clássica de exame.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Ferramentas Linux",
+      "tipo": "certo_errado",
+      "texto": "Comandos como sha256sum, file e strings podem auxiliar, respectivamente, no cálculo de hash, na identificação do tipo de arquivo por assinatura e na extração de cadeias legíveis, sem substituir ferramenta forense validada quando esta for exigida pelo método.",
+      "resposta": "C",
+      "comentario": "Utilitários úteis, mas método validado continua sendo a referência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Áreas ocultas do disco",
+      "tipo": "certo_errado",
+      "texto": "Áreas como HPA (Host Protected Area) e DCO (Device Configuration Overlay) podem ocultar setores do disco à visão comum do sistema operacional, devendo o perito considerar sua existência ao avaliar a completude de uma aquisição.",
+      "resposta": "C",
+      "comentario": "HPA/DCO ocultam setores; aquisição completa deve considerá-los.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Dispositivo móvel",
+      "tipo": "certo_errado",
+      "texto": "Ao apreender smartphone ligado e desbloqueado, o perito deve mantê-lo conectado às redes móvel e Wi-Fi durante todo o transporte, pois o isolamento por bolsa de Faraday aumenta o risco de apagamento remoto e nunca afeta dados voláteis.",
+      "resposta": "E",
+      "comentario": "Isolamento RF impede wipe remoto; decisões sobre conexão/bateria/criptografia são ponderadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Logs remotos e NTP",
+      "tipo": "certo_errado",
+      "texto": "Registros centralizados de log e a sincronização de relógios por NTP aumentam a confiabilidade da correlação temporal entre sistemas, mas não dispensam verificar retenção, integridade e possíveis lacunas desses registros.",
+      "resposta": "C",
+      "comentario": "Centralização/NTP ajudam; retenção e integridade ainda precisam de verificação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Não alterar o original",
+      "tipo": "certo_errado",
+      "texto": "Executar diretamente na mídia original um programa suspeito encontrado nela, para 'ver o que ele faz', é procedimento aceitável desde que o perito anote o horário da execução no relatório.",
+      "resposta": "E",
+      "comentario": "Nunca executar suspeito no original: altera evidência e arrisca o exame; usa-se cópia/ambiente controlado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Exclusão de arquivo",
+      "tipo": "certo_errado",
+      "texto": "Ao excluir um arquivo, o sistema de arquivos apaga imediatamente todo o seu conteúdo dos blocos da mídia, razão pela qual arquivos excluídos nunca podem ser recuperados de um HD.",
+      "resposta": "E",
+      "comentario": "Exclusão típica é lógica (metadados); conteúdo permanece até sobrescrita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Sobrescrita",
+      "tipo": "certo_errado",
+      "texto": "Uma vez sobrescritos os blocos que continham um arquivo excluído, sua recuperação integral a partir daquela mídia torna-se, em regra, inviável, ainda que existam vestígios parciais em outros locais, como caches, pagefile ou cópias de sombra.",
+      "resposta": "C",
+      "comentario": "Sobrescrita destrói o dado na mídia; resíduos podem existir em outros artefatos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "File carving — conceito",
+      "tipo": "certo_errado",
+      "texto": "File carving é a técnica de recuperar arquivos a partir de uma imagem ou mídia sem depender das estruturas do sistema de arquivos, explorando assinaturas e estruturas internas dos formatos.",
+      "resposta": "C",
+      "comentario": "Carving ignora o FS e usa assinatura/estrutura do formato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Carving × file recovery",
+      "tipo": "certo_errado",
+      "texto": "O carving puro preserva, em regra, nome original, datas e localização lógica do arquivo melhor do que a recuperação baseada nas estruturas do sistema de arquivos, que perde todos os metadados mesmo quando eles ainda existem.",
+      "resposta": "E",
+      "comentario": "Invertido: file recovery aproveita metadados; carving puro tende a perdê-los.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Cabeçalho/rodapé",
+      "tipo": "certo_errado",
+      "texto": "Na técnica de cabeçalho e rodapé (header/footer), localiza-se a assinatura inicial do formato e extrai-se o conteúdo até a assinatura final correspondente; por exemplo, arquivos PNG iniciam com assinatura própria e terminam com o chunk IEND.",
+      "resposta": "C",
+      "comentario": "Header/footer clássico; PNG: assinatura inicial e IEND final.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Assinaturas",
+      "tipo": "certo_errado",
+      "texto": "As assinaturas de JPEG (início FF D8 e fim FF D9) e de PDF (%PDF no início e %%EOF próximo ao fim) ilustram que o carving por assinatura depende de marcadores conhecidos do formato, e não da extensão do nome do arquivo.",
+      "resposta": "C",
+      "comentario": "Carving usa magic numbers/estrutura, não extensão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Falso positivo",
+      "tipo": "certo_errado",
+      "texto": "No carving por cabeçalho/rodapé, é impossível ocorrer falso positivo, pois a assinatura de um formato jamais aparece dentro do conteúdo de outro arquivo.",
+      "resposta": "E",
+      "comentario": "Assinaturas embutidas (ex.: miniatura JPEG) geram falsos positivos/aninhados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Cabeçalho/tamanho máximo",
+      "tipo": "certo_errado",
+      "texto": "Na técnica cabeçalho/tamanho máximo, por não se conhecer o fim exato do arquivo, extrai-se uma quantidade predefinida de bytes a partir do cabeçalho, o que frequentemente produz arquivo maior que o original, com dados estranhos ao final.",
+      "resposta": "C",
+      "comentario": "Tamanho máximo superestima e anexa lixo ao final.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Fragmentação",
+      "tipo": "certo_errado",
+      "texto": "A fragmentação de um arquivo excluído facilita o carving por extração contígua simples, pois garante que todos os blocos estejam em sequência e na ordem correta na mídia.",
+      "resposta": "E",
+      "comentario": "Fragmentação espalha blocos fora de ordem e dificulta a extração contígua.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Baseada em estrutura",
+      "tipo": "certo_errado",
+      "texto": "Técnicas de carving baseadas na estrutura do arquivo interpretam campos internos do formato (tamanhos, chunks, tabelas) para delimitar e validar o arquivo recuperado, tendendo a reduzir falsos positivos em relação à mera busca de assinaturas.",
+      "resposta": "C",
+      "comentario": "Parsing da estrutura delimita e valida, reduzindo falsos positivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Baseada em blocos",
+      "tipo": "certo_errado",
+      "texto": "Técnicas baseadas em blocos de conteúdo são inúteis para arquivos fragmentados, pois só funcionam quando cabeçalho e rodapé estão íntegros e contíguos.",
+      "resposta": "E",
+      "comentario": "Block-based carving serve justamente para remontar fragmentados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Slack space",
+      "tipo": "certo_errado",
+      "texto": "Slack space é o espaço livre entre partições do disco, criado no particionamento, e nunca contém resíduos de dados de arquivos.",
+      "resposta": "E",
+      "comentario": "Slack é entre o fim lógico do arquivo e o fim do cluster alocado; pode conter resíduos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Espaço não alocado",
+      "tipo": "certo_errado",
+      "texto": "O espaço não alocado (unallocated) de um volume pode conter arquivos excluídos, fragmentos e registros antigos, razão pela qual ele é incluído na imagem forense e examinado na recuperação.",
+      "resposta": "C",
+      "comentario": "Unallocated é fonte clássica de dados excluídos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "FAT",
+      "tipo": "certo_errado",
+      "texto": "Em sistema FAT, a exclusão marca a entrada de diretório como apagada e libera os clusters na tabela de alocação; se o arquivo estava fragmentado, a perda da cadeia de clusters dificulta saber a ordem dos fragmentos.",
+      "resposta": "C",
+      "comentario": "FAT: entrada marcada, cadeia liberada; fragmentado sofre mais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "NTFS / MFT",
+      "tipo": "certo_errado",
+      "texto": "Em NTFS, o conteúdo de arquivos pequenos residentes nunca fica no registro da MFT, que contém apenas o nome do arquivo, sem metadados nem dados.",
+      "resposta": "E",
+      "comentario": "Arquivo residente guarda o conteúdo no próprio registro da MFT.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "NTFS — artefatos",
+      "tipo": "certo_errado",
+      "texto": "Artefatos como $LogFile e o USN Journal podem fornecer pistas sobre criação, modificação e exclusão de arquivos em NTFS, complementando a recuperação de conteúdo.",
+      "resposta": "C",
+      "comentario": "Journals NTFS registram operações sobre arquivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Lixeira",
+      "tipo": "certo_errado",
+      "texto": "Na lixeira do Windows, arquivos excluídos pela interface são movidos para estrutura própria (como $Recycle.Bin), com metadados que podem indicar caminho original e data de exclusão, o que difere de exclusão definitiva imediata.",
+      "resposta": "C",
+      "comentario": "Lixeira preserva conteúdo e metadados ($I) de origem/data.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Formatação",
+      "tipo": "certo_errado",
+      "texto": "A formatação rápida sobrescreve integralmente todo o volume, impossibilitando qualquer carving posterior, enquanto a formatação completa, em versões modernas do Windows, apenas recria as estruturas do sistema de arquivos sem tocar no conteúdo.",
+      "resposta": "E",
+      "comentario": "Invertido: rápida recria estruturas; completa moderna tende a sobrescrever.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "SSD e TRIM",
+      "tipo": "certo_errado",
+      "texto": "Em SSD com TRIM ativo, após a exclusão o sistema operacional informa blocos livres ao controlador, que pode apagá-los na coleta de lixo (garbage collection), reduzindo drasticamente a janela de recuperação em comparação a um HD magnético.",
+      "resposta": "C",
+      "comentario": "TRIM + garbage collection encurtam muito a recuperação em SSD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "SSD — garantia",
+      "tipo": "certo_errado",
+      "texto": "Em SSD, o comando TRIM garante que todos os dados excluídos sejam apagados instantaneamente no exato momento da exclusão, em qualquer fabricante e condição de uso.",
+      "resposta": "E",
+      "comentario": "TRIM é aviso ao controlador; o apagamento depende de GC/firmware e não é instantâneo garantido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "SSD — FTL",
+      "tipo": "certo_errado",
+      "texto": "Wear leveling e o remapeamento pela camada de tradução flash (FTL) fazem com que o endereço lógico visto pelo sistema não corresponda de forma fixa a uma célula física, complicando a recuperação direta e a interpretação de sobrescritas em SSD.",
+      "resposta": "C",
+      "comentario": "FTL/wear leveling desacoplam endereço lógico e físico.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Pagefile/hibernação",
+      "tipo": "certo_errado",
+      "texto": "Arquivos como pagefile.sys, swap e hiberfil.sys podem conter fragmentos de documentos e de memória de processos, sendo fontes relevantes quando o arquivo original foi excluído ou sobrescrito.",
+      "resposta": "C",
+      "comentario": "Paginação/hibernação guardam fragmentos de RAM e documentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Nuvem — recuperação",
+      "tipo": "certo_errado",
+      "texto": "Em nuvem, dados excluídos podem sempre ser recuperados por prazo indeterminado, independentemente de snapshots, versionamento, soft delete ou prazos de retenção do serviço contratado.",
+      "resposta": "E",
+      "comentario": "Recuperação em nuvem depende de configuração e retenção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Criptografia × carving",
+      "tipo": "certo_errado",
+      "texto": "Se um volume estava cifrado com chave indisponível ao perito, o carving sobre os bytes cifrados não recupera o conteúdo legível dos arquivos, ainda que as assinaturas dos formatos sejam procuradas com a ferramenta adequada.",
+      "resposta": "C",
+      "comentario": "Sem chave, carving encontra ciphertext, não conteúdo legível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Validação do recuperado",
+      "tipo": "certo_errado",
+      "texto": "Abrir com sucesso um arquivo recuperado por carving comprova, sozinho, que ele está integral, autêntico e idêntico ao arquivo originalmente excluído.",
+      "resposta": "E",
+      "comentario": "Abrir não prova integralidade/autenticidade; exige validação estrutural e contexto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Engenharia reversa — conceito",
+      "tipo": "certo_errado",
+      "texto": "Engenharia reversa de um executável só é possível com acesso ao código-fonte original completo, pois, sem ele, não há como compreender o funcionamento do programa nem analisar malware.",
+      "resposta": "E",
+      "comentario": "ER é justamente compreender sem o código-fonte.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Tipos de malware",
+      "tipo": "certo_errado",
+      "texto": "Um worm diferencia-se de um vírus clássico porque se autorreplica e se propaga pela rede de forma autônoma, sem precisar infectar um arquivo hospedeiro para se disseminar.",
+      "resposta": "C",
+      "comentario": "Worm: autopropagação em rede; vírus: infecta hospedeiro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Tipos de malware",
+      "tipo": "certo_errado",
+      "texto": "Um cavalo de Troia (trojan) caracteriza-se por se autorreplicar e se propagar pela rede de forma totalmente autônoma, sem qualquer disfarce, engano ou execução induzida pelo usuário.",
+      "resposta": "E",
+      "comentario": "Isso descreve worm; trojan depende de disfarce/engano para execução.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Ransomware",
+      "tipo": "certo_errado",
+      "texto": "Em incidente de ransomware, preservar nota de resgate, amostras, logs e, quando possível, memória volátil pode ser relevante para identificar a família, avaliar exfiltração prévia e verificar existência de chaves ou de decryptor conhecido.",
+      "resposta": "C",
+      "comentario": "Artefatos do ransomware orientam identificação, escopo e recuperação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Rootkit / fileless",
+      "tipo": "certo_errado",
+      "texto": "Malware fileless apoia-se em ferramentas legítimas do sistema (LOLBins), registro, WMI e memória, reduzindo arquivos em disco; isso não significa ausência total de vestígios, pois persistem artefatos em logs, registro e memória.",
+      "resposta": "C",
+      "comentario": "Fileless reduz disco, mas deixa vestígios em memória/registro/logs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Estática × dinâmica",
+      "tipo": "certo_errado",
+      "texto": "Na análise estática, o binário suspeito é executado em ambiente controlado para observar seu comportamento, enquanto na análise dinâmica ele é apenas examinado sem execução, por hashes, strings e desmontagem.",
+      "resposta": "E",
+      "comentario": "Trocadas: estática não executa; dinâmica executa sob observação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Dinâmica básica × avançada",
+      "tipo": "certo_errado",
+      "texto": "A análise dinâmica básica, apoiada em sandbox e monitoramento automatizado, pode bastar para indicadores iniciais, ao passo que a avançada emprega depurador e intervenção manual para contornar proteções e entender rotinas específicas.",
+      "resposta": "C",
+      "comentario": "Básica = sandbox/automação; avançada = debugger manual.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Disassembler × decompiler",
+      "tipo": "certo_errado",
+      "texto": "Um disassembler produz pseudocódigo em linguagem de alto nível recuperando nomes e comentários originais, enquanto um decompiler traduz código de máquina apenas para linguagem assembly.",
+      "resposta": "E",
+      "comentario": "Invertido: disassembler→assembly; decompiler→alto nível aproximado, sem nomes/comentários originais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "ISA",
+      "tipo": "certo_errado",
+      "texto": "A ferramenta de desmontagem precisa conhecer o conjunto de instruções da arquitetura (ISA) do processador-alvo, pois os mesmos bytes podem representar instruções distintas em arquiteturas diferentes.",
+      "resposta": "C",
+      "comentario": "Sem ISA correta, a desmontagem é inválida.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Strings e imports",
+      "tipo": "certo_errado",
+      "texto": "Se um executável PE não apresenta strings legíveis nem imports reveladores, está provado que ele é benigno, pois malware nunca ofusca strings nem resolve funções em tempo de execução.",
+      "resposta": "E",
+      "comentario": "Ausência pode decorrer de ofuscação/resolução dinâmica; não prova benignidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Formato PE",
+      "tipo": "certo_errado",
+      "texto": "Em um executável PE, seções como .text, .rdata, .data e .rsrc tendem a conter, respectivamente, código, dados somente leitura, dados graváveis inicializados e recursos, e desvios relevantes desse padrão podem indicar empacotamento ou anomalia.",
+      "resposta": "C",
+      "comentario": "Seções PE clássicas; anomalia sugere packing.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Entropia",
+      "tipo": "certo_errado",
+      "texto": "Entropia elevada em uma seção de executável comprova, isoladamente, que o arquivo é malware, dispensando qualquer outra análise.",
+      "resposta": "E",
+      "comentario": "Entropia alta sugere compressão/criptografia/aleatoriedade; não prova malícia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Packers",
+      "tipo": "certo_errado",
+      "texto": "Um packer como o UPX comprime o executável original e acrescenta um stub que, em tempo de execução, descompacta o código na memória e transfere a execução ao ponto de entrada original (OEP).",
+      "resposta": "C",
+      "comentario": "Packer: stub descompacta em memória e salta ao OEP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Packers — análise",
+      "tipo": "certo_errado",
+      "texto": "Diante de executável empacotado com packer, o código original já está integralmente visível na análise estática do arquivo em disco, sendo inúteis o dump de memória após a descompactação e a reconstrução de imports.",
+      "resposta": "E",
+      "comentario": "Código original só aparece descompactado em memória; dump + imports são passos usuais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Debugger usuário × kernel",
+      "tipo": "certo_errado",
+      "texto": "Depuradores em modo usuário atuam no contexto de um processo (ring 3), enquanto depuradores em modo kernel podem inspecionar o sistema operacional e drivers (ring 0), com maior poder e maior risco de instabilidade.",
+      "resposta": "C",
+      "comentario": "User-mode ring 3; kernel-mode ring 0.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Breakpoints",
+      "tipo": "certo_errado",
+      "texto": "Um breakpoint de software em x86 não altera nenhum byte do código examinado, razão pela qual técnicas antidebugging jamais conseguem detectá-lo por verificação do próprio código.",
+      "resposta": "E",
+      "comentario": "Breakpoint de software substitui byte por INT 3 (0xCC), detectável por checksum.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Patching",
+      "tipo": "certo_errado",
+      "texto": "Patching, em análise de malware, é a modificação controlada de instruções de uma cópia do binário — por exemplo, neutralizar um salto condicional — para contornar verificação ou forçar um caminho de execução de interesse.",
+      "resposta": "C",
+      "comentario": "Patching altera cópia para forçar/contornar caminho.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Hooking",
+      "tipo": "certo_errado",
+      "texto": "Hooking é a técnica de criptografar as chamadas de API do malware para impedir que o analista observe parâmetros e retornos durante a execução.",
+      "resposta": "E",
+      "comentario": "Hooking intercepta chamadas para observar/alterar parâmetros e retornos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Taint analysis",
+      "tipo": "certo_errado",
+      "texto": "Na análise de contaminação (taint analysis), dados de uma fonte de interesse são marcados e acompanhados ao longo da execução para verificar se alcançam destinos sensíveis (sinks) sem sanitização adequada.",
+      "resposta": "C",
+      "comentario": "Taint: marca fonte e segue até sinks.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Sandbox",
+      "tipo": "certo_errado",
+      "texto": "Executar a amostra em sandbox ou máquina virtual garante que o malware revele todo o seu comportamento e elimina qualquer risco ao ambiente do analista, inclusive o de fuga da máquina virtual.",
+      "resposta": "E",
+      "comentario": "Sandbox reduz risco, mas há evasão e possibilidade de escape.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Anti-VM / anti-sandbox",
+      "tipo": "certo_errado",
+      "texto": "Verificar artefatos de virtualização, tempo de atividade, movimentos de mouse, resolução de tela ou atrasos prolongados (sleep) são técnicas de evasão pelas quais o malware tenta não se revelar em ambiente de análise.",
+      "resposta": "C",
+      "comentario": "Anti-VM/anti-sandbox clássicos: artefatos, uptime, mouse, sleep.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Ofuscação",
+      "tipo": "certo_errado",
+      "texto": "Renomear símbolos, inserir código morto, predicados opacos e embaralhar o fluxo de controle são técnicas de ofuscação que dificultam a leitura do código sem, necessariamente, cifrá-lo.",
+      "resposta": "C",
+      "comentario": "Ofuscação dificulta leitura; não é sinônimo de criptografia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Control Flow Flattening",
+      "tipo": "certo_errado",
+      "texto": "No control flow flattening, o fluxo do programa é reorganizado em sequência linear simples e legível, sem despachante central nem variável de estado, facilitando a leitura pelo analista.",
+      "resposta": "E",
+      "comentario": "CFF usa dispatcher central e variável de estado, dificultando a leitura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Ofuscação × encriptação",
+      "tipo": "certo_errado",
+      "texto": "Ofuscação de código e encriptação de código são exatamente a mesma técnica: em ambas o payload só existe cifrado e a chave nunca está presente no binário nem na memória durante a execução.",
+      "resposta": "E",
+      "comentario": "São distintas; código cifrado é decifrado em runtime e a chave pode estar embutida/na memória.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Antidebugging",
+      "tipo": "certo_errado",
+      "texto": "Consultar indicadores como o campo BeingDebugged do PEB, usar IsDebuggerPresent ou medir tempos de execução são técnicas antidebugging empregadas para detectar análise e alterar o comportamento do malware.",
+      "resposta": "C",
+      "comentario": "Antidebug clássico: PEB, IsDebuggerPresent, timing.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Assembly — registradores",
+      "tipo": "certo_errado",
+      "texto": "Em x86 de 32 bits, ESP aponta para a próxima instrução a ser executada e EIP aponta para o topo da pilha, enquanto EAX, EBX, ECX e EDX não são registradores de uso geral.",
+      "resposta": "E",
+      "comentario": "Trocados: ESP é topo da pilha; EIP, próxima instrução; EAX–EDX são de uso geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Assembly — instruções",
+      "tipo": "certo_errado",
+      "texto": "A instrução XOR EAX, EAX é forma comum de zerar o registrador EAX, e CMP seguida de salto condicional como JE/JNE implementa decisões baseadas em comparação.",
+      "resposta": "C",
+      "comentario": "XOR reg,reg zera; CMP + JE/JNE decide.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Assembly — pilha",
+      "tipo": "certo_errado",
+      "texto": "CALL empilha o endereço de retorno e desvia para a sub-rotina, enquanto RET retira esse endereço da pilha e retoma a execução no chamador, mecanismo central para entender chamadas de função na desmontagem.",
+      "resposta": "C",
+      "comentario": "CALL/RET e endereço de retorno na pilha.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Injeção de processo",
+      "tipo": "certo_errado",
+      "texto": "Sequência com VirtualAllocEx, WriteProcessMemory e CreateRemoteThread em outro processo é padrão clássico de injeção de código, devendo ser interpretada em contexto, pois ferramentas legítimas também podem usar APIs semelhantes.",
+      "resposta": "C",
+      "comentario": "Padrão clássico de process injection; contexto decide.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Persistência",
+      "tipo": "certo_errado",
+      "texto": "Chaves Run do registro, serviços, tarefas agendadas e assinaturas de eventos WMI são mecanismos de persistência frequentemente examinados na análise de malware para explicar sua reexecução após reinicialização.",
+      "resposta": "C",
+      "comentario": "Persistência clássica: Run, serviço, tarefa, WMI.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "C2 e DGA",
+      "tipo": "certo_errado",
+      "texto": "Beaconing periódico para servidor de comando e controle (C2) e uso de algoritmos de geração de domínios (DGA) são comportamentos de rede que a análise dinâmica e os logs de DNS podem revelar.",
+      "resposta": "C",
+      "comentario": "C2 beaconing e DGA aparecem em rede/DNS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "IOC × TTP",
+      "tipo": "certo_errado",
+      "texto": "Hashes, IPs e domínios são os indicadores mais duráveis de um adversário, enquanto suas táticas, técnicas e procedimentos (TTP) mudam a cada campanha e têm pouco valor para detecção.",
+      "resposta": "E",
+      "comentario": "Invertido: IOC é perecível; TTP é mais durável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "YARA",
+      "tipo": "certo_errado",
+      "texto": "Regras YARA combinam cadeias, padrões hexadecimais e condições lógicas para identificar famílias ou características de arquivos, sendo instrumento de classificação e busca, e não prova isolada de malícia sem contexto.",
+      "resposta": "C",
+      "comentario": "YARA classifica/busca por padrões; contexto continua necessário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Reputação e sigilo",
+      "tipo": "certo_errado",
+      "texto": "Enviar uma amostra sigilosa de incidente ainda não divulgado a serviço público de reputação pode expor a existência e o conteúdo da investigação, devendo o analista ponderar sigilo, autorização e alternativas de consulta apenas por hash.",
+      "resposta": "C",
+      "comentario": "Upload público pode vazar sigilo; consulta por hash é mais discreta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Assinatura de código",
+      "tipo": "certo_errado",
+      "texto": "A presença de assinatura digital válida em um executável comprova que ele é benigno, pois certificados de assinatura nunca são roubados nem utilizados por atores maliciosos.",
+      "resposta": "E",
+      "comentario": "Certificado pode ser roubado/abusedo; assinatura válida não garante benignidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

@@ -630,5 +630,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma plataforma digital de serviços públicos reúne dados cadastrais, de localização e de uso de milhões de cidadãos. Titulares relatam dificuldade para saber quais dados são tratados, com quem são compartilhados e por quanto tempo são conservados.\nComando: Redija um texto dissertativo acerca do direito de acesso e da transparência no tratamento de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - conteúdo do direito de acesso previsto no art. 18 da LGPD e forma de seu exercício [valor: 5,00 pontos];\n2 - relação entre transparência, finalidade, adequação e necessidade como princípios do tratamento [valor: 5,00 pontos];\n3 - limites ao acesso e hipóteses de sigilo, bem como o papel da ANPD diante da negativa injustificada [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: O acesso é instrumento de controle pelo titular e só pode ser restringido nas hipóteses legais, com transparência como regra.\nPontos que o corretor procura:\n- Aspecto 1: confirmação da existência de tratamento, acesso aos dados, informações sobre compartilhamento, critérios e prazos; requisição ao controlador, atendimento facilitado e gratuito, em regra em até 15 dias para declaração completa (art. 19).\n- Aspecto 2: arts. 6º, I, II, III e VI; finalidade específica e informada, compatibilidade, minimização e informação clara, precisa e facilmente acessível.\n- Aspecto 3: segredos comercial e industrial, hipóteses legais de sigilo e segurança; petição à ANPD (art. 18, § 1º) e fiscalização.\nArmadilha principal: Tratar acesso como direito absoluto e ilimitado, ignorando sigilo legal e segredo comercial/industrial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Após encerrar contrato com empresa de tecnologia, um titular revoga o consentimento e pede a eliminação de todos os seus dados. A empresa alega dever legal de guarda de registros fiscais e necessidade de defesa em processo judicial.\nComando: Redija um texto dissertativo acerca da eliminação de dados pessoais e da revogação do consentimento, abordando, necessariamente, os seguintes aspectos:\n1 - alcance do direito de eliminação e da revogação do consentimento na LGPD [valor: 7,00 pontos];\n2 - hipóteses de conservação previstas no art. 16 da LGPD [valor: 7,00 pontos];\n3 - providências técnicas e de governança para eliminação segura, anonimização e registro da decisão [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Encerrada a finalidade ou revogado o consentimento, a regra é eliminar, salvo conservação legal fundamentada e proporcional.\nPontos que o corretor procura:\n- Aspecto 1: art. 8º, § 5º (revogação facilitada e gratuita, ratificados tratamentos anteriores) e art. 18, VI; eliminação dos dados tratados com consentimento, exceto art. 16.\n- Aspecto 2: cumprimento de obrigação legal/regulatória, estudo por órgão de pesquisa com anonimização sempre que possível, transferência a terceiro e uso exclusivo com anonimização; também exercício regular de direitos (art. 7º, VI).\n- Aspecto 3: inventário, retenção definida, exclusão em bases ativas e cópias de segurança em prazo controlado, anonimização irreversível, logs e evidências, comunicação a operadores.\nArmadilha principal: Afirmar que a revogação apaga retroativamente tratamentos lícitos anteriores ou que obriga eliminação mesmo com dever legal de guarda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um sistema automatizado de análise de crédito nega benefício a cidadão sem explicar os critérios utilizados. O titular suspeita de uso de dados desatualizados e de variáveis discriminatórias.\nComando: Redija um texto dissertativo acerca da revisão de decisões automatizadas, abordando, necessariamente, os seguintes aspectos:\n1 - direito previsto no art. 20 da LGPD e informações que devem ser fornecidas [valor: 5,00 pontos];\n2 - riscos de discriminação, opacidade e erro, à luz dos princípios da LGPD [valor: 5,00 pontos];\n3 - medidas de governança algorítmica e atuação da ANPD, inclusive auditoria [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Decisão automatizada que afeta interesses do titular exige explicabilidade, revisão e controle de vieses, sem violar segredo comercial legítimo.\nPontos que o corretor procura:\n- Aspecto 1: revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem interesses, inclusive perfil de consumo, crédito e personalidade; informações claras e adequadas sobre critérios e procedimentos.\n- Aspecto 2: não discriminação (art. 6º, IX), qualidade dos dados (art. 6º, V), livre acesso e transparência; risco de proxies discriminatórios.\n- Aspecto 3: RIPD, testes de viés, explicabilidade, revisão humana qualificada quando cabível, registros; ANPD pode determinar auditoria em caso de segredo comercial/industrial (art. 20, § 2º).\nArmadilha principal: Dizer que a LGPD impõe sempre revisão humana ou proíbe qualquer decisão automatizada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um titular constata erro em seu cadastro em base compartilhada entre órgãos e empresas parceiras e pede correção imediata. O controlador corrige apenas sua base principal, mas o erro reaparece por sincronização com terceiros.\nComando: Redija um texto dissertativo acerca dos direitos de correção, anonimização, bloqueio e eliminação de dados desnecessários, excessivos ou tratados em desconformidade, abordando, necessariamente, os seguintes aspectos:\n1 - distinção entre correção, anonimização, bloqueio e eliminação (art. 18, III e IV) [valor: 7,00 pontos];\n2 - dever de comunicar correções e eliminações a agentes com quem houve compartilhamento [valor: 6,00 pontos];\n3 - controles técnicos para propagação da correção e prevenção de reincidência [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Corrigir na origem sem propagar aos compartilhados esvazia o direito do titular e perpetua o dano.\nPontos que o corretor procura:\n- Aspecto 1: correção de incompletos, inexatos ou desatualizados; anonimização, bloqueio ou eliminação de desnecessários, excessivos ou em desconformidade; definições do art. 5º.\n- Aspecto 2: art. 18, § 6º: comunicação imediata aos agentes de tratamento com quem houve uso compartilhado para repetirem o procedimento, salvo impossibilidade ou esforço desproporcional.\n- Aspecto 3: fonte única de verdade, APIs/eventos de atualização, bloqueio de sincronização reversa, qualidade de dados, trilhas de auditoria e confirmação dos destinatários.\nArmadilha principal: Confundir bloqueio (suspensão temporária) com eliminação definitiva.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma empresa usa dados de clientes para marketing direcionado com base em legítimo interesse, sem canal claro de oposição. Titulares que pedem para não receber ofertas continuam sendo abordados por parceiros.\nComando: Redija um texto dissertativo acerca do direito de oposição e dos limites do legítimo interesse, abordando, necessariamente, os seguintes aspectos:\n1 - direito de oposição do art. 18, § 2º, e seus pressupostos [valor: 5,00 pontos];\n2 - teste de balanceamento do legítimo interesse e expectativas do titular [valor: 5,00 pontos];\n3 - medidas para efetivar a oposição em toda a cadeia de compartilhamento [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Legítimo interesse não é autorização genérica e cede diante de oposição fundada em descumprimento da LGPD.\nPontos que o corretor procura:\n- Aspecto 1: oposição a tratamento fundado em hipótese de dispensa de consentimento, em caso de descumprimento da LGPD; canal facilitado.\n- Aspecto 2: art. 10: finalidade legítima, necessidade, balanceamento com direitos e liberdades, expectativas razoáveis, transparência; RIPD pode ser exigido pela ANPD.\n- Aspecto 3: lista de supressão, propagação a operadores/parceiros, interrupção de campanhas, registros e monitoramento.\nArmadilha principal: Afirmar que oposição equivale sempre a revogação de consentimento ou que legítimo interesse dispensa transparência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um titular pede portabilidade de seu histórico de uso de um serviço digital para concorrente, incluindo dados inferidos pela empresa e dados de terceiros mencionados em suas interações.\nComando: Redija um texto dissertativo acerca da portabilidade de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - alcance do direito de portabilidade e regulamentação pela ANPD [valor: 7,00 pontos];\n2 - limites relativos a segredos comercial e industrial, dados anonimizados e direitos de terceiros [valor: 6,00 pontos];\n3 - requisitos técnicos de interoperabilidade, segurança e formato estruturado [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Portabilidade promove autonomia e concorrência, mas não transfere segredos nem dados de terceiros sem base legal.\nPontos que o corretor procura:\n- Aspecto 1: art. 18, V: portabilidade a outro fornecedor de serviço ou produto, mediante requisição expressa, observada regulamentação da ANPD e segredos.\n- Aspecto 2: não inclui dados já anonimizados pelo controlador (art. 18, § 7º); cautela com dados inferidos, propriedade intelectual e dados de terceiros.\n- Aspecto 3: formato estruturado, comumente utilizado e legível por máquina, autenticação forte, consentimento/direcionamento seguro, integridade e registro.\nArmadilha principal: Sustentar portabilidade irrestrita de todo e qualquer dado, inclusive segredo industrial e dados de terceiros.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Em atendimento a pedido de acesso, uma organização exige cópia de documento, selfie e informações excessivas, demora meses e cobra taxa elevada, alegando custo operacional.\nComando: Redija um texto dissertativo acerca do exercício facilitado e gratuito dos direitos do titular, abordando, necessariamente, os seguintes aspectos:\n1 - gratuidade, facilidade e prazos de atendimento aos requerimentos [valor: 5,00 pontos];\n2 - autenticação proporcional e minimização na verificação de identidade [valor: 5,00 pontos];\n3 - consequências do atendimento deficiente e canais de reclamação [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Exigências desproporcionais e cobrança indevida transformam direito fundamental em barreira burocrática.\nPontos que o corretor procura:\n- Aspecto 1: art. 18, § 5º: exercício mediante requerimento expresso, facilitado e gratuito; art. 19: formato simplificado imediato ou declaração completa em até 15 dias.\n- Aspecto 2: necessidade e segurança (art. 6º, III e VII); evitar coletar novos dados sensíveis para atender direito; autenticação proporcional ao risco.\n- Aspecto 3: petição à ANPD, reclamação a órgãos de defesa do consumidor, responsabilidade civil e sanções administrativas.\nArmadilha principal: Aceitar cobrança ou coleta excessiva como legítimas apenas por custo ou segurança genérica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "LGPD e direitos do titular",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um vazamento expõe dados de usuários, que passam a sofrer fraudes. A empresa sustenta que não houve culpa e que o ataque foi praticado por terceiros, recusando indenização.\nComando: Redija um texto dissertativo acerca da responsabilidade civil por danos decorrentes do tratamento de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - hipóteses de responsabilidade do controlador e do operador (arts. 42 a 45) [valor: 7,00 pontos];\n2 - excludentes de responsabilidade e ônus da prova [valor: 6,00 pontos];\n3 - reparação, dano moral e tutela coletiva de direitos [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Quem trata dados responde por violação à LGPD e por segurança insuficiente, cabendo excludentes estritas e provadas.\nPontos que o corretor procura:\n- Aspecto 1: controlador/operador que, em razão do tratamento, causar dano patrimonial, moral, individual ou coletivo em violação à legislação; operador responde solidariamente se descumprir obrigações ou não seguir instruções lícitas.\n- Aspecto 2: art. 43: não realização do tratamento, ausência de violação, ou culpa exclusiva do titular/terceiro; inversão do ônus em favor do titular nas hipóteses do art. 42, § 2º.\n- Aspecto 3: reparação integral, dano moral, ações coletivas, atuação de MP, Defensoria e entidades de defesa; relação com CDC quando aplicável (art. 45).\nArmadilha principal: Afirmar responsabilidade automática por qualquer ataque, sem análise de violação, segurança e excludentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Bases legais e tratamento pelo poder público",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um aplicativo de saúde coleta localização precisa, contatos e histórico de navegação mediante aceite genérico em termos longos, sob pena de não funcionar. A empresa invoca consentimento para todas as finalidades.\nComando: Redija um texto dissertativo acerca do consentimento como base legal, abordando, necessariamente, os seguintes aspectos:\n1 - requisitos de validade do consentimento e ônus da prova [valor: 5,00 pontos];\n2 - consentimento específico e destacado para dados sensíveis e compartilhamento [valor: 5,00 pontos];\n3 - alternativas quando o consentimento é inadequado, inclusive outra base legal cabível [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Consentimento genérico, forçado ou opaco é nulo e não legitima coleta excessiva.\nPontos que o corretor procura:\n- Aspecto 1: manifestação livre, informada e inequívoca para finalidade determinada (art. 5º, XII); art. 8º: escrito/cláusula destacada ou outro meio que demonstre manifestação, ônus do controlador, nulidade de autorizações genéricas.\n- Aspecto 2: art. 11, I: consentimento específico e destacado para finalidades específicas em dados sensíveis; informação sobre compartilhamento.\n- Aspecto 3: execução de contrato, obrigação legal, legítimo interesse com balanceamento, conforme finalidade; minimização e privacidade por design.\nArmadilha principal: Tratar aceite em termos de uso como consentimento válido para qualquer finalidade futura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Bases legais e tratamento pelo poder público",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Órgão público pretende cruzar bases de benefícios sociais, saúde e educação para identificar fraudes e planejar políticas, compartilhando dados com empresa privada de análise.\nComando: Redija um texto dissertativo acerca do tratamento de dados pessoais pelo poder público, abordando, necessariamente, os seguintes aspectos:\n1 - bases legais aplicáveis e finalidades públicas legítimas (arts. 7º, 11 e 23) [valor: 7,00 pontos];\n2 - transparência, publicidade das operações e limites ao compartilhamento com particulares [valor: 7,00 pontos];\n3 - salvaguardas técnicas e de governança, inclusive RIPD e controle pela ANPD [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: O poder público pode tratar dados para políticas públicas, mas sob finalidade, transparência e salvaguardas reforçadas.\nPontos que o corretor procura:\n- Aspecto 1: execução de políticas públicas previstas em leis/regulamentos ou contratos (art. 7º, III; art. 11, II, b); art. 23: atendimento de finalidade pública, persecução do interesse público e execução de competências legais.\n- Aspecto 2: art. 23, I: informação clara e atualizada sobre previsão legal, finalidade, procedimentos e práticas; art. 26: limites ao compartilhamento com particulares e exceções legais.\n- Aspecto 3: minimização, pseudonimização/anonimização, controle de acesso, RIPD, encarregado, auditoria; ANPD pode solicitar informações e RIPD e determinar adequação.\nArmadilha principal: Invocar interesse público genérico para dispensar base legal, transparência e minimização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Bases legais e tratamento pelo poder público",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma fintech usa dados de clientes para prevenção à fraude, marketing e desenvolvimento de novos produtos, invocando legítimo interesse para tudo, sem avaliação documentada.\nComando: Redija um texto dissertativo acerca do legítimo interesse como base legal, abordando, necessariamente, os seguintes aspectos:\n1 - requisitos do art. 10 e teste de balanceamento (LIA) [valor: 5,00 pontos];\n2 - situações em que o legítimo interesse é inadequado, especialmente dados sensíveis [valor: 5,00 pontos];\n3 - transparência, oposição e RIPD como salvaguardas [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Legítimo interesse exige finalidade legítima, necessidade e prevalência sobre direitos do titular, tudo documentado.\nPontos que o corretor procura:\n- Aspecto 1: apoio/promoção de atividades do controlador e proteção do exercício de direitos/serviços; apenas dados estritamente necessários; balanceamento, expectativas e impacto.\n- Aspecto 2: não é base do art. 11 para dados sensíveis; cautela com crianças, monitoramento invasivo, dados de saúde e assimetria de poder.\n- Aspecto 3: medidas de transparência (art. 10, § 2º), direito de oposição, ANPD pode solicitar RIPD (art. 10, § 3º).\nArmadilha principal: Usar legítimo interesse como base residual universal, inclusive para dados sensíveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Bases legais e tratamento pelo poder público",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Universidade pública realiza pesquisa com dados de saúde de pacientes, pretendendo publicar resultados e compartilhar base pseudonimizada com instituição estrangeira.\nComando: Redija um texto dissertativo acerca do tratamento de dados para fins de pesquisa e estudo, abordando, necessariamente, os seguintes aspectos:\n1 - bases legais para pesquisa com dados pessoais e sensíveis [valor: 7,00 pontos];\n2 - anonimização, pseudonimização e limites éticos e de segurança [valor: 7,00 pontos];\n3 - compartilhamento, transferência internacional e papel de comitês de ética e da ANPD [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Pesquisa é finalidade legítima, mas exige base legal, minimização e proteção reforçada de dados sensíveis.\nPontos que o corretor procura:\n- Aspecto 1: art. 7º, IV (estudo por órgão de pesquisa, anonimização sempre que possível) e art. 11, II, c (dados sensíveis); definição de órgão de pesquisa.\n- Aspecto 2: anonimização como perda de possibilidade de associação por meios razoáveis; pseudonimização não é anonimização; segurança e acesso restrito.\n- Aspecto 3: transferência internacional conforme arts. 33 a 36; ética em pesquisa, consentimento quando exigido por normas específicas, fiscalização da ANPD.\nArmadilha principal: Confundir pseudonimização com anonimização e concluir que dados pseudonimizados saem da LGPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Bases legais e tratamento pelo poder público",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Município contrata empresa para operar sistema de videomonitoramento com reconhecimento facial em espaços públicos, alegando segurança pública, sem lei específica nem avaliação de impacto.\nComando: Redija um texto dissertativo acerca dos limites do tratamento de dados biométricos pelo poder público para segurança pública, abordando, necessariamente, os seguintes aspectos:\n1 - incidência da LGPD e hipóteses do art. 4º, III, com suas ressalvas [valor: 7,00 pontos];\n2 - dado biométrico como dado sensível e riscos a direitos fundamentais [valor: 6,00 pontos];\n3 - necessidade de lei, proporcionalidade, governança e fiscalização [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Segurança pública não autoriza vigilância biométrica indiscriminada sem lei, proporcionalidade e controles.\nPontos que o corretor procura:\n- Aspecto 1: art. 4º, III: LGPD não se aplica a tratamento para segurança pública, defesa nacional, segurança do Estado e atividades de investigação/repressão penal, mas exige lei específica e observância de princípios, direitos e devido processo; ANPD emite opiniões técnicas.\n- Aspecto 2: dado biométrico vinculado a pessoa natural é sensível (art. 5º, II); riscos de discriminação, falsos positivos, efeito inibidor.\n- Aspecto 3: base legal específica, necessidade, retenção limitada, RIPD, auditoria, transparência, controle judicial e da ANPD nos limites legais.\nArmadilha principal: Afirmar que o art. 4º cria zona livre de qualquer controle ou, ao contrário, ignorar a exceção legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Diante de novas tecnologias de inteligência artificial, discute-se se a ANPD deve apenas punir violações ou também orientar, regulamentar e induzir boas práticas no mercado.\nComando: Redija um texto dissertativo acerca da natureza e das competências da ANPD, abordando, necessariamente, os seguintes aspectos:\n1 - natureza jurídica, autonomia e inserção institucional da ANPD [valor: 5,00 pontos];\n2 - competências normativas, fiscalizatórias, sancionadoras e de orientação [valor: 5,00 pontos];\n3 - limites de atuação e articulação com outros órgãos e Poderes [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: A ANPD é autoridade reguladora com função normativa, orientadora e sancionadora, não apenas punitiva.\nPontos que o corretor procura:\n- Aspecto 1: autarquia de natureza especial, dotada de autonomia técnica e decisória, patrimônio e receitas próprias, vinculada à Presidência da República (arts. 55-A e 55-B, com alterações posteriores).\n- Aspecto 2: art. 55-J: zelar pela proteção de dados, regulamentar, fiscalizar, aplicar sanções, elaborar diretrizes, promover conhecimento, apreciar petições.\n- Aspecto 3: respeito a competências de outros órgãos (CDC, defesa da concorrência, Judiciário, MP), coordenação e cooperação; controle judicial dos atos.\nArmadilha principal: Descrever a ANPD como órgão sem autonomia ou com competência ilimitada sobre qualquer tema digital.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Empresa reincidente mantém coleta excessiva, ignora determinações da ANPD e sofre vazamento relevante. Discute-se a sanção adequada entre advertência, multa e suspensão do tratamento.\nComando: Redija um texto dissertativo acerca das sanções administrativas previstas no art. 52 da LGPD, abordando, necessariamente, os seguintes aspectos:\n1 - rol de sanções e natureza de cada uma [valor: 7,00 pontos];\n2 - critérios de dosimetria e agravantes/atenuantes [valor: 7,00 pontos];\n3 - devido processo, contraditório e proporcionalidade na aplicação [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Sanção deve ser proporcional à gravidade, reincidência e cooperação, após processo administrativo regular.\nPontos que o corretor procura:\n- Aspecto 1: advertência, multa simples até 2% do faturamento no Brasil limitada a R$ 50 milhões por infração, multa diária, publicização, bloqueio, eliminação, suspensão parcial do banco, suspensão da atividade e proibição parcial/total.\n- Aspecto 2: art. 52, § 1º e Regulamento de Dosimetria (Resolução CD/ANPD nº 4/2023): gravidade, boa-fé, vantagem, condição econômica, reincidência, grau do dano, cooperação, adoção de boas práticas/governança.\n- Aspecto 3: processo administrativo com ampla defesa; sanções mais graves exigem fundamentação e, em hipóteses legais, reincidência e outras sanções insuficientes.\nArmadilha principal: Citar multa sem teto ou sem limite de R$ 50 milhões por infração.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: A ANPD recebe denúncias sobre aplicativo popular e avalia abrir fiscalização de ofício, pedir informações e realizar auditoria técnica em sistemas e registros.\nComando: Redija um texto dissertativo acerca da fiscalização pela ANPD, abordando, necessariamente, os seguintes aspectos:\n1 - formas de instauração e instrução do procedimento fiscalizatório [valor: 5,00 pontos];\n2 - poderes de requisição de informações, documentos e acesso a sistemas, com limites de sigilo [valor: 5,00 pontos];\n3 - medidas preventivas, cautelares e de regularização antes da sanção [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Fiscalização eficaz combina apuração técnica, contraditório e indução à conformidade, não só punição final.\nPontos que o corretor procura:\n- Aspecto 1: atuação de ofício, petições de titulares, comunicações de incidentes e denúncias; Regulamento de Fiscalização (Resolução CD/ANPD nº 1/2021).\n- Aspecto 2: requisição de RIPD, registros, informações e documentos; proteção de segredos e dados pessoais acessados; cooperação com outros órgãos.\n- Aspecto 3: monitoramento, orientação, plano de conformidade, medidas preventivas e cautelares proporcionais ao risco.\nArmadilha principal: Supor que fiscalização só começa por denúncia de titular ou que dispensa contraditório quando houver sanção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Setor econômico propõe código de conduta e selo de boas práticas para tratamento de dados, pedindo reconhecimento pela ANPD como forma de reduzir sanções futuras.\nComando: Redija um texto dissertativo acerca de boas práticas, governança e regulação responsiva na LGPD, abordando, necessariamente, os seguintes aspectos:\n1 - programa de governança em privacidade do art. 50 e seus requisitos [valor: 7,00 pontos];\n2 - papel da ANPD no reconhecimento e divulgação de boas práticas [valor: 6,00 pontos];\n3 - efeitos na dosimetria e limites: boas práticas não afastam responsabilidade [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Governança efetiva previne dano e atenua sanção, mas selo ou código não é imunidade.\nPontos que o corretor procura:\n- Aspecto 1: art. 50: compromisso do controlador, aplicação a todo conjunto de dados, adaptação a estrutura/escala/volume, políticas e salvaguardas, confiança, integração à governança geral, atualização e monitoramento.\n- Aspecto 2: ANPD pode reconhecer e divulgar regras de boas práticas e de governança (art. 50, § 3º) e estimular padrões técnicos.\n- Aspecto 3: adoção de boas práticas é critério de dosimetria (art. 52, § 1º, IX); não exclui infração nem reparação civil.\nArmadilha principal: Tratar programa formal, sem efetividade, como excludente automática de sanção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Pequena startup e agente de tratamento de pequeno porte alegam não ter recursos para encarregado, RIPD e registros completos, pedindo dispensa total da LGPD.\nComando: Redija um texto dissertativo acerca do tratamento diferenciado para agentes de pequeno porte, abordando, necessariamente, os seguintes aspectos:\n1 - fundamento e alcance da regulamentação da ANPD para microempresas, empresas de pequeno porte e startups [valor: 5,00 pontos];\n2 - flexibilizações admitidas, como encarregado e prazos simplificados [valor: 5,00 pontos];\n3 - obrigações que permanecem, especialmente segurança e direitos dos titulares [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Pequeno porte justifica proporcionalidade regulatória, não dispensa da LGPD.\nPontos que o corretor procura:\n- Aspecto 1: art. 55-J, XVIII e Resolução CD/ANPD nº 2/2022; critérios de receita e exclusões por tratamento de alto risco/larga escala.\n- Aspecto 2: dispensa de indicação de encarregado (mantido canal de comunicação), registro simplificado, prazos em dobro para atendimento de direitos e comunicação de incidente, política de segurança simplificada.\n- Aspecto 3: bases legais, princípios, segurança, comunicação de incidente, direitos e sanções continuam aplicáveis; alto risco afasta benefício.\nArmadilha principal: Afirmar isenção total de startups ou, inversamente, negar qualquer diferenciação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Em processo sancionador, controlador sustenta que a ANPD não pode cumular multa, publicização da infração e bloqueio de dados, pois haveria bis in idem.\nComando: Redija um texto dissertativo acerca da cumulação de sanções e da articulação entre responsabilização administrativa, civil e consumerista, abordando, necessariamente, os seguintes aspectos:\n1 - possibilidade de aplicação cumulativa ou isolada das sanções do art. 52 [valor: 7,00 pontos];\n2 - distinção entre sanção administrativa, reparação civil e sanções de outros órgãos [valor: 6,00 pontos];\n3 - proporcionalidade, fundamentação e vedação de duplicidade punitiva pelo mesmo fato e fundamento [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Sanções administrativas podem cumular-se se proporcionais, sem confundir punição estatal com reparação do dano.\nPontos que o corretor procura:\n- Aspecto 1: art. 52, caput: sanções aplicáveis isolada ou cumulativamente, conforme peculiaridades do caso.\n- Aspecto 2: responsabilidade civil dos arts. 42 a 45, CDC e atuação de MP/órgãos de defesa do consumidor têm naturezas e finalidades distintas; coordenação para evitar excesso.\n- Aspecto 3: dosimetria, gravidade, reincidência, dano e cooperação; bis in idem veda dupla punição pelo mesmo fato/fundamento no mesmo âmbito, não toda cumulação legal.\nArmadilha principal: Dizer que só cabe uma sanção por infração ou que multa substitui indenização ao titular.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "ANPD, regulação e fiscalização/sanções",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Para regulamentar tema técnico novo, a ANPD abre consulta pública, recebe contribuições de empresas, academia e sociedade civil e publica análise de impacto regulatório.\nComando: Redija um texto dissertativo acerca do processo regulatório da ANPD e da participação social, abordando, necessariamente, os seguintes aspectos:\n1 - competência normativa e instrumentos de regulação [valor: 5,00 pontos];\n2 - consulta pública, audiência pública e análise de impacto regulatório [valor: 5,00 pontos];\n3 - transparência, motivação e controle judicial dos atos normativos [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Regulação legítima exige base legal, evidências, participação e motivação, especialmente em tecnologia.\nPontos que o corretor procura:\n- Aspecto 1: art. 55-J: editar normas, diretrizes e procedimentos; regulamentação de temas como incidentes, dosimetria, encarregado e transferência internacional.\n- Aspecto 2: consultas e audiências públicas, AIR, agenda regulatória, avaliação de custos, benefícios e alternativas.\n- Aspecto 3: publicidade, fundamentação, proporcionalidade e possibilidade de controle pelo Judiciário e órgãos de controle, sem substituir mérito técnico sem ilegalidade.\nArmadilha principal: Tratar consulta pública como votação vinculante ou negar competência normativa à ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Incidentes de segurança e comunicação",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Hospital detecta ransomware que criptografa prontuários e exfiltra dados de saúde de pacientes. A equipe de TI quer aguardar investigação completa antes de comunicar qualquer pessoa.\nComando: Redija um texto dissertativo acerca da comunicação de incidente de segurança à ANPD e aos titulares, abordando, necessariamente, os seguintes aspectos:\n1 - conceito de incidente e critério de risco ou dano relevante [valor: 7,00 pontos];\n2 - prazo, conteúdo e forma da comunicação à ANPD conforme a Resolução CD/ANPD nº 15/2024 [valor: 7,00 pontos];\n3 - comunicação aos titulares e medidas de mitigação e reversão de efeitos [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Incidente com risco ou dano relevante exige comunicação tempestiva, sem esperar certeza absoluta sobre todos os fatos.\nPontos que o corretor procura:\n- Aspecto 1: art. 48: incidente que possa acarretar risco ou dano relevante; Resolução nº 15/2024: acesso não autorizado, destruição, perda, alteração ou vazamento que comprometa confidencialidade, integridade, disponibilidade ou autenticidade.\n- Aspecto 2: comunicação à ANPD em até 3 dias úteis contados do conhecimento, com informações sobre natureza, dados afetados, titulares, medidas técnicas, riscos, mitigação e encarregado; complementação posterior quando necessário.\n- Aspecto 3: comunicação aos titulares em linguagem simples e clara, canais adequados, orientações de proteção; ANPD pode determinar ampla divulgação e medidas para reverter ou mitigar efeitos.\nArmadilha principal: Esperar o fim da perícia para só então iniciar o prazo, ou comunicar qualquer evento trivial sem avaliar risco relevante.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Incidentes de segurança e comunicação",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Empresa descobre, por alerta de terceiro, que base de clientes ficou exposta em nuvem sem senha por semanas. Não há prova de acesso indevido, mas há dados de contato e senhas com hash fraco.\nComando: Redija um texto dissertativo acerca da avaliação de risco em incidente de segurança, abordando, necessariamente, os seguintes aspectos:\n1 - fatores para aferir risco ou dano relevante aos titulares [valor: 5,00 pontos];\n2 - dever de investigação, contenção e preservação de evidências [valor: 5,00 pontos];\n3 - decisão fundamentada de comunicar ou não, e registro do incidente [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Ausência de prova de acesso não elimina risco quando exposição e vulnerabilidade tornam dano provável e grave.\nPontos que o corretor procura:\n- Aspecto 1: natureza e sensibilidade dos dados, volume, identificabilidade, vulnerabilidade dos titulares, possibilidade de fraude/discriminação, medidas de proteção existentes.\n- Aspecto 2: contenção imediata, revogação de credenciais, logs, forense, correção da causa raiz, envolvimento de encarregado e segurança da informação.\n- Aspecto 3: registro de incidentes mesmo quando não comunicados, com fundamentação; comunicação à ANPD/titulares se risco relevante; revisão se surgirem fatos novos.\nArmadilha principal: Exigir prova de dano consumado para reconhecer risco relevante.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Incidentes de segurança e comunicação",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Operador de nuvem sofre invasão e demora dias para avisar o controlador, que por sua vez perde o prazo de comunicação à ANPD. Cada um atribui a culpa ao outro.\nComando: Redija um texto dissertativo acerca das responsabilidades de controlador e operador em incidentes de segurança, abordando, necessariamente, os seguintes aspectos:\n1 - deveres contratuais e legais de comunicação entre operador e controlador [valor: 7,00 pontos];\n2 - responsabilidade perante ANPD e titulares [valor: 6,00 pontos];\n3 - cláusulas e controles preventivos em contratos de tratamento [valor: 7,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: O controlador responde pela comunicação externa, mas o operador deve alertar prontamente e cooperar.\nPontos que o corretor procura:\n- Aspecto 1: operador trata em nome do controlador (art. 5º, VII) e segue instruções; contrato deve prever notificação imediata/sem demora injustificada, cooperação e evidências.\n- Aspecto 2: controlador comunica ANPD e titulares (art. 48); operador pode responder solidariamente se descumprir obrigações ou instruções lícitas; sanções a ambos conforme conduta.\n- Aspecto 3: requisitos de segurança, suboperadores, auditoria, prazos de notificação, plano de resposta, testes e direito de fiscalização.\nArmadilha principal: Atribuir ao operador, em regra, a comunicação à ANPD em nome próprio, eximindo o controlador.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Incidentes de segurança e comunicação",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Após vazamento, empresa publica nota genérica afirmando que “leva privacidade a sério”, sem dizer quais dados foram afetados nem o que titulares devem fazer.\nComando: Redija um texto dissertativo acerca da comunicação adequada aos titulares afetados por incidente, abordando, necessariamente, os seguintes aspectos:\n1 - conteúdo mínimo e linguagem da comunicação [valor: 5,00 pontos];\n2 - canal, tempestividade e acessibilidade [valor: 5,00 pontos];\n3 - medidas de apoio e mitigação, como troca de senhas e monitoramento de fraude [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Comunicar não é fazer marketing de crise: titular precisa saber o que ocorreu, o risco e como se proteger.\nPontos que o corretor procura:\n- Aspecto 1: descrição da natureza do incidente, dados afetados, riscos, medidas adotadas, contato do encarregado e recomendações; Resolução CD/ANPD nº 15/2024.\n- Aspecto 2: comunicação direta quando possível, linguagem simples e clara, prazo alinhado ao da ANPD e acessibilidade; ampla divulgação se determinado.\n- Aspecto 3: redefinição de credenciais, bloqueio, canais de atendimento, monitoramento, reparação e prevenção de novos danos.\nArmadilha principal: Omitir dados afetados por reputação ou usar linguagem técnica incompreensível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Incidentes de segurança e comunicação",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Órgão público mantém sistemas legados sem autenticação multifator, sem cópias de segurança testadas e sem plano de resposta, apesar de tratar dados de milhões de cidadãos.\nComando: Redija um texto dissertativo acerca das medidas de segurança técnicas e administrativas exigidas pela LGPD, abordando, necessariamente, os seguintes aspectos:\n1 - dever de segurança e prevenção dos arts. 6º, VII e VIII, 46 e 47 [valor: 7,00 pontos];\n2 - controles técnicos e administrativos proporcionais ao risco [valor: 7,00 pontos];\n3 - relação entre segurança insuficiente, sanção e responsabilidade civil [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Segurança é obrigação de meio qualificada e contínua, proporcional à natureza, escala e risco do tratamento.\nPontos que o corretor procura:\n- Aspecto 1: medidas aptas a proteger contra acessos não autorizados e situações acidentais/ilícitas de destruição, perda, alteração, comunicação ou difusão; dever também de quem intervém no tratamento.\n- Aspecto 2: controle de acesso, MFA, criptografia, segmentação, atualizações, backups testados, logs, gestão de vulnerabilidades, treinamento, plano de resposta e testes.\n- Aspecto 3: ANPD pode dispor sobre padrões mínimos; falha de segurança pode caracterizar violação, gerar sanção e dever de indenizar, conforme nexo e excludentes.\nArmadilha principal: Exigir segurança absoluta ou, ao contrário, aceitar qualquer medida formal como suficiente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Governança, encarregado e RIPD",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Empresa nomeia como encarregado o diretor comercial, sem autonomia, sem canal público e sem conhecimento de proteção de dados, apenas para cumprir formalidade.\nComando: Redija um texto dissertativo acerca do encarregado pelo tratamento de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - atribuições legais do encarregado e requisitos de atuação [valor: 5,00 pontos];\n2 - indicação, divulgação pública e canal de comunicação, conforme a Resolução CD/ANPD nº 18/2024 [valor: 5,00 pontos];\n3 - autonomia, conflito de interesses e responsabilidade do controlador [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Encarregado é canal de comunicação e orientação, não escudo formal nem responsável pessoal automático pelas infrações.\nPontos que o corretor procura:\n- Aspecto 1: art. 41, § 2º: aceitar reclamações e comunicações dos titulares, receber comunicações da ANPD, orientar funcionários/contratados e executar atribuições determinadas ou previstas em normas.\n- Aspecto 2: indicação pelo controlador, identidade e contato divulgados publicamente de forma clara e objetiva; pessoa natural ou jurídica conforme regulamentação; canal acessível.\n- Aspecto 3: conhecimento, autonomia, acesso à alta gestão, evitar conflito de interesses; controlador mantém responsabilidade pelo tratamento.\nArmadilha principal: Atribuir ao encarregado responsabilidade pessoal automática por todas as violações da organização.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Governança, encarregado e RIPD",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Antes de lançar sistema de reconhecimento facial em transporte público, o controlador avalia riscos, alternativas menos invasivas e medidas de mitigação.\nComando: Redija um texto dissertativo acerca do relatório de impacto à proteção de dados pessoais (RIPD), abordando, necessariamente, os seguintes aspectos:\n1 - hipóteses de elaboração e solicitação pela ANPD [valor: 7,00 pontos];\n2 - conteúdo mínimo do RIPD [valor: 7,00 pontos];\n3 - uso do RIPD na decisão, transparência e revisão contínua [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: RIPD é instrumento preventivo de decisão, não documento burocrático posterior ao lançamento.\nPontos que o corretor procura:\n- Aspecto 1: art. 38: ANPD pode determinar ao controlador elaboração de RIPD, inclusive para dados sensíveis; também exigível em legítimo interesse e poder público nas hipóteses legais/regulamentares.\n- Aspecto 2: descrição dos tipos de dados, metodologia de coleta e garantia de segurança, análise de medidas, salvaguardas e mecanismos de mitigação de risco.\n- Aspecto 3: avaliar necessidade/proporcionalidade, alternativas, riscos residuais, consulta ao encarregado, revisão periódica e publicidade com proteção de segredos.\nArmadilha principal: Dizer que RIPD é obrigatório para todo e qualquer tratamento, sem distinção de risco ou determinação legal/regulatória.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Governança, encarregado e RIPD",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Organização não sabe quais dados coleta, onde estão, quem acessa nem por quanto tempo guarda, mas pretende implantar programa de privacidade.\nComando: Redija um texto dissertativo acerca de inventário, registro das operações e accountability, abordando, necessariamente, os seguintes aspectos:\n1 - dever de manter registro das operações de tratamento [valor: 5,00 pontos];\n2 - elementos de um inventário de dados útil à governança [valor: 5,00 pontos];\n3 - responsabilização e prestação de contas como princípio da LGPD [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Sem saber o que trata, a organização não consegue demonstrar conformidade nem proteger direitos.\nPontos que o corretor procura:\n- Aspecto 1: art. 37: controlador e operador devem manter registro das operações, especialmente quando baseadas em legítimo interesse; ANPD pode dispor sobre forma.\n- Aspecto 2: finalidades, bases legais, categorias de dados e titulares, compartilhamentos, transferências, retenção, medidas de segurança e responsáveis.\n- Aspecto 3: art. 6º, X: demonstração de adoção de medidas eficazes capazes de comprovar observância e eficácia; evidências, métricas e auditoria.\nArmadilha principal: Tratar accountability como mera existência de política publicada, sem evidências de efetividade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Governança, encarregado e RIPD",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Equipe de produto desenvolve aplicativo coletando o máximo de dados “para uso futuro”, com configurações padrão permissivas e consentimento pré-marcado.\nComando: Redija um texto dissertativo acerca de privacidade por design e por padrão, abordando, necessariamente, os seguintes aspectos:\n1 - fundamento nos princípios da LGPD e no art. 46, § 2º [valor: 7,00 pontos];\n2 - aplicação prática em arquitetura, experiência do usuário e configurações padrão [valor: 7,00 pontos];\n3 - relação com minimização, segurança e direitos dos titulares [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Proteção de dados deve nascer no desenho do sistema e ser a configuração padrão mais protetiva.\nPontos que o corretor procura:\n- Aspecto 1: medidas de segurança desde a concepção até a execução; princípios de finalidade, necessidade, prevenção e responsabilização.\n- Aspecto 2: coleta mínima, opt-in granular, padrões restritivos, pseudonimização, criptografia, retenção curta, testes e participação do encarregado.\n- Aspecto 3: facilita acesso, oposição, eliminação e segurança; reduz superfície de ataque e dano em incidente.\nArmadilha principal: Reduzir privacy by design a aviso de privacidade ou tela de consentimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Governança, encarregado e RIPD",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Controlador contrata dezenas de operadores e suboperadores sem avaliar segurança, sem cláusulas de proteção de dados e sem saber onde os dados são armazenados.\nComando: Redija um texto dissertativo acerca da governança de terceiros no tratamento de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - distinção entre controlador, operador e suboperador e critérios de enquadramento [valor: 5,00 pontos];\n2 - due diligence, cláusulas contratuais e monitoramento [valor: 5,00 pontos];\n3 - responsabilidade solidária e dever de reparação [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Terceirizar operação não terceiriza responsabilidade pela proteção de dados.\nPontos que o corretor procura:\n- Aspecto 1: controlador decide finalidades e meios essenciais; operador trata em nome do controlador segundo instruções; análise fática, não só rótulo contratual.\n- Aspecto 2: avaliação de risco, segurança, localização, subcontratação, confidencialidade, notificação de incidentes, auditoria, devolução/eliminação ao fim do contrato.\n- Aspecto 3: operador responde solidariamente se descumprir obrigações da LGPD ou instruções lícitas; controlador responde por danos e pela escolha/fiscalização.\nArmadilha principal: Aceitar cláusula contratual que, por si só, transfere toda a responsabilidade ao operador perante titulares e ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Transferência internacional e dados sensíveis/crianças",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Empresa brasileira envia dados de clientes para matriz em país sem lei geral de proteção de dados, alegando apenas necessidade operacional e contrato interno.\nComando: Redija um texto dissertativo acerca da transferência internacional de dados pessoais, abordando, necessariamente, os seguintes aspectos:\n1 - hipóteses autorizadoras do art. 33 da LGPD [valor: 7,00 pontos];\n2 - decisão de adequação, cláusulas-padrão contratuais e garantias do art. 34, conforme a Resolução CD/ANPD nº 19/2024 [valor: 7,00 pontos];\n3 - transparência ao titular e responsabilidade do exportador brasileiro [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Transferência internacional exige hipótese do art. 33 e garantia efetiva, não mera conveniência operacional.\nPontos que o corretor procura:\n- Aspecto 1: país com nível adequado reconhecido pela ANPD; garantias contratuais/globais/selos; cooperação internacional; políticas públicas; consentimento específico e destacado com informação prévia; obrigação legal, contrato, exercício de direitos e outras hipóteses legais.\n- Aspecto 2: avaliação de adequação, cláusulas-padrão aprovadas pela ANPD, cláusulas específicas, normas corporativas globais e selos/certificados/códigos; Resolução nº 19/2024.\n- Aspecto 3: informação sobre transferência, direitos exercíveis, responsabilidade do controlador/exportador e fiscalização pela ANPD.\nArmadilha principal: Confundir transferência internacional com simples acesso remoto sem relevância jurídica ou dispensar garantia por ser empresa do mesmo grupo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Transferência internacional e dados sensíveis/crianças",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Plataforma de educação coleta dados de crianças, exibe publicidade comportamental e pede consentimento genérico no cadastro feito pela própria criança.\nComando: Redija um texto dissertativo acerca do tratamento de dados pessoais de crianças e adolescentes, abordando, necessariamente, os seguintes aspectos:\n1 - melhor interesse e consentimento específico e em destaque de pelo menos um dos pais ou responsável legal [valor: 7,00 pontos];\n2 - limites à coleta, publicidade e condicionamento de participação em jogos/aplicações [valor: 7,00 pontos];\n3 - transparência em linguagem simples, clara e acessível e salvaguardas técnicas [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Criança não é titular comum: melhor interesse e proteção reforçada limitam coleta e exploração comercial.\nPontos que o corretor procura:\n- Aspecto 1: art. 14: tratamento no melhor interesse; consentimento específico e em destaque de pelo menos um dos pais/responsável legal, com exceções estritas para contato/proteção e vedação de repasse.\n- Aspecto 2: não condicionar participação em jogos, aplicações ou atividades ao fornecimento além do estritamente necessário; cautela com perfilamento e publicidade direcionada, ECA e normas consumeristas.\n- Aspecto 3: informações simples, claras e acessíveis, consideradas características do usuário; verificação proporcional do consentimento, minimização e controles parentais.\nArmadilha principal: Aceitar consentimento da própria criança como suficiente ou ignorar a exceção limitada do art. 14, § 3º.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Transferência internacional e dados sensíveis/crianças",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Operadora de plano de saúde compartilha dados de saúde com empregadores e empresas de marketing, alegando legítimo interesse e prevenção de custos.\nComando: Redija um texto dissertativo acerca do tratamento e compartilhamento de dados pessoais sensíveis de saúde, abordando, necessariamente, os seguintes aspectos:\n1 - conceito de dado sensível e bases legais do art. 11 [valor: 5,00 pontos];\n2 - vedação de comunicação/compartilhamento entre controladores para vantagem econômica em saúde, e suas exceções [valor: 5,00 pontos];\n3 - salvaguardas, sigilo profissional e riscos de discriminação [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Dado de saúde exige base legal específica e não pode circular para vantagem econômica em prejuízo do titular.\nPontos que o corretor procura:\n- Aspecto 1: dado sobre saúde é sensível (art. 5º, II); consentimento específico e destacado ou hipóteses do art. 11, II, como obrigação legal, tutela da saúde por profissionais/serviços/autoridade sanitária e prevenção à fraude em identificação/autenticação.\n- Aspecto 2: art. 11, § 4º: vedada comunicação ou uso compartilhado entre controladores de dados sensíveis de saúde para obter vantagem econômica, ressalvadas hipóteses de prestação de serviços de saúde, assistência farmacêutica e atenção à saúde e transações financeiras/administrativas decorrentes.\n- Aspecto 3: sigilo, acesso restrito, minimização, não discriminação, RIPD e segurança reforçada.\nArmadilha principal: Invocar legítimo interesse para dados sensíveis de saúde.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Transferência internacional e dados sensíveis/crianças",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Empresa usa reconhecimento facial para controle de ponto e acesso, sem alternativa para empregados que não queiram fornecer biometria, guardando modelos faciais por prazo indeterminado.\nComando: Redija um texto dissertativo acerca do tratamento de dados biométricos no contexto laboral, abordando, necessariamente, os seguintes aspectos:\n1 - biometria como dado sensível e bases legais cabíveis, com limites do consentimento do empregado [valor: 7,00 pontos];\n2 - necessidade, proporcionalidade, alternativas menos invasivas e retenção [valor: 7,00 pontos];\n3 - segurança, riscos de vazamento irreversível e direitos dos titulares [valor: 6,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 60 minutos. Valor total: 20,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Biometria no trabalho só se justifica com necessidade demonstrada, alternativa proporcional e proteção reforçada.\nPontos que o corretor procura:\n- Aspecto 1: dado biométrico vinculado a pessoa natural é sensível; consentimento pode ser viciado por assimetria; avaliar obrigação legal, prevenção à fraude/autenticação e outras hipóteses do art. 11, sem legítimo interesse.\n- Aspecto 2: finalidade específica, necessidade, meio menos invasivo, retenção limitada, eliminação após término, transparência.\n- Aspecto 3: criptografia, templates protegidos, acesso restrito, RIPD; biometria vazada não se troca como senha; direitos de acesso, oposição quando cabível e eliminação.\nArmadilha principal: Considerar consentimento do empregado sempre livre, mesmo sem alternativa real.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Transferência internacional e dados sensíveis/crianças",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Serviço de nuvem armazena dados brasileiros em múltiplos países, usa suboperadores estrangeiros e afirma que o titular consentiu genericamente com “transferências globais”.\nComando: Redija um texto dissertativo acerca de governança de transferências internacionais em serviços em nuvem, abordando, necessariamente, os seguintes aspectos:\n1 - identificação de transferências, acessos remotos e suboperadores internacionais [valor: 5,00 pontos];\n2 - garantias contratuais, cláusulas-padrão e avaliação do país de destino [valor: 5,00 pontos];\n3 - direitos dos titulares, transparência e plano de saída/repatriação de dados [valor: 5,00 pontos].\nExtensão sugerida: 25 a 30 linhas. Tempo sugerido: 50 minutos. Valor total: 15,00 pontos.",
+      "resposta": null,
+      "comentario": "Tese possível: Nuvem global não elimina dever de mapear destinos, garantir proteção equivalente e assegurar direitos.\nPontos que o corretor procura:\n- Aspecto 1: transferência inclui comunicação, compartilhamento e acesso internacional; mapear países, finalidades, categorias de dados e cadeia de suboperadores.\n- Aspecto 2: art. 33 e Resolução CD/ANPD nº 19/2024: adequação, cláusulas-padrão, normas corporativas globais, avaliação de leis do destino e medidas suplementares.\n- Aspecto 3: informação clara, exercício de direitos no Brasil, responsabilidade do exportador, portabilidade, eliminação e repatriação ao fim do contrato.\nArmadilha principal: Aceitar consentimento genérico para “transferências globais” sem informação específica sobre caráter internacional e destino.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma instituição financeira negou crédito a um consumidor exclusivamente por meio de modelo de pontuação automatizado. Ao pedir explicações, o titular recebeu apenas a resposta genérica de que \"o algoritmo identificou risco elevado\", sem acesso aos critérios utilizados.\nComando: Redija um texto dissertativo acerca do direito à revisão de decisões automatizadas previsto na LGPD, abordando, necessariamente:\n1. o conteúdo e os limites do direito assegurado pelo art. 20 da LGPD, inclusive quanto a decisões que definem perfil pessoal, profissional, de consumo ou de crédito (7,00 pontos);\n2. o dever de fornecer informações claras e adequadas sobre critérios e procedimentos, em tensão com o segredo comercial e industrial (7,00 pontos);\n3. o papel da ANPD diante da recusa de informações sob alegação de segredo (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: O art. 20 da LGPD garante revisão e explicabilidade mínimas, sem impor a revelação integral do modelo, cabendo à ANPD auditar quando o segredo for invocado.\nPontos que o corretor procura:\n- Aspecto 1: revisão de decisão tomada unicamente com base em tratamento automatizado que afete interesses do titular; perfilamento incluído; revisão não é sinônimo automático de reversão nem, na redação legal, de revisão necessariamente humana em todos os casos.\n- Aspecto 2: informações claras e adequadas sobre critérios e procedimentos; ponderação com segredo comercial/industrial (art. 20, § 1º); explicação genérica é insuficiente; técnicas como fatores determinantes e contrafactuais podem equilibrar os interesses.\n- Aspecto 3: art. 20, § 2º: a ANPD pode determinar auditoria para verificar aspectos discriminatórios quando as informações não forem fornecidas por segredo; fiscalização, sanções do art. 52 e governança.\nArmadilha principal: Afirmar que a LGPD já impõe, expressamente e sem exceção, revisão humana e abertura total do código-fonte do algoritmo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um órgão público pretende usar IA para triar pedidos de benefício social, priorizando casos e sugerindo indeferimentos. Dados históricos revelam sub-representação de moradores de determinadas regiões, com risco de reprodução de desigualdades.\nComando: Redija um texto dissertativo sobre o uso de IA pelo poder público em decisões que afetam direitos, abordando, necessariamente:\n1. os princípios da LGPD aplicáveis, especialmente finalidade, necessidade, transparência, prevenção e não discriminação (7,00 pontos);\n2. medidas de governança e avaliação prévia de impacto para mitigar vieses e erros (7,00 pontos);\n3. garantias de contestação pelo cidadão e responsabilidade do agente público (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: IA no setor público só é legítima com base legal, avaliação de impacto, supervisão humana efetiva e canal real de contestação.\nPontos que o corretor procura:\n- Aspecto 1: arts. 6º e 7º/23 da LGPD; tratamento pelo poder público para políticas públicas; não discriminação como princípio expresso; eficiência administrativa não afasta direitos fundamentais.\n- Aspecto 2: relatório de impacto à proteção de dados (art. 38), testes de viés, qualidade e representatividade dos dados, registro de decisões, supervisão humana, monitoramento contínuo e privacy by design (art. 46, § 2º).\n- Aspecto 3: direito de petição e revisão (art. 20), devido processo, motivação do ato administrativo, responsabilidade estatal e do controlador/operador, sem transferência da culpa ao fornecedor.\nArmadilha principal: Tratar a IA como mera ferramenta neutra e dispensar motivação e contestação porque houve \"supervisão humana\" formal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma empresa de recrutamento utiliza IA para classificar currículos e eliminar candidatos. O modelo foi treinado com dados históricos de contratações e passou a desfavorecer mulheres para cargos de liderança, ainda que o sexo não fosse variável de entrada.\nComando: Redija um texto dissertativo acerca da discriminação algorítmica no recrutamento automatizado, abordando, necessariamente:\n1. como vieses podem surgir mesmo sem uso direto de dado sensível (5,00 pontos);\n2. os deveres do controlador à luz da LGPD e da legislação antidiscriminatória (5,00 pontos);\n3. medidas técnicas e organizacionais de prevenção, detecção e correção (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A ausência de variável sensível não elimina discriminação indireta por proxies, impondo auditoria contínua ao controlador.\nPontos que o corretor procura:\n- Aspecto 1: viés histórico, de amostragem e de rotulagem; variáveis substitutas (proxies) como CEP, lacunas de carreira e instituição de ensino; correlações espúrias.\n- Aspecto 2: princípio da não discriminação (art. 6º, IX, LGPD), dados sensíveis do art. 5º, II, responsabilidade e prestação de contas (art. 6º, X), direitos do titular e ônus de demonstrar conformidade.\n- Aspecto 3: testes de impacto desproporcional, balanceamento, validação com grupos, explicabilidade, revisão humana qualificada, documentação e descarte/re-treinamento do modelo.\nArmadilha principal: Sustentar que retirar o atributo sensível do treinamento (\"fairness through unawareness\") resolve o problema.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um fornecedor de IA generativa treina modelo de linguagem com grandes volumes de textos coletados na internet, incluindo dados pessoais publicados por terceiros, e depois comercializa respostas que, ocasionalmente, reproduzem informações pessoais desatualizadas.\nComando: Redija um texto dissertativo sobre o tratamento de dados pessoais no treinamento e no uso de IA generativa, abordando, necessariamente:\n1. a necessidade de base legal e a observância dos princípios da LGPD nas fases de coleta, treinamento e inferência (7,00 pontos);\n2. os direitos dos titulares diante de dados memorizados ou reproduzidos pelo modelo (7,00 pontos);\n3. medidas de governança, minimização e segurança proporcionais ao risco (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Dado publicamente acessível não é dado livre de proteção; cada fase do ciclo da IA exige base legal, finalidade e salvaguardas próprias.\nPontos que o corretor procura:\n- Aspecto 1: bases legais do art. 7º (e art. 11 para sensíveis); legítimo interesse exige teste de balanceamento e não é carta branca; finalidade, necessidade, transparência e compatibilidade com o contexto de coleta (art. 7º, §§ 3º e 4º, sem prejuízo dos princípios).\n- Aspecto 2: acesso, correção, eliminação e oposição (art. 18); dificuldade técnica de \"desaprendizado\" não extingue o direito, mas pode modular a forma de cumprimento; risco de alucinação e inexatidão.\n- Aspecto 3: filtragem e deduplicação, anonimização/pseudonimização, controles de saída, registro de fontes, RIPD, gestão de fornecedores e resposta a incidentes.\nArmadilha principal: Afirmar que, por estar na internet, o dado pessoal pode ser usado para qualquer finalidade sem base legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um hospital avalia adotar sistema de IA para apoiar diagnósticos por imagem. O fornecedor promete alta acurácia, mas não revela dados de treinamento, limitações por subgrupo populacional nem procedimento de atualização do modelo.\nComando: Redija um texto dissertativo acerca da adoção responsável de IA em saúde, abordando, necessariamente:\n1. a natureza sensível dos dados de saúde e as bases legais pertinentes (5,00 pontos);\n2. requisitos de validação, explicabilidade e supervisão profissional (5,00 pontos);\n3. alocação de responsabilidades entre hospital, fornecedor e profissional de saúde (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Em saúde, acurácia média não basta: exigem-se validação local, transparência de limitações e decisão clínica responsável.\nPontos que o corretor procura:\n- Aspecto 1: dado referente à saúde é sensível (art. 5º, II, LGPD); hipóteses restritas do art. 11, como tutela da saúde por profissionais/serviços/autoridade sanitária e consentimento específico e destacado quando cabível.\n- Aspecto 2: validação externa e local, desempenho por subgrupos, deriva de modelo, registro de versão, explicabilidade adequada ao clínico e ao paciente, supervisão humana não meramente formal.\n- Aspecto 3: controlador e operador (arts. 5º, VI e VII, e 39), responsabilidade civil e administrativa, dever de informação, contratos com cláusulas de auditoria e segurança.\nArmadilha principal: Confundir apoio à decisão com substituição do juízo clínico e atribuir toda a responsabilidade ao algoritmo ou ao fornecedor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Debate-se no Congresso a criação de marco legal da inteligência artificial, com classificação de sistemas por risco e obrigações diferenciadas. Empresas alegam risco de freio à inovação; entidades civis cobram proteção contra usos de alto risco.\nComando: Redija um texto dissertativo sobre a regulação da IA por abordagem baseada em risco, abordando, necessariamente:\n1. fundamentos e vantagens da gradação de obrigações conforme o risco (5,00 pontos);\n2. a relação entre um futuro marco de IA e a LGPD já vigente (5,00 pontos);\n3. desafios institucionais de fiscalização, coordenação regulatória e atualização normativa (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A regulação por risco concentra exigências onde há maior potencial de dano, sem criar vácuo para os demais usos nem duplicar a LGPD.\nPontos que o corretor procura:\n- Aspecto 1: proporcionalidade, proibição ou controle reforçado de usos inaceitáveis/altos riscos, obrigações leves para baixo risco, avaliação de impacto algorítmico e gestão contínua.\n- Aspecto 2: LGPD já incide quando há dados pessoais (arts. 6º, 20, 46 e 50); marco de IA tende a cobrir também segurança, direitos fundamentais e sistemas sem dados pessoais; necessidade de harmonização e de evitar sobreposição.\n- Aspecto 3: capacidade técnica do regulador, coordenação entre ANPD e reguladores setoriais, normas técnicas, sandbox, atualização diante da evolução tecnológica; PL n.º 2.338/2023 como proposta em tramitação, não lei vigente.\nArmadilha principal: Tratar projeto de lei de IA como norma já em vigor ou afirmar que, sem marco específico, não há nenhuma regra aplicável hoje.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Inteligência Artificial e decisões automatizadas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma plataforma de comércio eletrônico usa IA para personalizar preços e ofertas conforme o perfil do usuário. Alguns consumidores passam a pagar mais pelo mesmo produto, sem saber que o preço foi individualizado.\nComando: Redija um texto dissertativo acerca da personalização algorítmica de preços e ofertas, abordando, necessariamente:\n1. perfilamento, transparência e direitos do titular na LGPD (5,00 pontos);\n2. limites impostos pela defesa do consumidor e pela vedação de práticas discriminatórias (5,00 pontos);\n3. medidas regulatórias e de autorregulação capazes de equilibrar inovação e proteção (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Personalizar não é, por si, ilícito, mas preço individualizado opaco e discriminatório viola transparência, boa-fé e não discriminação.\nPontos que o corretor procura:\n- Aspecto 1: definição de perfil e decisão automatizada (art. 20), princípios da transparência, finalidade e não discriminação; informação sobre critérios e direito de revisão/oposição quando aplicável.\n- Aspecto 2: CDC: informação clara (art. 6º, III), práticas abusivas e discriminação de consumidor (art. 39), boa-fé objetiva; distinção entre segmentação legítima e exploração de vulnerabilidade.\n- Aspecto 3: divulgação da personalização, auditoria de impacto, limites ao uso de dados sensíveis e proxies, canais de contestação e fiscalização coordenada ANPD/Senacon.\nArmadilha principal: Concluir que toda diferenciação de preço é proibida, sem distinguir discriminação ilícita de segmentação transparente e justificada.\nEIXO 2 — PLATAFORMAS DIGITAIS E MARCO CIVIL DA INTERNET (43-48)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Após notificação extrajudicial detalhada sobre publicação ilícita de terceiro, uma rede social manteve o conteúdo no ar por semanas, alegando que somente ordem judicial específica poderia obrigá-la a removê-lo, nos termos literais do art. 19 do Marco Civil da Internet.\nComando: Redija um texto dissertativo sobre a responsabilidade civil de provedores de aplicações por conteúdo de terceiros após o julgamento do STF de 2025, abordando, necessariamente:\n1. a regra geral que passou a prevalecer quanto à notificação extrajudicial e à remoção (7,00 pontos);\n2. as hipóteses de dever de cuidado e de responsabilidade agravada, inclusive conteúdo impulsionado ou pago (7,00 pontos);\n3. as exceções e cautelas para preservação da liberdade de expressão (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: O STF declarou a inconstitucionalidade parcial do art. 19: como regra, a plataforma responde se, notificada extrajudicialmente, não remover conteúdo ilícito, com regimes agravados para riscos graves e exceções pontuais.\nPontos que o corretor procura:\n- Aspecto 1: Temas 533 e 987 da repercussão geral (RE 1.037.396 e RE 1.052.934, jun./2025); superação da exigência exclusiva de ordem judicial; notificação deve permitir identificação do conteúdo e da ilicitude.\n- Aspecto 2: dever de cuidado diante de crimes graves e conteúdos antidemocráticos/ilícitos evidentes, falha sistêmica, presunção de responsabilidade em impulsionamento pago e redes artificiais de distribuição; canais de denúncia, transparência e devido processo de moderação.\n- Aspecto 3: manutenção da exigência de ordem judicial para crimes contra a honra, conforme a tese do STF; vedação de censura prévia generalizada, contraditório do usuário e proporcionalidade.\nArmadilha principal: Continuar afirmando, sem ressalvas, que provedor só responde após descumprir ordem judicial específica, como na leitura literal anterior a 2025.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Durante período eleitoral, vídeos falsos sobre o processo de votação foram impulsionados mediante pagamento e recomendados massivamente pelo algoritmo de uma plataforma, que demorou a agir mesmo após alertas de autoridades.\nComando: Redija um texto dissertativo acerca da responsabilidade das plataformas por desinformação impulsionada e recomendada algoritmicamente, abordando, necessariamente:\n1. a diferença entre conteúdo orgânico de terceiro e conteúdo impulsionado, pago ou artificialmente distribuído (5,00 pontos);\n2. deveres de prevenção, transparência e resposta tempestiva (5,00 pontos);\n3. limites constitucionais da moderação de conteúdo e riscos de remoção excessiva (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Quem lucra e amplifica algoritmicamente não é intermediário neutro: a amplificação atrai deveres reforçados, sem autorizar censura estatal genérica.\nPontos que o corretor procura:\n- Aspecto 1: tese do STF de 2025 sobre presunção de responsabilidade em anúncios/impulsionamento e redes artificiais; recomendação algorítmica como elemento de risco e de dever de cuidado, sem equiparar automaticamente todo conteúdo orgânico.\n- Aspecto 2: avaliação de risco sistêmico, rotulagem de conteúdo pago, biblioteca de anúncios, canais prioritários para autoridades, relatórios de transparência e ação célere.\n- Aspecto 3: liberdade de expressão (CF, art. 5º, IV e IX, e art. 220), vedação de censura prévia, critérios claros, notificação ao usuário, recurso e controle judicial.\nArmadilha principal: Defender remoção estatal prévia de qualquer conteúdo controvertido ou, no extremo oposto, imunidade absoluta da plataforma que impulsionou o conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma vítima de divulgação não consentida de imagem íntima pediu diretamente à plataforma a remoção do material. A empresa exigiu ordem judicial e manteve o conteúdo acessível por vários dias.\nComando: Redija um texto dissertativo sobre a proteção da vítima de exposição íntima não consentida na internet, abordando, necessariamente:\n1. a regra específica do art. 21 do Marco Civil da Internet (5,00 pontos);\n2. a articulação dessa regra com a LGPD e com a tutela de direitos da personalidade (5,00 pontos);\n3. medidas técnicas e procedimentais para remoção rápida e prevenção de reenvios (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Para imagem íntima não consentida, a notificação da vítima basta para gerar dever de remoção diligente, sem ordem judicial prévia.\nPontos que o corretor procura:\n- Aspecto 1: art. 21 do Marco Civil: responsabilidade subsidiária do provedor que, após notificação do participante ou representante legal, não remover de forma diligente conteúdo com cenas de nudez/atos sexuais de caráter privado divulgadas sem autorização.\n- Aspecto 2: imagem e dado pessoal/sensível conforme o caso, direitos da personalidade, dignidade, LGPD (eliminação e oposição) e tipificação penal correlata, sem confundir esferas.\n- Aspecto 3: canal acessível e sigiloso, remoção expedita, hash matching para bloquear reenvios, preservação de evidências para investigação e apoio à vítima.\nArmadilha principal: Aplicar ao caso a regra geral antiga do art. 19 e exigir ordem judicial, ignorando a exceção expressa do art. 21.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um serviço de mensagens com criptografia de ponta a ponta é pressionado a identificar autores de mensagens ilícitas e a varrer conteúdos privados. A empresa afirma não ter acesso ao teor das comunicações.\nComando: Redija um texto dissertativo acerca dos limites técnicos e jurídicos da moderação em serviços criptografados, abordando, necessariamente:\n1. privacidade, sigilo das comunicações e proteção de dados no Marco Civil e na LGPD (7,00 pontos);\n2. alternativas de investigação e prevenção que não rompam a criptografia de forma generalizada (7,00 pontos);\n3. deveres proporcionais do provedor quanto a metadados, denúncias e cooperação com autoridades (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A criptografia de ponta a ponta protege direitos e segurança coletiva; o combate a ilícitos deve usar meios dirigidos e proporcionais, não vigilância generalizada.\nPontos que o corretor procura:\n- Aspecto 1: CF, art. 5º, X e XII; Marco Civil, arts. 7º e 10; LGPD, segurança e minimização; impossibilidade técnica não é simples recusa quando não há acesso ao conteúdo.\n- Aspecto 2: denúncia pelo destinatário, preservação dirigida, investigação de endpoints com ordem judicial, metadados nos limites legais, educação e desenho seguro; riscos de backdoors e de varredura no cliente.\n- Aspecto 3: guarda de registros nos prazos do Marco Civil (arts. 13 e 15), fornecimento mediante ordem judicial, canais de denúncia, transparência e combate a contas abusivas.\nArmadilha principal: Exigir que o provedor entregue conteúdo que tecnicamente não possui ou defender quebra generalizada da criptografia sem teste de proporcionalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma grande plataforma estrangeira, sem representante claro no Brasil, remove contas e conteúdos por critérios automatizados opacos, sem indicar motivos nem oferecer recurso efetivo aos usuários brasileiros.\nComando: Redija um texto dissertativo sobre governança e devido processo na moderação de conteúdo por plataformas digitais, abordando, necessariamente:\n1. deveres de transparência, motivação e contestação das decisões de moderação (5,00 pontos);\n2. exigências de presença, representação e cumprimento de ordens no Brasil (5,00 pontos);\n3. o papel coordenado de Judiciário, ANPD e outros reguladores (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Poder privado de moderação em larga escala exige devido processo mínimo, transparência e sujeição efetiva à jurisdição brasileira.\nPontos que o corretor procura:\n- Aspecto 1: regras claras e acessíveis, notificação fundamentada, recurso humano tempestivo, relatórios de transparência e auditoria de erros automatizados, na linha das diretrizes do STF em 2025.\n- Aspecto 2: Marco Civil, art. 11 (lei brasileira para coleta/tratamento no Brasil) e dever de representante legal para provedores alcançados pela tese de 2025; cumprimento de ordens e sanções proporcionais.\n- Aspecto 3: Judiciário para conflitos concretos, ANPD para dados pessoais, autoridades eleitorais/concorrenciais/consumidor conforme a matéria; evitar regulação estatal de mérito editorial.\nArmadilha principal: Tratar a plataforma como Estado para todos os fins ou, inversamente, como empresa imune a qualquer dever procedimental por ser privada e estrangeira.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Plataformas digitais e Marco Civil da Internet",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um provedor de conexão passou a priorizar o tráfego de serviços parceiros e a reduzir a velocidade de aplicações concorrentes, alegando gestão técnica da rede e liberdade contratual.\nComando: Redija um texto dissertativo acerca da neutralidade da rede no Marco Civil da Internet, abordando, necessariamente:\n1. o conteúdo do dever de tratamento isonômico de pacotes de dados (5,00 pontos);\n2. as exceções técnicas e os requisitos de transparência admitidos (5,00 pontos);\n3. a fiscalização e a articulação entre ANATEL, ANPD e defesa da concorrência (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A neutralidade veda discriminação comercial do tráfego, admitindo apenas gestão técnica razoável, transparente e proporcional.\nPontos que o corretor procura:\n- Aspecto 1: art. 9º do Marco Civil: tratamento isonômico, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação; vedação de bloqueio, monitoramento, filtragem ou análise salvo hipóteses legais/regulamentares.\n- Aspecto 2: requisitos técnicos indispensáveis e serviços de emergência, com transparência, proporcionalidade e isonomia; Decreto n.º 8.771/2016.\n- Aspecto 3: ANATEL como regulador de telecomunicações, CADE para abuso concorrencial e ANPD quando houver tratamento de dados pessoais; sanções do art. 12 do Marco Civil.\nArmadilha principal: Confundir neutralidade da rede com neutralidade de conteúdo das plataformas ou admitir priorização paga como simples liberdade contratual.\nEIXO 3 — ECA DIGITAL / CRIANÇAS E ADOLESCENTES (49-53)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "ECA Digital / crianças e adolescentes",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um aplicativo de vídeos curtos, amplamente acessado por crianças, recomenda conteúdos de forma compulsiva, exibe publicidade perfilada e permite compras internas sem verificação de idade nem ferramentas para responsáveis.\nComando: Redija um texto dissertativo sobre os deveres de proteção de crianças e adolescentes em ambientes digitais após a Lei n.º 15.211/2025 (ECA Digital), abordando, necessariamente:\n1. o âmbito de aplicação da lei e o princípio do melhor interesse (7,00 pontos);\n2. deveres de verificação de idade, controle parental e desenho seguro por padrão (7,00 pontos);\n3. vedações e limites ao perfilamento, à publicidade direcionada e a mecanismos de engajamento compulsivo (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: O ECA Digital impõe proteção por desenho a serviços direcionados ou de acesso provável por crianças e adolescentes, com fiscalização e sanções próprias.\nPontos que o corretor procura:\n- Aspecto 1: Lei n.º 15.211/2025, sancionada em 2025 com vigência após vacatio de seis meses (mar./2026); fornecedores de produtos/serviços de TI direcionados ou de acesso provável por esse público; melhor interesse e proteção integral (CF, art. 227; ECA).\n- Aspecto 2: mecanismos confiáveis e proporcionais de aferição de idade, supervisão/controle parental acessível, configurações mais protetivas por padrão, canais de denúncia e remoção de conteúdos de exploração/abuso.\n- Aspecto 3: proibição de perfilamento para publicidade direcionada a crianças/adolescentes, limites a design persuasivo/compulsivo e a loot boxes conforme a lei; articulação com o art. 14 da LGPD.\nArmadilha principal: Dizer que basta autodeclaração de idade por clique ou que a lei se aplica apenas a serviços formalmente \"infantis\", ignorando o acesso provável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "ECA Digital / crianças e adolescentes",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Para cumprir exigências de verificação etária, uma plataforma propõe coletar documento de identidade e biometria facial de todos os usuários, inclusive adultos, retendo os dados por tempo indeterminado.\nComando: Redija um texto dissertativo acerca da tensão entre verificação de idade e proteção de dados pessoais, abordando, necessariamente:\n1. os riscos de coleta excessiva e de exclusão de usuários legítimos (5,00 pontos);\n2. alternativas técnicas proporcionais e preservadoras da privacidade (5,00 pontos);\n3. a aplicação conjunta do ECA Digital e da LGPD, inclusive quanto a dados biométricos (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Verificar idade não autoriza vigilância massiva: a solução deve provar a faixa etária com o mínimo de dados possível.\nPontos que o corretor procura:\n- Aspecto 1: risco de vazamento, uso secundário, discriminação e barreiras para quem não tem documento/dispositivo; dado biométrico é sensível (LGPD, art. 5º, II).\n- Aspecto 2: estimativa etária no dispositivo, credenciais verificáveis, prova de atributo (\"maior de X\") sem revelar identidade, minimização, retenção curta e auditoria independente.\n- Aspecto 3: princípios da necessidade, finalidade, segurança e prevenção (LGPD, art. 6º); bases legais restritas para sensíveis (art. 11); RIPD e fiscalização da ANPD no âmbito de suas competências.\nArmadilha principal: Defender coleta integral de documentos de todos como única forma de conformidade, sem teste de proporcionalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "ECA Digital / crianças e adolescentes",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um jogo on-line popular entre adolescentes oferece caixas de recompensa aleatórias compráveis com dinheiro real, moedas virtuais confusas e recompensas por permanência prolongada, sem informações claras aos responsáveis.\nComando: Redija um texto dissertativo sobre a proteção de crianças e adolescentes em jogos e aplicações com mecanismos de monetização, abordando, necessariamente:\n1. os riscos das loot boxes e de técnicas persuasivas para esse público (5,00 pontos);\n2. os deveres previstos no ECA Digital e a articulação com a defesa do consumidor (5,00 pontos);\n3. medidas de desenho, transparência e controle parental adequadas (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Monetização baseada em aleatoriedade e compulsão é incompatível com o melhor interesse da criança e exige proibição/limites e transparência reforçada.\nPontos que o corretor procura:\n- Aspecto 1: vulnerabilidade cognitiva, gasto impulsivo, semelhança funcional com aposta, normalização de comportamento compulsivo e ofuscação de preço real.\n- Aspecto 2: Lei n.º 15.211/2025 veda loot boxes em jogos direcionados ou de acesso provável por crianças/adolescentes e impõe deveres de proteção; CDC veda publicidade abusiva dirigida à criança (art. 37, § 2º).\n- Aspecto 3: limites de gasto e tempo, aprovação parental para compras, preços em moeda real, ausência de recompensas compulsivas, relatórios e canais de denúncia.\nArmadilha principal: Tratar loot box como simples item cosmético neutro e transferir toda a responsabilidade aos pais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "ECA Digital / crianças e adolescentes",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma escola adota plataforma educacional que coleta localização, voz, imagem e desempenho de alunos, compartilha dados com empresas de publicidade e mantém perfis após o fim do ano letivo.\nComando: Redija um texto dissertativo acerca do tratamento de dados de crianças e adolescentes no contexto educacional, abordando, necessariamente:\n1. o regime do art. 14 da LGPD e o melhor interesse como critério central (7,00 pontos);\n2. bases legais, consentimento de responsável e limites ao uso comercial de dados escolares (7,00 pontos);\n3. governança, segurança e direitos de alunos e responsáveis (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Na educação, o melhor interesse prevalece sobre interesses comerciais: coleta mínima, finalidade pedagógica e vedação prática de perfilamento publicitário.\nPontos que o corretor procura:\n- Aspecto 1: art. 14 da LGPD: tratamento no melhor interesse; consentimento específico e em destaque de pelo menos um dos pais/responsável quando essa for a base; informações simples, claras e acessíveis.\n- Aspecto 2: nem todo tratamento escolar depende de consentimento (políticas públicas, obrigação legal), mas consentimento em relação assimétrica é frágil; incompatibilidade de publicidade perfilada com finalidade educacional e com o ECA Digital.\n- Aspecto 3: contrato escola-fornecedor com papéis de controlador/operador, minimização, retenção limitada, segurança, transparência, acesso/correção/eliminação e RIPD.\nArmadilha principal: Afirmar que o consentimento dos pais legitima qualquer coleta ou uso comercial dos dados dos alunos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "ECA Digital / crianças e adolescentes",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Pais publicam rotineiramente fotos, rotina e localização dos filhos em redes sociais, e uma plataforma passa a recomendar esses perfis a desconhecidos e a usar as imagens para treinar sistemas de reconhecimento.\nComando: Redija um texto dissertativo sobre a exposição de crianças e adolescentes em ambientes digitais, abordando, necessariamente:\n1. direitos da personalidade, privacidade e melhor interesse diante do sharenting (5,00 pontos);\n2. deveres das plataformas quanto a recomendação, contato por desconhecidos e uso das imagens (5,00 pontos);\n3. respostas jurídicas e educativas proporcionais, sem criminalização automática das famílias (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A autoridade parental não é ilimitada sobre a imagem da criança, e plataformas devem reduzir por desenho os riscos de exposição e contato indevido.\nPontos que o corretor procura:\n- Aspecto 1: CF, art. 227, ECA (arts. 17 e 18) e LGPD, art. 14; consentimento dos responsáveis não elimina o melhor interesse nem direitos futuros da criança.\n- Aspecto 2: contas privadas por padrão, limites a recomendação e mensagens de desconhecidos, remoção célere, vedação de perfilamento publicitário e cautela extrema com biometria/treinamento.\n- Aspecto 3: orientação, mediação, atuação do Ministério Público/Conselho Tutelar em casos graves, responsabilização proporcional e educação digital.\nArmadilha principal: Sustentar que, por terem sido postadas pelos pais, as imagens se tornam livres para qualquer uso pela plataforma.\nEIXO 4 — SEGURANÇA DA INFORMAÇÃO E MEDIDAS TÉCNICAS (54-59)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um órgão público sofreu ransomware que cifrou bases com dados pessoais de cidadãos. A investigação revelou senhas fracas, ausência de autenticação multifator, backups conectados à rede e demora de semanas para comunicar o fato.\nComando: Redija um texto dissertativo sobre a resposta a incidentes de segurança com dados pessoais, abordando, necessariamente:\n1. deveres preventivos de segurança previstos na LGPD (7,00 pontos);\n2. comunicação à ANPD e aos titulares, com prazos e conteúdo (7,00 pontos);\n3. medidas de contenção, recuperação e aprendizado institucional (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Incidente não é só falha técnica: é evento regulatório que exige prevenção prévia, comunicação tempestiva e remediação demonstrável.\nPontos que o corretor procura:\n- Aspecto 1: art. 46 da LGPD (medidas técnicas e administrativas aptas), art. 47, princípios da segurança e prevenção, privacy/security by design e gestão de acessos.\n- Aspecto 2: art. 48 e Resolução CD/ANPD n.º 15/2024: comunicação à ANPD em até 3 dias úteis do conhecimento, quando houver risco ou dano relevante, com informações mínimas e possibilidade de complementação; comunicação aos titulares em linguagem clara.\n- Aspecto 3: contenção, preservação de evidências, backups isolados/testados, autenticação multifator, plano de resposta, registro do incidente e revisão de controles.\nArmadilha principal: Afirmar que só se comunica incidente confirmado de vazamento para terceiros, ou ignorar o prazo regulamentar de 3 dias úteis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma empresa mantém base única com dados de milhões de clientes, acessível a todos os empregados com login comum, sem criptografia em repouso, sem registro de acessos e sem prazo de descarte.\nComando: Redija um texto dissertativo acerca de medidas técnicas e administrativas de proteção de dados pessoais, abordando, necessariamente:\n1. controles de acesso, autenticação e registro de atividades (5,00 pontos);\n2. criptografia, pseudonimização e minimização como salvaguardas (5,00 pontos);\n3. governança, retenção e eliminação segura de dados (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Segurança adequada combina menor privilégio, proteção criptográfica e ciclo de vida governado, de forma proporcional ao risco.\nPontos que o corretor procura:\n- Aspecto 1: identidade única, autenticação multifator, menor privilégio, segregação de funções, revisão periódica de acessos e logs íntegros monitorados.\n- Aspecto 2: criptografia em trânsito e em repouso, gestão de chaves, pseudonimização (LGPD, art. 13, § 4º) sem confundir com anonimização, coleta mínima e necessidade.\n- Aspecto 3: inventário de dados, prazos de retenção, eliminação após a finalidade (arts. 15 e 16), programa de governança (art. 50) e métricas.\nArmadilha principal: Listar ferramentas isoladas sem relacioná-las a risco, finalidade e prestação de contas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um sistema de saúde compartilha dados entre hospitais por API sem autenticação robusta, sem limitação de requisições e com respostas que expõem campos além dos necessários ao atendimento.\nComando: Redija um texto dissertativo sobre segurança e proteção de dados no desenvolvimento e na integração de sistemas, abordando, necessariamente:\n1. privacy by design e security by design desde a concepção (5,00 pontos);\n2. controles específicos para APIs e interoperabilidade em saúde (5,00 pontos);\n3. testes, monitoramento e gestão de vulnerabilidades ao longo do ciclo de vida (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Interoperabilidade segura exige desenho orientado a dados mínimos, autenticação forte e vigilância contínua, não apenas perímetro de rede.\nPontos que o corretor procura:\n- Aspecto 1: LGPD, art. 46, § 2º (proteção desde a concepção até a execução), modelagem de ameaças, minimização e padrões seguros por padrão.\n- Aspecto 2: OAuth 2.0/OpenID Connect ou equivalente, escopos mínimos, TLS, rate limiting, validação de entrada, respostas sem excesso de campos, auditoria de acessos a dados sensíveis.\n- Aspecto 3: testes de segurança, gestão de dependências e patches, registro e alertas, plano de incidentes e revisão de fornecedores.\nArmadilha principal: Tratar segurança como etapa final de testes ou confiar apenas em firewall e senha compartilhada entre sistemas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma pequena clínica, com poucos empregados, trata dados sensíveis de pacientes em planilhas e aplicativo de mensagens, alegando não ter recursos para programa completo de conformidade.\nComando: Redija um texto dissertativo acerca da proporcionalidade das medidas de segurança para agentes de tratamento de pequeno porte, abordando, necessariamente:\n1. o regime diferenciado previsto na LGPD e na regulamentação da ANPD (5,00 pontos);\n2. riscos que permanecem elevados mesmo em organizações pequenas (5,00 pontos);\n3. medidas essenciais e viáveis de conformidade proporcional (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Pequeno porte reduz formalidades, não o dever de proteger dados sensíveis: a proporcionalidade é pelo risco, não só pelo tamanho.\nPontos que o corretor procura:\n- Aspecto 1: LGPD, art. 55-J, XVIII, e Resolução CD/ANPD n.º 2/2022 (agentes de tratamento de pequeno porte), com flexibilizações como prazos e registro simplificado, sem isenção geral da lei.\n- Aspecto 2: dado de saúde é sensível; poucos registros podem causar dano grave; uso de canais pessoais e planilhas amplia exposição.\n- Aspecto 3: controle de acessos, senhas fortes/MFA, backup, antivírus/atualizações, treinamento, descarte seguro, contratos com operadores e plano simples de incidentes.\nArmadilha principal: Afirmar que micro e pequenas empresas estão dispensadas de cumprir a LGPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Para fins de pesquisa, um instituto propõe divulgar base de dados de saúde \"anonimizada\" apenas com retirada de nome e CPF, mantendo município pequeno, datas exatas, diagnóstico raro e idade detalhada.\nComando: Redija um texto dissertativo sobre anonimização, pseudonimização e risco de reidentificação, abordando, necessariamente:\n1. os conceitos legais e a diferença entre anonimização e pseudonimização (7,00 pontos);\n2. técnicas e critérios para avaliar risco de reidentificação (7,00 pontos);\n3. condições para compartilhamento e uso em pesquisa com salvaguardas (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Retirar identificadores diretos não anonimiza: se a reidentificação for razoavelmente possível, o dado continua pessoal e protegido.\nPontos que o corretor procura:\n- Aspecto 1: LGPD, art. 5º, III (dado anonimizado) e XI (anonimização), art. 12 (dado anonimizado fora do âmbito da lei salvo reversão com esforços razoáveis) e art. 13, § 4º (pseudonimização).\n- Aspecto 2: quasi-identificadores, ataques de ligação, k-anonimato, l-diversidade, privacidade diferencial, generalização/supressão e avaliação de contexto e de dados auxiliares.\n- Aspecto 3: acesso controlado, ambiente seguro, acordos de uso, vedação de reidentificação, comitês de ética e base legal para pesquisa (arts. 7º, IV, e 11, II, c).\nArmadilha principal: Equiparar pseudonimização ou simples remoção de nome/CPF a anonimização irreversível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Segurança da informação e medidas técnicas",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um órgão federal depende de fornecedor estrangeiro de nuvem para sistema crítico com dados pessoais, sem cláusulas claras sobre suboperadores, localização dos dados, auditoria e devolução ao fim do contrato.\nComando: Redija um texto dissertativo acerca da gestão de riscos em computação em nuvem e cadeia de fornecedores, abordando, necessariamente:\n1. papéis de controlador e operador e cláusulas contratuais essenciais (5,00 pontos);\n2. transferência internacional de dados e garantias aplicáveis (5,00 pontos);\n3. continuidade, portabilidade, auditoria e saída do contrato (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Contratar nuvem não transfere a responsabilidade do controlador: governança contratual e técnica deve acompanhar todo o ciclo do serviço.\nPontos que o corretor procura:\n- Aspecto 1: LGPD, arts. 37 a 39; instruções do controlador, confidencialidade, segurança, suboperadores, notificação de incidentes e cooperação com direitos dos titulares.\n- Aspecto 2: arts. 33 a 36 da LGPD e Resolução CD/ANPD n.º 19/2024 sobre transferência internacional (cláusulas-padrão e normas corporativas globais, conforme o caso).\n- Aspecto 3: backups, testes de restauração, formatos abertos, plano de saída, devolução/eliminação certificada, direito de auditoria e gestão de concentração de risco.\nArmadilha principal: Afirmar que dado em nuvem estrangeira está automaticamente proibido ou, ao contrário, fora do alcance da LGPD.\nEIXO 5 — REGULAÇÃO DE NOVAS TECNOLOGIAS / SANDBOX / AIR (60-64)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Regulação de novas tecnologias / regulatory sandbox / AIR",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma startup quer testar, por tempo limitado e com usuários reais, serviço inovador de verificação de identidade com biometria, ainda sem enquadramento regulatório claro e com riscos relevantes à privacidade.\nComando: Redija um texto dissertativo sobre o uso de regulatory sandbox pela ANPD, abordando, necessariamente:\n1. conceito, finalidade e base normativa do ambiente regulatório experimental (7,00 pontos);\n2. critérios de admissão, salvaguardas e limites do teste com dados pessoais (7,00 pontos);\n3. avaliação de resultados e transição para regulação definitiva ou encerramento (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Sandbox é experimento regulado e temporário para aprender com risco controlado, não dispensa genérica da LGPD nem salvo-conduto.\nPontos que o corretor procura:\n- Aspecto 1: Marco Legal das Startups (LC n.º 182/2021, art. 11) e atuação das agências/autoridades; suspensão ou flexibilização delimitada de exigências, com monitoramento.\n- Aspecto 2: inovação e benefício potencial, plano de teste, número de usuários, consentimento informado quando cabível, minimização, segurança reforçada, RIPD, critérios de parada e reparação.\n- Aspecto 3: métricas, relatório público, aprendizado para norma geral, migração para conformidade plena ou descontinuidade com eliminação/devolução de dados.\nArmadilha principal: Descrever sandbox como isenção total e por prazo indeterminado das leis de proteção de dados e do consumidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Regulação de novas tecnologias / regulatory sandbox / AIR",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: A ANPD estuda editar norma que imponha auditorias periódicas obrigatórias a todos os controladores, de grandes plataformas a pequenos negócios, sem estudo prévio dos custos e benefícios.\nComando: Redija um texto dissertativo acerca da Análise de Impacto Regulatório (AIR) na regulação de proteção de dados, abordando, necessariamente:\n1. finalidade, conteúdo e obrigatoriedade da AIR para agências reguladoras (7,00 pontos);\n2. alternativas regulatórias e proporcionalidade conforme risco e porte (7,00 pontos);\n3. participação social, transparência e avaliação posterior da norma (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: AIR qualifica a decisão regulatória ao comparar problema, alternativas e impactos, evitando norma uniforme e desproporcional.\nPontos que o corretor procura:\n- Aspecto 1: Lei n.º 13.848/2019, art. 6º, Lei de Liberdade Econômica (Lei n.º 13.874/2019, art. 5º) e Decreto n.º 10.411/2020; definição do problema, objetivos, alternativas, impactos e estratégia de implementação.\n- Aspecto 2: opção de não regular, autorregulação, guias, fiscalização orientada por risco, obrigações escalonadas por porte/risco e custos de conformidade.\n- Aspecto 3: consulta/audiência pública, publicidade dos estudos, indicadores e Análise de Resultado Regulatório (ARR) para revisar a norma.\nArmadilha principal: Confundir AIR (impacto da norma) com Relatório de Impacto à Proteção de Dados Pessoais do art. 38 da LGPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Regulação de novas tecnologias / regulatory sandbox / AIR",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Nova tecnologia de reconhecimento facial em espaços públicos promete ganhos de segurança, mas estudos apontam erros desiguais por raça e gênero e efeito inibidor sobre manifestações.\nComando: Redija um texto dissertativo sobre a regulação de tecnologias emergentes de alto risco, abordando, necessariamente:\n1. o equilíbrio entre precaução, inovação e direitos fundamentais (5,00 pontos);\n2. requisitos de avaliação prévia, transparência e controle humano (5,00 pontos);\n3. instrumentos regulatórios graduais, do guia ao banimento de usos específicos (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Alto risco não exige nem liberação acrítica nem proibição de toda a tecnologia, mas controle estrito e, para usos incompatíveis com direitos, vedação.\nPontos que o corretor procura:\n- Aspecto 1: proporcionalidade, precaução diante de dano grave/irreversível, não discriminação e liberdade de reunião/expressão; ônus de demonstrar eficácia e necessidade.\n- Aspecto 2: RIPD e avaliação de impacto algorítmico, testes por subgrupo, registro de uso, supervisão humana, contestação e auditoria independente; biometria como dado sensível.\n- Aspecto 3: normas técnicas, certificação, sandbox, autorização prévia, moratória ou proibição de identificação biométrica remota em massa conforme o contexto.\nArmadilha principal: Tratar precisão média do fornecedor como prova suficiente de legitimidade, sem recortes por grupo e sem base legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Regulação de novas tecnologias / regulatory sandbox / AIR",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Reguladores de dados, telecomunicações, concorrência e consumidor disputam competência sobre plataforma digital que concentra dados, define regras de mercado e modera conteúdo.\nComando: Redija um texto dissertativo acerca da coordenação regulatória em mercados digitais, abordando, necessariamente:\n1. a complementaridade entre proteção de dados, concorrência, consumidor e comunicações (5,00 pontos);\n2. mecanismos de cooperação, compartilhamento de informações e atuação conjunta (5,00 pontos);\n3. riscos de sobreposição, lacunas e captura regulatória (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Plataformas geram riscos multidimensionais que nenhum regulador resolve sozinho; coordenação institucional é parte da regulação efetiva.\nPontos que o corretor procura:\n- Aspecto 1: ANPD (dados), CADE (concorrência), Senacon/Procons (consumidor), ANATEL (telecomunicações) e Judiciário; dados como vantagem competitiva e como direito fundamental.\n- Aspecto 2: acordos de cooperação previstos na LGPD (art. 55-J), consultas, fiscalização conjunta, interoperabilidade de dados regulatórios com sigilo e devido processo.\n- Aspecto 3: bis in idem sancionatório, decisões contraditórias, forum shopping, assimetria de informação e captura; necessidade de competências claras e transparência.\nArmadilha principal: Atribuir à ANPD competência geral sobre todo o mercado digital, inclusive concorrência e conteúdo, sem base legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Regulação de novas tecnologias / regulatory sandbox / AIR",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma autoridade reguladora pretende substituir fiscalização presencial por monitoramento contínuo baseado em dados enviados pelas empresas, com alertas automatizados e priorização de inspeções.\nComando: Redija um texto dissertativo sobre regulação orientada por dados e fiscalização baseada em risco, abordando, necessariamente:\n1. vantagens e limites do uso de indicadores e automação na fiscalização (5,00 pontos);\n2. qualidade dos dados, vieses e direito de defesa dos fiscalizados (5,00 pontos);\n3. transparência dos critérios e avaliação dos resultados regulatórios (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Fiscalizar por risco otimiza recursos escassos, desde que o modelo seja auditável, contestável e não substitua o juízo regulatório.\nPontos que o corretor procura:\n- Aspecto 1: priorização de maior dano potencial, detecção precoce e menor custo; limites de correlação, dados incompletos e comportamento estratégico dos regulados.\n- Aspecto 2: governança e qualidade de dados, validação do modelo, registro de decisões, contraditório e ampla defesa antes de sanção.\n- Aspecto 3: publicação de critérios gerais, relatórios, indicadores de resultado e revisão periódica; proteção de sigilo e de dados pessoais no monitoramento.\nArmadilha principal: Defender sanção automática a partir de alerta algorítmico, sem processo administrativo e sem revisão humana.\nEIXO 6 — ÉTICA PÚBLICA E TRANSPARÊNCIA / LAI (65-67)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Ética pública e transparência / LAI",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um servidor da ANPD, após fiscalizar empresa de tecnologia, recebe oferta de emprego bem remunerado dessa mesma empresa e passa a participar de reuniões sobre o caso enquanto negocia a contratação.\nComando: Redija um texto dissertativo acerca de conflito de interesses e ética no serviço público regulatório, abordando, necessariamente:\n1. deveres éticos e vedação ao uso de informação privilegiada (5,00 pontos);\n2. mecanismos de prevenção, declaração, impedimento e quarentena (5,00 pontos);\n3. consequências administrativas e relação com improbidade administrativa (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: A credibilidade do regulador depende de afastamento imediato do caso e de controles de porta giratória, mesmo sem prova de vantagem indevida.\nPontos que o corretor procura:\n- Aspecto 1: Código de Ética do Servidor Público (Decreto n.º 1.171/1994), Lei n.º 12.813/2013 (conflito de interesses), moralidade e impessoalidade (CF, art. 37).\n- Aspecto 2: declaração de conflito, impedimento/suspeição, consulta à Comissão de Ética, quarentena de seis meses nas hipóteses legais e registro de agendas.\n- Aspecto 3: processo disciplinar (Lei n.º 8.112/1990), sanções éticas e, havendo dolo e tipificação, improbidade na Lei n.º 8.429/1992 com redação da Lei n.º 14.230/2021.\nArmadilha principal: Afirmar que só há infração se ficar provado recebimento de propina ou dano ao erário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Ética pública e transparência / LAI",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um cidadão pede, com base na Lei de Acesso à Informação, atas, estudos técnicos e dados sobre fiscalização de grande plataforma. O órgão nega tudo alegando genericamente sigilo comercial e proteção de dados pessoais.\nComando: Redija um texto dissertativo sobre transparência pública e limites do acesso à informação, abordando, necessariamente:\n1. a regra da publicidade e o dever de fundamentar restrições na LAI (7,00 pontos);\n2. o tratamento de informações pessoais e sigilosas, inclusive acesso parcial (7,00 pontos);\n3. instâncias de recurso e controle da negativa de acesso (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Na LAI, sigilo é exceção fundamentada e proporcional; a resposta adequada costuma ser divulgar com tarjas, não negar o todo.\nPontos que o corretor procura:\n- Aspecto 1: Lei n.º 12.527/2011: publicidade como regra, sigilo como exceção (art. 3º, I), transparência ativa e passiva, prazos e motivação da negativa.\n- Aspecto 2: informações pessoais (art. 31), hipóteses de sigilo dos arts. 23 e 24 com prazos de classificação, acesso parcial com ocultação da parte sigilosa (art. 7º, § 2º) e articulação com a LGPD.\n- Aspecto 3: recurso à autoridade superior, à CGU e à Comissão Mista de Reavaliação de Informações, conforme o caso, além de controle judicial e do TCU.\nArmadilha principal: Invocar \"LGPD\" ou \"sigilo comercial\" de forma genérica para negar integralmente documentos de interesse público.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Ética pública e transparência / LAI",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma agência reguladora publica apenas decisões finais, sem divulgar agendas de dirigentes, votos, estudos que embasaram normas nem dados de fiscalização, embora possua portal de transparência.\nComando: Redija um texto dissertativo acerca da transparência como instrumento de legitimidade e controle da regulação, abordando, necessariamente:\n1. transparência ativa, agendas e publicidade de processos decisórios (5,00 pontos);\n2. participação social em consultas e audiências públicas (5,00 pontos);\n3. limites legítimos de sigilo e proteção de dados no desenho da transparência (5,00 pontos).\nTotal: 15,00 pontos. Linhas sugeridas: 25. Tempo sugerido: 50 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Regulador independente precisa ser mais, e não menos, transparente: publicidade e participação legitimam decisões técnicas.\nPontos que o corretor procura:\n- Aspecto 1: LAI, art. 8º (transparência ativa), Lei das Agências (Lei n.º 13.848/2019: publicidade de reuniões e decisões colegiadas, agendas), dados abertos reutilizáveis.\n- Aspecto 2: consultas/audiências públicas obrigatórias em hipóteses legais, análise das contribuições, AIR e motivação das escolhas.\n- Aspecto 3: sigilo legal, dados pessoais, segredo comercial e segurança, com tarjamento e fundamentação, sem transformar exceção em regra.\nArmadilha principal: Confundir transparência com mera publicação formal em portal, sem dados úteis, tempestivos e compreensíveis.\nEIXO 7 — ESTUDO DE CASO TÉCNICO-REGULATÓRIO INTEGRADOR (68-70)",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Estudo de caso técnico-regulatório integrador",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma plataforma educacional com IA atende milhões de alunos menores de idade, perfilha comportamento para publicidade, decide automaticamente quem recebe reforço escolar e sofre vazamento de dados sensíveis. A empresa não comunicou o incidente e invoca segredo comercial para não explicar o algoritmo.\nComando: Redija um texto dissertativo, na condição de especialista da ANPD, propondo a atuação regulatória diante do caso, abordando, necessariamente:\n1. os ilícitos e riscos à luz da LGPD e do ECA Digital (7,00 pontos);\n2. medidas imediatas de fiscalização, comunicação de incidente e proteção dos titulares (7,00 pontos);\n3. sanções, medidas corretivas e monitoramento de longo prazo (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: O caso combina vulnerabilidade de menores, decisão automatizada opaca e incidente não comunicado, exigindo resposta urgente, proporcional e monitorada.\nPontos que o corretor procura:\n- Aspecto 1: LGPD, arts. 6º, 11, 14, 20, 46 e 48; Lei n.º 15.211/2025 (perfilamento publicitário, desenho seguro); melhor interesse e não discriminação.\n- Aspecto 2: comunicação à ANPD/titulares (Res. CD/ANPD n.º 15/2024, 3 dias úteis), contenção, preservação de evidências, RIPD, auditoria do algoritmo (art. 20, § 2º) e cooperação com órgãos de educação/consumidor.\n- Aspecto 3: sanções do art. 52 com dosimetria conforme a Resolução CD/ANPD n.º 4/2023 (considerar gravidade, reincidência e cooperação), plano de adequação, auditorias e transparência.\nArmadilha principal: Propor apenas multa, sem medidas de proteção imediata às crianças e sem corrigir o modelo de negócio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Estudo de caso técnico-regulatório integrador",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Um município contrata sistema de videomonitoramento com reconhecimento facial e IA para segurança pública. Não houve estudo de impacto, a base é compartilhada com empresas privadas e cidadãos não sabem como contestar abordagens baseadas em alertas do sistema.\nComando: Redija um texto dissertativo sobre a conformidade do sistema e as providências cabíveis, abordando, necessariamente:\n1. bases legais, finalidade e proporcionalidade do reconhecimento facial pelo poder público (7,00 pontos);\n2. avaliação de impacto, segurança, governança e limites ao compartilhamento (7,00 pontos);\n3. direitos dos cidadãos, contestação e responsabilização por erros (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Segurança pública não é cheque em branco para vigilância biométrica: sem base legal específica, necessidade demonstrada e governança, o sistema é desproporcional.\nPontos que o corretor procura:\n- Aspecto 1: biometria é dado sensível; LGPD, art. 4º, III, afasta a lei em segurança pública apenas com lei específica e fiscalização da ANPD (§§ 1º e 2º); CF, privacidade, igualdade e liberdade de locomoção/reunião.\n- Aspecto 2: RIPD/avaliação de impacto, testes de viés, minimização, retenção curta, segurança, registro de acessos, contratos e vedação de uso comercial incompatível.\n- Aspecto 3: informação ao cidadão, revisão de decisão automatizada quando aplicável, correção de cadastro, devido processo, responsabilidade estatal e do fornecedor.\nArmadilha principal: Afirmar que a LGPD simplesmente \"não se aplica\" à segurança pública, sem mencionar a exigência de lei específica e o papel da ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Estudo de caso técnico-regulatório integrador",
+      "tipo": "discursiva",
+      "texto": "Situação hipotética: Uma rede social impulsionou, mediante pagamento, anúncios com desinformação em saúde direcionados a adolescentes, usando perfilamento detalhado. Após notificações e alertas de autoridades, manteve os anúncios e não apresentou dados de moderação quando solicitados.\nComando: Redija um texto dissertativo, integrando Marco Civil da Internet, LGPD e ECA Digital, acerca da responsabilização e das medidas regulatórias cabíveis, abordando, necessariamente:\n1. a responsabilidade da plataforma pelo conteúdo impulsionado e pela demora na remoção (7,00 pontos);\n2. as violações relativas a perfilamento e proteção de adolescentes (7,00 pontos);\n3. a atuação coordenada dos órgãos competentes e as medidas de transparência e reparação (6,00 pontos).\nTotal: 20,00 pontos. Linhas sugeridas: 30. Tempo sugerido: 60 minutos.",
+      "resposta": null,
+      "comentario": "Tese possível: Impulsionamento pago, público adolescente e inércia após alerta agravam a responsabilidade e demandam resposta coordenada, não apenas remoção pontual.\nPontos que o corretor procura:\n- Aspecto 1: STF, Temas 533/987 (2025): notificação extrajudicial como regra, presunção de responsabilidade em conteúdo pago/impulsionado e dever de cuidado em ilícitos graves; liberdade de expressão como limite.\n- Aspecto 2: LGPD, arts. 6º, 14 e 20; Lei n.º 15.211/2025: vedação de perfilamento publicitário de crianças/adolescentes e deveres de desenho seguro; CDC e publicidade abusiva.\n- Aspecto 3: ANPD, autoridades de saúde/consumidor, Ministério Público e Judiciário conforme a competência; biblioteca de anúncios, relatórios de moderação, suspensão de impulsionamento ilícito, sanções e reparação coletiva.\nArmadilha principal: Tratar os anúncios pagos como conteúdo orgânico de terceiro imune à responsabilização da plataforma.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Em prova discursiva com tópicos questionadores, cada tópico deve ser atendido em trecho claramente localizável do texto, preferencialmente em parágrafo próprio, pois a omissão de um tópico deixa parte do critério de correção sem resposta.",
+      "resposta": "C",
+      "comentario": "O atendimento ao tema e aos tópicos é o critério-mãe da correção. Tópico ignorado não é detalhe esquecido: é parte da régua sem resposta, com perda direta de pontos de conteúdo e de estrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Na redação argumentativa, a tese deve ser apresentada apenas na conclusão, para que o examinador acompanhe primeiro os argumentos e só ao final descubra a posição defendida pelo candidato.",
+      "resposta": "E",
+      "comentario": "Na argumentativa, a tese é opinião defendível apresentada logo na introdução, para orientar a leitura. Escondê-la até a conclusão deixa o corretor sem saber para onde o texto vai.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Na questão discursiva expositiva ou em estudo de caso, em vez de tese opinativa, cabe um pressuposto orientador neutro que delimite o tema e organize a exposição dos aspectos pedidos no comando.",
+      "resposta": "C",
+      "comentario": "Nem toda discursiva pede opinião: na expositiva, na questão e no estudo de caso, um pressuposto neutro delimita e organiza. O erro é forçar tese opinativa onde o comando pede exposição técnica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Tangenciar o tema — escrever texto bem redigido sobre assunto próximo, sem responder diretamente ao comando — é falta leve, compensada pela qualidade gramatical e pela coesão do texto.",
+      "resposta": "E",
+      "comentario": "Fuga ou tangenciamento ao tema é falta grave e pode zerar ou derrubar a nota, conforme o edital. Gramática impecável não compensa responder ao que não foi perguntado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "A conclusão é o lugar adequado para introduzir argumento novo e decisivo que não foi desenvolvido no corpo do texto, pois é o último trecho lido pelo examinador.",
+      "resposta": "E",
+      "comentario": "A conclusão retoma a tese e fecha o texto, sem inventar assunto novo. Argumento decisivo não desenvolvido pertence ao desenvolvimento; na conclusão, ele surge sem prova e quebra a estrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Repetir a mesma ideia em parágrafos sucessivos, ainda que com sinônimos diferentes, prejudica a progressão textual, porque parágrafo novo deve trazer informação ou argumento novo.",
+      "resposta": "C",
+      "comentario": "É o \"encher linguiça\": repetir com sinônimos não faz o texto progredir. Teste prático: se o parágrafo é variação do anterior, ele deve ser substituído por ideia nova.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Diante de comando com três tópicos, é recomendável dedicar a maior parte das linhas ao tópico que o candidato domina melhor e tratar os demais em uma ou duas linhas, para maximizar a demonstração de conhecimento.",
+      "resposta": "E",
+      "comentario": "Desequilíbrio entre tópicos sugere resposta incompleta: tópico de três linhas ao lado de outro de quinze perde pontos no item mal desenvolvido. Distribua as linhas pelos tópicos antes de começar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Técnica de redação discursiva — estrutura, tese e aspectos",
+      "tipo": "certo_errado",
+      "texto": "Antes de escrever a versão definitiva, definir quantos parágrafos o texto terá, em que ordem os tópicos serão abordados e como as linhas serão distribuídas entre eles reduz o risco de fuga ao tema e de desequilíbrio entre as partes.",
+      "resposta": "C",
+      "comentario": "Estrutura formal e distribuição de linhas decididas antes da primeira linha são o esqueleto do texto. Sem esse plano, aumentam rasura, repetição e esquecimento de tópico no definitivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Para corrigir uma palavra na folha definitiva, o candidato deve escrevê-la por cima da palavra errada, reforçando os traços, de modo que o examinador perceba qual forma deve prevalecer.",
+      "resposta": "E",
+      "comentario": "Rasura correta é um traço simples sobre a palavra, seguindo o texto. Escrever por cima, rabiscar ou usar parênteses para \"anular\" suja a folha e derruba a legibilidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Assinatura, rubrica ou qualquer marca que permita identificar o candidato na folha definitiva pode acarretar a anulação da prova discursiva, conforme as regras do edital.",
+      "resposta": "C",
+      "comentario": "Identificação na folha definitiva é o erro de apresentação mais grave: pode zerar a discursiva. Nada de assinatura, rubrica ou marca pessoal além dos campos previstos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Pular uma linha em branco entre parágrafos é o procedimento recomendado na dissertação de concurso, pois facilita a visualização da estrutura e não consome espaço útil.",
+      "resposta": "E",
+      "comentario": "Em dissertação de concurso não se pulam linhas, nem entre parágrafos: o recuo já marca o parágrafo novo. Linha em branco desperdiça espaço e quebra a convenção de apresentação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Se o examinador precisa decifrar a letra do candidato, a legibilidade já está comprometida; nitidez e distinção clara entre maiúsculas e minúsculas, quando a norma as exige, valem mais que caligrafia ornamentada.",
+      "resposta": "C",
+      "comentario": "Legibilidade é nitidez, não beleza. Se o examinador precisa decifrar, o candidato já perdeu pontos de apresentação e pode ter trechos desconsiderados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "O título deve ser incluído em toda redação discursiva, mesmo quando o comando não o exige, e deve ser seguido de linha em branco antes do início do texto.",
+      "resposta": "E",
+      "comentario": "Título só quando a prova pede; incluí-lo sem exigência pode ser penalizado conforme o edital. E, quando exigido, ocupa a primeira linha, com o texto logo em seguida, sem linha em branco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Ultrapassar as margens da folha ou comprimir a letra no final do texto para fazer o conteúdo caber prejudica a apresentação; o dimensionamento deve ser feito no rascunho ou no roteiro, antes da transcrição.",
+      "resposta": "C",
+      "comentario": "Estouro de margem e letra comprimida contaminam a apresentação inteira. Planejar tamanho e linhas no rascunho/roteiro é a prevenção; na folha, não há como \"esticar\" o espaço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Técnica de redação discursiva — apresentação e legibilidade",
+      "tipo": "certo_errado",
+      "texto": "Na dissertação, o início de cada parágrafo é marcado pelo recuo em relação à margem esquerda, e a numeração dos parágrafos só cabe quando o gênero ou o comando a exigirem.",
+      "resposta": "C",
+      "comentario": "Texto dissertativo não numera parágrafos; a organização se mostra por recuo regular, conectivos e progressão. Numeração só quando o gênero ou o comando a exigem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "Em \"Havia falhas no sistema\" e \"Faz dois anos que a norma vigora\", os verbos haver (existir) e fazer (tempo decorrido) são impessoais e permanecem no singular.",
+      "resposta": "C",
+      "comentario": "Haver existencial e fazer de tempo são impessoais: \"havia falhas\", \"faz dois anos\". Pluralizar (\"haviam falhas\", \"fazem dois anos\") é erro clássico de concordância que desconta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "A crase deve ser empregada antes de verbos e de palavras masculinas sempre que houver ideia de destino, como em \"foi à pé ao órgão\" e \"entregou o relatório à ele\".",
+      "resposta": "E",
+      "comentario": "Não há crase antes de verbo (\"a pé\" é locução sem artigo; o correto é \"a pé\", sem acento) nem antes de pronome pessoal (\"a ele\"). Crase é fusão de preposição \"a\" com artigo \"a(s)\".",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "Iniciar período com pronome átono, como em \"Se trata de medida necessária\", é inadequado no registro formal exigido na prova discursiva.",
+      "resposta": "C",
+      "comentario": "Frase não começa com pronome átono no registro formal: o correto é \"Trata-se de medida necessária\". É erro de colocação pronominal frequente e fácil de evitar na revisão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "O conectivo \"portanto\" expressa relação de concessão e pode substituir \"embora\" sem alteração de sentido, como em \"Portanto chovesse, a fiscalização ocorreu\".",
+      "resposta": "E",
+      "comentario": "\"Portanto\" é conclusivo; \"embora\" é concessivo. Trocar conectivo sem respeitar a relação lógica quebra a coesão e pode inverter o sentido do período.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "Em \"o relatório cujo o conteúdo foi divulgado\", o emprego de \"cujo o\" está correto, pois o artigo reforça a relação de posse entre relatório e conteúdo.",
+      "resposta": "E",
+      "comentario": "\"Cujo\" já é pronome relativo possessivo e nunca vem acompanhado de artigo: o correto é \"cujo conteúdo foi divulgado\". \"Cujo o\" é erro recorrente de microestrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "Pronomes, sinônimos e elipses contribuem para a coesão ao retomar termos já mencionados sem repetição, desde que a referência seja inequívoca para o leitor.",
+      "resposta": "C",
+      "comentario": "Retomada por pronome, sinônimo ou elipse evita repetição e amarra o texto. Se a referência ficar ambígua, porém, a coesão vira confusão e o corretor penaliza.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "A expressão \"a nível de\", como em \"a nível de regulação, houve avanços\", é forma prestigiada da norma culta e deve ser preferida a \"no âmbito da regulação\".",
+      "resposta": "E",
+      "comentario": "\"A nível de\" é expressão condenada na norma culta quando significa \"no âmbito de\" ou \"em relação a\". Prefira \"no âmbito da regulação\" ou \"quanto à regulação\".",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Técnica de redação discursiva — microestrutura e norma culta",
+      "tipo": "certo_errado",
+      "texto": "Em \"preferiu arquivar o processo a representá-lo\", a regência do verbo preferir está correta, pois esse verbo se constrói com a preposição \"a\" para introduzir o segundo termo da comparação, e não com \"do que\".",
+      "resposta": "C",
+      "comentario": "Preferir é transitivo direto e indireto: prefere-se algo a outra coisa. \"Preferiu arquivar a representar\" está correto; \"preferiu... do que\" é a forma a evitar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Se o candidato esquece de preencher o código do tema no cabeçalho da folha de respostas, em regra o texto será corrigido normalmente, pois o examinador identifica o tema pelo conteúdo.",
+      "resposta": "E",
+      "comentario": "Sem o código do tema, o texto pode simplesmente não ser corrigido, conforme as regras da folha. Erro administrativo no cabeçalho custa mais que erro de conteúdo: preencha-o ao iniciar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Treinar com a mesma caneta exigida conforme o edital — em regra, esferográfica de tinta preta e corpo transparente — evita mudança de caligrafia, cansaço da mão e perda de ritmo no dia da prova.",
+      "resposta": "C",
+      "comentario": "Caneta diferente muda pegada, caligrafia e ritmo. Treinar com a caneta da prova, conforme o edital, transforma a transcrição em hábito e não em estreia sob pressão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "O rascunho deve ser dispensado desde o início da preparação, pois usá-lo indica insegurança e o tempo gasto nele nunca é compensado na qualidade do texto definitivo.",
+      "resposta": "E",
+      "comentario": "Rascunho é investimento, não vergonha: recomenda-se fazê-lo até haver segurança comprovada em simulações cronometradas. Dispensá-lo cedo demais gera rasura, estouro de linhas e tópico esquecido.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Mesmo quando não há tempo para rascunho completo, delimitar os pontos semânticos — as ideias-chave de cada parágrafo, casadas com os tópicos do comando — é etapa que não deve ser pulada.",
+      "resposta": "C",
+      "comentario": "Rascunho completo pode faltar sob pressão de tempo; o roteiro de pontos semânticos, não. É ele que garante que cada tópico do comando vire parágrafo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Ultrapassar o limite de linhas previsto no edital é vantajoso quando o candidato ainda tem conteúdo relevante, pois, em regra, as linhas excedentes são corrigidas e podem elevar a nota.",
+      "resposta": "E",
+      "comentario": "Em regra, linhas além do limite previsto no edital são desconsideradas ou penalizadas. Conteúdo relevante deve caber no espaço: concisão e dimensionamento prévio são parte da técnica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Anotar o tempo gasto em cada fase do treino — leitura do comando, roteiro ou rascunho, transcrição e revisão — permite identificar o gargalo e evoluir em velocidade sem perder qualidade.",
+      "resposta": "C",
+      "comentario": "Velocidade é quesito treinável, mas só evolui com medição. Registrar o tempo por fase revela onde o candidato trava e permite ajustar a estratégia.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Técnica de redação discursiva — folha de respostas, tempo e estratégia",
+      "tipo": "certo_errado",
+      "texto": "Na simulação de treino, usar folha diferente da oficial, sem cronômetro e com interrupções, produz medida confiável do desempenho, pois o que importa é apenas o conteúdo escrito.",
+      "resposta": "E",
+      "comentario": "Simulação infiel gera confiança falsa. Folha no formato oficial, caneta da prova, cronômetro e ausência de distrações são o que tornam o treino transferível para o dia da prova.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

@@ -12,61 +12,61 @@
           "n": 1,
           "texto": "A confidencialidade assegura que a informação seja acessada somente por pessoas ou processos devidamente autorizados.",
           "resposta": "C",
-          "comentario": "Confidencialidade é exatamente o acesso restrito a quem é autorizado."
+          "comentario": "Confidencialidade é exatamente restringir o acesso à informação a pessoas e processos autorizados, na medida de sua necessidade. Pegadinha: não confundir com integridade (não alteração) nem disponibilidade (acesso quando necessário)."
         },
         {
           "n": 2,
           "texto": "A integridade corresponde à garantia de que sistemas e informações estejam acessíveis aos usuários autorizados sempre que necessários.",
           "resposta": "E",
-          "comentario": "O enunciado descreve disponibilidade. Integridade é exatidão e não alteração indevida da informação."
+          "comentario": "O enunciado descreve disponibilidade, não integridade. Integridade garante exatidão e ausência de alteração indevida da informação; disponibilidade garante acesso tempestivo aos autorizados. A troca entre os pilares da tríade CID é clássica."
         },
         {
           "n": 3,
           "texto": "A disponibilidade pressupõe que usuários autorizados tenham acesso tempestivo à informação e aos recursos quando deles necessitarem.",
           "resposta": "C",
-          "comentario": "Disponibilidade é acesso tempestivo por usuários autorizados quando necessário."
+          "comentario": "Disponibilidade é assegurar que usuários autorizados acessem informação e recursos de forma tempestiva, quando necessitarem. Falhas, ataques de negação de serviço e indisponibilidade de sistemas atingem diretamente esse pilar."
         },
         {
           "n": 4,
           "texto": "A autenticidade de uma mensagem, por si só, garante que seu conteúdo permaneça sigiloso para terceiros.",
           "resposta": "E",
-          "comentario": "Autenticidade atesta origem/identidade, não sigilo; mensagem autêntica pode ser pública. Sigilo é confidencialidade."
+          "comentario": "Autenticidade atesta origem e identidade de quem produziu a mensagem, não o sigilo do conteúdo: uma mensagem autêntica pode ser pública. Sigilo perante terceiros é confidencialidade, obtida, por exemplo, com criptografia."
         },
         {
           "n": 5,
           "texto": "O não repúdio impede que o autor de uma comunicação negue posteriormente tê-la produzido, sendo a assinatura digital um mecanismo típico para alcançá-lo.",
           "resposta": "C",
-          "comentario": "Não repúdio impede negar a autoria; a assinatura digital é o mecanismo típico."
+          "comentario": "Não repúdio impede que o autor negue posteriormente a autoria da comunicação. A assinatura digital, feita com chave privada sob controle do signatário, é o mecanismo típico para alcançá-lo."
         },
         {
           "n": 6,
           "texto": "Vulnerabilidade é a ameaça já concretizada em um incidente que comprometeu a informação.",
           "resposta": "E",
-          "comentario": "Vulnerabilidade é a fraqueza explorável, anterior ao incidente. A concretização adversa é o incidente."
+          "comentario": "Vulnerabilidade é a fraqueza explorável existente antes do incidente, como software desatualizado ou senha fraca. A concretização adversa, quando a ameaça explora a fraqueza, é o incidente de segurança."
         },
         {
           "n": 7,
           "texto": "O risco de segurança decorre da combinação entre a probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto decorrente dessa exploração.",
           "resposta": "C",
-          "comentario": "Risco combina probabilidade de exploração da vulnerabilidade pela ameaça e impacto resultante."
+          "comentario": "Risco combina a probabilidade de uma ameaça explorar uma vulnerabilidade com o impacto dessa exploração sobre os ativos. Sem vulnerabilidade explorável ou sem impacto relevante, o risco tende a ser baixo."
         },
         {
           "n": 8,
           "texto": "Com a instalação de um firewall corretamente configurado, uma organização alcança segurança absoluta contra incidentes.",
           "resposta": "E",
-          "comentario": "Não existe segurança absoluta; firewall é uma camada entre várias e não cobre, por exemplo, engenharia social."
+          "comentario": "Não existe segurança absoluta: firewall é apenas uma camada de defesa em profundidade e não cobre, por exemplo, engenharia social, credenciais vazadas ou malware trazido pelo usuário autorizado."
         },
         {
           "n": 9,
           "texto": "Ativos de informação abrangem não apenas dados e equipamentos, mas também pessoas, processos e a reputação da organização.",
           "resposta": "C",
-          "comentario": "Ativos incluem dados, pessoas, processos, infraestrutura e reputação."
+          "comentario": "Ativos de informação vão além de dados e equipamentos: incluem pessoas, processos, infraestrutura, serviços e a reputação da organização. Inventariá-los é o primeiro passo da gestão de riscos e do SGSI."
         },
         {
           "n": 10,
           "texto": "A classificação da informação deve considerar exclusivamente o valor monetário direto do dado, desconsiderando danos legais ou reputacionais de eventual vazamento.",
           "resposta": "E",
-          "comentario": "A classificação considera impacto amplo do vazamento: dano legal, operacional e reputacional, não só valor monetário direto."
+          "comentario": "A classificação deve considerar o impacto amplo de um vazamento: danos legais, operacionais, financeiros e reputacionais, além de obrigações regulatórias. Restringi-la ao valor monetário direto subestima o risco real da informação."
         }
       ]
     },
@@ -77,61 +77,61 @@
           "n": 11,
           "texto": "Na análise de riscos, o nível de risco é função da probabilidade de ocorrência do evento e da magnitude de seu impacto.",
           "resposta": "C",
-          "comentario": "Nível de risco é função de probabilidade e impacto."
+          "comentario": "Na análise de riscos, o nível de risco é função da probabilidade de ocorrência e da magnitude do impacto. Probabilidade alta com impacto baixo pode equivaler, em nível, ao inverso."
         },
         {
           "n": 12,
           "texto": "A eliminação completa de todos os riscos é sempre a opção de tratamento preferível e economicamente viável.",
           "resposta": "E",
-          "comentario": "Eliminar todo risco é em geral inviável ou desproporcional; busca-se risco residual dentro do apetite."
+          "comentario": "Eliminar todos os riscos é, em geral, inviável ou economicamente desproporcional; busca-se reduzir o risco residual a patamar dentro do apetite da organização, com controles de custo compatível com o benefício."
         },
         {
           "n": 13,
           "texto": "Mitigar, transferir, evitar e aceitar são opções reconhecidas de tratamento de riscos.",
           "resposta": "C",
-          "comentario": "Mitigar, transferir, evitar e aceitar são as quatro opções clássicas de tratamento."
+          "comentario": "Mitigar, transferir, evitar e aceitar são as opções clássicas de tratamento de riscos, também resumidas como reduzir, compartilhar, evitar e reter. A escolha depende de custo, impacto e apetite ao risco."
         },
         {
           "n": 14,
           "texto": "Ao aceitar um risco, a organização fica dispensada de registrá-lo e de monitorá-lo, pois a decisão encerra o processo.",
           "resposta": "E",
-          "comentario": "Aceitar é decisão consciente, registrada, aprovada e monitorada; não é ignorar o risco."
+          "comentario": "Aceitar um risco é decisão consciente, formal, aprovada pela gestão e monitorada ao longo do tempo, não simples ignorância dele. O risco aceito continua registrado e pode exigir revisão periódica."
         },
         {
           "n": 15,
           "texto": "Risco residual é aquele que permanece após a implementação dos controles de tratamento.",
           "resposta": "C",
-          "comentario": "Risco residual é o que resta após os controles de tratamento."
+          "comentario": "Risco residual é o que permanece depois de implementados os controles de tratamento, e deve ficar dentro do apetite ao risco. Pegadinha: não confundir com risco inerente, anterior aos controles."
         },
         {
           "n": 16,
           "texto": "A análise qualitativa de riscos caracteriza-se pelo uso obrigatório de valores monetários precisos para expressar as perdas esperadas.",
           "resposta": "E",
-          "comentario": "Valores monetários precisos caracterizam a análise quantitativa. A qualitativa usa escalas descritivas, como baixo/médio/alto."
+          "comentario": "Valores monetários precisos para perdas esperadas caracterizam a análise quantitativa. A qualitativa usa escalas descritivas, como baixo, médio e alto, mais simples e comum quando faltam dados históricos confiáveis."
         },
         {
           "n": 17,
           "texto": "O apetite ao risco expressa o nível de risco que a organização está disposta a aceitar para atingir seus objetivos.",
           "resposta": "C",
-          "comentario": "Apetite ao risco é o nível de risco aceito para perseguir os objetivos."
+          "comentario": "Apetite ao risco expressa quanto risco a organização está disposta a aceitar para perseguir seus objetivos, orientando decisões de tratamento. Risco residual acima do apetite exige controles adicionais ou nova decisão formal."
         },
         {
           "n": 18,
           "texto": "A transferência de risco por meio de seguro elimina a responsabilidade da organização pela segurança da informação e pela conformidade legal.",
           "resposta": "E",
-          "comentario": "O seguro transfere parte do impacto financeiro, mas a responsabilidade pela segurança e pela conformidade permanece da organização."
+          "comentario": "O seguro transfere apenas parte do impacto financeiro; a responsabilidade pela segurança da informação, pela conformidade legal e perante titulares e reguladores permanece integralmente com a organização segurada, sem exceção."
         },
         {
           "n": 19,
           "texto": "A avaliação de riscos envolve identificar ativos, ameaças, vulnerabilidades e controles já existentes.",
           "resposta": "C",
-          "comentario": "Identificar ativos, ameaças, vulnerabilidades e controles existentes integra a avaliação de riscos."
+          "comentario": "Identificar ativos, ameaças, vulnerabilidades e controles já existentes integra a avaliação de riscos, base para analisar probabilidade, impacto e nível de risco antes de decidir o tratamento adequado a cada cenário."
         },
         {
           "n": 20,
           "texto": "Risco inerente é o risco remanescente depois de aplicados os controles existentes.",
           "resposta": "E",
-          "comentario": "O descrito é o risco residual. Risco inerente é o anterior aos controles."
+          "comentario": "O descrito é o risco residual, remanescente após os controles. Risco inerente é o nível anterior a qualquer controle, avaliado em estado bruto; a comparação entre ambos mede o efeito dos controles."
         }
       ]
     },
@@ -142,61 +142,61 @@
           "n": 21,
           "texto": "A ISO/IEC 27001 especifica requisitos para um sistema de gestão de segurança da informação e é a norma certificável dessa família.",
           "resposta": "C",
-          "comentario": "A 27001 traz requisitos do SGSI e é certificável."
+          "comentario": "A ISO/IEC 27001 especifica requisitos para estabelecer, implementar e melhorar o SGSI e é a norma certificável da família 27000. Pegadinha: quem traz controles de referência é a 27002."
         },
         {
           "n": 22,
           "texto": "A ISO/IEC 27002 estabelece requisitos obrigatórios e permite a certificação direta da organização em seu sistema de gestão.",
           "resposta": "E",
-          "comentario": "A 27002 é guia de boas práticas de controles; não impõe requisitos nem é certificável. Certificável é a 27001."
+          "comentario": "A ISO/IEC 27002 é guia de boas práticas para controles de segurança, sem requisitos obrigatórios nem certificação própria. Certificável é a ISO/IEC 27001, cujo Anexo A referencia os controles da 27002."
         },
         {
           "n": 23,
           "texto": "O SGSI da ISO/IEC 27001:2022 estrutura-se em contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria contínua.",
           "resposta": "C",
-          "comentario": "É a estrutura de alto nível da 27001:2022, com lógica de melhoria contínua."
+          "comentario": "A 27001:2022 segue a estrutura harmonizada de alto nível: contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria contínua, em lógica de ciclo PDCA aplicado ao SGSI."
         },
         {
           "n": 24,
           "texto": "Na edição de 2022, o Anexo A da ISO/IEC 27001 passou a reunir 114 controles organizados em 14 domínios.",
           "resposta": "E",
-          "comentario": "114 controles em 14 domínios é a edição de 2013. A de 2022 tem 93 controles em 4 temas."
+          "comentario": "Cento e catorze controles em catorze domínios correspondem à edição de 2013. A edição de 2022 reúne noventa e três controles em quatro temas: organizacional, pessoas, físico e tecnológico."
         },
         {
           "n": 25,
           "texto": "A ISO/IEC 27002:2022 organiza 93 controles nos temas organizacional, de pessoas, físico e tecnológico.",
           "resposta": "C",
-          "comentario": "27002:2022: 93 controles nos temas organizacional, pessoas, físico e tecnológico."
+          "comentario": "A ISO/IEC 27002:2022 detalha noventa e três controles organizados nos temas organizacional, de pessoas, físico e tecnológico, com atributos que facilitam sua seleção e implementação conforme os riscos identificados pela organização."
         },
         {
           "n": 26,
           "texto": "A Declaração de Aplicabilidade deve listar apenas os controles implementados, sendo dispensável justificar a exclusão de controles do Anexo A.",
           "resposta": "E",
-          "comentario": "A Declaração de Aplicabilidade deve justificar inclusões e exclusões de controles do Anexo A."
+          "comentario": "A Declaração de Aplicabilidade, ou SoA, deve listar os controles necessários e justificar inclusões e exclusões de controles do Anexo A, demonstrando que nenhuma exclusão compromete o tratamento dos riscos avaliados."
         },
         {
           "n": 27,
           "texto": "A avaliação e o tratamento de riscos, com critérios previamente definidos, constituem o núcleo do SGSI.",
           "resposta": "C",
-          "comentario": "Avaliação e tratamento de riscos com critérios definidos são o núcleo do SGSI."
+          "comentario": "Avaliação e tratamento de riscos, com critérios previamente definidos de aceitação e impacto, formam o núcleo do SGSI: são eles que determinam quais controles do Anexo A serão selecionados."
         },
         {
           "n": 28,
           "texto": "A certificação ISO/IEC 27001 garante que a organização não sofrerá incidentes de segurança.",
           "resposta": "E",
-          "comentario": "Certificação atesta o sistema de gestão no escopo, não garante ausência de incidentes."
+          "comentario": "Certificação atesta que o sistema de gestão atende aos requisitos no escopo auditado, não que incidentes jamais ocorrerão. Pegadinha: confundir conformidade do SGSI com garantia absoluta de segurança da organização."
         },
         {
           "n": 29,
           "texto": "A ISO/IEC 27001 exige auditoria interna do SGSI e análise crítica pela direção.",
           "resposta": "C",
-          "comentario": "Auditoria interna e análise crítica pela direção são requisitos da 27001."
+          "comentario": "Auditoria interna periódica e análise crítica pela direção são requisitos expressos da 27001, voltados a verificar desempenho do SGSI, resultados de auditorias, incidentes e oportunidades de melhoria contínua do sistema."
         },
         {
           "n": 30,
           "texto": "Todos os controles do Anexo A da ISO/IEC 27001 devem ser implementados integralmente por qualquer organização certificada, independentemente de seus riscos.",
           "resposta": "E",
-          "comentario": "Os controles do Anexo A são selecionados conforme os riscos e justificados na SoA; não há implementação integral obrigatória."
+          "comentario": "Os controles do Anexo A são selecionados conforme os riscos avaliados e justificados na Declaração de Aplicabilidade; não há obrigação de implementar todos integralmente, independentemente do contexto e dos riscos da organização."
         }
       ]
     },
@@ -207,91 +207,91 @@
           "n": 31,
           "texto": "Na criptografia simétrica, a mesma chave secreta é usada para cifrar e decifrar, o que a torna adequada e rápida para grandes volumes de dados.",
           "resposta": "C",
-          "comentario": "Simétrica usa uma única chave compartilhada e é rápida para grandes volumes."
+          "comentario": "Na criptografia simétrica, a mesma chave secreta cifra e decifra, o que a torna rápida e adequada a grandes volumes, como no AES. O desafio é distribuir essa chave com segurança."
         },
         {
           "n": 32,
           "texto": "Na criptografia assimétrica, emissor e receptor compartilham uma única chave secreta, idêntica para cifrar e decifrar.",
           "resposta": "E",
-          "comentario": "Assimétrica usa par de chaves pública/privada. Chave única compartilhada é a simétrica."
+          "comentario": "Chave única compartilhada para cifrar e decifrar é a criptografia simétrica. A assimétrica usa par de chaves matematicamente ligadas: uma pública, divulgável, e outra privada, mantida em segredo pelo titular."
         },
         {
           "n": 33,
           "texto": "AES é algoritmo simétrico, enquanto RSA e criptografia de curvas elípticas são exemplos de criptografia assimétrica.",
           "resposta": "C",
-          "comentario": "AES é simétrico; RSA e curvas elípticas são assimétricos."
+          "comentario": "AES é o algoritmo simétrico padrão atual; RSA e criptografia de curvas elípticas são assimétricos, usados para troca de chaves, assinatura e estabelecimento seguro de sessão entre as partes."
         },
         {
           "n": 34,
           "texto": "O DES, com chave de 56 bits, é atualmente recomendado para proteger informações sensíveis por sua resistência à força bruta.",
           "resposta": "E",
-          "comentario": "O DES, de 56 bits, é vulnerável à força bruta e está obsoleto; o padrão simétrico atual é o AES."
+          "comentario": "DES, com chave de cinquenta e seis bits, é vulnerável a força bruta com hardware atual e está obsoleto para dados sensíveis. O padrão simétrico recomendado hoje é o AES."
         },
         {
           "n": 35,
           "texto": "Funções de hash são unidirecionais e produzem resumo de tamanho fixo, sendo utilizadas para verificação de integridade.",
           "resposta": "C",
-          "comentario": "Hash é unidirecional, de saída fixa, e serve à verificação de integridade."
+          "comentario": "Funções de hash são unidirecionais, produzem resumo de tamanho fixo a partir de entrada qualquer e servem à verificação de integridade: qualquer alteração no dado muda completamente o resumo calculado."
         },
         {
           "n": 36,
           "texto": "O hash é uma forma de cifragem reversível, na qual o dado original é recuperado mediante a chave adequada.",
           "resposta": "E",
-          "comentario": "Hash não é cifragem: não há chave nem recuperação do dado original."
+          "comentario": "Hash não é cifragem: não há chave nem operação inversa capaz de recuperar o dado original a partir do resumo. Pegadinha: quem confunde hash com criptografia espera reversibilidade inexistente."
         },
         {
           "n": 37,
           "texto": "A assinatura digital, produzida com a chave privada do signatário, assegura integridade, autenticidade e não repúdio, mas não confidencialidade.",
           "resposta": "C",
-          "comentario": "Assinatura com chave privada garante integridade, autenticidade e não repúdio, sem sigilo do conteúdo."
+          "comentario": "Assinatura digital, gerada com a chave privada do signatário sobre o resumo do documento, assegura integridade, autenticidade e não repúdio, mas não confidencialidade: o conteúdo assinado pode ser lido por qualquer um."
         },
         {
           "n": 38,
           "texto": "Para assinar digitalmente um documento, o signatário utiliza sua chave pública, e a verificação é feita com sua chave privada.",
           "resposta": "E",
-          "comentario": "Assina-se com a chave privada e verifica-se com a pública; o enunciado inverte o fluxo."
+          "comentario": "Está invertido: assina-se com a chave privada do signatário e verifica-se com sua chave pública correspondente. Se a verificação usa a pública, só o detentor da privada poderia ter assinado."
         },
         {
           "n": 39,
           "texto": "O certificado digital vincula uma chave pública à identidade de seu titular e é assinado por uma autoridade certificadora.",
           "resposta": "C",
-          "comentario": "O certificado X.509 vincula chave pública e identidade, assinado pela autoridade certificadora."
+          "comentario": "O certificado digital, no padrão X.509, vincula uma chave pública à identidade do titular e é assinado por autoridade certificadora, permitindo confiar que aquela chave pertence realmente àquele titular."
         },
         {
           "n": 40,
           "texto": "Um certificado digital válido garante que seu titular seja honesto e que o serviço por ele oferecido seja seguro.",
           "resposta": "E",
-          "comentario": "O certificado atesta o vínculo identidade–chave; não garante honestidade do titular nem segurança do serviço."
+          "comentario": "O certificado atesta apenas o vínculo entre identidade e chave pública verificado pela autoridade certificadora; não garante honestidade do titular, qualidade do serviço nem segurança do site ou sistema oferecido."
         },
         {
           "n": 41,
           "texto": "A infraestrutura de chaves públicas compreende autoridades certificadoras e de registro, além de mecanismos de revogação como CRL e OCSP.",
           "resposta": "C",
-          "comentario": "PKI inclui ACs, autoridades de registro e revogação via CRL e OCSP."
+          "comentario": "A infraestrutura de chaves públicas reúne autoridades certificadoras, autoridades de registro que validam identidades e mecanismos de revogação como CRL e OCSP, consultados para saber se um certificado continua válido."
         },
         {
           "n": 42,
           "texto": "No TLS, os dados da aplicação são cifrados exclusivamente com criptografia assimétrica, por ser ela mais rápida que a simétrica.",
           "resposta": "E",
-          "comentario": "No TLS os dados são cifrados com chave simétrica de sessão; a assimétrica atua no estabelecimento/autenticação, por ser mais lenta."
+          "comentario": "No TLS, os dados da aplicação são cifrados com chave simétrica de sessão, por velocidade; a criptografia assimétrica atua no estabelecimento e na autenticação, justamente por ser bem mais lenta."
         },
         {
           "n": 43,
           "texto": "O TLS 1.3 emprega sigilo futuro e removeu algoritmos e opções legadas considerados fracos.",
           "resposta": "C",
-          "comentario": "TLS 1.3 impõe sigilo futuro e removeu opções legadas fracas."
+          "comentario": "O TLS 1.3 impõe sigilo futuro, com troca efêmera de chaves, e removeu algoritmos e opções legadas fracas das versões anteriores, reduzindo ataques de downgrade e o vazamento retroativo de sessões."
         },
         {
           "n": 44,
           "texto": "MD5 e SHA-1 são atualmente recomendados para assinaturas digitais por sua resistência comprovada a colisões.",
           "resposta": "E",
-          "comentario": "MD5 e SHA-1 têm colisões práticas e não devem ser usados em assinaturas; usam-se SHA-2/SHA-3."
+          "comentario": "MD5 e SHA-1 têm colisões práticas demonstradas e não devem ser usados em assinaturas digitais nem verificação de integridade sensível. Recomendam-se funções da família SHA-2 ou SHA-3, ainda resistentes."
         },
         {
           "n": 45,
           "texto": "O HMAC, por empregar chave secreta compartilhada, assegura integridade e autenticidade entre as partes, mas não não repúdio perante terceiros.",
           "resposta": "C",
-          "comentario": "HMAC com chave compartilhada dá integridade e autenticidade entre as partes, mas qualquer detentor da chave poderia gerar a marca, logo sem não repúdio."
+          "comentario": "O HMAC usa chave secreta compartilhada e assegura integridade e autenticidade entre as partes, mas qualquer detentor da chave poderia gerar a marca; por isso, não oferece não repúdio perante terceiros."
         }
       ]
     },
@@ -302,61 +302,61 @@
           "n": 46,
           "texto": "A autenticação multifator exige fatores pertencentes a categorias distintas, como conhecimento, posse e biometria.",
           "resposta": "C",
-          "comentario": "MFA combina fatores de categorias diferentes: saber, ter, ser."
+          "comentario": "Autenticação multifator combina fatores de categorias distintas: conhecimento (senha), posse (token ou celular) e biometria (impressão digital). Exigir dois fatores da mesma categoria não caracteriza multifator, apenas reforço parcial."
         },
         {
           "n": 47,
           "texto": "O uso de duas senhas diferentes em sequência caracteriza autenticação multifator.",
           "resposta": "E",
-          "comentario": "Duas senhas pertencem ao mesmo fator (conhecimento); não configuram MFA."
+          "comentario": "Duas senhas pertencem ao mesmo fator, conhecimento, ainda que diferentes entre si. Para haver multifator, é preciso combinar categorias distintas, como senha mais código gerado em aplicativo autenticador do usuário."
         },
         {
           "n": 48,
           "texto": "No RBAC, as permissões são atribuídas a papéis associados às funções dos usuários, e não diretamente a cada indivíduo.",
           "resposta": "C",
-          "comentario": "No RBAC, permissões ligam-se a papéis funcionais atribuídos aos usuários."
+          "comentario": "No RBAC, permissões são atribuídas a papéis ligados às funções exercidas, e usuários recebem papéis conforme seu cargo ou atividade. Isso simplifica a administração em comparação com permissões individuais diretas."
         },
         {
           "n": 49,
           "texto": "No ABAC, a decisão de acesso baseia-se exclusivamente no cargo ocupado pelo usuário.",
           "resposta": "E",
-          "comentario": "ABAC decide por atributos do usuário, do recurso e do contexto (hora, local, dispositivo); cargo isolado é lógica de RBAC."
+          "comentario": "O ABAC decide por atributos do usuário, do recurso, da ação e do contexto, como horário, localização e dispositivo. Decidir exclusivamente pelo cargo é lógica de RBAC, não de ABAC."
         },
         {
           "n": 50,
           "texto": "O princípio do menor privilégio determina que usuários e processos recebam apenas as permissões estritamente necessárias às suas tarefas.",
           "resposta": "C",
-          "comentario": "Menor privilégio é conceder só as permissões estritamente necessárias."
+          "comentario": "Menor privilégio significa conceder a usuários e processos apenas as permissões estritamente necessárias às suas tarefas, pelo tempo necessário. Isso limita o dano em caso de comprometimento de conta ou aplicação."
         },
         {
           "n": 51,
           "texto": "No modelo MAC, é o proprietário do recurso quem decide discricionariamente quem pode acessá-lo, enquanto no DAC a decisão decorre de política central com rótulos de sensibilidade.",
           "resposta": "E",
-          "comentario": "Está invertido: no DAC decide o proprietário; no MAC, política central com rótulos de sensibilidade."
+          "comentario": "Está invertido: no DAC, o proprietário do recurso decide discricionariamente quem acessa; no MAC, política central impõe rótulos de sensibilidade e níveis de habilitação, sem discricionariedade do dono do arquivo."
         },
         {
           "n": 52,
           "texto": "Sistemas biométricos comparam a amostra apresentada a um modelo previamente cadastrado e estão sujeitos a falsas aceitações e falsas rejeições.",
           "resposta": "C",
-          "comentario": "Biometria compara amostra e modelo cadastrado, com FAR (falsa aceitação) e FRR (falsa rejeição)."
+          "comentario": "Sistemas biométricos comparam a amostra apresentada ao modelo previamente cadastrado e admitem erros: falsa aceitação de impostor e falsa rejeição do usuário legítimo, taxas que se equilibram conforme o limiar adotado."
         },
         {
           "n": 53,
           "texto": "A biometria é infalível e dispensa mecanismos de prova de vida contra falsificações.",
           "resposta": "E",
-          "comentario": "Biometria falha e pode ser falsificada; prova de vida é defesa necessária."
+          "comentario": "Biometria não é infalível: pode ser falsificada com fotos, moldes ou gravações, e ainda gera falsos positivos e negativos. Prova de vida e combinação com outro fator são defesas necessárias."
         },
         {
           "n": 54,
           "texto": "O single sign-on reduz a multiplicidade de senhas, mas concentra risco no provedor de identidade e na sessão autenticada.",
           "resposta": "C",
-          "comentario": "SSO concentra risco no provedor de identidade e na sessão, exigindo proteção reforçada."
+          "comentario": "Single sign-on reduz a multiplicidade de senhas e melhora a experiência, mas concentra risco no provedor de identidade e na sessão autenticada: comprometê-los pode abrir acesso a vários sistemas de uma vez."
         },
         {
           "n": 55,
           "texto": "O compartilhamento de uma conta administrativa entre vários técnicos melhora a rastreabilidade das ações realizadas.",
           "resposta": "E",
-          "comentario": "Conta compartilhada destrói a rastreabilidade individual das ações."
+          "comentario": "Conta administrativa compartilhada destrói a rastreabilidade individual: diante de uma ação, não se sabe qual técnico a executou. O correto é conta nominal para cada pessoa, com elevação temporária de privilégio auditada."
         }
       ]
     },
@@ -367,61 +367,61 @@
           "n": 56,
           "texto": "O firewall filtra o tráfego conforme política definida, mas, isoladamente, não assegura a proteção completa da rede.",
           "resposta": "C",
-          "comentario": "Firewall é uma camada de defesa; sozinho não protege completamente a rede."
+          "comentario": "Firewall filtra tráfego conforme política definida e é camada importante de defesa em profundidade, mas, isoladamente, não protege completamente a rede contra malware, credenciais vazadas, engenharia social ou aplicações vulneráveis expostas."
         },
         {
           "n": 57,
           "texto": "Um firewall de rede tradicional inspeciona o conteúdo cifrado das requisições HTTP e bloqueia, por si só, ataques de SQL Injection.",
           "resposta": "E",
-          "comentario": "Firewall de rede tradicional não lê conteúdo HTTP cifrado nem bloqueia SQL Injection; isso cabe a WAF e a código seguro."
+          "comentario": "Firewall de rede tradicional não lê o conteúdo cifrado das requisições HTTPS nem bloqueia, por si só, SQL Injection. Essa inspeção cabe a WAF devidamente posicionado e, principalmente, a código seguro com consultas parametrizadas."
         },
         {
           "n": 58,
           "texto": "O IDS detecta e alerta sobre atividades suspeitas, enquanto o IPS, posicionado no caminho do tráfego, pode bloquear o tráfego malicioso.",
           "resposta": "C",
-          "comentario": "IDS detecta e alerta; IPS, inline, pode bloquear."
+          "comentario": "IDS detecta e alerta sobre atividades suspeitas, em geral fora do caminho do tráfego; IPS, posicionado inline, além de detectar pode bloquear o tráfego malicioso antes que alcance o destino protegido."
         },
         {
           "n": 59,
           "texto": "Por definição, o IDS atua inline e bloqueia automaticamente todo o tráfego identificado como malicioso.",
           "resposta": "E",
-          "comentario": "Quem atua inline bloqueando é o IPS. O IDS detecta e alerta, fora do caminho do tráfego."
+          "comentario": "Quem atua inline e bloqueia automaticamente é o IPS. O IDS, por definição clássica, detecta e alerta, sem interromper o tráfego; confundir os dois é pegadinha frequente em provas de segurança."
         },
         {
           "n": 60,
           "texto": "A VPN cria túnel cifrado sobre rede não confiável, protegendo o tráfego em trânsito, sem tornar seguro um dispositivo final comprometido.",
           "resposta": "C",
-          "comentario": "VPN protege o tráfego em trânsito, mas não saneia endpoint comprometido."
+          "comentario": "VPN cria túnel cifrado sobre rede não confiável e protege o tráfego em trânsito contra interceptação, mas não torna seguro um dispositivo final já comprometido por malware ou com credenciais roubadas."
         },
         {
           "n": 61,
           "texto": "O uso de VPN garante anonimato absoluto ao usuário e elimina o risco de infecção por malware.",
           "resposta": "E",
-          "comentario": "VPN não garante anonimato absoluto nem impede malware no dispositivo."
+          "comentario": "VPN não garante anonimato absoluto, pois o provedor pode registrar acessos e sites identificam contas logadas, nem elimina risco de malware baixado pelo próprio usuário durante a navegação protegida pelo túnel."
         },
         {
           "n": 62,
           "texto": "A segmentação de rede e o uso de DMZ reduzem a superfície de ataque e dificultam o movimento lateral de um invasor.",
           "resposta": "C",
-          "comentario": "Segmentação e DMZ reduzem superfície e dificultam movimento lateral."
+          "comentario": "Segmentação de rede e DMZ isolam serviços expostos e reduzem a superfície de ataque, dificultando o movimento lateral do invasor entre zonas. É aplicação prática de defesa em profundidade e menor privilégio de rede."
         },
         {
           "n": 63,
           "texto": "O NAT constitui mecanismo de segurança suficiente e substitui a necessidade de firewall.",
           "resposta": "E",
-          "comentario": "NAT traduz endereços; não é controle de segurança suficiente nem substitui firewall."
+          "comentario": "NAT apenas traduz endereços entre rede interna e externa; não inspeciona tráfego nem aplica política de segurança. Não substitui firewall, embora o efeito colateral de ocultar endereços internos ajude marginalmente."
         },
         {
           "n": 64,
           "texto": "Ataques distribuídos de negação de serviço comprometem principalmente a disponibilidade e podem ser mitigados com limitação de taxa, filtragem e capacidade de absorção de tráfego.",
           "resposta": "C",
-          "comentario": "DDoS ataca a disponibilidade; mitigação inclui limitação de taxa, filtragem e absorção de tráfego."
+          "comentario": "Ataques distribuídos de negação de serviço comprometem principalmente a disponibilidade, saturando banda ou aplicação. Mitigação combina limitação de taxa, filtragem, absorção distribuída de tráfego e capacidade elástica da infraestrutura atacada."
         },
         {
           "n": 65,
           "texto": "Liberar irrestritamente o tráfego de saída da rede corporativa não apresenta risco, pois ataques relevantes ocorrem apenas no sentido de entrada.",
           "resposta": "E",
-          "comentario": "Saída irrestrita facilita exfiltração de dados e comunicação de comando e controle do malware."
+          "comentario": "Saída irrestrita facilita exfiltração de dados e comunicação de comando e controle do malware com o atacante. Por isso, boas políticas filtram também o tráfego de saída, não apenas o de entrada."
         }
       ]
     },
@@ -432,61 +432,61 @@
           "n": 66,
           "texto": "O ransomware cifra dados da vítima e exige pagamento para sua recuperação, sendo cópias de segurança offline ou imutáveis uma defesa importante.",
           "resposta": "C",
-          "comentario": "Ransomware cifra e extorque; backup offline/imutável é defesa central."
+          "comentario": "Ransomware cifra dados da vítima e exige pagamento pelo resgate, muitas vezes com ameaça de vazamento. Cópias de segurança offline ou imutáveis, testadas, são defesa central para recuperar sem pagar."
         },
         {
           "n": 67,
           "texto": "O vírus dispensa arquivo hospedeiro para se propagar, ao passo que o worm depende da execução de um programa hospedeiro infectado.",
           "resposta": "E",
-          "comentario": "Invertido: o vírus precisa de hospedeiro; o worm se autorreplica pela rede sem hospedeiro."
+          "comentario": "Está invertido: o vírus precisa de arquivo ou programa hospedeiro para se propagar; o worm autorreplica-se pela rede, explorando vulnerabilidades, sem depender de hospedeiro nem necessariamente de ação do usuário infectado."
         },
         {
           "n": 68,
           "texto": "O worm autorreplica-se pela rede explorando vulnerabilidades, sem depender necessariamente de ação do usuário.",
           "resposta": "C",
-          "comentario": "Worm se propaga explorando vulnerabilidades, sem depender de ação do usuário."
+          "comentario": "Worm autorreplica-se pela rede explorando vulnerabilidades de serviços expostos, sem depender necessariamente de ação do usuário. Sua velocidade de propagação pode congestionar redes inteiras em pouco tempo, como nos worms históricos."
         },
         {
           "n": 69,
           "texto": "O cavalo de Troia caracteriza-se por autorreplicar-se pela rede da mesma forma que um worm.",
           "resposta": "E",
-          "comentario": "Trojan se disfarça de programa legítimo e não se autorreplica por definição; autorreplicação é traço do worm."
+          "comentario": "Cavalo de Troia disfarça-se de programa legítimo ou útil para enganar o usuário e abrir porta ao atacante; não se autorreplica por definição. Autorreplicação em rede é traço característico do worm."
         },
         {
           "n": 70,
           "texto": "No spear phishing, a mensagem fraudulenta é direcionada e personalizada para uma vítima ou grupo específico.",
           "resposta": "C",
-          "comentario": "Spear phishing é direcionado e personalizado para vítima ou grupo específico."
+          "comentario": "Spear phishing é phishing direcionado e personalizado para vítima ou grupo específico, usando dados reais para parecer legítimo. Difere do phishing genérico, enviado em massa a destinatários indiscriminados da internet."
         },
         {
           "n": 71,
           "texto": "O pagamento do resgate exigido por ransomware garante a recuperação integral dos dados e a exclusão de cópias vazadas.",
           "resposta": "E",
-          "comentario": "Pagar não garante recuperação nem exclusão de dados vazados, e ainda financia o crime."
+          "comentario": "Pagar o resgate não garante recuperação integral dos dados nem exclusão de cópias vazadas, e ainda financia o crime organizado. A defesa é prevenção, segmentação e backup offline ou imutável testado."
         },
         {
           "n": 72,
           "texto": "O rootkit busca ocultar sua presença e a de outros códigos maliciosos, frequentemente com privilégios elevados.",
           "resposta": "C",
-          "comentario": "Rootkit oculta a si e a outros malwares, em geral com privilégios elevados."
+          "comentario": "Rootkit busca ocultar a própria presença e a de outros códigos maliciosos, frequentemente com privilégios elevados, subvertendo o sistema operacional. Sua remoção confiável muitas vezes exige reinstalação limpa do equipamento comprometido."
         },
         {
           "n": 73,
           "texto": "Spyware e keylogger somente coletam informações do usuário quando há consentimento expresso deste.",
           "resposta": "E",
-          "comentario": "Spyware e keylogger coletam sem consentimento; é justamente o que os define como maliciosos."
+          "comentario": "Spyware e keylogger coletam informações, como teclas digitadas e hábitos de navegação, sem consentimento expresso do usuário; é justamente essa coleta oculta que os caracteriza como códigos maliciosos de espionagem."
         },
         {
           "n": 74,
           "texto": "O ataque man-in-the-middle intercepta a comunicação entre duas partes e pode ser mitigado por TLS com validação correta do certificado.",
           "resposta": "C",
-          "comentario": "MitM intercepta a comunicação; TLS com validação correta de certificado o mitiga."
+          "comentario": "Ataque man-in-the-middle intercepta e pode alterar a comunicação entre duas partes. TLS com validação correta do certificado, sem aceitar avisos de erro, é a mitigação central contra essa interceptação."
         },
         {
           "n": 75,
           "texto": "No credential stuffing, pares de usuário e senha vazados de outros serviços são testados contra novas contas, explorando o reuso de senhas.",
           "resposta": "C",
-          "comentario": "Credential stuffing testa credenciais vazadas explorando o reuso de senhas."
+          "comentario": "Credential stuffing testa pares de usuário e senha vazados de outros serviços contra novas contas, explorando o reuso de senhas pelas vítimas. MFA e senhas únicas por serviço neutralizam o ataque."
         }
       ]
     },
@@ -497,61 +497,61 @@
           "n": 76,
           "texto": "Na edição de 2021 do OWASP Top 10, a categoria de maior risco é a quebra de controle de acesso (Broken Access Control).",
           "resposta": "C",
-          "comentario": "No OWASP Top 10 de 2021, Broken Access Control ocupa a primeira posição."
+          "comentario": "Na edição de 2021 do OWASP Top 10, Broken Access Control, a quebra de controle de acesso, ocupa a primeira posição entre os riscos mais críticos para aplicações web avaliadas pelo projeto."
         },
         {
           "n": 77,
           "texto": "O OWASP Top 10 é uma lista exaustiva de todas as vulnerabilidades existentes em aplicações web.",
           "resposta": "E",
-          "comentario": "É documento de conscientização sobre riscos mais críticos, não lista exaustiva de vulnerabilidades."
+          "comentario": "O OWASP Top 10 é documento de conscientização sobre os riscos mais críticos, não lista exaustiva de todas as vulnerabilidades web existentes. Ausência da lista não significa ausência de risco na aplicação."
         },
         {
           "n": 78,
           "texto": "Consultas parametrizadas (prepared statements) são a defesa principal contra SQL Injection.",
           "resposta": "C",
-          "comentario": "Consultas parametrizadas separam código de dado e são a defesa principal contra SQL Injection."
+          "comentario": "Consultas parametrizadas, ou prepared statements, separam código SQL de dados do usuário e são a defesa principal contra SQL Injection. Escapar manualmente caracteres é frágil e não substitui a parametrização correta."
         },
         {
           "n": 79,
           "texto": "A validação de entradas realizada apenas no navegador do usuário é suficiente para proteger a aplicação.",
           "resposta": "E",
-          "comentario": "Validação no navegador é contornável pelo atacante; a regra deve valer no servidor."
+          "comentario": "Validação apenas no navegador é contornável: o atacante envia requisições diretamente ao servidor, ignorando a interface. Toda regra de entrada e autorização precisa ser imposta e verificada no lado do servidor."
         },
         {
           "n": 80,
           "texto": "No XSS, scripts injetados executam no navegador da vítima, sendo a codificação adequada da saída uma defesa central.",
           "resposta": "C",
-          "comentario": "XSS executa script no navegador da vítima; codificação de saída conforme o contexto é defesa central."
+          "comentario": "No XSS, scripts injetados executam no navegador da vítima, no contexto do site confiável. Codificação adequada da saída conforme o contexto, somada a política de segurança de conteúdo, é defesa central."
         },
         {
           "n": 81,
           "texto": "Tokens anti-CSRF são inúteis porque o navegador nunca envia credenciais automaticamente em requisições forjadas.",
           "resposta": "E",
-          "comentario": "É justamente o envio automático de credenciais pelo navegador que viabiliza o CSRF; tokens anti-CSRF são defesa clássica."
+          "comentario": "É justamente o envio automático de cookies e credenciais pelo navegador que viabiliza o CSRF, forjando requisições em nome da vítima. Tokens anti-CSRF imprevisíveis são defesa clássica e eficaz contra o ataque."
         },
         {
           "n": 82,
           "texto": "No SSRF, o servidor é induzido a realizar requisições a destinos escolhidos pelo atacante, podendo alcançar serviços internos.",
           "resposta": "C",
-          "comentario": "SSRF induz o servidor a requisitar destinos do atacante, inclusive serviços internos e metadados de nuvem."
+          "comentario": "No SSRF, o servidor é induzido a requisitar destinos escolhidos pelo atacante, podendo alcançar serviços internos, rede local e metadados de nuvem inacessíveis diretamente da internet, vazando dados e credenciais sensíveis."
         },
         {
           "n": 83,
           "texto": "Senhas de usuários devem ser armazenadas em texto claro ou com hash rápido sem salt, para facilitar sua recuperação.",
           "resposta": "E",
-          "comentario": "Senhas exigem função lenta com salt (Argon2, bcrypt); texto claro ou hash rápido facilita o comprometimento em massa."
+          "comentario": "Senhas devem ser armazenadas com função lenta e salt único, como Argon2 ou bcrypt, nunca em texto claro nem com hash rápido. Hash rápido facilita força bruta em massa após vazamento."
         },
         {
           "n": 84,
           "texto": "A autorização de acesso a cada objeto deve ser verificada no servidor a cada requisição, prevenindo falhas como o IDOR.",
           "resposta": "C",
-          "comentario": "Autorização por objeto deve ser verificada no servidor a cada requisição, contra falhas como IDOR."
+          "comentario": "A autorização de acesso a cada objeto deve ser verificada no servidor a cada requisição, conferindo se aquele usuário pode acessar aquele registro. É a defesa contra falhas como o IDOR."
         },
         {
           "n": 85,
           "texto": "Ocultar um botão na interface do usuário constitui controle de acesso suficiente para impedir a ação correspondente.",
           "resposta": "E",
-          "comentario": "Esconder botão é apenas interface; o atacante pode chamar diretamente a função, que precisa de autorização no servidor."
+          "comentario": "Ocultar botão na interface é apenas apresentação: o atacante pode chamar diretamente a função ou a API correspondente. Controle de acesso de verdade é autorização verificada no servidor, a cada requisição recebida."
         }
       ]
     },
@@ -562,43 +562,43 @@
           "n": 86,
           "texto": "Na arquitetura Zero Trust, nenhum acesso é confiável apenas pela localização na rede; identidade, dispositivo e contexto devem ser verificados.",
           "resposta": "C",
-          "comentario": "Zero Trust verifica identidade, dispositivo e contexto, sem confiança pela localização na rede."
+          "comentario": "Zero Trust parte de nunca confiar e sempre verificar: nenhum acesso é confiável só pela localização na rede interna. Identidade, dispositivo, contexto e risco devem ser avaliados a cada acesso solicitado."
         },
         {
           "n": 87,
           "texto": "Zero Trust é um produto único de perímetro que, uma vez instalado, dispensa controles de identidade.",
           "resposta": "E",
-          "comentario": "Zero Trust é arquitetura/estratégia, não produto único de perímetro, e reforça — não dispensa — controles de identidade."
+          "comentario": "Zero Trust é arquitetura e estratégia, não produto único de perímetro; e reforça, em vez de dispensar, controles de identidade, dispositivo e segmentação. Comprar uma caixa não implanta, sozinho, o modelo."
         },
         {
           "n": 88,
           "texto": "Microssegmentação e menor privilégio são elementos compatíveis com a estratégia Zero Trust.",
           "resposta": "C",
-          "comentario": "Microssegmentação e menor privilégio são pilares compatíveis com Zero Trust."
+          "comentario": "Microssegmentação, que isola cargas e limita comunicação lateral, e menor privilégio, que restringe cada acesso ao necessário, são elementos centrais e compatíveis com a estratégia Zero Trust de verificação contínua."
         },
         {
           "n": 89,
           "texto": "No modelo Zero Trust, após a autenticação inicial, o usuário passa a ter confiança ilimitada dentro da rede interna.",
           "resposta": "E",
-          "comentario": "A verificação é contínua e por acesso; não há confiança ilimitada pós-login."
+          "comentario": "No Zero Trust não há confiança ilimitada após o login inicial: a verificação é contínua e por acesso, considerando identidade, dispositivo e contexto. Sessão autenticada não vira passe livre na rede."
         },
         {
           "n": 90,
           "texto": "O desenvolvimento seguro incorpora modelagem de ameaças, revisão de código e testes de segurança ao longo do ciclo de vida do software.",
           "resposta": "C",
-          "comentario": "Desenvolvimento seguro integra modelagem de ameaças, revisão e testes em todo o ciclo de vida."
+          "comentario": "Desenvolvimento seguro incorpora modelagem de ameaças, revisão de código, testes de segurança e gestão de dependências ao longo de todo o ciclo de vida, em vez de testar só no fim do projeto."
         },
         {
           "n": 91,
           "texto": "O SAST executa a aplicação em produção e substitui integralmente o DAST e o teste de invasão.",
           "resposta": "E",
-          "comentario": "SAST é análise estática, sem executar; quem testa em execução é o DAST, e nenhum substitui integralmente o pentest."
+          "comentario": "SAST é análise estática do código-fonte, sem executar a aplicação; quem testa em execução é o DAST. Nenhum dos dois substitui integralmente o teste de invasão, que combina técnicas e criatividade humana."
         },
         {
           "n": 92,
           "texto": "Segredos como chaves e senhas devem ficar fora do código-fonte, em cofre apropriado, com rotação e acesso mínimo.",
           "resposta": "C",
-          "comentario": "Segredos ficam em cofre, fora do código, com rotação e acesso mínimo."
+          "comentario": "Segredos como chaves e senhas devem ficar fora do código-fonte, em cofre apropriado, com rotação periódica e acesso mínimo. Segredo commitado em repositório deve ser considerado vazado e revogado imediatamente."
         }
       ]
     },
@@ -609,51 +609,953 @@
           "n": 93,
           "texto": "A resposta a incidentes compreende preparação, detecção e análise, contenção, erradicação, recuperação e lições aprendidas.",
           "resposta": "C",
-          "comentario": "São as fases clássicas da resposta a incidentes, da preparação às lições aprendidas."
+          "comentario": "Resposta a incidentes compreende preparação, detecção e análise, contenção, erradicação, recuperação e lições aprendidas, fases clássicas do NIST. Pular a preparação compromete todas as etapas seguintes quando o incidente acontece."
         },
         {
           "n": 94,
           "texto": "Diante de um incidente, a primeira medida deve ser formatar imediatamente os equipamentos, antes de registrar ou preservar evidências.",
           "resposta": "E",
-          "comentario": "Formatar de imediato destrói evidências e compromete análise e cadeia de custódia; primeiro contém-se e preserva-se."
+          "comentario": "Formatar de imediato destrói evidências e compromete análise forense, atribuição e cadeia de custódia. Primeiro contém-se o incidente, preservam-se evidências e só depois se erradica e recupera o ambiente afetado."
         },
         {
           "n": 95,
           "texto": "A regra 3-2-1 de backup, combinada a cópia offline ou imutável e a testes de restauração, aumenta a resiliência contra ransomware e desastres.",
           "resposta": "C",
-          "comentario": "3-2-1 com cópia offline/imutável e testes de restauração eleva a resiliência."
+          "comentario": "Regra 3-2-1, com três cópias em duas mídias e uma fora do local, combinada a cópia offline ou imutável e testes regulares de restauração, aumenta muito a resiliência contra ransomware e desastres."
         },
         {
           "n": 96,
           "texto": "Um backup nunca testado garante a recuperação dos dados quando necessário.",
           "resposta": "E",
-          "comentario": "Backup não testado é hipótese; só o teste de restauração comprova a recuperação."
+          "comentario": "Backup nunca testado é apenas hipótese de recuperação: arquivo corrompido, senha perdida ou procedimento falho só aparecem no teste. Só a restauração comprovada garante que os dados voltarão quando necessário."
         },
         {
           "n": 97,
           "texto": "O RTO define o tempo máximo tolerável para restaurar um serviço, e o RPO, a perda máxima tolerável de dados medida em tempo.",
           "resposta": "C",
-          "comentario": "RTO é tempo de restauração tolerável; RPO, perda de dados tolerável medida em tempo."
+          "comentario": "RTO é o tempo máximo tolerável para restaurar o serviço após interrupção; RPO é a perda máxima tolerável de dados, medida em tempo, definindo a frequência necessária das cópias de segurança realizadas."
         },
         {
           "n": 98,
           "texto": "O plano de continuidade de negócios trata exclusivamente da recuperação da infraestrutura de TI, enquanto o plano de recuperação de desastres cuida dos processos de negócio.",
           "resposta": "E",
-          "comentario": "Invertido: BCP mantém funções e processos do negócio; DRP recupera infraestrutura e sistemas de TI."
+          "comentario": "Está invertido: plano de continuidade de negócios mantém funções e processos essenciais da organização; plano de recuperação de desastres restaura infraestrutura e sistemas de TI que sustentam esses processos após o desastre."
         },
         {
           "n": 99,
           "texto": "Dados pseudonimizados, por permitirem reidentificação com informação adicional, continuam sendo dados pessoais.",
           "resposta": "C",
-          "comentario": "Pseudonimizado pode ser reidentificado com informação adicional, logo continua dado pessoal."
+          "comentario": "Dado pseudonimizado pode ser reidentificado com informação adicional mantida separadamente, logo continua sendo dado pessoal e permanece no âmbito da LGPD, ainda que com risco reduzido para o titular dos dados."
         },
         {
           "n": 100,
           "texto": "Pseudonimização e anonimização são sinônimos, e dados pseudonimizados estão fora do âmbito da LGPD.",
           "resposta": "E",
-          "comentario": "Pseudonimização não é anonimização; só o dado efetivamente anonimizado sai do âmbito da LGPD."
+          "comentario": "Pseudonimização não é anonimização: na primeira, a reidentificação continua possível com a chave ou informação adicional; só o dado efetivamente anonimizado, irreversível por meios razoáveis, sai do âmbito da LGPD."
         }
       ]
+    }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "Em um órgão público, o acesso ao sistema de fiscalização exige senha e código gerado por aplicativo autenticador no celular do servidor. Nesse caso, há autenticação multifator, pois são combinados fatores de categorias distintas: algo que o usuário sabe e algo que ele possui.",
+      "resposta": "C",
+      "comentario": "Senha = conhecimento; aplicativo no dispositivo = posse. MFA exige fatores de categorias diferentes, não apenas duas senhas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "O OAuth 2.0 é, por natureza, um protocolo de autenticação, cuja finalidade principal é provar a identidade do usuário final à aplicação cliente, dispensando qualquer camada adicional para esse fim.",
+      "resposta": "E",
+      "comentario": "OAuth 2.0 é framework de autorização (acesso delegado a recursos). Autenticação é papel do OpenID Connect, construído sobre ele.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "O OpenID Connect acrescenta ao OAuth 2.0 uma camada de identidade, na qual o provedor emite um ID Token, tipicamente um JWT assinado, que permite ao cliente verificar quem se autenticou.",
+      "resposta": "C",
+      "comentario": "OIDC = OAuth 2.0 + identidade; o ID Token (JWT) carrega claims do usuário autenticado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "No SAML, é o provedor de serviço (SP) quem emite a assertion de autenticação e a envia ao provedor de identidade (IdP), que apenas a consome para liberar o acesso à aplicação.",
+      "resposta": "E",
+      "comentario": "Invertido: quem autentica e emite a assertion é o IdP; o SP a recebe e valida para conceder a sessão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "A adoção de single sign-on (SSO) reduz a fadiga de senhas e a reutilização de credenciais entre sistemas, mas concentra risco: o comprometimento da sessão ou da conta central pode ampliar o impacto sobre as aplicações federadas.",
+      "resposta": "C",
+      "comentario": "SSO melhora usabilidade e gestão, porém cria ponto de alto valor — daí MFA e proteção reforçada da conta central.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "Um sistema que exige senha de acesso e, em seguida, um PIN numérico de quatro dígitos implementa autenticação de dois fatores, pois solicita duas informações distintas ao usuário.",
+      "resposta": "E",
+      "comentario": "Senha e PIN são ambos 'algo que você sabe'. Dois fatores exigem categorias distintas (saber/ter/ser).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "No Kerberos, um centro de distribuição de chaves (KDC) emite um ticket-granting ticket (TGT) após a autenticação inicial, e o cliente usa esse TGT para obter tickets de serviço sem reenviar a senha a cada aplicação.",
+      "resposta": "C",
+      "comentario": "É o fluxo clássico do Kerberos: AS emite o TGT; o TGS emite tickets de serviço, com criptografia simétrica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "No NTLM, o cliente envia sua senha em texto claro ao servidor, que a compara com a senha armazenada em sua base para concluir a autenticação.",
+      "resposta": "E",
+      "comentario": "NTLM usa desafio-resposta (challenge-response) com hash da senha; a senha em claro não trafega — embora o protocolo seja legado e vulnerável a relay/pass-the-hash.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "Uma solução de PAM (privileged access management) pode custodiar credenciais administrativas em cofre, conceder acesso just-in-time com aprovação e gravar as sessões privilegiadas para auditoria.",
+      "resposta": "C",
+      "comentario": "Cofre, rotação de senhas, acesso temporário aprovado e gravação de sessão são funções típicas de PAM.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "No controle de acesso baseado em papéis (RBAC), a decisão de acesso é tomada a partir de atributos dinâmicos do contexto, como horário, localização e risco do dispositivo, e não de funções atribuídas ao usuário.",
+      "resposta": "E",
+      "comentario": "Atributos de contexto caracterizam o ABAC. No RBAC, permissões são agrupadas em papéis/funções atribuídos aos usuários.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "Em autenticação FIDO2/WebAuthn, a chave privada permanece no autenticador do usuário e assina um desafio vinculado à origem do site, o que torna o mecanismo resistente a phishing por sites falsos.",
+      "resposta": "C",
+      "comentario": "A credencial é vinculada à origem (RP ID); site falso não obtém assinatura válida. A chave privada não sai do dispositivo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Autenticação, autorização e gestão de identidades (SSO, SAML, OAuth, OIDC, MFA, IAM/PAM)",
+      "tipo": "certo_errado",
+      "texto": "Credenciais biométricas podem ser revogadas e reemitidas com a mesma facilidade de uma senha: basta ao usuário trocar sua impressão digital cadastrada por outra, sem impacto para os sistemas que a utilizam.",
+      "resposta": "E",
+      "comentario": "Biometria não é revogável como senha — a pessoa não troca o dedo. Por isso exige proteção de templates e uso combinado a outros fatores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "No desenvolvimento seguro (SDL), atividades como modelagem de ameaças na fase de projeto e revisão de código durante a implementação exemplificam a estratégia de deslocar a segurança para o início do ciclo de vida (shift left).",
+      "resposta": "C",
+      "comentario": "Shift left: antecipar segurança (requisitos, threat modeling, code review) reduz custo e defeitos tardios.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "Ferramentas SAST analisam a aplicação em execução, enviando requisições malformadas ao sistema implantado para observar suas respostas, sem acesso ao código-fonte.",
+      "resposta": "E",
+      "comentario": "Isso descreve DAST (caixa-preta, em execução). SAST analisa código-fonte/bytecode de forma estática, sem executar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "Um teste DAST, por operar de fora para dentro sobre a aplicação em execução, pode revelar falhas de configuração e de comportamento em runtime mesmo sem acesso ao código-fonte.",
+      "resposta": "C",
+      "comentario": "DAST é dinâmico e black-box: testa a aplicação rodando, incluindo configuração do ambiente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "A análise de composição de software (SCA) tem por objeto principal revisar linha a linha o código proprietário da equipe, ignorando bibliotecas de terceiros incorporadas ao produto.",
+      "resposta": "E",
+      "comentario": "SCA foca justamente os componentes de terceiros/open source: inventário, vulnerabilidades conhecidas (CVE) e licenças.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "Ferramentas IAST instrumentam a aplicação por dentro durante a execução de testes, combinando visibilidade interna de código e fluxo de dados com a observação do comportamento em runtime.",
+      "resposta": "C",
+      "comentario": "IAST = agente/sensor dentro da aplicação durante testes; une contexto de SAST e DAST, com menos falsos positivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "A validação rigorosa de entradas do usuário substitui, com igual eficácia, o uso de consultas parametrizadas (prepared statements) na prevenção de injeção de SQL.",
+      "resposta": "E",
+      "comentario": "Validação ajuda, mas a defesa primária contra SQLi é parametrização/prepared statements; validação isolada é contornável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "Projetar um sistema para falhar de forma segura (fail secure) e conceder a cada componente apenas os privilégios estritamente necessários são princípios de desenvolvimento seguro.",
+      "resposta": "C",
+      "comentario": "Fail secure (negar por padrão em erro) e menor privilégio limitam impacto de falhas e comprometimentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Desenvolvimento seguro de aplicações (SDL, SAST, DAST, IAST, SCA)",
+      "tipo": "certo_errado",
+      "texto": "Concentrar todos os testes de segurança apenas na véspera da entrega em produção é a estratégia que mais reduz o custo de correção de vulnerabilidades em um SDL.",
+      "resposta": "E",
+      "comentario": "Correção tardia é mais cara e arriscada. SDL distribui atividades de segurança por todo o ciclo, desde requisitos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Na OWASP Top 10:2021, a categoria A01 — Broken Access Control — ocupa a primeira posição, abrangendo falhas em que usuários atuam fora das permissões pretendidas.",
+      "resposta": "C",
+      "comentario": "A01:2021 é Broken Access Control, categoria mais prevalente da edição de 2021.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Na OWASP Top 10:2021, o Server-Side Request Forgery (SSRF) figura como categoria A01, por ser o risco mais frequente em aplicações web.",
+      "resposta": "E",
+      "comentario": "SSRF é a A10:2021; a A01 é Broken Access Control.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "A categoria Injection da OWASP Top 10 abrange, além de SQL injection, injeções de comandos do sistema operacional e de consultas NoSQL, quando dados não confiáveis são interpretados como comando ou consulta.",
+      "resposta": "C",
+      "comentario": "Injection é gênero: SQL, NoSQL, OS command, LDAP etc., sempre que dado vira comando.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "O cross-site scripting (XSS) só ocorre na forma refletida, em que o script malicioso retorna imediatamente na resposta; scripts armazenados no servidor não configuram XSS.",
+      "resposta": "E",
+      "comentario": "Há XSS refletido, armazenado (stored) e baseado em DOM. O armazenado é até mais grave, pois atinge muitos usuários.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Tokens anti-CSRF imprevisíveis por sessão ou requisição, associados ao cookie de sessão, e o atributo SameSite nos cookies são medidas de mitigação de cross-site request forgery.",
+      "resposta": "C",
+      "comentario": "Token sincronizador valida a intenção da requisição; SameSite reduz envio de cookies em requisições cross-site.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Em APIs, se o usuário está autenticado, a troca do identificador de um objeto na requisição para acessar registro de terceiro deixa de ser vulnerabilidade, pois a autenticação já foi comprovada.",
+      "resposta": "E",
+      "comentario": "Isso é BOLA/IDOR (API1 no OWASP API Top 10): autenticado não é autorizado — exige verificação de autorização por objeto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Credenciais padrão não alteradas, mensagens de erro excessivamente detalhadas e serviços desnecessários habilitados são exemplos de falhas de configuração de segurança (security misconfiguration).",
+      "resposta": "C",
+      "comentario": "São exemplos clássicos da A05:2021 — Security Misconfiguration.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Armazenar senhas com MD5 acrescido de salt é prática criptográfica adequada segundo a OWASP, pois o salt elimina a rapidez excessiva do algoritmo para fins de cracking.",
+      "resposta": "E",
+      "comentario": "MD5 é rápido demais para senhas, mesmo com salt. OWASP recomenda Argon2id, bcrypt ou PBKDF2 com custo ajustado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "OWASP Top 10 (web e API)",
+      "tipo": "certo_errado",
+      "texto": "Manter inventário de componentes (por exemplo, SBOM) e monitorar vulnerabilidades conhecidas em bibliotecas apoia o tratamento da categoria de componentes vulneráveis e desatualizados da OWASP.",
+      "resposta": "C",
+      "comentario": "A06:2021 — Vulnerable and Outdated Components; SBOM + SCA sustentam o controle.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Um firewall stateful acompanha o estado das conexões e pode permitir o tráfego de retorno de uma conexão iniciada de dentro para fora sem a necessidade de regra explícita para cada porta de resposta.",
+      "resposta": "C",
+      "comentario": "Inspeção de estado (stateful inspection) reconhece fluxos estabelecidos e libera o retorno correspondente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Um IDS, por operar inline no caminho do tráfego, bloqueia por padrão os pacotes que correspondem a assinaturas de ataque, antes que alcancem o destino.",
+      "resposta": "E",
+      "comentario": "Bloquear inline é papel do IPS. O IDS é passivo: detecta e alerta, tipicamente via espelhamento de tráfego.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Por estar inline, um IPS pode descartar tráfego malicioso em tempo real, mas um falso positivo seu pode interromper tráfego legítimo, gerando impacto de disponibilidade.",
+      "resposta": "C",
+      "comentario": "É o trade-off do IPS: prevenção ativa versus risco de bloquear o legítimo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Um WAF (web application firewall) opera na camada de rede e substitui integralmente o firewall de perímetro, dispensando filtragem por endereço IP e porta.",
+      "resposta": "E",
+      "comentario": "WAF atua na camada de aplicação (HTTP) e complementa — não substitui — o firewall de rede.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Um SIEM coleta e normaliza logs de múltiplas fontes, correlaciona eventos segundo regras e gera alertas, apoiando a detecção e a investigação de incidentes.",
+      "resposta": "C",
+      "comentario": "Coleta, normalização, correlação e alerta são o núcleo do SIEM.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "A função de um SOAR limita-se a armazenar logs históricos para fins forenses, sem capacidade de automatizar respostas como isolar um host ou abrir um chamado.",
+      "resposta": "E",
+      "comentario": "SOAR orquestra e automatiza respostas (playbooks): isolar host, bloquear IP, abrir ticket etc. Armazenar log é papel do SIEM/log management.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Um proxy reverso posiciona-se à frente dos servidores de aplicação, podendo realizar balanceamento de carga, cache e terminação TLS, sem expor diretamente os servidores internos aos clientes.",
+      "resposta": "C",
+      "comentario": "Proxy reverso representa os servidores para o cliente e concentra essas funções de borda.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "O proxy direto (forward proxy) tem como finalidade principal ocultar dos clientes externos a identidade dos servidores internos da organização.",
+      "resposta": "E",
+      "comentario": "Forward proxy representa os clientes internos para fora (oculta/controla o cliente). Ocultar servidor é proxy reverso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Sistemas de detecção baseados em assinatura reconhecem bem ataques conhecidos, enquanto os baseados em anomalia constroem uma linha de base do comportamento normal e sinalizam desvios, podendo detectar ataques novos ao custo de mais falsos positivos.",
+      "resposta": "C",
+      "comentario": "Assinatura = conhecido, preciso; anomalia = desvio de baseline, detecta o novo, com mais falsos positivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "No combate a spam e spoofing de e-mail, o DMARC assina criptograficamente cada mensagem, o DKIM publica a política de tratamento de falhas e o SPF define o alinhamento de domínios.",
+      "resposta": "E",
+      "comentario": "Trocado: SPF autoriza IPs remetentes; DKIM assina a mensagem; DMARC define política e alinhamento a partir de SPF/DKIM.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Firewalls de nova geração (NGFW) acrescentam à filtragem tradicional por IP e porta a identificação de aplicações e usuários e a inspeção profunda de pacotes.",
+      "resposta": "C",
+      "comentario": "NGFW = filtragem clássica + consciência de aplicação/identidade + IPS integrado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Segurança de redes: firewall, IDS/IPS, SIEM/SOAR, proxy, antispam/antivírus",
+      "tipo": "certo_errado",
+      "texto": "Para ser eficaz, um honeypot deve conter dados reais de produção e estar integrado à rede interna sem segmentação, de modo a atrair atacantes para ativos verdadeiros.",
+      "resposta": "E",
+      "comentario": "Honeypot é sistema-isca isolado e monitorado, sem dados reais; expô-lo sem segmentação cria risco, não defesa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "Uma VPN site-to-site interliga redes inteiras, como a sede e uma filial, enquanto a VPN de acesso remoto conecta usuários individuais à rede corporativa.",
+      "resposta": "C",
+      "comentario": "Site-to-site = rede-rede; remote access = usuário-rede. São os dois modelos clássicos de VPN.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "No IPsec, o protocolo AH (Authentication Header) fornece confidencialidade ao tráfego por meio de criptografia do payload, além de integridade e autenticação.",
+      "resposta": "E",
+      "comentario": "AH fornece integridade e autenticação da origem, mas não confidencialidade. Quem cifra é o ESP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "O ESP, no modo túnel do IPsec, encapsula o pacote IP original inteiro em um novo pacote, podendo prover confidencialidade e integridade ao tráfego entre gateways.",
+      "resposta": "C",
+      "comentario": "Modo túnel encapsula o IP original; ESP pode cifrar e autenticar o conteúdo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "O TLS 1.3 mantém suporte ao transporte de chaves via RSA estático e a cifras legadas como 3DES e RC4, para garantir compatibilidade com clientes antigos.",
+      "resposta": "E",
+      "comentario": "TLS 1.3 removeu RSA key transport, 3DES, RC4 e outras opções fracas; exige sigilo perfeito (forward secrecy) com ECDHE/DHE.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "No handshake TLS, o servidor apresenta certificado para autenticação e as chaves de sessão são derivadas com mecanismos efêmeros, de modo que o vazamento futuro da chave privada do servidor não expõe sessões passadas.",
+      "resposta": "C",
+      "comentario": "É o forward secrecy: chaves efêmeras por sessão protegem o tráfego pretérito mesmo se a chave de longo prazo vazar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "SSL/TLS é protocolo da camada de rede do modelo OSI, responsável pelo roteamento seguro de pacotes IP entre redes distintas.",
+      "resposta": "E",
+      "comentario": "TLS opera entre transporte e aplicação (sobre TCP, sob HTTP etc.); roteamento IP não é sua função.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "Na rede Tor, o tráfego atravessa tipicamente três relays (guard, middle e exit) com camadas de criptografia, de forma que o relay de saída conhece o destino acessado, mas não a origem original do usuário.",
+      "resposta": "C",
+      "comentario": "Onion routing com três saltos separa quem sabe a origem (guard) de quem sabe o destino (exit).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "O uso da rede Tor garante anonimato absoluto ao usuário, inclusive se ele fizer login em conta pessoal identificável ou executar arquivo malicioso baixado durante a navegação.",
+      "resposta": "E",
+      "comentario": "Tor protege o tráfego de rede, não o comportamento: login identificável ou malware desanonimizam o usuário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "Em uma VPN com split tunneling, todo o tráfego do usuário, inclusive o destinado à Internet pública, é obrigatoriamente conduzido pelo túnel até a rede corporativa.",
+      "resposta": "E",
+      "comentario": "Split tunneling faz o contrário: só parte do tráfego (rede corporativa) vai pelo túnel; o restante sai direto — ganho de desempenho, risco de contorno.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "VPN, IPsec, TLS/SSL, rede Tor",
+      "tipo": "certo_errado",
+      "texto": "No IPsec, o IKE é o protocolo que transporta os dados do usuário já cifrados, enquanto o ESP limita-se a negociar chaves e associações de segurança.",
+      "resposta": "E",
+      "comentario": "Invertido: IKE negocia chaves/SAs (plano de controle); ESP (e AH) protegem o tráfego de dados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Contêineres compartilham o kernel do sistema operacional hospedeiro e usam mecanismos como namespaces e cgroups para isolamento e limitação de recursos, o que os torna mais leves que máquinas virtuais completas.",
+      "resposta": "C",
+      "comentario": "Container não tem kernel próprio: isola processos via namespaces e limita recursos via cgroups.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Um contêiner Docker é uma máquina virtual leve dotada de kernel próprio, razão pela qual uma vulnerabilidade no kernel do hospedeiro não afeta os contêineres nele executados.",
+      "resposta": "E",
+      "comentario": "Contêiner compartilha o kernel do host; falha de kernel/escape pode comprometer todos. Kernel próprio é característica de VM.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Em Kubernetes, RBAC para autorização, NetworkPolicies para segmentação do tráfego entre pods e padrões de segurança de pod (Pod Security Standards) são controles complementares de segurança do cluster.",
+      "resposta": "C",
+      "comentario": "Autorização (RBAC), rede (NetworkPolicy) e admissão de pods são camadas distintas e complementares.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Objetos Secret do Kubernetes são, por padrão e sem qualquer configuração adicional, criptografados em repouso no etcd com chaves gerenciadas externamente.",
+      "resposta": "E",
+      "comentario": "Por padrão, Secrets são apenas codificados em base64 no etcd; criptografia em repouso exige configuração explícita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Escanear imagens de contêiner em busca de vulnerabilidades conhecidas, usar imagens-base mínimas e atualizadas e controlar a admissão de imagens no cluster reduzem a superfície de ataque da cadeia de suprimentos.",
+      "resposta": "C",
+      "comentario": "Higiene de imagem + scanning + admission control são práticas centrais de segurança de contêineres.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Segurança em contêineres (Docker e Kubernetes)",
+      "tipo": "certo_errado",
+      "texto": "Executar contêineres em modo privilegiado (privileged) e com rede do hospedeiro (hostNetwork) é a configuração recomendada por padrão, pois aumenta o isolamento em relação ao host.",
+      "resposta": "E",
+      "comentario": "Privileged e hostNetwork reduzem drasticamente o isolamento e devem ser exceções justificadas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Ransomware é malware que cifra ou bloqueia o acesso a dados e exige pagamento para restauração; backups offline ou imutáveis, testados periodicamente, são medida central de resiliência contra esse ataque.",
+      "resposta": "C",
+      "comentario": "Extorsão por indisponibilidade dos dados; backup isolado/imutável e testado é a principal rede de segurança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Vírus é código malicioso autônomo que se propaga pela rede sem necessidade de hospedeiro, enquanto worm é aquele que precisa infectar um arquivo ou programa legítimo para se replicar.",
+      "resposta": "E",
+      "comentario": "Trocado: vírus precisa de hospedeiro; worm é autônomo e se propaga sozinho pela rede.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Phishing é técnica de engenharia social para induzir a vítima a revelar credenciais ou executar ação maliciosa; suas variantes direcionadas a alvos específicos incluem spear phishing e, contra executivos, whaling.",
+      "resposta": "C",
+      "comentario": "Phishing genérico, spear direcionado e whaling contra altos executivos — mesma família de engenharia social.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Em ataques de amplificação por reflexão, como os baseados em DNS ou NTP, o atacante reduz o volume de tráfego enviado à vítima, pois as respostas dos servidores refletores são menores que as requisições.",
+      "resposta": "E",
+      "comentario": "É o oposto: respostas muito maiores que as requisições amplificam o tráfego contra a vítima (com IP de origem forjado).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "O envenenamento de ARP (ARP spoofing) em rede local pode viabilizar ataque man-in-the-middle; a validação rigorosa de certificados TLS pela aplicação mitiga a interceptação do conteúdo cifrado.",
+      "resposta": "C",
+      "comentario": "ARP spoofing redireciona o tráfego local; TLS autenticado impede leitura/alteração sem detecção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Rootkit é, por definição, um vírus de macro embutido em documentos do pacote Office, sem relação com ocultação de processos ou persistência no sistema operacional.",
+      "resposta": "E",
+      "comentario": "Rootkit oculta presença/processos e mantém acesso privilegiado persistente; não é vírus de macro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Vulnerabilidade zero-day é aquela explorada antes que o fornecedor disponha de correção, de modo que a defesa não pode repousar apenas na aplicação de patches.",
+      "resposta": "C",
+      "comentario": "Sem patch disponível, ganham peso mitigação, segmentação, detecção comportamental e redução de superfície.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Um backdoor é sempre ferramenta legítima de administração remota, razão pela qual sua presença em um servidor deve ser presumida inofensiva em auditoria de segurança.",
+      "resposta": "E",
+      "comentario": "Backdoor é acesso oculto que contorna controles; pode ser plantado por atacante. Presença não documentada é achado grave.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Ameaças persistentes avançadas (APT) caracterizam-se por alvo específico, furtividade e permanência prolongada no ambiente comprometido, em vez de impacto imediato e ruidoso.",
+      "resposta": "C",
+      "comentario": "APT: direcionada, discreta e persistente, frequentemente com objetivos de espionagem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Malwares e ataques a redes e aplicações",
+      "tipo": "certo_errado",
+      "texto": "Criptojacking só pode ocorrer como etapa final de um ataque de ransomware, pois a mineração ilícita de criptomoedas no equipamento da vítima pressupõe o sequestro prévio de seus arquivos.",
+      "resposta": "E",
+      "comentario": "Criptojacking é uso ilícito de CPU/GPU para minerar, independente de ransomware ou sequestro de arquivos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Proteção de estações e servidores (EDR/XDR)",
+      "tipo": "certo_errado",
+      "texto": "Uma solução EDR coleta telemetria detalhada dos endpoints, detecta comportamentos suspeitos e permite respostas como isolar o host da rede e encerrar processos maliciosos.",
+      "resposta": "C",
+      "comentario": "EDR = visibilidade de endpoint + detecção comportamental + resposta (isolar, matar processo, coletar evidências).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Proteção de estações e servidores (EDR/XDR)",
+      "tipo": "certo_errado",
+      "texto": "O XDR restringe-se ao endpoint isolado, sem correlacionar sinais de rede, e-mail, identidade ou nuvem, sendo por isso mais limitado que o EDR tradicional.",
+      "resposta": "E",
+      "comentario": "XDR amplia o EDR: correlaciona telemetria de múltiplas camadas (endpoint, rede, e-mail, cloud, identidade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Proteção de estações e servidores (EDR/XDR)",
+      "tipo": "certo_errado",
+      "texto": "Diferentemente do antivírus clássico centrado em assinaturas, o EDR emprega análise comportamental e permite caça a ameaças (threat hunting) sobre a telemetria registrada dos endpoints.",
+      "resposta": "C",
+      "comentario": "Comportamento + telemetria histórica + hunting distinguem EDR do AV por assinatura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Proteção de estações e servidores (EDR/XDR)",
+      "tipo": "certo_errado",
+      "texto": "A implantação de EDR dispensa a gestão de patches e o hardening dos endpoints, pois a detecção comportamental neutraliza qualquer exploração de vulnerabilidade conhecida.",
+      "resposta": "E",
+      "comentario": "EDR é camada de detecção/resposta, não substitui patching, hardening nem menor privilégio — defesa em profundidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Proteção de estações e servidores (EDR/XDR)",
+      "tipo": "certo_errado",
+      "texto": "Para proteger servidores, basta instalar antivírus local: centralizar logs, restringir privilégios administrativos e segmentar a rede são medidas dispensáveis quando há proteção de endpoint.",
+      "resposta": "E",
+      "comentario": "Servidor exige conjunto: hardening, menor privilégio, logs centralizados, segmentação e EDR — AV isolado é insuficiente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "Na criptografia simétrica, a mesma chave secreta cifra e decifra, e algoritmos como o AES são eficientes para proteger grandes volumes de dados.",
+      "resposta": "C",
+      "comentario": "Chave única compartilhada, alta velocidade — ideal para massa de dados; o desafio é distribuir a chave.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "A criptografia assimétrica utiliza uma única chave compartilhada entre emissor e receptor e, por ser mais rápida que a simétrica, é a escolha usual para cifrar arquivos de grande volume.",
+      "resposta": "E",
+      "comentario": "Assimétrica usa par de chaves (pública/privada) e é mais lenta; grandes volumes usam simétrica, com a chave trocada via assimétrica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O AES é uma cifra de bloco de 128 bits que admite chaves de 128, 192 ou 256 bits.",
+      "resposta": "C",
+      "comentario": "Bloco fixo de 128 bits; chaves de 128/192/256 bits — números clássicos de prova.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O DES, com chave efetiva de 64 bits, permanece recomendado para novas aplicações por resistir a ataques de força bruta com hardware atual.",
+      "resposta": "E",
+      "comentario": "DES tem chave efetiva de 56 bits (64 com paridade) e está obsoleto desde os anos 1990.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "A segurança do RSA apoia-se na dificuldade de fatorar inteiros grandes, enquanto a criptografia de curvas elípticas (ECC) alcança nível de segurança equivalente com chaves substancialmente menores.",
+      "resposta": "C",
+      "comentario": "Fatoração (RSA) versus logaritmo discreto em curvas (ECC), que usa chaves menores para a mesma força.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "Uma função hash criptográfica é reversível mediante a chave pública do destinatário, permitindo recuperar a mensagem original a partir do resumo.",
+      "resposta": "E",
+      "comentario": "Hash é função de mão única, sem chave e sem reversão; não cifra nem decifra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O SHA-256 produz resumo de 256 bits e apresenta efeito avalanche, ao passo que o MD5, de 128 bits, é considerado quebrado quanto à resistência a colisões.",
+      "resposta": "C",
+      "comentario": "SHA-256: 256 bits; MD5: 128 bits e com colisões práticas demonstradas — inadequado para integridade/assinatura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O modo de operação ECB é recomendado para cifrar dados estruturados com padrões repetidos, pois cada bloco idêntico de texto claro gera bloco cifrado distinto.",
+      "resposta": "E",
+      "comentario": "ECB cifra blocos iguais em saídas iguais, vazando padrões. Preferem-se modos autenticados como GCM.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O HMAC, calculado com chave secreta compartilhada, provê integridade e autenticidade da mensagem, mas não confidencialidade nem não repúdio perante terceiros.",
+      "resposta": "C",
+      "comentario": "Quem tem a chave verifica; como ela é compartilhada, qualquer detentor poderia gerar o MAC — sem não repúdio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Criptografia (simétrica, assimétrica e funções hash)",
+      "tipo": "certo_errado",
+      "texto": "O protocolo Diffie-Hellman, isoladamente, cifra a mensagem trocada entre as partes e autentica suas identidades, dispensando certificados ou assinaturas contra man-in-the-middle.",
+      "resposta": "E",
+      "comentario": "DH só estabelece segredo compartilhado; sem autenticação, é vulnerável a MitM e não cifra a mensagem em si.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "Na assinatura digital, o signatário aplica sua chave privada sobre o resumo (hash) do documento, e qualquer verificador pode conferir a assinatura com a chave pública correspondente.",
+      "resposta": "C",
+      "comentario": "Assina-se o hash com a chave privada; verifica-se com a pública — integridade, autenticidade e não repúdio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "Cifrar uma mensagem com a chave pública do destinatário equivale a assiná-la digitalmente, garantindo não repúdio de quem a enviou.",
+      "resposta": "E",
+      "comentario": "Cifrar com a pública do destinatário garante confidencialidade; assinatura usa a chave privada do signatário.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "Em uma ICP, a Autoridade Certificadora emite o certificado que vincula uma identidade à sua chave pública, enquanto a Autoridade de Registro valida a identidade do solicitante.",
+      "resposta": "C",
+      "comentario": "AR valida quem pede; AC emite/assina o certificado. Papéis clássicos da ICP-Brasil.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "Na ICP-Brasil, o certificado A1 é armazenado em hardware criptográfico (token ou cartão) com validade usual de três anos, e o A3 é arquivo de software com validade de um ano.",
+      "resposta": "E",
+      "comentario": "Trocado: A1 é arquivo (software), validade de 1 ano; A3 fica em token/cartão, validade usual de 3 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "A verificação de revogação de certificados pode ser feita por listas de certificados revogados (CRL/LCR) ou por protocolo de consulta em tempo real como o OCSP.",
+      "resposta": "C",
+      "comentario": "CRL é lista publicada periodicamente; OCSP responde status sob demanda, em tempo real.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "Na hierarquia da ICP-Brasil, a Autoridade Certificadora Raiz emite rotineiramente certificados diretamente aos usuários finais, dispensando autoridades certificadoras subordinadas.",
+      "resposta": "E",
+      "comentario": "A AC Raiz (ITI) credencia e supervisiona ACs subordinadas; quem emite ao usuário final são essas ACs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Assinatura e certificação digital, ICP-Brasil",
+      "tipo": "certo_errado",
+      "texto": "O carimbo de tempo emitido por uma autoridade de carimbo de tempo (TSA) atesta a existência de um documento em determinado instante, apoiando a verificação de assinaturas no longo prazo.",
+      "resposta": "C",
+      "comentario": "Timestamp confiável prova existência temporal e ajuda a validar assinatura após expiração/revogação do certificado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "A ISO/IEC 27001:2022 estabelece requisitos para um sistema de gestão de segurança da informação (SGSI) e é a norma certificável da família, com cláusulas de requisitos (4 a 10) e Anexo A de controles de referência.",
+      "resposta": "C",
+      "comentario": "27001 = requisitos do SGSI, certificável; Anexo A lista controles a considerar no tratamento de riscos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "A ISO/IEC 27002:2022 é a norma certificável do SGSI, enquanto a ISO/IEC 27001:2022 limita-se a um guia de boas práticas com 93 controles, sem requisitos auditáveis.",
+      "resposta": "E",
+      "comentario": "Invertido: certificável é a 27001; a 27002 é guia de implementação dos controles (93 na edição 2022).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "A ISO/IEC 27002:2022 organiza 93 controles em quatro temas: organizacional (37), pessoas (8), físico (14) e tecnológico (34).",
+      "resposta": "C",
+      "comentario": "37 + 8 + 14 + 34 = 93 controles nos quatro temas da 27002:2022 (Anexo A da 27001 os referencia).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "A Declaração de Aplicabilidade (SoA) do SGSI dispensa justificativas: basta listar os controles do Anexo A adotados, sem declarar exclusões nem suas razões.",
+      "resposta": "E",
+      "comentario": "A SoA deve indicar controles incluídos/excluídos e justificar exclusões — é peça central de auditoria.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "No processo de gestão de riscos da ISO/IEC 27001, a organização identifica, analisa e avalia riscos segundo critérios definidos e seleciona opções de tratamento, podendo inclusive aceitar riscos dentro de seu apetite.",
+      "resposta": "C",
+      "comentario": "Identificar → analisar → avaliar → tratar (mitigar, transferir, evitar ou aceitar) conforme critérios e apetite.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "ISO/IEC 27001:2022 e 27002:2022",
+      "tipo": "certo_errado",
+      "texto": "A edição de 2022 manteve inalterada a estrutura da ISO/IEC 27002:2013, com 114 controles distribuídos em 14 domínios.",
+      "resposta": "E",
+      "comentario": "114 controles/14 domínios era a edição 2013. A de 2022 tem 93 controles em 4 temas, com atributos novos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Frameworks: CIS Controls, NIST CSF e MITRE ATT&CK",
+      "tipo": "certo_errado",
+      "texto": "O NIST Cybersecurity Framework 2.0 organiza-se em seis funções: Govern (governar), Identify (identificar), Protect (proteger), Detect (detectar), Respond (responder) e Recover (recuperar).",
+      "resposta": "C",
+      "comentario": "A versão 2.0 (2024) acrescentou Govern às cinco funções originais, totalizando seis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Frameworks: CIS Controls, NIST CSF e MITRE ATT&CK",
+      "tipo": "certo_errado",
+      "texto": "Os CIS Controls v8 são compostos por 20 controles principais, mesma quantidade da versão 7, organizados sem qualquer agrupamento por nível de implementação.",
+      "resposta": "E",
+      "comentario": "CIS v8 tem 18 controles (a v7 tinha 20) e usa Implementation Groups IG1, IG2 e IG3.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Frameworks: CIS Controls, NIST CSF e MITRE ATT&CK",
+      "tipo": "certo_errado",
+      "texto": "No MITRE ATT&CK, as táticas representam o objetivo do adversário (o porquê) e as técnicas representam os meios empregados para alcançá-lo (o como), em matrizes como a Enterprise.",
+      "resposta": "C",
+      "comentario": "Tática = objetivo (ex.: persistência); técnica = método concreto. Matriz Enterprise é a mais cobrada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Frameworks: CIS Controls, NIST CSF e MITRE ATT&CK",
+      "tipo": "certo_errado",
+      "texto": "O MITRE ATT&CK é um framework de controles certificável, equivalente à ISO/IEC 27001, cuja adoção permite à organização obter selo de conformidade em segurança.",
+      "resposta": "E",
+      "comentario": "ATT&CK é base de conhecimento de táticas/técnicas adversárias para detecção e threat intel — não é norma certificável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Frameworks: CIS Controls, NIST CSF e MITRE ATT&CK",
+      "tipo": "certo_errado",
+      "texto": "Nos CIS Controls, o Implementation Group 1 (IG1) reúne salvaguardas essenciais de higiene cibernética aplicáveis a qualquer organização, servindo de base antes dos grupos IG2 e IG3, mais avançados.",
+      "resposta": "C",
+      "comentario": "IG1 = higiene essencial; IG2/IG3 acrescentam salvaguardas para organizações com mais recursos/risco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
     }
   ]
 }

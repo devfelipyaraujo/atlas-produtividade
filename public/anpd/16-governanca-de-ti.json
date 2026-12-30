@@ -635,5 +635,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "No ITIL 4, o Sistema de Valor de Serviço (SVS) recebe como entradas oportunidade e demanda e tem como saída o valor, não sendo oportunidade, demanda e valor componentes do sistema.",
+      "resposta": "C",
+      "comentario": "Componentes do SVS são 5: princípios orientadores, governança, cadeia de valor, práticas e melhoria contínua. Oportunidade/demanda entram; valor sai.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "A utilidade de um serviço corresponde ao modo como ele é entregue e desempenhado — disponibilidade, capacidade, segurança e continuidade —, ao passo que a garantia corresponde à funcionalidade que atende a uma necessidade.",
+      "resposta": "E",
+      "comentario": "Troca clássica: utilidade = o quê (apto ao propósito); garantia = como (apto ao uso: disponibilidade, capacidade, segurança, continuidade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "São sete os princípios orientadores do ITIL 4, entre os quais se incluem focar em valor, começar onde se está, progredir iterativamente com feedback e otimizar e automatizar.",
+      "resposta": "C",
+      "comentario": "Os 7: foque em valor; comece onde você está; progrida iterativamente com feedback; colabore e promova visibilidade; pense e trabalhe holisticamente; mantenha simplicidade e praticidade; otimize e automatize.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "Os princípios orientadores do ITIL 4 aplicam-se apenas às práticas de gerenciamento de serviço, deixando de orientar decisões quando mudam a estratégia ou a estrutura da organização.",
+      "resposta": "E",
+      "comentario": "Princípios valem em todas as circunstâncias e para toda a organização, mesmo com mudança de objetivos, estratégia ou estrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "Pelo princípio de começar onde se está, recomenda-se avaliar o estado atual e reaproveitar o que já funciona, em vez de descartar processos e serviços existentes sem análise.",
+      "resposta": "C",
+      "comentario": "Avaliar o que existe antes de reinventar: nem tudo deve ser construído do zero.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "ITIL 4 — SVS, valor e conceitos",
+      "tipo": "certo_errado",
+      "texto": "O princípio de otimizar e automatizar recomenda automatizar primeiro os processos ineficientes, pois a automação, por si só, elimina desperdícios e corrige falhas de desenho.",
+      "resposta": "E",
+      "comentario": "Ordem invertida: otimizar antes de automatizar. Automatizar processo ineficaz só acelera o erro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "ITIL 4 — Quatro dimensões e governança",
+      "tipo": "certo_errado",
+      "texto": "As quatro dimensões do gerenciamento de serviços no ITIL 4 são organizações e pessoas; informação e tecnologia; parceiros e fornecedores; e fluxos de valor e processos.",
+      "resposta": "C",
+      "comentario": "Mnemônico OP-IT-PF-FVP. Ignorar qualquer dimensão compromete a cocriação de valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "ITIL 4 — Quatro dimensões e governança",
+      "tipo": "certo_errado",
+      "texto": "Na dimensão de parceiros e fornecedores examinam-se os passos ponta a ponta que transformam demanda em valor, enquanto a dimensão de fluxos de valor e processos trata das relações com organizações externas.",
+      "resposta": "E",
+      "comentario": "Dimensões trocadas: parceiros/fornecedores = relações externas; fluxos de valor/processos = passos ponta a ponta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "ITIL 4 — Quatro dimensões e governança",
+      "tipo": "certo_errado",
+      "texto": "A governança, componente do SVS, desdobra-se nas atividades de avaliar, dirigir e monitorar, nessa ordem.",
+      "resposta": "C",
+      "comentario": "Avaliar (estratégia, desempenho, riscos) → dirigir (políticas e expectativas) → monitorar (desempenho e resultados).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "ITIL 4 — Quatro dimensões e governança",
+      "tipo": "certo_errado",
+      "texto": "A governança é uma das seis atividades da cadeia de valor de serviço, ao lado de planejar, melhorar e engajar.",
+      "resposta": "E",
+      "comentario": "Governança é componente do SVS, não atividade da cadeia. A cadeia tem 6 atividades próprias (planejar, melhorar, engajar, desenhar/transicionar, obter/construir, entregar/suportar).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "ITIL 4 — Cadeia de valor",
+      "tipo": "certo_errado",
+      "texto": "A cadeia de valor de serviço do ITIL 4 é formada por seis atividades: planejar, melhorar, engajar, desenhar e transicionar, obter e construir, e entregar e suportar.",
+      "resposta": "C",
+      "comentario": "Mnemônico PMEDOE. É o modelo operacional que transforma demanda em valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "ITIL 4 — Cadeia de valor",
+      "tipo": "certo_errado",
+      "texto": "As atividades da cadeia de valor devem ser executadas em sequência linear e obrigatória, do planejamento à entrega, em todos os fluxos de valor da organização.",
+      "resposta": "E",
+      "comentario": "Não há sequência rígida: as atividades combinam-se de formas diferentes conforme a demanda, formando fluxos de valor distintos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "ITIL 4 — Cadeia de valor",
+      "tipo": "certo_errado",
+      "texto": "Um mesmo fluxo de valor pode combinar atividades da cadeia de valor em ordens e repetições distintas, conforme o tipo de demanda a ser atendida.",
+      "resposta": "C",
+      "comentario": "É justamente a combinação flexível das 6 atividades que forma cada fluxo de valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "ITIL 4 — As 34 práticas",
+      "tipo": "certo_errado",
+      "texto": "As 34 práticas do ITIL 4 distribuem-se em 14 práticas de gerenciamento de serviço, 17 práticas gerais de gerenciamento e 3 práticas técnicas.",
+      "resposta": "E",
+      "comentario": "Números trocados: 14 gerais + 17 de serviço + 3 técnicas = 34.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "ITIL 4 — As 34 práticas",
+      "tipo": "certo_errado",
+      "texto": "Gerenciamento de riscos, gerenciamento de projetos, gerenciamento de fornecedores, segurança da informação e melhoria contínua são práticas gerais de gerenciamento no ITIL 4.",
+      "resposta": "C",
+      "comentario": "Todas são gerais (14), embora a banca tente classificá-las como práticas de serviço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "ITIL 4 — As 34 práticas",
+      "tipo": "certo_errado",
+      "texto": "No ITIL 4, implantação (deployment) é prática de gerenciamento de serviço e gerenciamento de liberação (release) é prática técnica.",
+      "resposta": "E",
+      "comentario": "Invertido: implantação é técnica; liberação é de serviço. Liberação disponibiliza funcionalidade; implantação move componentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "ITIL 4 — As 34 práticas",
+      "tipo": "certo_errado",
+      "texto": "As três práticas técnicas do ITIL 4 são implantação, gerenciamento de infraestrutura e plataforma e desenvolvimento e gerenciamento de software.",
+      "resposta": "C",
+      "comentario": "São as únicas três práticas técnicas; as demais são gerais (14) ou de serviço (17).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Incidente é a causa, ou causa potencial, de um ou mais eventos que interrompem um serviço, cabendo à sua prática identificar a causa-raiz para evitar recorrências.",
+      "resposta": "E",
+      "comentario": "Definição trocada: causa/causa potencial de incidentes é problema. Incidente é a interrupção não planejada (ou redução de qualidade) que deve ser restaurada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Problema é a causa, ou causa potencial, de um ou mais incidentes, e seu gerenciamento busca reduzir a probabilidade e o impacto de incidentes pela identificação de causas reais e potenciais.",
+      "resposta": "C",
+      "comentario": "Incidente restaura o serviço; problema previne a recorrência atacando a causa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Uma solução de contorno (workaround) reduz ou elimina o impacto de um incidente para o qual ainda não há resolução completa, sem necessariamente eliminar sua causa-raiz.",
+      "resposta": "C",
+      "comentario": "Contorno resolve/restaura o incidente; não elimina o problema subjacente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Erro conhecido é o incidente já encerrado pela central de serviços após a restauração do serviço ao usuário.",
+      "resposta": "E",
+      "comentario": "Erro conhecido é problema cuja causa foi identificada e para o qual existe solução de contorno documentada; não é sinônimo de incidente encerrado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Mudança, no ITIL 4, é a adição, modificação ou remoção de qualquer elemento que possa afetar direta ou indiretamente os serviços.",
+      "resposta": "C",
+      "comentario": "Definição ampla: qualquer elemento com potencial de afetar serviços, não só software.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "A prática de controle de mudanças (change control) tem por objeto gerenciar os aspectos humanos e organizacionais da transição, como comunicação e resistência das equipes.",
+      "resposta": "E",
+      "comentario": "Troca de práticas: aspectos humanos são do gerenciamento de mudança organizacional (prática geral). Controle de mudanças avalia riscos e autoriza mudanças em serviços/componentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "ITIL 4 — Incidente, problema e mudança",
+      "tipo": "certo_errado",
+      "texto": "Requisição de serviço é o pedido de um usuário ou de seu representante para iniciar uma ação de serviço previamente acordada como parte normal da entrega, como a solicitação de um relatório padrão.",
+      "resposta": "C",
+      "comentario": "Pedido padrão e pré-acordado difere de incidente (interrupção) e de problema (causa).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "ITIL 4 — Práticas de serviço em detalhe",
+      "tipo": "certo_errado",
+      "texto": "A central de serviços (service desk), ponto único de contato entre provedor e usuários, é classificada no ITIL 4 como prática geral de gerenciamento.",
+      "resposta": "E",
+      "comentario": "Central de serviços é prática de gerenciamento de serviço (das 17), não geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "ITIL 4 — Práticas de serviço em detalhe",
+      "tipo": "certo_errado",
+      "texto": "O gerenciamento de nível de serviço estabelece entendimentos claros e documentados sobre os níveis de serviço esperados, assegurando que a entrega seja avaliada, monitorada e gerenciada em relação a esses alvos.",
+      "resposta": "C",
+      "comentario": "É a prática dos acordos de nível de serviço (SLA) e de sua aferição contínua.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "ITIL 4 — Práticas de serviço em detalhe",
+      "tipo": "certo_errado",
+      "texto": "O gerenciamento de continuidade de serviço assegura que os serviços atendam aos níveis de disponibilidade acordados no dia a dia, enquanto o gerenciamento de disponibilidade trata da recuperação após desastres.",
+      "resposta": "E",
+      "comentario": "Trocados: disponibilidade = níveis acordados no cotidiano; continuidade = recuperação em desastre/crise.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "ITIL 4 — Práticas de serviço em detalhe",
+      "tipo": "certo_errado",
+      "texto": "O gerenciamento de capacidade e desempenho considera tanto a demanda atual quanto a demanda futura pelos serviços.",
+      "resposta": "C",
+      "comentario": "Item que diga que a prática prescinde da demanda futura está errado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "ITIL 4 — Práticas de serviço em detalhe",
+      "tipo": "certo_errado",
+      "texto": "Por tratar diretamente da proteção dos serviços entregues aos usuários, a segurança da informação é classificada no ITIL 4 como prática de gerenciamento de serviço.",
+      "resposta": "E",
+      "comentario": "Segurança da informação é prática geral de gerenciamento (das 14), apesar da relação com serviços.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "O modelo de melhoria contínua do ITIL 4 é composto por sete etapas, que se iniciam pela definição da visão e incluem identificar onde se está, onde se quer estar e como manter o impulso alcançado.",
+      "resposta": "C",
+      "comentario": "Visão → onde estamos → onde queremos → como chegar → agir → chegamos? → manter o momentum. É ciclo, não projeto com fim.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "A melhoria contínua figura no SVS apenas como etapa final, acionada depois da entrega do serviço, não se aplicando às práticas e aos componentes do sistema.",
+      "resposta": "E",
+      "comentario": "Melhoria contínua é componente do SVS, princípio e prática geral; aplica-se a serviços, práticas e ao próprio SVS, de forma permanente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "No ITIL 4, valor é percebido pelo consumidor e cocriado na relação entre provedor e consumidor, podendo ser tangível ou intangível e variar conforme o contexto.",
+      "resposta": "C",
+      "comentario": "Frase-assinatura do ITIL 4: valor não é entregue pronto; nasce da colaboração e da percepção do consumidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "Serviço é o meio de entregar valor no qual o cliente assume a gestão dos custos e dos riscos específicos associados à obtenção dos resultados desejados.",
+      "resposta": "E",
+      "comentario": "Invertido: no serviço, o cliente obtém resultados sem gerenciar custos e riscos específicos — quem os assume é o provedor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "Uma oferta de serviço pode combinar bens transferidos ao consumidor, acesso a recursos sem transferência de propriedade e ações de serviço executadas pelo provedor.",
+      "resposta": "C",
+      "comentario": "Três componentes da oferta: bens, acesso a recursos e ações de serviço.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "ITIL 4 — Melhoria contínua e valor",
+      "tipo": "certo_errado",
+      "texto": "No ITIL 4, cliente é quem usa o serviço no dia a dia, usuário é quem define os requisitos e assume os resultados do consumo, e patrocinador é quem executa as ações de suporte.",
+      "resposta": "E",
+      "comentario": "Papéis trocados: cliente define requisitos e assume resultados; usuário usa no dia a dia; patrocinador autoriza o orçamento do consumo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "ITIL 4 — Princípios aplicados",
+      "tipo": "certo_errado",
+      "texto": "Pensar e trabalhar holisticamente significa considerar as quatro dimensões do gerenciamento de serviços e suas inter-relações ao tomar decisões sobre um serviço.",
+      "resposta": "C",
+      "comentario": "Nenhuma dimensão isolada sustenta o valor; a visão é do sistema inteiro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "ITIL 4 — Princípios aplicados",
+      "tipo": "certo_errado",
+      "texto": "Progredir iterativamente com feedback recomenda concentrar o trabalho em uma única grande entrega, colhendo retorno dos usuários somente ao final, para não fragmentar o resultado.",
+      "resposta": "E",
+      "comentario": "É o oposto: etapas gerenciáveis, entregas incrementais e feedback contínuo para aprender e ajustar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "ITIL 4 — Princípios aplicados",
+      "tipo": "certo_errado",
+      "texto": "Colaborar e promover a visibilidade envolve incluir as partes relevantes no trabalho e tornar transparentes o andamento, os resultados e os obstáculos das iniciativas.",
+      "resposta": "C",
+      "comentario": "Transparência e colaboração reduzem retrabalho e decisões baseadas em suposições.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "ITIL 4 — Princípios aplicados",
+      "tipo": "certo_errado",
+      "texto": "O ITIL 4 é uma norma técnica obrigatória e prescritiva, cujas práticas devem ser adotadas integralmente, sem adaptação ao contexto da organização.",
+      "resposta": "E",
+      "comentario": "ITIL é guia de boas práticas (framework) adaptável, não norma nem metodologia prescritiva.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "ITIL 4 — Princípios aplicados",
+      "tipo": "certo_errado",
+      "texto": "Lançado em 2019, o ITIL 4 substituiu o eixo do ciclo de vida do serviço, característico da versão 3, pelo Sistema de Valor de Serviço e pelas quatro dimensões.",
+      "resposta": "C",
+      "comentario": "v3 (2007, atualizada em 2011) = ciclo de vida; ITIL 4 (2019) = SVS + dimensões + cadeia de valor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "O provedor de conexão deve manter os registros de conexão, sob sigilo e em ambiente controlado e seguro, pelo prazo de 1 ano, nos termos do art. 13 do Marco Civil da Internet.",
+      "resposta": "C",
+      "comentario": "Art. 13: conexão = 1 ano. Registro de conexão traz início, término, duração e IP.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Pelo Marco Civil da Internet, os registros de acesso a aplicações devem ser guardados por 1 ano e os registros de conexão, por 6 meses.",
+      "resposta": "E",
+      "comentario": "Prazos invertidos: conexão 1 ano (art. 13); acesso a aplicações 6 meses (art. 15).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "A pessoa jurídica que exerce atividade de provedor de aplicações de internet de forma organizada, profissionalmente e com fins econômicos deve manter os registros de acesso a aplicações por 6 meses.",
+      "resposta": "C",
+      "comentario": "Art. 15: obrigação dos provedores de aplicações com fins econômicos, por 6 meses, sob sigilo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Um blog pessoal, sem fins econômicos, está obrigado por força do art. 15 do Marco Civil a guardar os registros de acesso de seus visitantes por 6 meses, independentemente de ordem judicial.",
+      "resposta": "E",
+      "comentario": "Sem fins econômicos, a guarda só pode ser imposta por ordem judicial específica, por tempo certo (art. 15, §1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Autoridade policial, autoridade administrativa ou Ministério Público podem requerer cautelarmente que os registros sejam guardados por prazo superior ao legal, mas o acesso a esses registros continua dependendo de ordem judicial.",
+      "resposta": "C",
+      "comentario": "Frase de véspera: congela administrativamente, entrega judicialmente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Formulado o requerimento cautelar de guarda ampliada, a autoridade requerente passa a ter acesso direto aos registros, dispensada a autorização judicial.",
+      "resposta": "E",
+      "comentario": "A cautelar só congela a guarda; a entrega/acesso exige juiz (art. 10, §1º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Requerida a guarda cautelar de registros de conexão, a autoridade requerente tem 60 dias para pedir autorização judicial de acesso, perdendo o requerimento a eficácia se o pedido não for protocolado ou for indeferido.",
+      "resposta": "C",
+      "comentario": "Art. 13, §3º: 60 dias (não 30 nem 90), com sigilo do requerimento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "Dados cadastrais como qualificação pessoal, filiação e endereço só podem ser fornecidos pelo provedor mediante ordem judicial prévia.",
+      "resposta": "E",
+      "comentario": "Art. 10, §3º: dados cadastrais são requisitados diretamente por autoridade administrativa com competência legal, sem juiz.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "A disponibilização de registros de conexão e de acesso a aplicações, bem como o acesso ao conteúdo de comunicações privadas, depende de ordem judicial, ressalvadas as hipóteses legais.",
+      "resposta": "C",
+      "comentario": "Art. 10, §§1º e 2º: registro e conteúdo, só com juiz; cadastro é a exceção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "É facultado ao provedor de conexão guardar os registros de acesso a aplicações de seus usuários, desde que o faça em ambiente controlado e seguro.",
+      "resposta": "E",
+      "comentario": "Art. 14 veda: provedor de conexão é proibido de guardar registros de acesso a aplicações. Ele sabe que houve conexão, não quais sites foram visitados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "É vedado ao provedor de aplicações guardar registros de acesso a outras aplicações sem consentimento prévio do usuário, bem como dados pessoais excessivos em relação à finalidade do consentimento.",
+      "resposta": "C",
+      "comentario": "Art. 16, I e II: as duas vedações impostas às aplicações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Marco Civil — guarda de logs",
+      "tipo": "certo_errado",
+      "texto": "A opção do provedor de aplicações por não guardar registros fora das hipóteses obrigatórias implica, por si só, sua responsabilidade civil pelos danos decorrentes do uso do serviço por terceiros.",
+      "resposta": "E",
+      "comentario": "Art. 17 diz o contrário: não guardar, fora das hipóteses obrigatórias, não gera responsabilidade por si só.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "O provedor de conexão à internet não é civilmente responsável por danos decorrentes de conteúdo gerado por terceiros.",
+      "resposta": "C",
+      "comentario": "Art. 18: conexão não responde por conteúdo de terceiro.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Nos casos de divulgação não autorizada de imagens de nudez, o provedor de aplicações só responde se descumprir ordem judicial de remoção, e sua responsabilidade é solidária com a do autor da divulgação.",
+      "resposta": "E",
+      "comentario": "Art. 21: basta notificação do participante (ou representante legal) e a responsabilidade é subsidiária, não solidária; não se exige ordem judicial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Recebida notificação com elementos que permitam identificar especificamente o material de nudez divulgado sem autorização, o provedor de aplicações deve promover, no âmbito e nos limites técnicos do serviço, a indisponibilização diligente do conteúdo.",
+      "resposta": "C",
+      "comentario": "Art. 21: notificação extrajudicial específica gera dever de remoção diligente, sob pena de responsabilidade subsidiária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Mesmo após o julgamento do STF de junho de 2025, o provedor de aplicações somente pode ser responsabilizado por conteúdo de terceiros, em qualquer hipótese, se descumprir ordem judicial específica de remoção.",
+      "resposta": "E",
+      "comentario": "Regime superado: o STF declarou a inconstitucionalidade parcial do art. 19 (Temas 533 e 987); para ilícitos em geral, a notificação extrajudicial passou a bastar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Segundo o STF, em junho de 2025, o art. 19 do Marco Civil é parcialmente inconstitucional por proteção insuficiente a direitos fundamentais, e, até nova lei, a lógica da notificação extrajudicial se amplia aos ilícitos em geral.",
+      "resposta": "C",
+      "comentario": "Temas 533 e 987 (RE 1.057.258 e RE 1.037.396), julgamento concluído em 26/6/2025.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Após a decisão do STF de 2025, nos crimes contra a honra basta a notificação extrajudicial para responsabilizar civilmente o provedor que não remover o conteúdo.",
+      "resposta": "E",
+      "comentario": "Honra é a exceção mantida: responsabilizar/indenizar exige descumprimento de ordem judicial (remover por notificação é permitido, mas não gera a responsabilidade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Conteúdo idêntico a outro já reconhecido como ilícito por decisão judicial deve ser removido pelos provedores após notificação, sem necessidade de nova decisão para cada réplica.",
+      "resposta": "C",
+      "comentario": "Repetição idêntica já julgada: notificação judicial ou extrajudicial obriga todos os provedores.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Marco Civil — responsabilidade de provedores",
+      "tipo": "certo_errado",
+      "texto": "Diante de conteúdo que configure crime grave, como pornografia infantil ou terrorismo, o provedor deve aguardar ordem judicial específica antes de removê-lo, sob pena de violar a liberdade de expressão.",
+      "resposta": "E",
+      "comentario": "Crimes graves impõem remoção imediata e dever de agir, sem aguardar ordem judicial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Marco Civil — neutralidade, sanções e requisição judicial",
+      "tipo": "certo_errado",
+      "texto": "A neutralidade de rede admite discriminação ou degradação de tráfego por requisitos técnicos indispensáveis à prestação adequada do serviço e por priorização de serviços de emergência.",
+      "resposta": "C",
+      "comentario": "Art. 9º, §1º: as duas exceções, com proporcionalidade, transparência e isonomia (§2º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Marco Civil — neutralidade, sanções e requisição judicial",
+      "tipo": "certo_errado",
+      "texto": "É compatível com a neutralidade de rede priorizar, mediante remuneração, o tráfego de clientes corporativos em detrimento dos demais usuários.",
+      "resposta": "E",
+      "comentario": "Priorização comercial viola o art. 9º; e o §3º veda bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Marco Civil — neutralidade, sanções e requisição judicial",
+      "tipo": "certo_errado",
+      "texto": "As sanções do art. 12 do Marco Civil — advertência, multa de até 10% do faturamento do grupo econômico no Brasil, suspensão temporária e proibição de atividades — podem ser aplicadas isolada ou cumulativamente.",
+      "resposta": "C",
+      "comentario": "Cumulação é faculdade do aplicador, não imposição automática; a base é o faturamento do grupo no Brasil, excluídos tributos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Marco Civil — neutralidade, sanções e requisição judicial",
+      "tipo": "certo_errado",
+      "texto": "A multa prevista no Marco Civil da Internet é de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração.",
+      "resposta": "E",
+      "comentario": "Percentual trocado: 2% com teto de R$ 50 milhões é a LGPD. No Marco Civil, até 10% do faturamento do grupo no Brasil.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Marco Civil — neutralidade, sanções e requisição judicial",
+      "tipo": "certo_errado",
+      "texto": "A requisição judicial de registros exige, cumulativamente e sob pena de inadmissibilidade, fundados indícios do ilícito, justificativa motivada da utilidade dos registros e indicação do período específico a que se referem.",
+      "resposta": "C",
+      "comentario": "Art. 22, parágrafo único: os três requisitos; pedido genérico é inadmissível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "O controlador deve comunicar à ANPD e aos titulares, em até 3 dias úteis, o incidente de segurança que possa acarretar risco ou dano relevante aos titulares.",
+      "resposta": "C",
+      "comentario": "Res. CD/ANPD nº 15/2024, regulamentando o art. 48 da LGPD: 3 dias úteis para ANPD e titulares.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "O prazo de comunicação de incidente de segurança à ANPD é de 5 dias corridos, contados da ocorrência do evento, ainda que o controlador só venha a conhecer depois que dados pessoais foram afetados.",
+      "resposta": "E",
+      "comentario": "São 3 dias úteis, contados do conhecimento de que o incidente afetou dados pessoais — não da ocorrência nem em dias corridos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "Há risco ou dano relevante quando o incidente puder afetar significativamente interesses e direitos fundamentais dos titulares e envolver, ao menos, um critério como dados sensíveis, dados financeiros, dados de autenticação ou dados em larga escala.",
+      "resposta": "C",
+      "comentario": "Requisitos cumulativos: afetação significativa + um dos critérios (sensíveis; crianças/adolescentes/idosos; financeiros; autenticação; sigilo; larga escala).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "Todo incidente de segurança, ainda que sem potencial de risco ou dano relevante aos titulares, deve ser comunicado à ANPD e aos titulares no prazo de 3 dias úteis.",
+      "resposta": "E",
+      "comentario": "Comunica-se apenas o incidente que possa acarretar risco ou dano relevante; os demais apenas são registrados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "Para agentes de tratamento de pequeno porte, os prazos de comunicação de incidente de segurança à ANPD e aos titulares contam-se em dobro.",
+      "resposta": "C",
+      "comentario": "Pequeno porte: 6 dias úteis em vez de 3, na forma da regulamentação da ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "A obrigação de comunicar o incidente de segurança à ANPD recai primariamente sobre o operador, por ser quem executa o tratamento, cabendo ao controlador apenas ciência posterior.",
+      "resposta": "E",
+      "comentario": "Obrigação é do controlador (LGPD, art. 48), que decide sobre o tratamento; a comunicação pode ser feita pelo encarregado ou representante constituído.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "As informações da comunicação de incidente à ANPD podem ser complementadas, de forma fundamentada, em até 20 dias úteis contados da comunicação inicial.",
+      "resposta": "C",
+      "comentario": "Complementação fundamentada em até 20 dias úteis; a comunicação inicial não pode aguardar a apuração completa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "O controlador deve registrar apenas os incidentes comunicados à ANPD, mantendo o registro pelo prazo mínimo de 1 ano.",
+      "resposta": "E",
+      "comentario": "Registram-se todos os incidentes, comunicados ou não, por no mínimo 5 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "A comunicação do incidente aos titulares deve, sempre que possível, ser individualizada e direta, indicando a natureza dos dados afetados, os riscos e o contato para obtenção de mais informações, inclusive do encarregado.",
+      "resposta": "C",
+      "comentario": "Comunicação ao titular: direta e individualizada quando possível, com dados afetados, riscos, medidas e contato do encarregado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Antecipação (norma pública) — Comunicação de incidente (Res. CD/ANPD nº 15/2024)",
+      "tipo": "certo_errado",
+      "texto": "Para fins do regulamento da ANPD, incidente de segurança é apenas o vazamento confirmado que viole a confidencialidade de dados pessoais.",
+      "resposta": "E",
+      "comentario": "É qualquer evento adverso confirmado que viole confidencialidade, integridade, disponibilidade ou autenticidade de dados pessoais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A Política Nacional de Cibersegurança (PNCiber), instituída pelo Decreto nº 11.856/2023, tem por finalidade orientar a atividade de segurança cibernética no País, e o mesmo decreto instituiu o Comitê Nacional de Cibersegurança (CNCiber).",
+      "resposta": "C",
+      "comentario": "Decreto nº 11.856, de 26/12/2023: PNCiber + CNCiber, este no âmbito da Câmara de Relações Exteriores e Defesa Nacional do Conselho de Governo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A PNCiber foi instituída por lei ordinária e o CNCiber é presidido pela ANPD, na qualidade de autoridade nacional de proteção de dados.",
+      "resposta": "E",
+      "comentario": "É decreto presidencial; quem preside o CNCiber e exerce sua secretaria-executiva é o Gabinete de Segurança Institucional (GSI/PR).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "São instrumentos da PNCiber a Estratégia Nacional de Cibersegurança e o Plano Nacional de Cibersegurança.",
+      "resposta": "C",
+      "comentario": "Política → estratégia → plano: os dois instrumentos previstos no decreto da PNCiber.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "O CNCiber reúne-se ordinariamente a cada mês e é composto exclusivamente por representantes de órgãos e entidades do governo federal.",
+      "resposta": "E",
+      "comentario": "Reuniões ordinárias trimestrais e composição multissetorial: governo, sociedade civil, instituições científicas e setor empresarial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A Política Nacional de Segurança da Informação (PNSI) aplica-se no âmbito da administração pública federal e visa assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação.",
+      "resposta": "C",
+      "comentario": "Âmbito federal e os quatro atributos clássicos (DICA) da segurança da informação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A segurança da informação, para fins da PNSI, restringe-se à segurança cibernética, excluídas a segurança física e a proteção de dados organizacionais.",
+      "resposta": "E",
+      "comentario": "Abrange também segurança/defesa cibernética, segurança física e proteção de dados organizacionais e do pessoal envolvido no ciclo de vida da informação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "Cabe ao Gabinete de Segurança Institucional coordenar as ações do governo federal relativas à segurança da informação, e aos órgãos e entidades federais elaborar suas políticas e normas internas observando os normativos do GSI.",
+      "resposta": "C",
+      "comentario": "GSI coordena e normatiza; cada órgão implementa a política no seu âmbito.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A Estratégia Nacional de Cibersegurança atualmente vigente é a aprovada pelo Decreto nº 10.222/2020, com validade para o quadriênio 2020–2023.",
+      "resposta": "E",
+      "comentario": "A E-Ciber de 2020 foi revogada: a vigente foi instituída pelo Decreto nº 12.573/2025, como instrumento da PNCiber.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "A E-Ciber vigente estrutura-se em quatro eixos temáticos, entre os quais a proteção e conscientização do cidadão e da sociedade e a segurança e resiliência de serviços essenciais e infraestruturas críticas.",
+      "resposta": "C",
+      "comentario": "Quatro eixos: cidadão/sociedade; serviços essenciais e infraestruturas críticas; cooperação e integração; soberania nacional e governança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Antecipação (norma pública) — PNCiber, PNSI e E-Ciber",
+      "tipo": "certo_errado",
+      "texto": "O Plano Nacional de Cibersegurança, que detalha ações, metas e cronogramas da E-Ciber, é proposto pela ANPD e aprovado pelo Comitê Gestor da Internet no Brasil (CGI.br).",
+      "resposta": "E",
+      "comentario": "Competências trocadas: o plano é proposto pelo CNCiber e aprovado pelo ministro chefe do GSI; ANPD e CGI.br não ocupam esses papéis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "A Constituição Federal assegura, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.",
+      "resposta": "C",
+      "comentario": "CF, art. 5º, LXXIX, incluído pela EC nº 115/2022.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Compete aos estados e ao Distrito Federal organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da Constituição Federal.",
+      "resposta": "E",
+      "comentario": "CF, art. 21, XXVI: competência da União (organizar e fiscalizar), fundamento constitucional da atuação da ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Pelo art. 48 da LGPD, o controlador deve comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, no prazo definido em regulamento.",
+      "resposta": "C",
+      "comentario": "É o fundamento legal do Regulamento de Comunicação de Incidente (Res. CD/ANPD nº 15/2024): 3 dias úteis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "A multa simples prevista na LGPD pode chegar a 10% do faturamento do grupo econômico no Brasil, sem teto por infração.",
+      "resposta": "E",
+      "comentario": "LGPD: até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração. Os 10% são do Marco Civil (e do ECA Digital).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Na LGPD, controlador é quem decide sobre o tratamento de dados pessoais, operador é quem realiza o tratamento em nome do controlador e encarregado é o canal de comunicação entre controlador, titulares e autoridade nacional.",
+      "resposta": "C",
+      "comentario": "Três papéis que a banca troca: decisão (controlador), execução por conta alheia (operador) e canal/DPO (encarregado).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Dados financeiros são, por si sós, dados pessoais sensíveis para fins da LGPD, ao lado de dados de saúde e dados biométricos.",
+      "resposta": "E",
+      "comentario": "Sensível é o rol do art. 5º, II (origem racial/étnica, convicção religiosa, opinião política, saúde, vida sexual, genético/biométrico etc.). Dado financeiro é critério de risco relevante em incidente, não dado sensível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "O ECA Digital (Lei nº 15.211/2025) aplica-se a produtos e serviços de tecnologia da informação direcionados a crianças e adolescentes no Brasil ou de acesso provável por eles, ainda que o fornecedor esteja sediado no exterior.",
+      "resposta": "C",
+      "comentario": "Alcance pelo direcionamento/acesso provável, independentemente da sede do fornecedor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "O ECA Digital proíbe o uso de redes sociais por crianças e adolescentes e dirige suas sanções prioritariamente aos pais e responsáveis.",
+      "resposta": "E",
+      "comentario": "A lei não proíbe o uso nem pune os pais: obrigações e sanções recaem sobre os fornecedores de produtos e serviços digitais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Pelo ECA Digital, os serviços alcançados devem adotar, por padrão, a configuração mais protetiva de privacidade e segurança, e a simples autodeclaração de maioridade não basta como mecanismo de aferição de idade para conteúdo vedado a menores.",
+      "resposta": "C",
+      "comentario": "Proteção por padrão (art. 7º) e aferição de idade eficaz (art. 9º): autodeclaração é insuficiente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "As caixas de recompensa (loot boxes) são permitidas em jogos direcionados a crianças e adolescentes, desde que haja consentimento dos pais ou responsáveis.",
+      "resposta": "E",
+      "comentario": "Art. 20 do ECA Digital veda loot boxes em jogos direcionados ou de acesso provável por crianças e adolescentes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Nas redes sociais, as contas de menores de 16 anos devem estar vinculadas à conta de um responsável legal, nos termos do ECA Digital.",
+      "resposta": "C",
+      "comentario": "Vinculação à conta do responsável (art. 24), somada às ferramentas de supervisão parental.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "A multa prevista no ECA Digital é de até 2% do faturamento do grupo econômico no Brasil, limitada a R$ 50 milhões por infração.",
+      "resposta": "E",
+      "comentario": "Percentual da LGPD transplantado: no ECA Digital, a multa chega a até 10% do faturamento do grupo no Brasil (com teto de R$ 50 milhões por infração).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "O Decreto nº 12.880/2026 regulamenta o ECA Digital, cuja fiscalização e regulamentação cabem à ANPD como autoridade administrativa designada.",
+      "resposta": "C",
+      "comentario": "Decreto nº 12.880, de 18/3/2026, regulamenta a Lei nº 15.211/2025; a ANPD foi designada autoridade do ECA Digital (Decreto nº 12.622/2025).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "O Decreto nº 12.880/2026 instituiu o ECA Digital e revogou a LGPD no que diz respeito ao tratamento de dados de crianças e adolescentes.",
+      "resposta": "E",
+      "comentario": "Quem instituiu o ECA Digital foi a Lei nº 15.211/2025; o decreto apenas a regulamenta, e a LGPD permanece vigente e complementar.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Antecipação (norma pública) — Legislação aplicada (CF, LGPD, ECA Digital)",
+      "tipo": "certo_errado",
+      "texto": "Marco Civil, LGPD e ECA Digital atuam de forma complementar: o primeiro disciplina uso da internet, registros e responsabilidade de provedores; a segunda, o tratamento de dados pessoais; o terceiro, a proteção de crianças e adolescentes no ambiente digital.",
+      "resposta": "C",
+      "comentario": "Molduras complementares — a banca cobra justamente a fronteira entre os três regimes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

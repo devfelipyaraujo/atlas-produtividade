@@ -650,5 +650,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Em uma fiscalização, a ANPD substitui planilhas isoladas de cada área por um SGBD compartilhado. Nessa situação, o SGBD tende a reduzir redundância descontrolada e inconsistência entre cópias, além de oferecer mecanismos de controle de concorrência e de acesso aos dados.",
+      "resposta": "C",
+      "comentario": "São vantagens clássicas do SGBD sobre sistemas de arquivos: integração, menor redundância descontrolada, consistência, concorrência e segurança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Se a equipe altera apenas a organização física de armazenamento de uma tabela, sem modificar o esquema conceitual nem as aplicações, houve uso da independência lógica de dados.",
+      "resposta": "E",
+      "comentario": "Isso é independência física. A independência lógica protege as visões/aplicações de mudanças no esquema conceitual.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Na arquitetura de três esquemas (ANSI/SPARC), o nível externo descreve visões de usuários ou aplicações, o conceitual descreve a estrutura lógica global e o interno descreve o armazenamento físico, com mapeamentos entre os níveis.",
+      "resposta": "C",
+      "comentario": "Descrição correta dos níveis externo, conceitual e interno e de seus mapeamentos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Em um órgão, cabe primariamente ao usuário final eventual autorizar acessos, monitorar desempenho e definir a política de backup do banco de dados corporativo.",
+      "resposta": "E",
+      "comentario": "Essas atribuições são típicas do administrador de banco de dados (DBA), não do usuário final.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "O catálogo do sistema (dicionário de dados) armazena metadados, como definições de tabelas, restrições e privilégios, que o próprio SGBD consulta para processar comandos.",
+      "resposta": "C",
+      "comentario": "O catálogo guarda metadados e é usado pelo SGBD na validação e execução de comandos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Um sistema OLTP de protocolo de requerimentos, com muitas transações curtas de inserção e atualização de registros correntes, difere de um ambiente analítico voltado a consultas históricas agregadas.",
+      "resposta": "C",
+      "comentario": "OLTP é transacional e operacional; o analítico (OLAP/DW) privilegia histórico e agregações.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Em uma arquitetura cliente-servidor de três camadas, o servidor de aplicação pode concentrar regras de negócio, enquanto o servidor de banco de dados gerencia persistência, integridade e concorrência dos dados.",
+      "resposta": "C",
+      "comentario": "Separação típica: apresentação, aplicação/regras de negócio e dados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "O esquema de um banco de dados muda a cada inserção de linha, ao passo que a instância permanece estável enquanto não houver alteração estrutural.",
+      "resposta": "E",
+      "comentario": "Invertido: esquema é a estrutura relativamente estável; instância é o conteúdo em um instante.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "GRANT e REVOKE pertencem à DML, enquanto COMMIT e ROLLBACK pertencem à DDL, pois alteram a estrutura das tabelas.",
+      "resposta": "E",
+      "comentario": "GRANT/REVOKE são DCL (controle); COMMIT/ROLLBACK são TCL (transações). DDL define estrutura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Fundamentos e arquitetura",
+      "tipo": "certo_errado",
+      "texto": "Replicar dados entre nós de um banco distribuído elimina, em qualquer cenário, o risco de inconsistência entre cópias e dispensa mecanismos de sincronização.",
+      "resposta": "E",
+      "comentario": "Replicação melhora disponibilidade/localidade, mas exige sincronização e pode gerar inconsistência temporária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Em CONTROLADOR(id, nome), definir id como chave primária impõe unicidade e não nulidade, atendendo à integridade de entidade para identificação de cada linha.",
+      "resposta": "C",
+      "comentario": "Chave primária é única e não nula (integridade de entidade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Toda chave estrangeira deve referenciar necessariamente a chave primária da tabela referenciada e jamais pode conter valor nulo.",
+      "resposta": "E",
+      "comentario": "A FK pode referenciar chave candidata/única e pode ser nula, se a coluna admitir NULL.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Se INCIDENTE.controlador_id admite NULL e uma linha o traz nulo, isso pode significar ausência de associação conhecida, sem violar, por si só, a integridade referencial.",
+      "resposta": "C",
+      "comentario": "FK nula (quando permitida) não referencia linha alguma e não viola a integridade referencial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Uma superchave é, por definição, o menor conjunto de atributos capaz de identificar unicamente uma linha; removido qualquer atributo, perde-se a unicidade.",
+      "resposta": "E",
+      "comentario": "Minimalidade caracteriza a chave candidata. Superchave pode conter atributos redundantes.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Um relacionamento muitos-para-muitos entre PROCESSO e SERVIDOR pode ser implementado no modelo relacional por tabela associativa com chaves estrangeiras para ambas as entidades, frequentemente compondo sua chave primária.",
+      "resposta": "C",
+      "comentario": "M:N é resolvido por tabela associativa; suas FKs costumam compor a PK, podendo haver atributos do relacionamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Uma entidade fraca possui chave primária própria e independente, de modo que sua existência não depende da entidade proprietária.",
+      "resposta": "E",
+      "comentario": "Entidade fraca depende da proprietária; sua identificação combina chave parcial e FK da proprietária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Se todo incidente deve estar associado a um controlador, mas um controlador pode não ter incidentes, a participação de INCIDENTE no relacionamento é total e a de CONTROLADOR é parcial.",
+      "resposta": "C",
+      "comentario": "Participação total = obrigatória para todas as instâncias; parcial = opcional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Para respeitar a primeira forma normal, um atributo multivalorado como telefones deve ser mantido como lista dentro de uma única coluna da tabela principal.",
+      "resposta": "E",
+      "comentario": "A 1FN exige valores atômicos; multivalorados vão para tabela separada (ou linhas distintas).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Com ON DELETE CASCADE em uma FK, a exclusão da linha referenciada exclui também as linhas dependentes; com SET NULL, a FK dependente é anulada, se isso for permitido.",
+      "resposta": "C",
+      "comentario": "Ações referenciais corretas: CASCADE propaga a exclusão; SET NULL anula a FK.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "No IDEF1X, em um relacionamento identificador, a chave estrangeira do pai migra para a chave primária do filho, que é representado como entidade dependente.",
+      "resposta": "C",
+      "comentario": "Relacionamento identificador: FK compõe a PK do filho (entidade dependente, cantos arredondados).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "No IDEF1X, entidades independentes são desenhadas com cantos retos e entidades dependentes com cantos arredondados.",
+      "resposta": "C",
+      "comentario": "Convenção gráfica do IDEF1X: independente = cantos retos; dependente = cantos arredondados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Ao adotar uma chave substituta (surrogate) numérica como PK, torna-se desnecessário impor unicidade ao atributo natural de negócio, como um CNPJ, mesmo que ele deva identificar unicamente o controlador.",
+      "resposta": "E",
+      "comentario": "A surrogate não substitui a restrição de unicidade do atributo natural; mantém-se UNIQUE sobre ele.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Uma restrição CHECK (gravidade BETWEEN 1 AND 5) expressa integridade de domínio, limitando os valores admissíveis da coluna.",
+      "resposta": "C",
+      "comentario": "CHECK e tipos/domínios impõem integridade de domínio.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Em SQL, NULL equivale a zero ou a texto vazio, e a comparação afetados = NULL retorna verdadeiro justamente para as linhas sem valor informado.",
+      "resposta": "E",
+      "comentario": "NULL indica ausência/desconhecimento; comparações com = resultam em UNKNOWN. Usa-se IS NULL.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "Em uma generalização, atributos comuns devem ser repetidos integralmente em cada subclasse, pois subclasses não herdam atributos da superclasse.",
+      "resposta": "E",
+      "comentario": "Há herança: atributos comuns ficam na superclasse e são herdados pelas subclasses.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Modelos lógicos e restrições",
+      "tipo": "certo_errado",
+      "texto": "O modelo conceitual de dados deve detalhar índices, páginas de armazenamento e parâmetros físicos de tablespace para ser considerado completo.",
+      "resposta": "E",
+      "comentario": "Isso é modelo físico. O conceitual trata de entidades, atributos e relacionamentos, sem detalhes físicos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "A consulta SELECT DISTINCT uf FROM controlador elimina UFs repetidas do resultado, tratando múltiplos valores nulos de uf como uma única ocorrência para fins de distinção.",
+      "resposta": "C",
+      "comentario": "DISTINCT elimina duplicatas; vários NULLs contam como um só no resultado distinto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "A cláusula WHERE filtra grupos já formados pelo GROUP BY, enquanto HAVING filtra linhas individuais antes de qualquer agrupamento.",
+      "resposta": "E",
+      "comentario": "Invertido: WHERE filtra linhas antes do agrupamento; HAVING filtra grupos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Em uma tabela com linhas em que afetados é nulo, COUNT(*) conta todas as linhas, ao passo que COUNT(afetados) ignora os nulos.",
+      "resposta": "C",
+      "comentario": "COUNT(*) conta linhas; COUNT(coluna) ignora NULLs da coluna.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Se uma tabela tem três incidentes com afetados iguais a 100, NULL e 300, então AVG(afetados) resulta em aproximadamente 133,33, pois o nulo entra como zero no denominador.",
+      "resposta": "E",
+      "comentario": "AVG ignora NULLs: (100+300)/2 = 200. Conferido por execução em SQLite.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Na condição nome LIKE 'A_%', o sublinhado corresponde a exatamente um caractere e o sinal de porcentagem, a zero ou mais caracteres.",
+      "resposta": "C",
+      "comentario": "Curingas do LIKE: _ = um caractere; % = zero ou mais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "A condição gravidade BETWEEN 2 AND 4 exclui os valores 2 e 4, selecionando apenas gravidades estritamente entre esses limites.",
+      "resposta": "E",
+      "comentario": "BETWEEN é inclusivo nos dois extremos (equivale a >= 2 AND <= 4).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Um LEFT JOIN entre CONTROLADOR e INCIDENTE preserva controladores sem incidentes, preenchendo com NULL as colunas vindas de INCIDENTE, enquanto um INNER JOIN os excluiria.",
+      "resposta": "C",
+      "comentario": "LEFT JOIN preserva o lado esquerdo; INNER JOIN mantém só correspondências.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Em um autojoin (self-join) de SERVIDOR consigo mesma para relacionar servidor e chefia, os apelidos (aliases) das duas ocorrências da tabela são dispensáveis, pois o SGBD distingue as cópias automaticamente.",
+      "resposta": "E",
+      "comentario": "Aliases são necessários para distinguir as duas ocorrências e referenciar suas colunas sem ambiguidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "A consulta SELECT uf, COUNT(*) FROM controlador GROUP BY uf HAVING COUNT(*) > 5 lista apenas UFs com mais de cinco controladores.",
+      "resposta": "C",
+      "comentario": "GROUP BY agrupa por UF e HAVING filtra os grupos com contagem maior que 5.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "É possível ordenar o resultado por uma coluna que não aparece na lista do SELECT, ressalvadas restrições como as de consultas com DISTINCT.",
+      "resposta": "C",
+      "comentario": "ORDER BY pode usar coluna fora do SELECT em geral; com DISTINCT há restrições nos SGBDs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "UNION elimina linhas duplicadas entre os resultados combinados, enquanto UNION ALL preserva duplicatas, exigindo ambos compatibilidade de número e tipos das colunas.",
+      "resposta": "C",
+      "comentario": "UNION deduplica; UNION ALL mantém duplicatas; ambos exigem compatibilidade de colunas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Em INSERT INTO controlador VALUES (1, 'DF', 'Empresa X'), a ordem dos valores é irrelevante, pois o SGBD os distribui pelas colunas conforme os tipos informados.",
+      "resposta": "E",
+      "comentario": "Sem lista de colunas, os valores seguem a ordem de definição da tabela; recomenda-se explicitar as colunas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Um comando UPDATE incidente SET gravidade = 5, sem cláusula WHERE, atualiza a gravidade de todas as linhas da tabela.",
+      "resposta": "C",
+      "comentario": "Sem WHERE, UPDATE (e DELETE) atinge todas as linhas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "DELETE remove a estrutura da tabela do catálogo, ao passo que TRUNCATE apenas apaga linhas e pode sempre ser desfeito com ROLLBACK em qualquer SGBD.",
+      "resposta": "E",
+      "comentario": "DELETE apaga linhas (estrutura permanece); TRUNCATE é DDL em muitos SGBDs, com rollback limitado/inexistente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Para selecionar incidentes sem controlador associado, a forma adequada é WHERE controlador_id IS NULL, e não WHERE controlador_id = NULL.",
+      "resposta": "C",
+      "comentario": "Comparação com = NULL gera UNKNOWN; o teste correto é IS NULL.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Se a subconsulta de um NOT IN retorna algum valor nulo, as linhas que não correspondem aos demais valores continuam sendo retornadas normalmente.",
+      "resposta": "E",
+      "comentario": "Com NULL na lista, NOT IN pode resultar UNKNOWN e não retornar linha alguma. Conferido em SQLite; prefira NOT EXISTS.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "COALESCE(afetados, 0) retorna zero quando afetados é nulo, mas a expressão CASE WHEN afetados IS NULL THEN 0 ELSE afetados END não é equivalente a esse comportamento.",
+      "resposta": "E",
+      "comentario": "As duas expressões são equivalentes nesse caso; COALESCE devolve o primeiro argumento não nulo.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Mover uma condição sobre a tabela do lado direito de um LEFT JOIN da cláusula ON para o WHERE preserva sempre o resultado, inclusive as linhas sem correspondência.",
+      "resposta": "E",
+      "comentario": "No WHERE, a condição tende a eliminar as linhas com NULL do LEFT JOIN, convertendo-o, na prática, em INNER JOIN.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Na criação de INCIDENTE, é válido combinar PRIMARY KEY (id), FOREIGN KEY (controlador_id) REFERENCES controlador(id) e CHECK (gravidade BETWEEN 1 AND 5) como restrições da tabela.",
+      "resposta": "C",
+      "comentario": "PK, FK e CHECK podem coexistir como restrições de tabela no CREATE TABLE.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "SQL básico",
+      "tipo": "certo_errado",
+      "texto": "Adicionar a uma tabela já populada uma coluna NOT NULL sem valor padrão é operação sempre aceita, pois o SGBD preenche as linhas existentes com um valor arbitrário.",
+      "resposta": "E",
+      "comentario": "Sem DEFAULT, as linhas existentes ficariam nulas, violando NOT NULL; SGBDs rejeitam ou exigem padrão.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Em uma subconsulta correlacionada com EXISTS, a subconsulta referencia colunas da consulta externa e é, conceitualmente, avaliada para cada linha candidata externa.",
+      "resposta": "C",
+      "comentario": "Correlação = referência à consulta externa, avaliada por linha externa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Para listar controladores sem incidentes, NOT IN é mais seguro que NOT EXISTS quando a coluna comparada pode conter nulos.",
+      "resposta": "E",
+      "comentario": "É o contrário: NOT IN sofre com NULLs (UNKNOWN); NOT EXISTS é a forma segura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "A condição afetados > ALL (SELECT afetados FROM incidente WHERE gravidade = 3) é verdadeira apenas para valores maiores que todos os retornados pela subconsulta, isto é, maiores que o máximo deles.",
+      "resposta": "C",
+      "comentario": "> ALL equivale a superar o maior valor da subconsulta (quando não há nulos envolvidos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Uma visão (view) comum armazena fisicamente uma cópia dos dados selecionados, que precisa ser atualizada manualmente a cada alteração das tabelas-base.",
+      "resposta": "E",
+      "comentario": "View comum é virtual: guarda a definição da consulta. Quem materializa dados é a view materializada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Uma visão materializada armazena o resultado da consulta e pode ficar desatualizada em relação às tabelas-base até que seja refeita (refresh).",
+      "resposta": "C",
+      "comentario": "Materialização troca espaço e possível defasagem por rapidez de leitura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Qualquer visão, inclusive as definidas com GROUP BY, DISTINCT ou junções complexas, aceita INSERT, UPDATE e DELETE diretamente, sem restrições.",
+      "resposta": "E",
+      "comentario": "Visões atualizáveis têm restrições; agregações, DISTINCT e junções complexas geralmente impedem atualização direta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Um gatilho (trigger) BEFORE UPDATE, por linha, pode inspecionar os valores OLD e NEW e, conforme o SGBD, ajustar o NEW antes da gravação.",
+      "resposta": "C",
+      "comentario": "Triggers BEFORE por linha acessam OLD/NEW e podem modificar NEW em vários SGBDs.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Diferentemente de um procedimento armazenado, um gatilho é disparado automaticamente por um evento de DML sobre a tabela, sem invocação explícita do usuário.",
+      "resposta": "C",
+      "comentario": "Trigger é automático (evento); procedure é invocada explicitamente (CALL).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Um índice em árvore B (B-tree) tende a acelerar buscas por igualdade e por faixa na coluna indexada, ao custo de espaço adicional e de manutenção nas escritas.",
+      "resposta": "C",
+      "comentario": "B-tree serve a igualdade e intervalos; índices custam espaço e escrita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Criar índice sobre qualquer coluna garante que o otimizador o utilizará e que varreduras completas da tabela (full scan) deixarão de ocorrer.",
+      "resposta": "E",
+      "comentario": "O otimizador decide pelo custo; baixa seletividade pode tornar o full scan mais barato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Um procedimento armazenado, por ser executado no servidor, elimina a necessidade de controle de transações e de tratamento de erros na lógica que ele encapsula.",
+      "resposta": "E",
+      "comentario": "Procedures não dispensam transações nem tratamento de erros; apenas encapsulam lógica no servidor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Em EXISTS (SELECT 1 FROM incidente i WHERE i.controlador_id = c.id), a lista de seleção da subconsulta é irrelevante; importa apenas se existe ao menos uma linha satisfazendo a condição.",
+      "resposta": "C",
+      "comentario": "EXISTS testa existência de linhas; SELECT 1, SELECT * etc. são equivalentes para esse fim.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Expressões de tabela comuns (CTEs) com WITH não podem ser recursivas, razão pela qual hierarquias, como organogramas, não podem ser percorridas com esse recurso.",
+      "resposta": "E",
+      "comentario": "WITH RECURSIVE percorre hierarquias (âncora + passo recursivo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "RANK() e DENSE_RANK() produzem exatamente a mesma numeração quando há empates, sem qualquer salto de posições em nenhum dos dois casos.",
+      "resposta": "E",
+      "comentario": "RANK salta posições após empate (1,1,3); DENSE_RANK não salta (1,1,2). Conferido em SQLite.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Na mesma consulta, a cláusula WHERE pode filtrar diretamente pelo resultado de ROW_NUMBER() calculado no SELECT, dispensando subconsulta ou CTE externa.",
+      "resposta": "E",
+      "comentario": "Funções de janela são calculadas após o WHERE; filtra-se o resultado em consulta externa/CTE.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "SQL avançado: subconsultas, visões e gatilhos",
+      "tipo": "certo_errado",
+      "texto": "Conceder SELECT apenas sobre uma visão que expõe colunas não sensíveis pode permitir a consulta sem dar acesso direto à tabela-base completa.",
+      "resposta": "C",
+      "comentario": "Views funcionam como mecanismo de controle de acesso e abstração de colunas/linhas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Se uma transação transfere um processo entre unidades executando dois UPDATEs e falha após o primeiro, a atomicidade exige que o efeito parcial seja desfeito, como se a transação não tivesse ocorrido.",
+      "resposta": "C",
+      "comentario": "Atomicidade: tudo ou nada; efeitos parciais são desfeitos (rollback).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "A durabilidade garante que os efeitos de uma transação ainda não confirmada (sem COMMIT) já estejam permanentemente gravados e visíveis a todas as demais transações.",
+      "resposta": "E",
+      "comentario": "Durabilidade vale após o COMMIT. Antes dele, efeitos não são definitivos nem devem vazar (isolamento).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "No nível READ COMMITTED, uma transação não lê dados ainda não confirmados por outra, evitando a leitura suja (dirty read).",
+      "resposta": "C",
+      "comentario": "READ COMMITTED elimina dirty read, mas admite leituras não repetíveis e fantasmas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Ao adotar READ COMMITTED, uma fiscalização elimina tanto leituras não repetíveis quanto fantasmas (phantoms) em consultas repetidas dentro da mesma transação.",
+      "resposta": "E",
+      "comentario": "READ COMMITTED só elimina dirty read; non-repeatable read e phantom continuam possíveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Pelo padrão SQL, REPEATABLE READ impede leitura suja e leitura não repetível, mas ainda admite fantasmas.",
+      "resposta": "C",
+      "comentario": "Tabela clássica do padrão: RR evita dirty e non-repeatable; phantom só é barrado no SERIALIZABLE.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "O nível SERIALIZABLE, por ser o mais rigoroso, garante ausência de deadlocks e o melhor desempenho entre os níveis de isolamento.",
+      "resposta": "E",
+      "comentario": "SERIALIZABLE aumenta contenção/abortos e não elimina deadlocks; tende a custar desempenho.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "No bloqueio em duas fases estrito (strict 2PL), bloqueios exclusivos são mantidos até o fim da transação, o que ajuda a evitar rollback em cascata.",
+      "resposta": "C",
+      "comentario": "Strict 2PL segura locks de escrita até commit/abort, evitando leituras de dados não confirmados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Deadlocks podem ser tratados por detecção, com escolha de uma transação vítima para abortar, ou por prevenção, com esquemas como wait-die e wound-wait baseados em marcas de tempo.",
+      "resposta": "C",
+      "comentario": "Detecção (grafo de espera + vítima) e prevenção por timestamp são as abordagens clássicas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "No registro antecipado de log (WAL — write-ahead logging), o registro da alteração deve alcançar o log estável antes que a página de dados alterada seja gravada em disco.",
+      "resposta": "C",
+      "comentario": "Regra do WAL: log antes dos dados, viabilizando redo/undo na recuperação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Em controle de concorrência por múltiplas versões (MVCC), leitores podem consultar uma versão consistente (snapshot) sem, em geral, bloquear escritores, e vice-versa.",
+      "resposta": "C",
+      "comentario": "MVCC: leitores não bloqueiam escritores e escritores não bloqueiam leitores, em geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "No ordenamento por marca de tempo (timestamp ordering), transações nunca são abortadas nem reiniciadas, pois a ordem é definida na chegada.",
+      "resposta": "E",
+      "comentario": "Timestamp ordering é livre de deadlock, mas aborta/reinicia transações que violam a ordem.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Um escalonamento é serializável por conflito se o seu grafo de precedência (conflitos) contiver ao menos um ciclo entre as transações.",
+      "resposta": "E",
+      "comentario": "Serializável por conflito exige grafo de precedência acíclico; ciclo indica não serializável.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "O controle otimista de concorrência, com fases de leitura, validação e escrita, tende a render melhor em ambientes de alta contenção e conflitos frequentes.",
+      "resposta": "E",
+      "comentario": "Otimista rende melhor com baixa contenção; conflitos frequentes causam muitos abortos na validação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Transações e concorrência",
+      "tipo": "certo_errado",
+      "texto": "Um SAVEPOINT permite desfazer parcialmente uma transação até aquele ponto, sem encerrá-la nem confirmar definitivamente o trabalho anterior.",
+      "resposta": "C",
+      "comentario": "ROLLBACK TO SAVEPOINT desfaz só o trecho posterior, mantendo a transação ativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "SQLite (antecipação)",
+      "tipo": "certo_errado",
+      "texto": "O SQLite é um banco embarcado e sem servidor separado (serverless): a biblioteca acessa diretamente um arquivo de banco de dados, modelo comum em aplicações locais e móveis.",
+      "resposta": "C",
+      "comentario": "SQLite é biblioteca embarcada, com banco em arquivo único, sem processo servidor dedicado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "SQLite (antecipação)",
+      "tipo": "certo_errado",
+      "texto": "No SQLite, uma coluna declarada INTEGER rejeita sempre qualquer texto inserido, pois a tipagem de colunas é rígida como na maioria dos SGBDs relacionais tradicionais.",
+      "resposta": "E",
+      "comentario": "SQLite usa afinidade de tipos: em geral aceita texto em coluna INTEGER (exceção: tabelas STRICT).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "SQLite (antecipação)",
+      "tipo": "certo_errado",
+      "texto": "Para que chaves estrangeiras sejam efetivamente fiscalizadas no SQLite, pode ser necessário habilitar PRAGMA foreign_keys = ON na conexão.",
+      "resposta": "C",
+      "comentario": "A fiscalização de FKs no SQLite depende desse PRAGMA por conexão (desligado por padrão por compatibilidade).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "SQLite (antecipação)",
+      "tipo": "certo_errado",
+      "texto": "O SQLite suporta, sem bloqueios relevantes, muitos escritores simultâneos escrevendo no mesmo arquivo, como um servidor de banco de dados corporativo.",
+      "resposta": "E",
+      "comentario": "Escritas simultâneas são limitadas (um escritor por vez; WAL melhora leitura com um escritor).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "Na definição clássica de Inmon, um data warehouse é orientado por assunto, integrado, não volátil e variante no tempo.",
+      "resposta": "C",
+      "comentario": "As quatro características clássicas do DW de Inmon.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "A abordagem de Inmon é bottom-up, construindo primeiro data marts dimensionais, enquanto a de Kimball é top-down, partindo de um DW corporativo normalizado.",
+      "resposta": "E",
+      "comentario": "Invertido: Inmon é top-down (DW corporativo); Kimball é bottom-up (marts dimensionais conformados).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "No ELT, os dados são extraídos e carregados no destino antes da transformação, aproveitando o poder de processamento da plataforma de destino; no ETL clássico, a transformação ocorre antes da carga.",
+      "resposta": "C",
+      "comentario": "Diferença central entre ELT e ETL é o momento/local da transformação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "Um data lake armazena apenas dados estruturados já modelados em esquema rígido definido na escrita (schema-on-write), sem admitir dados brutos.",
+      "resposta": "E",
+      "comentario": "Data lake guarda dados brutos variados, tipicamente schema-on-read.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "Uma análise preditiva de BI descreve apenas o que já aconteceu, enquanto a análise descritiva estima o que tende a acontecer no futuro.",
+      "resposta": "E",
+      "comentario": "Invertido: descritiva relata o passado; preditiva estima o futuro (prescritiva recomenda ações).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "Um data warehouse deve ser atualizado transação a transação, com o mesmo padrão de escrita operacional de um sistema OLTP, para nunca ficar defasado.",
+      "resposta": "E",
+      "comentario": "DW é não volátil e carregado em lotes/periodicamente; não é sistema transacional operacional.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "BI e Data Warehouse",
+      "tipo": "certo_errado",
+      "texto": "Um data lakehouse dispensa qualquer governança, catálogo e controle de qualidade, pois a simples presença de arquivos em um data lake já garante confiabilidade analítica.",
+      "resposta": "E",
+      "comentario": "Lakehouse combina lake com recursos de DW (transações, esquema, governança); não dispensa governança.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "Em um modelo dimensional, a tabela fato guarda medidas do processo de negócio e chaves para dimensões que fornecem o contexto de análise, sendo a granularidade o nível de detalhe de cada linha do fato.",
+      "resposta": "C",
+      "comentario": "Fato = medidas + FKs; dimensão = contexto; granularidade = detalhe da linha do fato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "No esquema estrela, as dimensões são normalizadas em várias tabelas encadeadas, ao passo que no floco de neve (snowflake) cada dimensão fica em uma única tabela desnormalizada.",
+      "resposta": "E",
+      "comentario": "Invertido: estrela desnormaliza dimensões; snowflake as normaliza.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "O saldo de estoque ao fim do dia é exemplo de medida semiaditiva: pode ser somado entre produtos ou locais, mas não faz sentido somá-lo ao longo do tempo.",
+      "resposta": "C",
+      "comentario": "Semiaditiva soma em algumas dimensões, não em todas (saldo não soma no tempo).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "Uma tabela fato sem medidas numéricas (factless fact table) é inviável, pois todo fato precisa conter ao menos uma medida aditiva.",
+      "resposta": "E",
+      "comentario": "Fatos sem fato registram eventos/cobertura apenas com chaves das dimensões.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "Em uma dimensão de mudança lenta (SCD) do tipo 2, a alteração de um atributo gera nova linha na dimensão, preservando o histórico; no tipo 1, o valor antigo é sobrescrito.",
+      "resposta": "C",
+      "comentario": "SCD tipo 1 sobrescreve; tipo 2 versiona com nova linha (histórico).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "Roll-up detalha os dados descendo na hierarquia (de ano para mês), enquanto drill-down agrega os dados subindo na hierarquia (de mês para ano).",
+      "resposta": "E",
+      "comentario": "Invertido: drill-down detalha; roll-up agrega.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "Modelagem multidimensional e OLAP",
+      "tipo": "certo_errado",
+      "texto": "Em OLAP, slice fixa um valor de uma dimensão, dice seleciona um subcubo por faixas/valores de várias dimensões e pivot gira os eixos de visualização.",
+      "resposta": "C",
+      "comentario": "Definições clássicas de slice, dice e pivot.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Pelo teorema CAP, diante de uma partição de rede, um sistema distribuído precisa optar entre manter consistência forte e manter disponibilidade, não podendo garantir ambas simultaneamente nesse cenário.",
+      "resposta": "C",
+      "comentario": "Sob partição, escolhe-se entre C e A; o P é imposto pela rede distribuída.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Sistemas orientados ao modelo BASE priorizam consistência forte e imediata, rejeitando disponibilidade eventual em favor de leituras sempre atualizadas.",
+      "resposta": "E",
+      "comentario": "BASE: Basically Available, Soft state, Eventually consistent — prioriza disponibilidade e consistência eventual.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Bancos orientados a documentos armazenam agregados flexíveis, como documentos semelhantes a JSON com campos aninhados, adequados a registros com estrutura variável.",
+      "resposta": "C",
+      "comentario": "Documentos guardam agregados aninhados com esquema flexível.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Bancos de grafos são a pior escolha para consultas de relacionamentos complexos e percursos entre entidades, tarefa em que bancos chave-valor com junções são superiores.",
+      "resposta": "E",
+      "comentario": "Grafos são justamente fortes em relacionamentos e travessias; chave-valor é simples e sem junções ricas.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Fragmentação horizontal (sharding) distribui subconjuntos de dados entre nós, enquanto replicação mantém cópias dos mesmos dados, podendo melhorar disponibilidade e tolerância a falhas.",
+      "resposta": "C",
+      "comentario": "Sharding particiona; replicação copia. São mecanismos distintos e combináveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "NoSQL",
+      "tipo": "certo_errado",
+      "texto": "Todo banco NoSQL é totalmente sem esquema, jamais oferece transações e deve substituir o modelo relacional em qualquer aplicação.",
+      "resposta": "E",
+      "comentario": "Há NoSQL com validação de esquema e transações (inclusive multidocumento); a escolha depende do caso.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

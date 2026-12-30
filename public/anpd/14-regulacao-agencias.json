@@ -635,5 +635,907 @@
         }
       ]
     }
+  ],
+  "banco": [
+    {
+      "n": 1,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "Na ordem econômica constitucional, a exploração direta de atividade econômica pelo Estado é a regra, cabendo a regulação apenas quando a exploração direta se mostrar inviável.",
+      "resposta": "E",
+      "comentario": "Inversão regra/exceção: a regra é a atuação indireta como agente normativo e regulador (art. 174); a exploração direta (art. 173) é exceção.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 2,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "A exploração direta de atividade econômica pelo Estado, ressalvados os casos previstos na Constituição, só é permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.",
+      "resposta": "C",
+      "comentario": "Literalidade do art. 173, caput: dois pressupostos alternativos + definição em lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 3,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "Como agente normativo e regulador da atividade econômica, o Estado exerce, na forma da lei, as funções de fiscalização, incentivo e planejamento.",
+      "resposta": "C",
+      "comentario": "Art. 174, caput, da CF: fiscalização, incentivo e planejamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 4,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "O planejamento estatal previsto no art. 174 da Constituição é indicativo para o setor público e determinante para o setor privado.",
+      "resposta": "E",
+      "comentario": "Troca clássica: é determinante para o setor público e indicativo para o setor privado (art. 174, caput).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 5,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "A livre iniciativa, fundamento da ordem econômica, afasta a incidência dos demais princípios do art. 170 da Constituição sobre a atuação dos agentes privados.",
+      "resposta": "E",
+      "comentario": "A livre iniciativa convive com função social da propriedade, livre concorrência, defesa do consumidor e do meio ambiente, entre outros (art. 170, I a IX).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 6,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "São fundamentos da ordem econômica a valorização do trabalho humano e a livre iniciativa, com a finalidade de assegurar a todos existência digna, conforme os ditames da justiça social.",
+      "resposta": "C",
+      "comentario": "Art. 170, caput, da CF.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 7,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "O tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras é princípio da ordem econômica previsto no art. 170 da Constituição.",
+      "resposta": "C",
+      "comentario": "Art. 170, IX, da CF.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 8,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "Na prestação de serviços públicos sob regime de concessão ou permissão, a titularidade do serviço é transferida ao concessionário ou permissionário, restando ao poder público apenas a fiscalização.",
+      "resposta": "E",
+      "comentario": "Delega-se a execução, não a titularidade; o art. 175 exige licitação e lei sobre regime, direitos dos usuários e política tarifária.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 9,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "Incumbe ao poder público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.",
+      "resposta": "C",
+      "comentario": "Art. 175, caput, da CF — licitação sempre.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 10,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "O rol de atividades submetidas ao monopólio da União no art. 177 da Constituição é meramente exemplificativo, podendo lei ordinária criar novos monopólios estatais.",
+      "resposta": "E",
+      "comentario": "O rol do art. 177 é taxativo/constitucional; lei ordinária não cria monopólio novo fora dele.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 11,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "A regulação de setor econômico por agência reguladora configura intervenção direta do Estado na economia, nos termos do art. 173 da Constituição.",
+      "resposta": "E",
+      "comentario": "Regulação é intervenção indireta (art. 174); direta é o Estado explorando a atividade (art. 173).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 12,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "Falhas de mercado, como assimetria de informação, externalidades e poder de mercado, são fundamentos econômicos frequentemente invocados para justificar a regulação estatal.",
+      "resposta": "C",
+      "comentario": "É a justificativa clássica da regulação: corrigir falhas que o mercado, sozinho, não corrige.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 13,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "A repressão ao abuso do poder econômico e a defesa da concorrência são temas estranhos à Constituição de 1988, introduzidos apenas pela legislação infraconstitucional posterior.",
+      "resposta": "E",
+      "comentario": "A CF trata do tema (arts. 170, IV, e 173, § 4º) e a repressão ao abuso já era matéria constitucional antes de 1988.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 14,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.",
+      "resposta": "C",
+      "comentario": "Art. 170, parágrafo único, da CF — liberdade com ressalva legal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 15,
+      "assunto": "Cap. 1 — Estado Regulador e intervenção na economia (CF, arts. 170–177)",
+      "tipo": "certo_errado",
+      "texto": "A função de incentivo prevista no art. 174 da Constituição autoriza o Estado a conceder benefícios a agentes econômicos sem qualquer base legal, por se tratar de atuação promocional.",
+      "resposta": "E",
+      "comentario": "Incentivo/fomento também se submete à legalidade, à impessoalidade e ao controle; não é cheque em branco.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 16,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "As agências reguladoras federais abrangidas pela Lei nº 13.848/2019 são autarquias em regime especial, pessoas jurídicas de direito público integrantes da administração indireta.",
+      "resposta": "C",
+      "comentario": "Natureza jurídica clássica: autarquia especial, direito público, administração indireta (descentralização).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 17,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A criação de agência reguladora federal decorre de desconcentração administrativa, pois apenas reparte competências entre órgãos da mesma pessoa jurídica.",
+      "resposta": "E",
+      "comentario": "É descentralização: cria-se nova pessoa jurídica (autarquia). Desconcentração cria órgãos dentro da mesma pessoa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 18,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A natureza especial conferida à agência reguladora é caracterizada, entre outros aspectos, pela ausência de tutela ou de subordinação hierárquica e pela autonomia funcional, decisória, administrativa e financeira.",
+      "resposta": "C",
+      "comentario": "Art. 3º da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 19,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A autonomia decisória da agência reguladora permite-lhe criar, por ato normativo próprio, obrigações primárias não previstas na lei de regência do setor, desde que tecnicamente justificadas.",
+      "resposta": "E",
+      "comentario": "Poder normativo é técnico e subordinado à lei (deslegalização limitada); não inova criando direitos/obrigações primárias além da lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 20,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Independência regulatória significa que a agência não se sujeita a nenhum tipo de controle, nem mesmo ao controle externo do Congresso Nacional ou ao controle judicial.",
+      "resposta": "E",
+      "comentario": "Há vinculação/supervisão ministerial, controle externo (Congresso/TCU, art. 14) e controle judicial de legalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 21,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O controle externo das agências reguladoras é exercido pelo ministério ao qual a agência é vinculada, com auxílio do Tribunal de Contas da União.",
+      "resposta": "E",
+      "comentario": "Troca de sujeito: controle externo é do Congresso Nacional, com auxílio do TCU (art. 14); o ministério faz supervisão/vinculação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 22,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Os dirigentes das agências reguladoras são nomeados pelo Presidente da República após aprovação do Senado Federal e cumprem mandatos não coincidentes de cinco anos, vedada a recondução, ressalvada a hipótese de quem completou mandato alheio com remanescente de até dois anos.",
+      "resposta": "C",
+      "comentario": "Lei 9.986/2000, arts. 4º a 6º, na redação da Lei 13.848/2019: 5 anos, não coincidentes, ressalva do remanescente ≤ 2 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 23,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O mandato dos dirigentes das agências reguladoras é de quatro anos, admitida uma recondução, de modo a assegurar continuidade administrativa.",
+      "resposta": "E",
+      "comentario": "São 5 anos, vedada a recondução (salvo remanescente ≤ 2 anos). Quatro anos é o plano estratégico (quadrienal).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 24,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Durante o mandato, o dirigente de agência reguladora pode ser exonerado livremente pelo Presidente da República, em razão da natureza de confiança do cargo.",
+      "resposta": "E",
+      "comentario": "Há investidura a termo e estabilidade: perda só por renúncia, condenação judicial transitada em julgado, condenação em PAD ou infração às vedações legais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 25,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Encerrado o mandato ou exonerado do cargo, o ex-dirigente de agência reguladora fica impedido, por seis meses, de atuar no setor regulado, período em que faz jus a remuneração compensatória.",
+      "resposta": "C",
+      "comentario": "Quarentena de 6 meses com remuneração compensatória (Lei 9.986/2000).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 26,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A quarentena pós-mandato dos dirigentes de agências reguladoras é de doze meses, sem qualquer remuneração durante o impedimento.",
+      "resposta": "E",
+      "comentario": "São 6 meses, com remuneração compensatória. A banca dobrou o prazo e suprimiu a remuneração.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 27,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "É vedada a indicação para o conselho diretor ou diretoria colegiada de agência reguladora de pessoa que tenha atuado, nos últimos trinta e seis meses, em estrutura decisória de partido político ou em campanha eleitoral.",
+      "resposta": "C",
+      "comentario": "Vedação do art. 8º-A da Lei 9.986/2000: 36 meses.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 28,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Titular de mandato legislativo, ainda que licenciado, pode ser indicado para a diretoria colegiada de agência reguladora, desde que se afaste das atividades parlamentares durante o mandato regulatório.",
+      "resposta": "E",
+      "comentario": "É vedação expressa (art. 8º-A, I, da Lei 9.986/2000), mesmo licenciado; estende-se a parentes até o 3º grau.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 29,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Quem exerce cargo em organização sindical ou tem participação direta ou indireta em empresa do setor regulado não pode ser indicado para dirigente de agência reguladora.",
+      "resposta": "C",
+      "comentario": "Vedações do art. 8º-A da Lei 9.986/2000, voltadas à impessoalidade e à prevenção de captura.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 30,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O regime de pessoal das agências reguladoras é o celetista, por força da flexibilidade exigida pela regulação de mercados dinâmicos.",
+      "resposta": "E",
+      "comentario": "Pessoal estatutário, via concurso público (CF, art. 37, II; carreiras da Lei 10.871/2004).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 31,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Agência executiva e agência reguladora distinguem-se porque somente a primeira é autarquia, sendo a segunda órgão da administração direta.",
+      "resposta": "E",
+      "comentario": "Ambas podem ser autarquias: executiva é qualificação por contrato de gestão/metas; reguladora define-se pela função de regular/controlar o setor.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 32,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A qualificação como agência executiva é atribuída a autarquia ou fundação que celebra contrato de gestão, com vistas à ampliação de autonomia mediante o cumprimento de metas de desempenho.",
+      "resposta": "C",
+      "comentario": "É o marco distintivo da agência executiva (contrato de gestão/desempenho), diferente da função regulatória.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 33,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "A autonomia das agências reguladoras previstas na Lei nº 13.848/2019 depende da celebração de contrato de gestão com o ministério supervisor, sem o qual os atos do colegiado são inválidos.",
+      "resposta": "E",
+      "comentario": "Contrato de gestão é o instrumento da agência executiva; a autonomia da reguladora decorre da lei (art. 3º), não de contrato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 34,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "As decisões das agências reguladoras são tomadas em processo decisório colegiado, não cabendo ao presidente do colegiado substituir, sozinho, a deliberação coletiva nas matérias a ela reservadas.",
+      "resposta": "C",
+      "comentario": "Colegialidade é traço estrutural da Lei 13.848/2019 (conselho diretor/diretoria colegiada).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 35,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O plano estratégico da agência reguladora é bienal e deve ser compatível com o plano plurianual, sendo publicado no sítio eletrônico da agência.",
+      "resposta": "E",
+      "comentario": "Plano estratégico é quadrienal (art. 17), compatível com o PPA. Bienal é a periodicidade mínima da agenda regulatória no Decreto 11.243/2022.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 36,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O plano de gestão anual da agência reguladora deve estar alinhado ao plano estratégico e conter ações, resultados e metas finalísticas e de gestão.",
+      "resposta": "C",
+      "comentario": "Arts. 18 a 20 da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 37,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O relatório anual circunstanciado de atividades da agência reguladora deve ser encaminhado em até noventa dias após a abertura da sessão legislativa, entre outros destinatários, ao ministro vinculado, ao Senado Federal, à Câmara dos Deputados e ao TCU.",
+      "resposta": "C",
+      "comentario": "Art. 15 da Lei 13.848/2019: 90 dias após a abertura da sessão legislativa.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 38,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "O plano de comunicação da agência reguladora, voltado à divulgação informativa e educativa de suas atividades e dos direitos dos usuários, é elaborado a cada exercício.",
+      "resposta": "C",
+      "comentario": "Art. 16 da Lei 13.848/2019: a cada exercício.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 39,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Cada agência reguladora terá um ouvidor, sem subordinação hierárquica e sem acumulação de funções, com mandato de três anos, vedada a recondução, ressalvada a hipótese de remanescente igual ou inferior a dois anos.",
+      "resposta": "C",
+      "comentario": "Arts. 22 a 24: ouvidor com mandato de 3 anos (não confundir com os 5 dos dirigentes).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 40,
+      "assunto": "Cap. 1 — Lei 13.848/2019: natureza, autonomia, dirigentes e governança",
+      "tipo": "certo_errado",
+      "texto": "Os relatórios da ouvidoria têm caráter impositivo sobre o colegiado da agência, que deve acatar suas recomendações no prazo de vinte dias úteis.",
+      "resposta": "E",
+      "comentario": "Relatórios não são impositivos; o colegiado pode se manifestar em 20 dias úteis e é quem delibera em última instância.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 41,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A análise de impacto regulatório (AIR) é procedimento de avaliação prévia à adoção ou alteração de atos normativos de interesse geral, destinado a verificar a razoabilidade do impacto e subsidiar a decisão.",
+      "resposta": "C",
+      "comentario": "AIR é prévia (antes da norma) e subsidia a decisão — conceito central dos arts. 6º da Lei 13.848 e 5º da Lei 13.874.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 42,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A avaliação de resultado regulatório (ARR) é realizada antes da edição do ato normativo, para estimar seus prováveis efeitos econômicos.",
+      "resposta": "E",
+      "comentario": "Troca AIR × ARR: ARR é posterior, verifica efeitos da norma já vigente; a estimativa prévia é a AIR.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 43,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A AIR é exigida apenas das agências reguladoras, não alcançando órgãos e entidades da administração pública federal direta.",
+      "resposta": "E",
+      "comentario": "A Lei 13.874/2019, art. 5º, e o Decreto 10.411/2020 alcançam órgãos e entidades federais diretos, autárquicos e fundacionais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 44,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Segundo a Lei nº 13.848/2019, a adoção e as propostas de alteração de atos normativos de interesse geral pelas agências reguladoras serão precedidas de AIR, nos termos de regulamento.",
+      "resposta": "C",
+      "comentario": "Art. 6º da Lei 13.848/2019; o regulamento é o Decreto 10.411/2020.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 45,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A AIR somente é cabível para a edição de ato normativo novo, sendo dispensável, por definição, nas hipóteses de alteração ou revogação de ato vigente.",
+      "resposta": "E",
+      "comentario": "Alcança edição, alteração e revogação de atos normativos de interesse geral.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 46,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Na hipótese de dispensa de AIR, nenhuma fundamentação precisa ser publicada, bastando a decisão interna da autoridade competente.",
+      "resposta": "E",
+      "comentario": "A dispensa exige decisão fundamentada e nota técnica ou documento equivalente publicado (Decreto 10.411/2020, art. 4º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 47,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A urgência é hipótese de dispensa de AIR prevista no Decreto nº 10.411/2020, mas o ato editado sem AIR por urgência será objeto de avaliação de resultado regulatório em até três anos.",
+      "resposta": "C",
+      "comentario": "Dispensa por urgência gera ARR em até 3 anos — não encerra o assunto.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 48,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Ato normativo de baixo impacto pode ter a AIR dispensada, mediante decisão fundamentada, nos termos do Decreto nº 10.411/2020.",
+      "resposta": "C",
+      "comentario": "Baixo impacto é hipótese expressa de dispensa fundamentada (art. 4º do decreto).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 49,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "O relatório de AIR vincula a autoridade decisória, que fica obrigada a adotar a alternativa regulatória nele recomendada.",
+      "resposta": "E",
+      "comentario": "O relatório subsidia; a decisão contrária é possível, desde que fundamentada. AIR não 'aprova' a norma.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 50,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "O colegiado da agência reguladora deve manifestar-se sobre a adequação da proposta normativa e sobre se os impactos estimados na AIR recomendam a sua adoção.",
+      "resposta": "C",
+      "comentario": "Art. 6º, § 3º, da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 51,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Entre as metodologias admitidas para a AIR estão a análise de custo-benefício, a análise de custo-efetividade e a análise multicritério, conforme o caso.",
+      "resposta": "C",
+      "comentario": "Metodologias do art. 7º do Decreto 10.411/2020 (rol com várias técnicas, conforme o problema).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 52,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Na seara tributária, a AIR prevista no Decreto nº 10.411/2020 alcança qualquer ato normativo, inclusive os que instituem ou majoram tributos.",
+      "resposta": "E",
+      "comentario": "No âmbito tributário, só alcança atos que instituam ou modifiquem obrigação acessória.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 53,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Não aplicação do Decreto nº 10.411/2020 e dispensa de AIR são institutos idênticos: em ambos, a AIR seria cabível, mas é afastada por decisão fundamentada.",
+      "resposta": "E",
+      "comentario": "Na não aplicação, o decreto nem incide sobre o tipo de ato; na dispensa, a AIR seria cabível e é afastada fundamentadamente.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 54,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "Os relatórios de AIR devem ser disponibilizados no sítio eletrônico do órgão ou entidade, em local de fácil acesso, como medida de transparência regulatória.",
+      "resposta": "C",
+      "comentario": "Publicidade dos relatórios (Decreto 10.411/2020, arts. 18 e 19, na síntese dos resumos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 55,
+      "assunto": "Caps. 1 e 3 — AIR, ARR e Decreto 10.411/2020",
+      "tipo": "certo_errado",
+      "texto": "A AIR substitui a consulta pública, pois ambas têm por finalidade ouvir os agentes afetados antes da edição da norma.",
+      "resposta": "E",
+      "comentario": "São instrumentos distintos e complementares: AIR avalia impactos; consulta colhe contribuições sobre a minuta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 56,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "São princípios da Lei nº 13.874/2019 a liberdade como garantia no exercício de atividades econômicas, a boa-fé do particular perante o poder público, a intervenção subsidiária e excepcional do Estado e o reconhecimento da vulnerabilidade do particular perante o Estado.",
+      "resposta": "C",
+      "comentario": "Art. 2º — mnemônico Li-Bo-In-Vu.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 57,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Definir livremente o preço de produtos e serviços em mercados não regulados é princípio previsto no art. 2º da Lei nº 13.874/2019.",
+      "resposta": "E",
+      "comentario": "Preço livre é direito (art. 3º, III), não princípio do art. 2º.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 58,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "É direito de toda pessoa, natural ou jurídica, desenvolver atividade econômica de baixo risco em propriedade privada própria ou de terceiros consensuais, sem a necessidade de atos públicos de liberação.",
+      "resposta": "C",
+      "comentario": "Art. 3º, I, da Lei 13.874/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 59,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "A dispensa de atos públicos de liberação para atividade de baixo risco impede qualquer fiscalização posterior pelo poder público.",
+      "resposta": "E",
+      "comentario": "Há fiscalização posterior, de ofício ou por denúncia (art. 3º, § 2º). Baixo risco não é imunidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 60,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "O direito de desenvolver atividade econômica em qualquer horário ou dia da semana é absoluto, não admitindo restrições de meio ambiente, trabalho ou vizinhança.",
+      "resposta": "E",
+      "comentario": "Horário livre com ressalvas: normas de proteção ao meio ambiente, repressão à poluição sonora e perturbação do sossego, entre outras.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 61,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Em mercado não regulado, é direito do particular definir livremente o preço de produtos e serviços, observadas as normas de defesa da concorrência e do consumidor.",
+      "resposta": "C",
+      "comentario": "Art. 3º, III e § 3º: preço livre fora de mercado regulado, sem afastar CDC/concorrência.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 62,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "A aprovação tácita prevista na Lei nº 13.874/2019 aplica-se também a pedidos que envolvam questão tributária e concessão de registro de marcas, decorrido o prazo sem manifestação do órgão.",
+      "resposta": "E",
+      "comentario": "Exceções expressas do art. 3º, § 6º: matéria tributária e registro de marcas não geram aprovação tácita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 63,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Apresentados todos os elementos de instrução do processo administrativo de liberação de atividade econômica, o particular deve ser cientificado, expressa e imediatamente, do prazo máximo para análise do pedido, decorrido o qual opera-se, como regra, a aprovação tácita.",
+      "resposta": "C",
+      "comentario": "Art. 3º, IX, da Lei 13.874/2019, ressalvadas as vedações legais.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 64,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "As normas dos arts. 1º a 4º da Lei nº 13.874/2019 são norma geral de direito econômico, ao passo que a aprovação tácita não se impõe automaticamente a estados, Distrito Federal e municípios.",
+      "resposta": "C",
+      "comentario": "Art. 1º, §§ 4º e 5º: norma geral (CF, art. 24, I) com recorte federativo para a aprovação tácita.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 65,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Empresas públicas e sociedades de economia mista podem invocar, sem restrições, o direito de não serem tratadas de forma distinta dos demais agentes econômicos em negócios jurídicos paritários.",
+      "resposta": "E",
+      "comentario": "O § 5º do art. 3º exclui EP/SEM do inciso VIII (negócios paritários) — não confundir com o inciso IX.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 66,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Constitui abuso do poder regulatório criar reserva de mercado ao favorecer, na regulação, grupo econômico ou profissional em prejuízo dos demais concorrentes.",
+      "resposta": "C",
+      "comentario": "Art. 4º, I, da Lei 13.874/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 67,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Restringir a publicidade e a propaganda de setor econômico, fora das hipóteses de vedação expressa em lei federal, configura abuso do poder regulatório.",
+      "resposta": "C",
+      "comentario": "Art. 4º, VIII, da Lei 13.874/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 68,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Exigir especificação técnica desnecessária para o desempenho da atividade, que não seja necessária para atingir o fim desejado, é conduta permitida à administração, por se tratar de discricionariedade técnica.",
+      "resposta": "E",
+      "comentario": "É abuso do poder regulatório (art. 4º da Lei 13.874/2019): exigência técnica sem necessidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 69,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Aumentar a carga tributária por ato infralegal, sem AIR prévia, é hipótese expressamente listada como abuso do poder regulatório no art. 4º da Lei nº 13.874/2019.",
+      "resposta": "E",
+      "comentario": "Distrator típico: não está no rol do art. 4º. Tributo exige lei; AIR tem regime próprio (art. 5º/decreto).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 70,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Na aplicação da ordenação pública sobre atividades econômicas privadas, o poder público deve dispensar tratamento justo, previsível e isonômico, observados os critérios do art. 4º-A da Lei nº 13.874/2019.",
+      "resposta": "C",
+      "comentario": "Art. 4º-A (incluído pela Lei 14.195/2021): previsibilidade e isonomia na aplicação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 71,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "A regra da dupla visita, prevista no art. 4º-A da Lei nº 13.874/2019, aplica-se também às atividades classificadas como de alto risco.",
+      "resposta": "E",
+      "comentario": "Dupla visita é para baixo/médio risco classificado (§ 4º do art. 4º-A); alto risco fica fora.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 72,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "Os órgãos e entidades têm prazo de quatro anos para regulamentar os conceitos jurídicos indeterminados de que trata o art. 4º-A da Lei nº 13.874/2019, podendo o regulamento fixar prazo inferior.",
+      "resposta": "C",
+      "comentario": "Art. 4º-A, § 3º: 4 anos, admitido prazo menor em regulamento.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 73,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "O sandbox regulatório está previsto no art. 11 da Lei nº 13.874/2019, como instrumento de fomento à inovação.",
+      "resposta": "E",
+      "comentario": "Sandbox é da LC 182/2021 (Marco Legal das Startups), art. 11 — não da Lei de Liberdade Econômica.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 74,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "A Lei nº 13.874/2019 deve ser interpretada em favor da liberdade econômica, da boa-fé e do respeito aos contratos, aos investimentos e à propriedade.",
+      "resposta": "C",
+      "comentario": "Diretriz interpretativa do art. 1º, § 2º (e parágrafo único do art. 2º, na síntese dos resumos).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 75,
+      "assunto": "Cap. 3 — Lei de Liberdade Econômica (Lei 13.874/2019)",
+      "tipo": "certo_errado",
+      "texto": "A intervenção do Estado na atividade econômica, segundo a Lei nº 13.874/2019, é a regra geral, cabendo ao particular demonstrar que sua atividade deve ser exercida livremente.",
+      "resposta": "E",
+      "comentario": "Inversão: intervenção subsidiária e excepcional é princípio (art. 2º, III); liberdade é a regra.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 76,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "A consulta pública, na Lei nº 13.848/2019, destina-se a colher contribuições escritas sobre minuta de ato normativo de interesse geral, antes da decisão do colegiado, com prazo mínimo de quarenta e cinco dias.",
+      "resposta": "C",
+      "comentario": "Art. 9º: consulta escrita, obrigatória para minuta normativa, mínimo de 45 dias.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 77,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "A audiência pública é o instrumento obrigatório, de manifestação escrita, pelo qual a agência submete minuta normativa à sociedade antes de decidir.",
+      "resposta": "E",
+      "comentario": "Troca consulta × audiência: audiência é oral e facultativa (matéria relevante, art. 10); escrita/obrigatória é a consulta.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 78,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "Encerrada a consulta pública, a agência fica obrigada a adotar o posicionamento predominante nas contribuições recebidas.",
+      "resposta": "E",
+      "comentario": "Consulta não obriga a acolher a maioria nem a publicar a norma nos termos sugeridos; exige análise e fundamentação.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 79,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "A agenda regulatória é instrumento de planejamento que indica os temas prioritários a serem regulamentados, alinhada ao plano estratégico e integrada ao plano de gestão anual, aprovada pelo colegiado e publicada na sede e no sítio eletrônico da agência.",
+      "resposta": "C",
+      "comentario": "Art. 21 da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 80,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "A Lei nº 13.848/2019 fixa vigência obrigatoriamente anual para a agenda regulatória, vedada periodicidade diversa.",
+      "resposta": "E",
+      "comentario": "A lei não fixa vigência; o Decreto 11.243/2022 exige elaborar/publicar agenda no mínimo a cada 2 anos.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 81,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "Pelo Decreto nº 11.243/2022, a agenda regulatória deve ser elaborada e publicada no mínimo a cada dois anos.",
+      "resposta": "C",
+      "comentario": "Decreto 11.243/2022, art. 6º: periodicidade mínima bienal.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 82,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "A agenda regulatória, uma vez publicada, já produz os efeitos normativos dos temas nela listados, dispensando a edição posterior dos atos correspondentes.",
+      "resposta": "E",
+      "comentario": "Agenda planeja temas prioritários; não é a norma em si nem dispensa AIR/consulta/edição do ato.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 83,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "As agências reguladoras devem adotar práticas de gestão de riscos e de controle interno e elaborar e divulgar programa de integridade voltado à prevenção de fraudes e corrupção.",
+      "resposta": "C",
+      "comentario": "Art. 3º, § 3º, da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 84,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "Na fiscalização regulatória, a proporcionalidade recomenda que sanções não ultrapassem o necessário ao interesse público, podendo a atuação ser graduada conforme o risco e o comportamento do regulado, como na regulação responsiva.",
+      "resposta": "C",
+      "comentario": "Proporcionalidade (art. 4º da Lei 13.848) e regulação responsiva/pirâmide de fiscalização (bloco 1.5).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 85,
+      "assunto": "Caps. 1 e 4 — Fiscalização, agenda regulatória, controle social e boas práticas",
+      "tipo": "certo_errado",
+      "texto": "O processo administrativo disciplinar contra o ouvidor da agência é instaurado pelo próprio colegiado, por iniciativa exclusiva de seus membros.",
+      "resposta": "E",
+      "comentario": "Troca de sujeito: instaura o ministro da pasta vinculada, por iniciativa própria ou do Ministro da CGU, mediante representação do colegiado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 86,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "Com a inclusão da Autoridade Nacional de Proteção de Dados (ANPD) no rol de agências reguladoras da Lei nº 13.848/2019, operada pela MP nº 1.317/2025, convertida na Lei nº 15.352/2026, a ANPD passou a se submeter ao microssistema geral das agências reguladoras.",
+      "resposta": "C",
+      "comentario": "É a atualização legislativa considerada nesta matéria (dez/2026): ANPD no rol do art. 2º da Lei 13.848/2019.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 87,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "Mesmo após sua inclusão no rol de agências reguladoras, a ANPD permanece como órgão integrante da estrutura da Presidência da República, sem personalidade jurídica própria.",
+      "resposta": "E",
+      "comentario": "Como agência reguladora, é autarquia em regime especial, com personalidade jurídica própria e autonomia (art. 3º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 88,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A autonomia funcional, decisória, administrativa e financeira da ANPD, como agência reguladora, convive com a vinculação/supervisão ministerial e com o controle externo do Congresso Nacional, auxiliado pelo TCU.",
+      "resposta": "C",
+      "comentario": "Autonomia não é ausência de controle: vinculação + controle externo (art. 14) + controle judicial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 89,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "Os atos normativos de interesse geral editados pela ANPD, como agência reguladora, devem, como regra, ser precedidos de análise de impacto regulatório, nos termos da Lei nº 13.848/2019 e do regulamento.",
+      "resposta": "C",
+      "comentario": "Art. 6º da Lei 13.848/2019 aplicado à ANPD; regulamento: Decreto 10.411/2020.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 90,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A ANPD, por regular tema transversal a todos os setores econômicos, está dispensada de realizar consulta pública sobre minutas de atos normativos de interesse geral.",
+      "resposta": "E",
+      "comentario": "Não há dispensa geral: consulta escrita é obrigatória para minuta normativa de interesse geral (art. 9º).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 91,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A ANPD deve manter agenda regulatória com os temas prioritários de regulamentação, alinhada ao seu plano estratégico e integrada ao plano de gestão anual.",
+      "resposta": "C",
+      "comentario": "Art. 21 da Lei 13.848/2019 aplicado à ANPD.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 92,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A ouvidoria da ANPD, como agência reguladora, é estrutura facultativa, podendo suas funções ser acumuladas pelo presidente do colegiado.",
+      "resposta": "E",
+      "comentario": "Ouvidoria é obrigatória: um ouvidor, sem subordinação hierárquica e sem acumulação de funções (art. 22).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 93,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "O poder normativo da ANPD em matéria de proteção de dados é técnico e subordinado à lei, não podendo inovar criando obrigações primárias além das previstas na legislação de regência.",
+      "resposta": "C",
+      "comentario": "Limite geral do poder normativo regulatório: legalidade e controle judicial.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 94,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A regulação exercida pela ANPD alcança apenas agentes privados, estando os órgãos e entidades públicas fora de sua fiscalização em matéria de proteção de dados.",
+      "resposta": "E",
+      "comentario": "A regulação/fiscalização alcança também o setor público quando trata dados pessoais; não é só sobre privados.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 95,
+      "assunto": "ANPD como agência reguladora",
+      "tipo": "certo_errado",
+      "texto": "A teoria da captura descreve o risco de a agência reguladora passar a atuar em favor dos interesses dos regulados, em detrimento do interesse público, risco que mecanismos como mandatos a termo, vedações de indicação e quarentena buscam mitigar.",
+      "resposta": "C",
+      "comentario": "Captura × salvaguardas institucionais (mandato, vedações do art. 8º-A, quarentena de 6 meses).",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 96,
+      "assunto": "Cap. 2 — Transformação digital e regulação de plataformas [ANTECIPAÇÃO — capítulo ainda não liberado]",
+      "tipo": "certo_errado",
+      "texto": "Na regulação de plataformas digitais, instrumentos de soft regulation, como guias, recomendações e selos de boas práticas, podem orientar condutas, mas não substituem a lei nem criam, por si sós, obrigações primárias.",
+      "resposta": "C",
+      "comentario": "[Antecipação] Soft law orienta sem inovar na ordem jurídica; obrigação primária exige lei.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 97,
+      "assunto": "Cap. 2 — Transformação digital e regulação de plataformas [ANTECIPAÇÃO — capítulo ainda não liberado]",
+      "tipo": "certo_errado",
+      "texto": "A regulação de atividades digitais dispensa a análise de impacto regulatório, em razão da velocidade das mudanças tecnológicas.",
+      "resposta": "E",
+      "comentario": "[Antecipação] Não há dispensa geral por 'velocidade tecnológica'; AIR segue a regra, com hipóteses legais de dispensa fundamentada.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 98,
+      "assunto": "Cap. 2 — Transformação digital e regulação de plataformas [ANTECIPAÇÃO — capítulo ainda não liberado]",
+      "tipo": "certo_errado",
+      "texto": "O sandbox regulatório permite testar, em ambiente controlado e por prazo determinado, modelos inovadores sob supervisão do regulador, com flexibilização temporária de exigências, nos termos da legislação aplicável.",
+      "resposta": "C",
+      "comentario": "[Antecipação] Conceito do sandbox (LC 182/2021, art. 11): teste supervisionado, temporário e controlado.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 99,
+      "assunto": "Cap. 2 — Transformação digital e regulação de plataformas [ANTECIPAÇÃO — capítulo ainda não liberado]",
+      "tipo": "certo_errado",
+      "texto": "Na transformação digital do Estado, a interoperabilidade entre sistemas e o compartilhamento de dados entre órgãos devem observar a legislação de proteção de dados pessoais e as finalidades públicas que os justificam.",
+      "resposta": "C",
+      "comentario": "[Antecipação] Interoperabilidade não afasta a LGPD: finalidade, necessidade e segurança continuam exigíveis.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    },
+    {
+      "n": 100,
+      "assunto": "Cap. 2 — Transformação digital e regulação de plataformas [ANTECIPAÇÃO — capítulo ainda não liberado]",
+      "tipo": "certo_errado",
+      "texto": "A regulação responsiva e baseada em riscos pressupõe tratar da mesma forma, com a sanção máxima desde a primeira infração, todos os regulados, independentemente de porte, risco ou histórico de conformidade.",
+      "resposta": "E",
+      "comentario": "[Antecipação] É o oposto: graduação conforme risco/comportamento (pirâmide responsiva), com proporcionalidade.",
+      "fonte": "Banco comentado (padrão Cebraspe)"
+    }
   ]
 }

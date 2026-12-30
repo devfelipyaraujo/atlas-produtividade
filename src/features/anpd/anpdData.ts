@@ -11,8 +11,13 @@ export interface AnpdQuestao {
   n: number;
   texto: string;
   pre?: string;
-  resposta: 'C' | 'E';
+  /** null nos itens discursivos do banco comentado (espelho de correção). */
+  resposta: 'C' | 'E' | null;
   comentario: string;
+  /** Banco comentado importado: assunto, tipo e fonte do item. */
+  assunto?: string;
+  tipo?: 'certo_errado' | 'discursiva';
+  fonte?: string;
 }
 
 export interface AnpdSecao {
@@ -27,6 +32,8 @@ export interface AnpdMateria {
   nomeAtlas: string;
   resumoMd: string;
   secoes: AnpdSecao[];
+  /** Questões extras do banco comentado (fora das faixas do cronograma). */
+  banco?: AnpdQuestao[];
 }
 
 export interface AnpdIndiceMateria {
@@ -35,6 +42,7 @@ export interface AnpdIndiceMateria {
   nomeMaterial: string;
   nomeAtlas: string;
   totalQuestoes: number;
+  totalBanco?: number;
   secoes: Array<{ titulo: string; inicio: number; fim: number; quantidade: number }>;
 }
 
@@ -201,7 +209,7 @@ export function answerAnpdQuestion(
   const bySlug = { ...(progress[slug] ?? {}) };
   bySlug[String(questao.n)] = {
     choice,
-    correct: choice === 'B' ? null : choice === questao.resposta,
+    correct: choice === 'B' || questao.resposta === null ? null : choice === questao.resposta,
     at: new Date().toISOString(),
   };
   const next = { ...progress, [slug]: bySlug };

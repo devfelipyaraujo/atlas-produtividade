@@ -113,8 +113,10 @@ function QuestionCard({
   progress: AnpdProgress;
   showSubject?: boolean;
 }) {
+  const [espelhoAberto, setEspelhoAberto] = useState(false);
   const answer = progress[item.slug]?.[String(item.questao.n)];
   const answered = Boolean(answer);
+  const discursiva = item.questao.tipo === 'discursiva' || item.questao.resposta === null;
   const gabarito = item.questao.resposta === 'C' ? 'CERTO' : 'ERRADO';
 
   const btnCls = (choice: AnpdChoice) => {
@@ -162,6 +164,17 @@ function QuestionCard({
       )}
       <p className="text-sm leading-relaxed text-[var(--text-primary)]">{item.questao.texto}</p>
 
+      {discursiva ? (
+        <div className="flex flex-wrap gap-2 mt-3.5">
+          <button
+            type="button"
+            className="atlas-btn-secondary px-3.5 py-2 text-xs"
+            onClick={() => setEspelhoAberto((v) => !v)}
+          >
+            {espelhoAberto ? 'Ocultar espelho de correção' : 'Ver espelho de correção'}
+          </button>
+        </div>
+      ) : (
       <div className="flex flex-wrap gap-2 mt-3.5">
         <button
           type="button"
@@ -186,8 +199,18 @@ function QuestionCard({
           Em branco
         </button>
       </div>
+      )}
 
-      {answered && (
+      {discursiva && espelhoAberto && (
+        <div className="mt-3.5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-3.5 py-3">
+          <p className="text-xs font-bold text-[var(--text-primary)]">Espelho de correção</p>
+          <p className="text-[13px] text-[var(--text-secondary)] leading-relaxed mt-1 whitespace-pre-line">
+            {item.questao.comentario}
+          </p>
+        </div>
+      )}
+
+      {!discursiva && answered && (
         <div className="mt-3.5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-3.5 py-3">
           <p className="text-xs font-bold text-[var(--text-primary)]">
             Gabarito: <span className={gabarito === 'CERTO' ? 'text-[var(--emerald)]' : 'text-[var(--rose)]'}>{gabarito}</span>
@@ -267,7 +290,7 @@ function PracticeList({
 
 type MainTab = 'hoje' | 'materias';
 type SubjectTab = 'resumo' | 'questoes';
-type PracticeMode = 'faixa' | 'todas' | 'erradas';
+type PracticeMode = 'faixa' | 'todas' | 'erradas' | 'banco';
 
 export function AnpdPage() {
   const { profile } = useAuth();
@@ -351,7 +374,8 @@ export function AnpdPage() {
     let respondidas = 0;
     let acertos = 0;
     let erros = 0;
-    for (const answers of Object.values(progress)) {
+    for (const [slugKey, answers] of Object.entries(progress)) {
+      if (slugKey.endsWith('-banco')) continue;
       const s = statsForAnswers(answers);
       respondidas += s.respondidas;
       acertos += s.acertos;
@@ -411,7 +435,19 @@ export function AnpdPage() {
     const nomeMateria = anpdDisplayName(materia.slug, materia.nomeAtlas);
     const faixa = faixaAposSessao(cronograma, materia.slug, progress, dataSel);
     const practiceSet: PracticeSet =
-      practiceMode === 'todas'
+      practiceMode === 'banco'
+        ? {
+            titulo: `${nomeMateria} — banco comentado`,
+            subtitulo:
+              'Questões extras padrão Cebraspe com explicação da resposta, para fazer após o estudo (fora das faixas do cronograma)',
+            items: (materia.banco ?? []).map((questao) => ({
+              slug: `${materia.slug}-banco`,
+              nomeAtlas: nomeMateria,
+              secao: questao.assunto ?? 'Banco comentado',
+              questao,
+            })),
+          }
+        : practiceMode === 'todas'
         ? {
             titulo: `${nomeMateria} — todas as questões`,
             subtitulo: '100 itens certo/errado, na ordem das seções',
@@ -501,6 +537,9 @@ export function AnpdPage() {
                   { id: 'faixa', label: faixa?.bloco.tipo === 'revisao' ? 'Revisão do cronograma' : 'Conteúdo do dia' },
                   { id: 'todas', label: 'Todas (100)' },
                   { id: 'erradas', label: 'Só erradas/em branco' },
+                  ...((materia.banco?.length ?? 0) > 0
+                    ? [{ id: 'banco' as const, label: `Banco comentado (${materia.banco?.length})` }]
+                    : []),
                 ] as const
               ).map((f) => (
                 <button
