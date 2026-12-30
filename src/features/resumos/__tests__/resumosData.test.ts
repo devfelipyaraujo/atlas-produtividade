@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
+  alternarConcluidoEm,
+  contarConcluidos,
   ehErradaOuEmBranco,
   mostrarGabarito,
   statsQuestoes,
@@ -31,5 +33,22 @@ describe('resumos — questões do bloco', () => {
     expect(ehErradaOuEmBranco(questoes[0], 'E')).toBe(true);
     expect(ehErradaOuEmBranco(questoes[0], 'B')).toBe(true);
     expect(ehErradaOuEmBranco(questoes[0], undefined)).toBe(false);
+  });
+});
+
+describe('resumos — bloco concluído', () => {
+  it('marca, desmarca removendo a chave e não muta o original', () => {
+    const vazio: Record<string, boolean> = {};
+    const marcado = alternarConcluidoEm(vazio, 'seguranca/1-1');
+    expect(marcado).toEqual({ 'seguranca/1-1': true });
+    expect(vazio).toEqual({});
+    expect(alternarConcluidoEm(marcado, 'seguranca/1-1')).toEqual({});
+  });
+
+  it('conta concluídos só da matéria pedida', () => {
+    const concluidos = { 'seguranca/1-1': true, 'seguranca/1-2': true, 'redes/1-1': true };
+    expect(contarConcluidos(concluidos, 'seguranca', ['1-1', '1-2', '1-3'])).toBe(2);
+    expect(contarConcluidos(concluidos, 'redes', ['1-1', '1-2'])).toBe(1);
+    expect(contarConcluidos({}, 'seguranca', ['1-1'])).toBe(0);
   });
 });

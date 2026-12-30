@@ -13,6 +13,7 @@ import {
 import { Markdown } from '@/features/anpd/markdown';
 import { EmptyState, PageLoader, toast } from '@/components/ui/Primitives';
 import {
+  contarConcluidos,
   ehErradaOuEmBranco,
   EM_BRANCO,
   loadResumosIndice,
@@ -48,7 +49,8 @@ export function ResumosPage() {
   const [aba, setAba] = useState<Aba>('texto');
   const [soErradas, setSoErradas] = useState(false);
   const [revisaoVisivel, setRevisaoVisivel] = useState<Record<number, boolean>>({});
-  const { progresso, responder, limparErradasEmBranco } = useResumosProgresso();
+  const { progresso, responder, limparErradasEmBranco, alternarConcluido } =
+    useResumosProgresso();
 
   useEffect(() => {
     let vivo = true;
@@ -141,6 +143,18 @@ export function ResumosPage() {
     </label>
   );
 
+  const checkboxConcluido = (chaveResumo: string, titulo: string) => (
+    <input
+      type="checkbox"
+      checked={Boolean(progresso.concluidos[chaveResumo])}
+      onChange={() => alternarConcluido(chaveResumo)}
+      onClick={(e) => e.stopPropagation()}
+      aria-label={`Marcar "${titulo}" como concluído`}
+      title="Marcar como concluído"
+      className="h-5 w-5 shrink-0 cursor-pointer accent-emerald-500"
+    />
+  );
+
   // -------------------------------------------------------------------------
   // Resumo aberto
   // -------------------------------------------------------------------------
@@ -184,6 +198,14 @@ export function ResumosPage() {
         </button>
         <h1 className="text-xl font-extrabold text-[var(--text-primary)]">{aberto.titulo}</h1>
         <p className="text-xs text-[var(--text-muted)] mt-1">{materia.nomePasta}</p>
+        <label className="flex items-center gap-2 mt-3 text-sm font-bold text-[var(--text-secondary)] cursor-pointer w-fit">
+          {checkboxConcluido(chave, aberto.titulo)}
+          {progresso.concluidos[chave] ? (
+            <span className="text-[var(--emerald)]">Concluído</span>
+          ) : (
+            'Marcar como concluído'
+          )}
+        </label>
 
         <div className="flex flex-wrap gap-2 mt-4 mb-5">
           {(
@@ -422,29 +444,64 @@ export function ResumosPage() {
         <h1 className="text-2xl font-extrabold text-[var(--text-primary)]">{materia.nome}</h1>
         <p className="text-xs text-[var(--text-muted)] mt-1 mb-4">
           {materia.nomePasta} · {materia.totalResumos} resumos · {materia.totalQuestoes}{' '}
-          questões · {materia.totalRevisao} de revisão ativa
+          questões · {materia.totalRevisao} de revisão ativa ·{' '}
+          <span className="font-bold text-[var(--emerald)]">
+            {contarConcluidos(
+              progresso.concluidos,
+              materia.slug,
+              resumos.map((r) => r.id),
+            )}{' '}
+            de {materia.totalResumos} concluídos
+          </span>
         </p>
         {campoBusca('Buscar resumo nesta matéria...')}
         <div className="space-y-2">
           {resumosFiltrados.map((r) => {
-            const stats = statsQuestoes(r.questoes, progresso.respostas[`${materia.slug}/${r.id}`]);
+            const chaveResumo = `${materia.slug}/${r.id}`;
+            const concluido = Boolean(progresso.concluidos[chaveResumo]);
+            const stats = statsQuestoes(r.questoes, progresso.respostas[chaveResumo]);
             return (
-              <button
+              <div
                 key={r.id}
-                type="button"
-                onClick={() => abrirResumo(r)}
-                className="w-full text-left rounded-xl bg-[var(--bg-elevated)] border border-[var(--border)] px-4 py-3 hover:border-[var(--accent)] transition-colors"
+                className={`flex items-start gap-3 rounded-xl bg-[var(--bg-elevated)] border px-4 py-3 transition-colors ${
+                  concluido
+                    ? 'border-emerald-500/50'
+                    : 'border-[var(--border)] hover:border-[var(--accent)]'
+                }`}
               >
-                <span className="font-bold text-sm text-[var(--text-primary)] flex items-center gap-2">
-                  <BookOpen className="h-4 w-4 text-[var(--accent)] shrink-0" /> {r.titulo}
-                </span>
-                <span className="block text-[11px] text-[var(--text-muted)] mt-1">
-                  {r.questoes.length} questões · {r.revisao.length} revisão ativa
-                  {stats.respondidas > 0
-                    ? ` · ${stats.respondidas}/${r.questoes.length} respondidas, líquida ${stats.liquida}`
-                    : ''}
-                </span>
-              </button>
+                <span className="pt-0.5">{checkboxConcluido(chaveResumo, r.titulo)}</span>
+                <button
+                  type="button"
+                  onClick={() => abrirResumo(r)}
+                  className="flex-1 min-w-0 text-left"
+                >
+                  <span
+                    className={`font-bold text-sm flex items-center gap-2 ${
+                      concluido
+                        ? 'text-[var(--text-muted)] line-through decoration-emerald-500/60'
+                        : 'text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <BookOpen
+                      className={`h-4 w-4 shrink-0 ${
+                        concluido ? 'text-[var(--emerald)]' : 'text-[var(--accent)]'
+                      }`}
+                    />{' '}
+                    {r.titulo}
+                    {concluido ? (
+                      <span className="text-[10px] font-bold uppercase tracking-wide text-[var(--emerald)] no-underline">
+                        Concluído
+                      </span>
+                    ) : null}
+                  </span>
+                  <span className="block text-[11px] text-[var(--text-muted)] mt-1">
+                    {r.questoes.length} questões · {r.revisao.length} revisão ativa
+                    {stats.respondidas > 0
+                      ? ` · ${stats.respondidas}/${r.questoes.length} respondidas, líquida ${stats.liquida}`
+                      : ''}
+                  </span>
+                </button>
+              </div>
             );
           })}
           {resumosFiltrados.length === 0 ? (
@@ -474,7 +531,15 @@ export function ResumosPage() {
             <span className="font-bold text-sm text-[var(--text-primary)]">{m.nome}</span>
             <span className="block text-[11px] text-[var(--text-muted)] mt-1">
               {m.totalResumos} resumos · {m.totalQuestoes} questões · {m.totalRevisao} revisão
-              ativa
+              ativa ·{' '}
+              <span className="font-bold text-[var(--emerald)]">
+                {contarConcluidos(
+                  progresso.concluidos,
+                  m.slug,
+                  m.resumos.map((r) => r.id),
+                )}
+                /{m.totalResumos} concluídos
+              </span>
             </span>
           </button>
         ))}

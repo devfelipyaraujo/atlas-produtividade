@@ -91,6 +91,8 @@ export type RespostaResumo = string;
 
 export interface ResumosProgresso {
   respostas: Record<string, Record<number, RespostaResumo>>;
+  /** Blocos marcados como concluídos, chave "<materiaSlug>/<resumoId>". */
+  concluidos: Record<string, boolean>;
 }
 
 const PROGRESS_KEY = 'atlas-resumos-progress-v1';
@@ -99,13 +101,22 @@ function loadProgresso(): ResumosProgresso {
   try {
     const raw = localStorage.getItem(PROGRESS_KEY);
     if (raw) {
-      const parsed = JSON.parse(raw) as ResumosProgresso;
-      if (parsed && typeof parsed.respostas === 'object') return parsed;
+      const parsed = JSON.parse(raw) as Partial<ResumosProgresso>;
+      if (parsed && typeof parsed.respostas === 'object') {
+        // Progresso salvo antes do checkbox não tem `concluidos`: assume vazio.
+        return {
+          respostas: parsed.respostas ?? {},
+          concluidos:
+            parsed.concluidos && typeof parsed.concluidos === 'object'
+              ? parsed.concluidos
+              : {},
+        };
+      }
     }
   } catch {
     // progresso corrompido: recomeça vazio
   }
-  return { respostas: {} };
+  return { respostas: {}, concluidos: {} };
 }
 
 export function useResumosProgresso() {
@@ -121,10 +132,18 @@ export function useResumosProgresso() {
 
   const responder = (chave: string, n: number, resposta: RespostaResumo) =>
     setProgresso((prev) => ({
+      ...prev,
       respostas: {
         ...prev.respostas,
         [chave]: { ...prev.respostas[chave], [n]: resposta },
       },
+    }));
+
+  /** Marca/desmarca o bloco (resumo) como concluído. */
+  const alternarConcluido = (chave: string) =>
+    setProgresso((prev) => ({
+      ...prev,
+      concluidos: alternarConcluidoEm(prev.concluidos, chave),
     }));
 
   /** Limpa só erradas/em branco do resumo, preservando os acertos. */
@@ -136,10 +155,10 @@ export function useResumosProgresso() {
       for (const [n, r] of Object.entries(atual)) {
         if (r !== 'B' && r !== '—' && gabarito.get(Number(n)) === r) mantidas[Number(n)] = r;
       }
-      return { respostas: { ...prev.respostas, [chave]: mantidas } };
+      return { ...prev, respostas: { ...prev.respostas, [chave]: mantidas } };
     });
 
-  return { progresso, responder, limparErradasEmBranco };
+  return { progresso, responder, limparErradasEmBranco, alternarConcluido };
 }
 
 // ---------------------------------------------------------------------------
@@ -188,4 +207,24 @@ export function ehErradaOuEmBranco(
   resposta: RespostaResumo | undefined,
 ): boolean {
   return resposta === 'B' || resposta === '—' || (resposta !== undefined && resposta !== questao.gabarito);
+}
+
+/** Alterna o concluído de um bloco; desmarcar remove a chave. */
+export function alternarConcluidoEm(
+  concluidos: Record<string, boolean>,
+  chave: string,
+): Record<string, boolean> {
+  const proximos = { ...concluidos };
+  if (proximos[chave]) delete proximos[chave];
+  else proximos[chave] = true;
+  return proximos;
+}
+
+/** Quantos blocos da matéria estão marcados como concluídos. */
+export function contarConcluidos(
+  concluidos: Record<string, boolean>,
+  materiaSlug: string,
+  resumoIds: string[],
+): number {
+  return resumoIds.filter((id) => concluidos[`${materiaSlug}/${id}`]).length;
 }
