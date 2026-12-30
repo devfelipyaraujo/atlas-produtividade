@@ -33,6 +33,11 @@ import { useSyncStore, flushOfflineSyncQueue } from '@/lib/syncEngine';
 import { supabase } from '@/lib/supabase';
 import { formatDateBR, formatSecondsClock, getTodayISO } from '@/lib/dates';
 import { APP_VERSION_LABEL, APP_VERSION_TITLE } from '@/lib/appVersion';
+import {
+  pauseLiveStudySession,
+  resumeLiveStudySession,
+} from '@/features/studies/studiesApi';
+import { toast } from '@/components/ui/Primitives';
 import type { StudySession } from '@/types/database';
 
 export interface NavItem {
@@ -162,6 +167,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const navigate = useNavigate();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [tickNow, setTickNow] = useState(() => Date.now());
+  const [timerToggleBusy, setTimerToggleBusy] = useState(false);
 
   const currentNav = NAV_ITEMS.find((n) => n.to === location.pathname) ?? NAV_ITEMS[0];
 
@@ -226,6 +232,28 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     }, 0);
     return Math.max(0, Math.floor((refMs - startMs) / 1000) - closedPausesSec);
   }, [activeTimerData, tickNow]);
+
+  // Pausar/retomar direto pela pílula flutuante, com a mesma lógica da página do cronômetro
+  async function handleToggleActiveTimer() {
+    if (!user || !activeTimerData || timerToggleBusy) return;
+    setTimerToggleBusy(true);
+    try {
+      if (activeTimerData.session.status === 'running') {
+        await pauseLiveStudySession(user.id, activeTimerData.session);
+      } else {
+        await resumeLiveStudySession(activeTimerData.session, activeTimerData.pauses);
+      }
+      await queryClient.invalidateQueries({ queryKey: ['active_study_session'] });
+    } catch (err) {
+      toast(
+        activeTimerData.session.status === 'running' ? 'Erro ao pausar' : 'Erro ao retomar',
+        'error',
+        err instanceof Error ? err.message : undefined,
+      );
+    } finally {
+      setTimerToggleBusy(false);
+    }
+  }
 
   const syncBadge = (() => {
     if (!isOnline || status === 'offline') {
@@ -444,22 +472,41 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-2 sm:gap-2.5">
             {/* Pílula do Cronômetro Ativo em qualquer módulo */}
             {activeTimerData && (
-              <button
-                type="button"
-                onClick={() => navigate('/cronometro')}
-                className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--emerald-soft)] border border-[var(--emerald)]/30 text-[var(--emerald)] text-xs font-semibold hover:opacity-90 transition-opacity"
-                title="Abrir cronômetro ativo"
-              >
-                {activeTimerData.session.status === 'running' ? (
-                  <Play className="h-3 w-3 fill-current" />
-                ) : (
-                  <Pause className="h-3 w-3" />
-                )}
-                <span className="hidden md:inline max-w-[110px] truncate">
-                  {activeTimerData.session.subjects?.name ?? 'Estudo'}
-                </span>
-                <span className="font-mono-num">{formatSecondsClock(activeElapsedSeconds)}</span>
-              </button>
+              <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--emerald-soft)] border border-[var(--emerald)]/30 text-[var(--emerald)] text-xs font-semibold">
+                <button
+                  type="button"
+                  onClick={() => void handleToggleActiveTimer()}
+                  disabled={timerToggleBusy}
+                  className="flex items-center justify-center hover:opacity-80 transition-opacity disabled:opacity-50"
+                  title={
+                    activeTimerData.session.status === 'running'
+                      ? 'Pausar cronômetro'
+                      : 'Retomar cronômetro'
+                  }
+                  aria-label={
+                    activeTimerData.session.status === 'running'
+                      ? 'Pausar cronômetro'
+                      : 'Retomar cronômetro'
+                  }
+                >
+                  {activeTimerData.session.status === 'running' ? (
+                    <Pause className="h-3 w-3" />
+                  ) : (
+                    <Play className="h-3 w-3 fill-current" />
+                  )}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => navigate('/cronometro')}
+                  className="flex items-center gap-2 hover:opacity-90 transition-opacity"
+                  title="Abrir cronômetro ativo"
+                >
+                  <span className="hidden md:inline max-w-[110px] truncate">
+                    {activeTimerData.session.subjects?.name ?? 'Estudo'}
+                  </span>
+                  <span className="font-mono-num">{formatSecondsClock(activeElapsedSeconds)}</span>
+                </button>
+              </div>
             )}
 
             {/* Status de Sincronização */}
