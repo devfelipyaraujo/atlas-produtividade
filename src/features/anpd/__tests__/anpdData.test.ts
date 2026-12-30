@@ -3,6 +3,7 @@ import {
   anpdSlugForAtlasName,
   blocoDaMateriaNoDia,
   faixaAposSessao,
+  keepOnlyCorrectAnswers,
   proximaFaixaDaMateria,
   statsForAnswers,
   type AnpdCronograma,
@@ -173,5 +174,16 @@ describe('Material ANPD — direcionamento por conteúdo do dia', () => {
       '4': { choice: 'B', correct: null, at: '' },
     });
     expect(stats).toMatchObject({ respondidas: 4, acertos: 2, erros: 1, emBranco: 1, liquida: 1 });
+  });
+
+  it('limpa seletiva mantém só acertos (erradas e em branco saem p/ refazer)', () => {
+    const kept = keepOnlyCorrectAnswers({
+      '1': { choice: 'C', correct: true, at: '' },
+      '2': { choice: 'C', correct: false, at: '' },
+      '3': { choice: 'B', correct: null, at: '' },
+      '4': { choice: 'E', correct: true, at: '' },
+    });
+    expect(Object.keys(kept).sort()).toEqual(['1', '4']);
+    expect(keepOnlyCorrectAnswers(undefined)).toEqual({});
   });
 });

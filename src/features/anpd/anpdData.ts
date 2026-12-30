@@ -234,6 +234,34 @@ export function clearAnpdProgress(slug?: string): AnpdProgress {
   return next;
 }
 
+/**
+ * Mantém só os acertos: remove respostas erradas e em branco (choice 'B'),
+ * para refazer apenas essas. Itens não respondidos não têm registro e os
+ * discursivos do banco (sem certo/errado) nunca entram aqui.
+ */
+export function keepOnlyCorrectAnswers(
+  answers: Record<string, AnpdAnswer> | undefined,
+): Record<string, AnpdAnswer> {
+  const kept: Record<string, AnpdAnswer> = {};
+  for (const [n, a] of Object.entries(answers ?? {})) {
+    if (a.correct === true) kept[n] = a;
+  }
+  return kept;
+}
+
+/** Limpa seletiva de um slug (ex.: `<slug>-banco`): só erradas/em branco. */
+export function clearAnpdWrongOrBlank(slug: string): AnpdProgress {
+  const progress = readAnpdProgress();
+  const next = { ...progress, [slug]: keepOnlyCorrectAnswers(progress[slug]) };
+  try {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(next));
+  } catch {
+    /* idem */
+  }
+  listeners.forEach((fn) => fn());
+  return next;
+}
+
 /** Hook reativo ao progresso (atualiza ao responder em qualquer tela). */
 export function useAnpdProgress(): AnpdProgress {
   const [progress, setProgress] = useState<AnpdProgress>(() => readAnpdProgress());

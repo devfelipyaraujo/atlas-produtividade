@@ -20,6 +20,7 @@ import {
   anpdDisplayName,
   answerAnpdQuestion,
   clearAnpdProgress,
+  clearAnpdWrongOrBlank,
   diaDoCronograma,
   faixaAposSessao,
   loadAnpdCronograma,
@@ -290,7 +291,7 @@ function PracticeList({
 
 type MainTab = 'hoje' | 'materias';
 type SubjectTab = 'resumo' | 'questoes';
-type PracticeMode = 'faixa' | 'todas' | 'erradas' | 'banco';
+type PracticeMode = 'faixa' | 'todas' | 'erradas' | 'banco' | 'banco-erradas';
 
 export function AnpdPage() {
   const { profile } = useAuth();
@@ -434,18 +435,31 @@ export function AnpdPage() {
     const stats = statsForAnswers(progress[materia.slug]);
     const nomeMateria = anpdDisplayName(materia.slug, materia.nomeAtlas);
     const faixa = faixaAposSessao(cronograma, materia.slug, progress, dataSel);
+    const bancoItems: PracticeItem[] = (materia.banco ?? []).map((questao) => ({
+      slug: `${materia.slug}-banco`,
+      nomeAtlas: nomeMateria,
+      secao: questao.assunto ?? 'Banco comentado',
+      questao,
+    }));
+    const bancoStats = statsForAnswers(progress[`${materia.slug}-banco`]);
     const practiceSet: PracticeSet =
-      practiceMode === 'banco'
+      practiceMode === 'banco-erradas'
+        ? {
+            titulo: `${nomeMateria} — banco comentado, só as erradas`,
+            subtitulo: 'Refaça os itens do banco que você errou ou deixou em branco',
+            // Mesma semântica das principais: respondidos com erro ou em
+            // branco. Discursivas (sem certo/errado) ficam fora deste filtro.
+            items: bancoItems.filter((item) => {
+              const a = progress[item.slug]?.[String(item.questao.n)];
+              return a && a.correct !== true;
+            }),
+          }
+        : practiceMode === 'banco'
         ? {
             titulo: `${nomeMateria} — banco comentado`,
             subtitulo:
               'Questões extras padrão Cebraspe com explicação da resposta, para fazer após o estudo (fora das faixas do cronograma)',
-            items: (materia.banco ?? []).map((questao) => ({
-              slug: `${materia.slug}-banco`,
-              nomeAtlas: nomeMateria,
-              secao: questao.assunto ?? 'Banco comentado',
-              questao,
-            })),
+            items: bancoItems,
           }
         : practiceMode === 'todas'
         ? {
@@ -538,7 +552,10 @@ export function AnpdPage() {
                   { id: 'todas', label: 'Todas (100)' },
                   { id: 'erradas', label: 'Só erradas/em branco' },
                   ...((materia.banco?.length ?? 0) > 0
-                    ? [{ id: 'banco' as const, label: `Banco comentado (${materia.banco?.length})` }]
+                    ? [
+                        { id: 'banco' as const, label: `Banco comentado (${materia.banco?.length})` },
+                        { id: 'banco-erradas' as const, label: 'Banco: só erradas/em branco' },
+                      ]
                     : []),
                 ] as const
               ).map((f) => (
@@ -555,19 +572,40 @@ export function AnpdPage() {
                   {f.label}
                 </button>
               ))}
-              {stats.respondidas > 0 && (
-                <button
-                  type="button"
-                  className="atlas-btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5 text-[var(--rose)]"
-                  onClick={() => {
-                    if (window.confirm(`Limpar suas respostas de ${nomeMateria}?`)) {
-                      clearAnpdProgress(materia.slug);
-                      toast('Respostas limpas', 'info', nomeMateria);
-                    }
-                  }}
-                >
-                  <RotateCcw className="h-3.5 w-3.5" /> Limpar respostas
-                </button>
+              {practiceMode === 'banco' || practiceMode === 'banco-erradas' ? (
+                bancoStats.erros + bancoStats.emBranco > 0 && (
+                  <button
+                    type="button"
+                    className="atlas-btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5 text-[var(--rose)]"
+                    onClick={() => {
+                      if (
+                        window.confirm(
+                          `Limpar só as erradas e em branco do banco comentado de ${nomeMateria}? Os acertos ficam.`,
+                        )
+                      ) {
+                        clearAnpdWrongOrBlank(`${materia.slug}-banco`);
+                        toast('Erradas/em branco do banco limpas', 'info', nomeMateria);
+                      }
+                    }}
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" /> Limpar erradas/em branco do banco
+                  </button>
+                )
+              ) : (
+                stats.respondidas > 0 && (
+                  <button
+                    type="button"
+                    className="atlas-btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5 text-[var(--rose)]"
+                    onClick={() => {
+                      if (window.confirm(`Limpar suas respostas de ${nomeMateria}?`)) {
+                        clearAnpdProgress(materia.slug);
+                        toast('Respostas limpas', 'info', nomeMateria);
+                      }
+                    }}
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" /> Limpar respostas
+                  </button>
+                )
               )}
             </div>
             <PracticeList set={practiceSet} progress={progress} />
